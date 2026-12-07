@@ -1,0 +1,5 @@
+{
+  "/Game/Blueprints/Characters/BP_Player.BP_Player:Die": "compiled",
+  "/Game/Blueprints/Characters/BP_Player.BP_Player:BeginDeathRagdoll": "compiled",
+  "/Game/Blueprints/Characters/BP_Player.BP_Player:FinalizeDeathPose": "compiled"
+}

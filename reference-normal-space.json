@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Normal",
+    "preview": "<Struct 'Vector4f' (0x000001C5B1343A30) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "default": true
+  },
+  {
+    "name": "TextureObject",
+    "preview": "<Struct 'Vector4f' (0x000001C5B134B6B0) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_TEXTURE2D: 4>",
+    "default": false
+  },
+  {
+    "name": "TextureSize",
+    "preview": "<Struct 'Vector4f' (0x000001C5B13432B0) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "default": true
+  },
+  {
+    "name": "WorldPosition",
+    "preview": "<Struct 'Vector4f' (0x000001C5B134DAB0) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "default": true
+  },
+  {
+    "name": "WorldSpace",
+    "preview": "<Struct 'Vector4f' (0x000001C5B134D4B0) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "default": true
+  },
+  {
+    "name": "Use High Quality Normals",
+    "preview": "<Struct 'Vector4f' (0x000001C5B134C130) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "default": true
+  },
+  {
+    "name": "ProjectionTransitionContrast",
+    "preview": "<Struct 'Vector4f' (0x000001C5B134C5B0) {}>",
+    "type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "default": true
+  }
+]

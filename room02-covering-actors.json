@@ -1,0 +1,72 @@
+[
+  {
+    "label": "Ceiling_007",
+    "class": "StaticMeshActor",
+    "origin": [
+      1080.0,
+      -5160.0,
+      1420.0
+    ],
+    "extent": [
+      720.0,
+      405.0,
+      20.0
+    ]
+  },
+  {
+    "label": "Facility_NavBounds_Phase2",
+    "class": "NavMeshBoundsVolume",
+    "origin": [
+      550.0,
+      400.0,
+      700.0
+    ],
+    "extent": [
+      4000.0,
+      8000.0,
+      1233.7341575566238
+    ]
+  },
+  {
+    "label": "RecastNavMesh-Default",
+    "class": "RecastNavMesh",
+    "origin": [
+      494.0,
+      494.0,
+      716.2658424433762
+    ],
+    "extent": [
+      4446.0,
+      8398.0,
+      770.0
+    ]
+  },
+  {
+    "label": "P9_Facility_Exposure",
+    "class": "PostProcessVolume",
+    "origin": [
+      500.0,
+      600.0,
+      650.0
+    ],
+    "extent": [
+      3800.0,
+      7800.0,
+      1361.0406138830517
+    ]
+  },
+  {
+    "label": "Landscape_Underground_Ground2",
+    "class": "Landscape",
+    "origin": [
+      -90.0,
+      60.0,
+      1476.6053466796875
+    ],
+    "extent": [
+      6300.0,
+      9450.0,
+      178.53363725649115
+    ]
+  }
+]

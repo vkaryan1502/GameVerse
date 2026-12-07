@@ -1,0 +1,18 @@
+{
+  "PlayHeal": true,
+  "PlayDamage": true,
+  "PlayDeath": true,
+  "PlayOpen": true,
+  "PlayClose": true,
+  "PlayInventory": true,
+  "PlayLand": true,
+  "PlayJump": true,
+  "PlayFootstep": true,
+  "PlayJumpFeedback": true,
+  "PlayLandFeedback": true,
+  "StartGameplayAudio": true,
+  "ApplyAudioSettings": true,
+  "level_components": 95,
+  "world": "/Game/Maps/Underground_city_lvl.Underground_city_lvl",
+  "animation_tracks": 17
+}

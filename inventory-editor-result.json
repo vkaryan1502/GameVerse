@@ -1,0 +1,4 @@
+{
+  "/Game/UI/WBP_Inventory.WBP_Inventory:BuildInventoryUI": "compiled",
+  "/Game/UI/WBP_InventorySlot.WBP_InventorySlot:InitializeSlot": "compiled"
+}

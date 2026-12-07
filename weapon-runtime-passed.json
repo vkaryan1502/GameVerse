@@ -1,0 +1,245 @@
+{
+  "phase": "deathpose",
+  "at": 854304.484,
+  "tests": [
+    {
+      "name": "Pistol world pickup exists",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Existing player E-interaction equips pistol",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Equipped reference stored on existing player",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Duplicate pickup refused",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Weapon remains attached to player",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "World pickup collision disabled",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Pistol prompt target cleared",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Reload filled magazine from reserve",
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "Reload transferred reserve exactly",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "Player shot succeeds",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "One successful shot uses one round",
+      "passed": true,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "name": "Exactly one damage application",
+      "passed": true,
+      "actual": 75.0,
+      "expected": 75.0
+    },
+    {
+      "name": "Immediate repeat is cooldown blocked",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Cooldown consumes no extra ammo",
+      "passed": true,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "name": "Cooldown deals no duplicate damage",
+      "passed": true,
+      "actual": 75.0,
+      "expected": 75.0
+    },
+    {
+      "name": "Shot against wall is a valid spent shot",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Wall blocks damage",
+      "passed": true,
+      "actual": 75.0,
+      "expected": 75.0
+    },
+    {
+      "name": "Wall impact still spends one round",
+      "passed": true,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "name": "Empty magazine cannot fire",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Ammo does not become negative",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "Second reload transfers consistent magazine",
+      "passed": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "name": "Second reload consumes exact reserve",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "Repeated guard initialization creates one pistol",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "Detected visible target allows guard shot",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Guard bullet uses player damage system",
+      "passed": true,
+      "actual": 76.0,
+      "expected": 76.0
+    },
+    {
+      "name": "Guard cannot shoot through a solid wall",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Guard wall block deals no damage",
+      "passed": true,
+      "actual": 76.0,
+      "expected": 76.0
+    },
+    {
+      "name": "Damage event triggers guard death",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Guard health clamps to zero",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0.0
+    },
+    {
+      "name": "Dead guard cannot shoot",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Dead guard remains in single-node death animation",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Death remains latched after further damage",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Dead guard deals no later damage",
+      "passed": true,
+      "actual": 76.0,
+      "expected": 76.0
+    },
+    {
+      "name": "Dead player cannot fire",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Live guard stops shooting at dead player",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    }
+  ],
+  "details": {
+    "placed_ranged_guard_weapon_count": 1,
+    "placed_guard_equipped": [
+      true
+    ],
+    "prompt_target_before": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Pistol_C_0' (0x00000182AECD1E00) Class 'BP_Pistol_C'>",
+    "attach_socket": "WeaponSocket",
+    "weapon_defaults": {
+      "Damage": "25.0",
+      "FireDelay": "0.3",
+      "MagazineCapacity": "12",
+      "ReloadDuration": "1.1",
+      "AttachmentSocket": "WeaponSocket"
+    },
+    "guard_weapon": [
+      {
+        "InfiniteAmmo": "True",
+        "AttachmentSocket": "WeaponSocket",
+        "IsEquipped": "True"
+      }
+    ],
+    "death_animation_mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>"
+  },
+  "initial_reserve": 10,
+  "before_shot_mag": 10,
+  "reserve_before_reload": 5,
+  "health_at_guard_death": 76.0,
+  "complete": true,
+  "passed": true
+}

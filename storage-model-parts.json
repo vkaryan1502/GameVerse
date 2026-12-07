@@ -1,0 +1,312 @@
+[
+  {
+    "id": "utility_box_01",
+    "name": "utility_box_01_box_low",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.5200002193450928,
+      0.43199998140335083,
+      1.1203334331512451
+    ],
+    "groups": []
+  },
+  {
+    "id": "medical_box",
+    "name": "medical_box",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.5167397856712341,
+      0.34413132071495056,
+      0.07818616926670074
+    ],
+    "groups": []
+  },
+  {
+    "id": "medical_box",
+    "name": "medical_box_handle",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.16254398226737976,
+      0.004458487965166569,
+      0.041479893028736115
+    ],
+    "groups": []
+  },
+  {
+    "id": "medical_box",
+    "name": "medical_box_latch",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.34492337703704834,
+      0.007268617395311594,
+      0.044798046350479126
+    ],
+    "groups": []
+  },
+  {
+    "id": "medical_box",
+    "name": "medical_box_latch_rings",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.35225430130958557,
+      0.004695730749517679,
+      0.0331418439745903
+    ],
+    "groups": []
+  },
+  {
+    "id": "medical_box",
+    "name": "medical_box_lid",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.5254814624786377,
+      0.34708738327026367,
+      0.03328636288642883
+    ],
+    "groups": []
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.685388445854187,
+      0.3156551420688629,
+      0.3479160964488983
+    ],
+    "groups": [
+      "def_root",
+      "def_lid_1.L",
+      "def_lid_1_middle",
+      "def_lid_1.R",
+      "def_lid_2",
+      "def_lid_3",
+      "def_lid_4"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_handle_left",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.008763164281845093,
+      0.1307593435049057,
+      0.06640240550041199
+    ],
+    "groups": [
+      "def_handle.L"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_handle_right",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.00876307487487793,
+      0.1307593435049057,
+      0.06640240550041199
+    ],
+    "groups": [
+      "def_handle.R"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_hinge_chest",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.6646988987922668,
+      0.09024152904748917,
+      0.09737807512283325
+    ],
+    "groups": [
+      "def_hinge_chest"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_hinge_lid",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.6642459630966187,
+      0.10803123563528061,
+      0.10803616046905518
+    ],
+    "groups": [
+      "def_hinge_lid"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_lid",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.6602831482887268,
+      0.07783325016498566,
+      0.312676340341568
+    ],
+    "groups": [
+      "def_lid"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "metal_tool_chest_lock",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.05524470657110214,
+      0.05520431697368622,
+      0.02719736099243164
+    ],
+    "groups": [
+      "def_root",
+      "def_lock",
+      "key"
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "wdg_arrow_double_bended",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.13720262050628662,
+      0.7284778356552124,
+      0.2214358150959015
+    ],
+    "groups": []
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "wdg_arrow_simple",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.3332858681678772,
+      0.44823092222213745,
+      2.9802322387695312e-08
+    ],
+    "groups": []
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "wdg_dble_arrow_circular-quarter",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      6.634925853177265e-08,
+      0.5687524080276489,
+      0.5668425559997559
+    ],
+    "groups": []
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "wdg_key-no_key",
+    "rot": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      0.8196221590042114,
+      0.123972587287426,
+      0.0
+    ],
+    "groups": []
+  },
+  {
+    "id": "metal_tool_chest",
+    "name": "wdg_root",
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parent": null,
+    "dims": [
+      1.0027847290039062,
+      0.7364847660064697,
+      2.9802322387695312e-08
+    ],
+    "groups": []
+  }
+]

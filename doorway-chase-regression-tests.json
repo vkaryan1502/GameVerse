@@ -1,0 +1,63 @@
+{
+  "tests": [
+    {
+      "name": "Guard sees player through open doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Existing detection enters chase",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live chase crosses door plane",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live chase uses doorway opening",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_4 closed door remains blocked",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_1 closed door remains blocked",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_2 closed door remains blocked",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_3 closed door remains blocked",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "pending": [],
+  "passed": 8,
+  "total": 8,
+  "chase_crossings": [
+    0.0
+  ],
+  "chase_end": [
+    -119.18569922810741,
+    240.15300660449225,
+    109.500122
+  ]
+}

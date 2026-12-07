@@ -1,0 +1,36 @@
+{
+  "classes": [
+    "GeometryScriptExpMapUVOptions",
+    "GeometryScriptGenerateLightmapUVOptions",
+    "GeometryScriptLayoutUVsOptions",
+    "GeometryScriptPrimitiveUVMode",
+    "GeometryScriptRecomputeUVsOptions",
+    "GeometryScriptRepackUVsOptions",
+    "GeometryScriptSpectralConformalUVOptions",
+    "GeometryScriptUVFlattenMethod",
+    "GeometryScriptUVIslandSource",
+    "GeometryScriptUVLayoutType",
+    "GeometryScriptUVList",
+    "GeometryScriptUVTexelDensityOptions",
+    "GeometryScriptUVTriangle",
+    "GeometryScript_UVs"
+  ],
+  "size": "X.get_mesh_uv_size_info(target_mesh, uv_set_index, selection, only_include_valid_uv_tris=True, debug=None) -> (DynamicMesh, mesh_area=double, uv_area=double, mesh_bounds=Box, uv_bounds=Box2D, is_valid_uv_set=bool, found_unset_u_vs=bool)\r\nCompute information about dimensions and areas for a UV Set of a Mesh, with an optional Mesh Selection\r\n\r\nArgs:\r\n    target_mesh (DynamicMesh): \r\n    uv_set_index (int32): index of UV Channel to query\r\n    selection (GeometryScriptMeshSelection): subset of triangles to process, whole mesh is used if selection is not provided\r\n    only_include_valid_uv_tris (bool): if true, only triangles with valid UVs are included in 3D Mesh Area/Bounds\r\n    debug (GeometryScriptDebug): \r\n\r\nReturns:\r\n    tuple: \r\n\r\n    mesh_area (double): output 3D area of queried triangles\r\n\r\n    uv_area (double): output 2D UV-space area of queried triangles\r\n\r\n    mesh_bounds (Box): output 3D bounding box of queried triangles\r\n\r\n    uv_bounds (Box2D): output 2D UV-space bounding box of queried triangles\r\n\r\n    is_valid_uv_set (bool): output flag set to false if UV Channel does not exist on the target mesh. In this case Areas and Bounds are not initialized.\r\n\r\n    found_unset_u_vs (bool): output flag set to true if any of the queried triangles do not have valid UVs set",
+  "primitive": "Geometry Script Primitive Options\r\n\r\n**C++ Source:**\r\n\r\n- **Plugin**: GeometryScripting\r\n- **Module**: GeometryScriptingCore\r\n- **File**: MeshPrimitiveFunctions.h\r\n\r\n**Editor Properties:** (see get_editor_property/set_editor_property)\r\n\r\n- ``flip_orientation`` (bool):  [Read-Write]\r\n- ``material_id`` (int32):  [Read-Write] Material ID to set on primitive mesh triangles\r\n- ``polygroup_mode`` (GeometryScriptPrimitivePolygroupMode):  [Read-Write]\r\n- ``uv_mode`` (GeometryScriptPrimitiveUVMode):  [Read-Write]",
+  "rectangle": "X.append_rectangle_xy(target_mesh, primitive_options, transform, dimension_x=100.000000, dimension_y=100.000000, steps_width=0, steps_height=0, debug=None) -> DynamicMesh\r\nAppends a planar Rectangle to a Dynamic Mesh.\r\n\r\nArgs:\r\n    target_mesh (DynamicMesh): \r\n    primitive_options (GeometryScriptPrimitiveOptions): \r\n    transform (Transform): \r\n    dimension_x (float): \r\n    dimension_y (float): \r\n    steps_width (int32): \r\n    steps_height (int32): \r\n    debug (GeometryScriptDebug): \r\n\r\nReturns:\r\n    DynamicMesh:",
+  "uvpos": "X.get_mesh_uv_element_position(target_mesh, uv_set_index, element_id) -> (DynamicMesh, uv_position=Vector2D, is_valid_element_id=bool)\r\nReturns the UV Position for a given UV Element ID in the specified UV Channel.\nIf the UV Set or Element ID does not exist, bIsValidElementID will be returned as false.\r\n\r\nArgs:\r\n    target_mesh (DynamicMesh): \r\n    uv_set_index (int32): \r\n    element_id (int32): \r\n\r\nReturns:\r\n    tuple: \r\n\r\n    uv_position (Vector2D): \r\n\r\n    is_valid_element_id (bool):",
+  "door_components": [
+    {
+      "name": "DoorFrame",
+      "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001C534E24000) Class 'StaticMesh'>"
+    },
+    {
+      "name": "DoorMesh",
+      "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_SM_Reinforced_Isolation_Bar_Door.SM_SM_Reinforced_Isolation_Bar_Door' (0x000001C717918800) Class 'StaticMesh'>"
+    },
+    {
+      "name": " DoorIndicatorMesh",
+      "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001C53E693000) Class 'StaticMesh'>"
+    }
+  ]
+}

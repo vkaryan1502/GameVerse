@@ -1,0 +1,190 @@
+{
+  "phase": "finish",
+  "at": 884156.734,
+  "tests": [
+    {
+      "name": "Three example notes present",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "Notes initially undiscovered",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Journal initially empty",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "Existing E interaction starts reading",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Correct title passed to reader",
+      "actual": "Containment Protocol",
+      "expected": "Containment Protocol",
+      "passed": true
+    },
+    {
+      "name": "Full long content passed to reader",
+      "actual": "DIRECTIVE 04 \u2014 CONTAINMENT PROTOCOL\n\nProject Z-13 has entered a restricted observation phase. All personnel must carry their assigned access card. Do not admit visitors to the animal laboratory.\n\nThe subjects respond to movement and sudden noise. Remain behind the marked barriers. If an enclosure alarm activates, leave the chamber and seal the nearest security door.\n\nOnly the control room may authorize a transfer to the lower wing. Record every change in behavior, even when the subject appears calm. A quiet subject is not a cleared subject.\n\nOBSERVATION 01\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 02\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 03\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 04\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 05\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 06\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 07\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 08\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 09\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 10\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 11\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 12\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.",
+      "expected": "DIRECTIVE 04 \u2014 CONTAINMENT PROTOCOL\n\nProject Z-13 has entered a restricted observation phase. All personnel must carry their assigned access card. Do not admit visitors to the animal laboratory.\n\nThe subjects respond to movement and sudden noise. Remain behind the marked barriers. If an enclosure alarm activates, leave the chamber and seal the nearest security door.\n\nOnly the control room may authorize a transfer to the lower wing. Record every change in behavior, even when the subject appears calm. A quiet subject is not a cleared subject.\n\nOBSERVATION 01\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 02\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 03\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 04\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 05\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 06\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 07\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 08\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 09\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 10\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 11\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.\n\nOBSERVATION 12\nThe containment seals remain under review. Check the pressure gauge, confirm the barrier light is green, and enter the result in the daily log. Any unexplained sound from the sealed laboratory must be reported to the duty supervisor immediately. Keep the route to the central hall clear.",
+      "passed": true
+    },
+    {
+      "name": "Note marked discovered",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Note remains in level",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Exactly one reader widget",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "Movement input blocked",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Camera input blocked",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Game continues while reading",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Repeated open keeps same reader",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Repeated discovery does not duplicate journal",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "Long content has a scrollable extent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Journal shows one discovered note",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "Close button logic exits reading",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Movement restored",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Camera restored",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Reader removed from viewport",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Cursor restored",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Journal opens reader",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Journal list visible",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Discovered note rereads from journal",
+      "actual": "Containment Protocol",
+      "expected": "Containment Protocol",
+      "passed": true
+    },
+    {
+      "name": "Undiscovered journal entry cannot be opened",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Second note title correct",
+      "actual": "Lower Gate Route",
+      "expected": "Lower Gate Route",
+      "passed": true
+    },
+    {
+      "name": "Optional image assigned",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Journal still excludes unread note",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "Repeated sessions leave movement restored",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Repeated sessions leave camera restored",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "prompt_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_InteractableNote_C_0' (0x000001D6B2E83C00) Class 'BP_InteractableNote_C'>",
+  "scroll_extent": 4364.00439453125,
+  "complete": true,
+  "passed": true
+}

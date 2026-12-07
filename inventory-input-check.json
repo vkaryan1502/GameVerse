@@ -1,0 +1,11 @@
+{
+  "ready": true,
+  "actor": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Battery_C_0",
+  "position": "<Struct 'Vector' (0x000002ABE149EA40) {x: 1213.841675, y: -398.993702, z: 119.992471}>",
+  "range": 500,
+  "meshes": [
+    "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000002ACC47FC800) Class 'StaticMesh'>"
+  ],
+  "inventory": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0.BPC_Inventory",
+  "error": "Traceback (most recent call last):\n  File \"C:/Users/vk285/Documents/New folder/prepare_input_fixture_collision.py\", line 8, in <module>\n    c.set_collision_response_to_all_channels(unreal.CollisionResponse.ECR_IGNORE)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: type object 'CollisionResponse' has no attribute 'ECR_IGNORE'\n"
+}

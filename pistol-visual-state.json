@@ -1,0 +1,16 @@
+{
+  "player": {
+    "class": "/Game/Blueprints/Characters/BP_Player.BP_Player_C",
+    "EquippedPistol": "None",
+    "Health": "100.0",
+    "alpha": "0.0"
+  },
+  "guard": {
+    "class": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard_C",
+    "RangedPistol": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_GuardPistol_C_0' (0x00000183C9748400) Class 'BP_GuardPistol_C'>",
+    "GuardHealth": "75.0",
+    "GuardIsDead": "False",
+    "UsePistol": "True",
+    "alpha": "1.0"
+  }
+}

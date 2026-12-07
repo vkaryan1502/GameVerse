@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":{\"output_pins\":[{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Output\",\"index_id\":0,\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"}},\"type_id\":\"Exec\",\"name\":\"then\"},{\"value\":\"false\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Output\",\"index_id\":1,\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"}},\"type_id\":\"Boolean\",\"name\":\"Output_Get\"}],\"input_pins\":[{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":0,\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"}},\"type_id\":\"Exec\",\"name\":\"execute\"},{\"value\":\"false\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":1,\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"}},\"type_id\":\"Boolean\",\"name\":\"bShowMouseCursor\"},{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":2,\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"}},\"type_id\":\"Player Controller Object Reference\",\"name\":\"self\"}],\"position\":{\"x\":0,\"y\":0},\"node\":{\"refPath\":\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:ShowGameOver.K2Node_VariableSet_2\"},\"type_id\":\"|SetbShowMouseCursor\"}}"
+      }
+    ]
+  }
+}

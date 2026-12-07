@@ -1,0 +1,37 @@
+{
+  "floors": {
+    "01 Main Entrance": true,
+    "03 Locker and Decontamination": true,
+    "04 Staff Dormitory": true,
+    "05 Mess and Common Area": true,
+    "06 Utility and Maintenance": true,
+    "07 Medical Research": true,
+    "08 Water Containment": true,
+    "09 Chemical Storage": true,
+    "10 Secondary Research Lab": true,
+    "11 Animal Observation": true,
+    "12 Secret Research Chamber": true,
+    "13 Equipment Workshop": true,
+    "13 Workshop Support Bay": true,
+    "02 Reception": true,
+    "West utility connector": true,
+    "Utility to dormitory": true,
+    "Dormitory to decontamination": true,
+    "Dormitory to mess": true,
+    "Reception north junction": true,
+    "Reception service connector": true,
+    "Service spine": true,
+    "Mess cross connector": true,
+    "Observation to water bridge": true,
+    "Medical to chemical connector": true,
+    "Main to secondary research bridge": true
+  },
+  "stairs": {
+    "Entrance stair": 12,
+    "Mess to observation stair": 12,
+    "Service to water stair": 12,
+    "Water to medical stair": 12,
+    "Observation to main research stair": 12
+  },
+  "mesh_actors_missing_asset": []
+}

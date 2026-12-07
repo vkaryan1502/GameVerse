@@ -1,0 +1,3376 @@
+{
+  "light_changes": [
+    {
+      "label": "Light_Upper_Main_01",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Cell_NW_01",
+      "old": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Cell_SW_01",
+      "old": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_02",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_03",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_02",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_03",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_04",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_05",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_06",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_07",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_08",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_09",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_10",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_11",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Main_12",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 850.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": false,
+        "radius": 850.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_South_01",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_South_02",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_South_03",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_South_04",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_East_Hall_Down_Link_01",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_East_Hall_Down_Link_02",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_East_South_Wing_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Cell_NE_01",
+      "old": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Cell_SE_01",
+      "old": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_01",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_02",
+      "old": {
+        "intensity": 8000.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_03",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_04",
+      "old": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 750.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_05",
+      "old": {
+        "intensity": 8000.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_06",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Nook_01",
+      "old": {
+        "intensity": 800.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 800.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Nook_02",
+      "old": {
+        "intensity": 800.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 800.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Link_01",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Link_02",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_01",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_02",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_03",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_04",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_05",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Main_06",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Middle_Lower_Across_01",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Middle_Lower_Across_02",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_North_East_Recess_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_01",
+      "old": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_02",
+      "old": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_03",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 680.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 680.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_04",
+      "old": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_05",
+      "old": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_06",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 680.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 680.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_West_North_Wing_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_01",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_02",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_03",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_04",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_05",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_06",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_07",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_08",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Central_Hall_09",
+      "old": {
+        "intensity": 700.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 700.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_Spine_01",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_Spine_02",
+      "old": {
+        "intensity": 130.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 130.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_Spine_03",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_North_Link_01",
+      "old": {
+        "intensity": 8000.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_North_01",
+      "old": {
+        "intensity": 850.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 850.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_North_02",
+      "old": {
+        "intensity": 850.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 850.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_West_Chamber_01",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_West_Chamber_02",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_West_Chamber_03",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_West_Chamber_04",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_01",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_02",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_03",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_04",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_05",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Right_Annex_06",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_West_South_Wing_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_North_West_Recess_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_01",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_02",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_03",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_04",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_05",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_06",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_07",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_08",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_Chamber_09",
+      "old": {
+        "intensity": 550.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Hall_East_North_Wing_01",
+      "old": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 650.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_East_Vestibule_01",
+      "old": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Central_West_Spine_01",
+      "old": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_Right_South_Link_01",
+      "old": {
+        "intensity": 8000.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1100.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_01",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_02",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_03",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_04",
+      "old": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": true,
+        "radius": 720.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_South_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_South_Link_02",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Main_South_Link_03",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_South_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Left_Middle_South_Link_02",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Upper_Annex_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_Entry_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_East_Hall_Across_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_East_Hall_Across_Link_02",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Sleeping_South_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Nook_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Main_Stair_Plan_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Lower_West_East_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Entrance_Steps_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "Light_Right_Upper_Link_01",
+      "old": {
+        "intensity": 6500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 6000.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": true,
+        "radius": 1050.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_West_1_Task_Light",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_West_2_Task_Light",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_East_1_Task_Light",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_East_2_Task_Light",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_Main_Corridor_Emergency_Light",
+      "old": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_Research_Annex_Emergency_Light",
+      "old": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 550.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R01_Central_Array_Fill",
+      "old": {
+        "intensity": 1700.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 1700.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R02_Unit_Accent_0",
+      "old": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R02_Unit_Accent_1",
+      "old": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 500.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R03_Exit_Indicator",
+      "old": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R05_Emergency_0",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R05_Emergency_1",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R06_Monitor_Fill_0",
+      "old": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R06_Monitor_Fill_1",
+      "old": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 450.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R07_Teal_Water_Fill_0",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R07_Teal_Water_Fill_1",
+      "old": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 650.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R07_Warning_0",
+      "old": {
+        "intensity": 350.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 350.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R07_Warning_1",
+      "old": {
+        "intensity": 350.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 350.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R08_Instrument_Fill_0",
+      "old": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R08_Instrument_Fill_1",
+      "old": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 400.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R09_Warm_Desk_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R10_Staff_Desk_Lamp",
+      "old": {
+        "intensity": 160.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 160.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R11_Emergency_Indicator",
+      "old": {
+        "intensity": 260.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 260.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R12_Surgical_Light",
+      "old": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 600.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R12_Restrained_Emergency_Light",
+      "old": {
+        "intensity": 240.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 240.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R13_Machine_Warning",
+      "old": {
+        "intensity": 220.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 220.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R14_Bench_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R15_A_Guide_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R15_B_Guide_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R15_C_Guide_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R15_D_Guide_Light",
+      "old": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 180.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R16_Emergency_Guide_0",
+      "old": {
+        "intensity": 230.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 110.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R16_Emergency_Guide_1",
+      "old": {
+        "intensity": 230.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 110.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R16_Emergency_Guide_2",
+      "old": {
+        "intensity": 230.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 110.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R16_Emergency_Guide_3",
+      "old": {
+        "intensity": 230.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 110.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R17_NW_Emergency_Fill",
+      "old": {
+        "intensity": 120.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 65.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R17_NE_Emergency_Fill",
+      "old": {
+        "intensity": 120.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 65.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R17_SW_Emergency_Fill",
+      "old": {
+        "intensity": 120.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 65.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R17_SE_Emergency_Fill",
+      "old": {
+        "intensity": 120.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 65.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R18_Gate_Emergency_Fill_675",
+      "old": {
+        "intensity": 340.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 170.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    },
+    {
+      "label": "R18_Gate_Emergency_Fill_1545",
+      "old": {
+        "intensity": 340.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 0.0
+      },
+      "new": {
+        "intensity": 170.0,
+        "shadows": false,
+        "radius": 1000.0,
+        "draw_distance": 2500.0
+      }
+    }
+  ],
+  "small_prop_changes": [
+    "R01_West_1_Drawer_-92_747",
+    "R01_West_1_Drawer_-92_777",
+    "R01_West_1_Drawer_-92_797",
+    "R01_West_1_Drawer_92_747",
+    "R01_West_1_Drawer_92_777",
+    "R01_West_1_Drawer_92_797",
+    "R01_West_1_Display",
+    "R01_West_1_Display_Line_0",
+    "R01_West_1_Display_Line_1",
+    "R01_West_1_Display_Line_2",
+    "R01_West_1_Display_Line_3",
+    "R01_West_1_Analyser_Window",
+    "R01_West_1_Sample_Core_-1",
+    "R01_West_1_Sample_Core_1",
+    "R01_West_1_Document_0",
+    "R01_West_1_Document_1",
+    "R01_West_1_Document_2",
+    "R01_West_2_Drawer_-92_747",
+    "R01_West_2_Drawer_-92_777",
+    "R01_West_2_Drawer_-92_797",
+    "R01_West_2_Drawer_92_747",
+    "R01_West_2_Drawer_92_777",
+    "R01_West_2_Drawer_92_797",
+    "R01_West_2_Display",
+    "R01_West_2_Display_Line_0",
+    "R01_West_2_Display_Line_1",
+    "R01_West_2_Display_Line_2",
+    "R01_West_2_Display_Line_3",
+    "R01_West_2_Analyser_Window",
+    "R01_West_2_Sample_Core_-1",
+    "R01_West_2_Sample_Core_1",
+    "R01_West_2_Document_0",
+    "R01_West_2_Document_1",
+    "R01_West_2_Document_2",
+    "R01_East_1_Drawer_-92_747",
+    "R01_East_1_Drawer_-92_777",
+    "R01_East_1_Drawer_-92_797",
+    "R01_East_1_Drawer_92_747",
+    "R01_East_1_Drawer_92_777",
+    "R01_East_1_Drawer_92_797",
+    "R01_East_1_Display",
+    "R01_East_1_Display_Line_0",
+    "R01_East_1_Display_Line_1",
+    "R01_East_1_Display_Line_2",
+    "R01_East_1_Display_Line_3",
+    "R01_East_1_Analyser_Window",
+    "R01_East_1_Sample_Core_-1",
+    "R01_East_1_Sample_Core_1",
+    "R01_East_1_Document_0",
+    "R01_East_1_Document_1",
+    "R01_East_1_Document_2",
+    "R01_East_2_Drawer_-92_747",
+    "R01_East_2_Drawer_-92_777",
+    "R01_East_2_Drawer_-92_797",
+    "R01_East_2_Drawer_92_747",
+    "R01_East_2_Drawer_92_777",
+    "R01_East_2_Drawer_92_797",
+    "R01_East_2_Display",
+    "R01_East_2_Display_Line_0",
+    "R01_East_2_Display_Line_1",
+    "R01_East_2_Display_Line_2",
+    "R01_East_2_Display_Line_3",
+    "R01_East_2_Analyser_Window",
+    "R01_East_2_Sample_Core_-1",
+    "R01_East_2_Sample_Core_1",
+    "R01_East_2_Document_0",
+    "R01_East_2_Document_1",
+    "R01_East_2_Document_2",
+    "R01_Storage_Vent_0_0",
+    "R01_Storage_Vent_0_1",
+    "R01_Storage_Vent_0_2",
+    "R01_Storage_Vent_0_3",
+    "R01_Storage_Vent_1_0",
+    "R01_Storage_Vent_1_1",
+    "R01_Storage_Vent_1_2",
+    "R01_Storage_Vent_1_3",
+    "R01_Storage_Vent_2_0",
+    "R01_Storage_Vent_2_1",
+    "R01_Storage_Vent_2_2",
+    "R01_Storage_Vent_2_3",
+    "R01_Storage_Vent_3_0",
+    "R01_Storage_Vent_3_1",
+    "R01_Storage_Vent_3_2",
+    "R01_Storage_Vent_3_3",
+    "R01_Luminaire_Diffuser_0_-2300",
+    "R01_Luminaire_Diffuser_0_-760",
+    "R01_Luminaire_Diffuser_1_-2300",
+    "R01_Luminaire_Diffuser_1_-760",
+    "R01_Luminaire_Diffuser_2_-2300",
+    "R01_Luminaire_Diffuser_2_-760",
+    "R01_Luminaire_Diffuser_3_-2300",
+    "R01_Luminaire_Diffuser_3_-760",
+    "R01_Main_Corridor_Emergency_Lens",
+    "R01_Research_Annex_Emergency_Lens",
+    "R01_West_Drain_Bar_0",
+    "R01_West_Drain_Bar_1",
+    "R01_West_Drain_Bar_2",
+    "R01_West_Drain_Bar_3",
+    "R01_West_Drain_Bar_4",
+    "R01_West_Drain_Bar_5",
+    "R01_West_Drain_Bar_6",
+    "R01_West_Drain_Bar_7",
+    "R01_West_Drain_Bar_8",
+    "R01_West_Drain_Bar_9",
+    "R01_West_Drain_Bar_10",
+    "R01_West_Drain_Bar_11",
+    "R01_West_Drain_Bar_12",
+    "R01_West_Drain_Bar_13",
+    "R01_West_Drain_Bar_14",
+    "R01_West_Drain_Bar_15",
+    "R01_West_Drain_Bar_16",
+    "R01_West_Drain_Bar_17",
+    "R01_West_Drain_Bar_18",
+    "R01_West_Drain_Bar_19",
+    "R01_East_Drain_Bar_0",
+    "R01_East_Drain_Bar_1",
+    "R01_East_Drain_Bar_2",
+    "R01_East_Drain_Bar_3",
+    "R01_East_Drain_Bar_4",
+    "R01_East_Drain_Bar_5",
+    "R01_East_Drain_Bar_6",
+    "R01_East_Drain_Bar_7",
+    "R01_East_Drain_Bar_8",
+    "R01_East_Drain_Bar_9",
+    "R01_East_Drain_Bar_10",
+    "R01_East_Drain_Bar_11",
+    "R01_East_Drain_Bar_12",
+    "R01_East_Drain_Bar_13",
+    "R01_East_Drain_Bar_14",
+    "R01_East_Drain_Bar_15",
+    "R01_East_Drain_Bar_16",
+    "R01_East_Drain_Bar_17",
+    "R01_East_Drain_Bar_18",
+    "R01_East_Drain_Bar_19",
+    "R02_Chemical_Cabinet_0_Handle_-45.0",
+    "R02_Chemical_Cabinet_0_Handle_45.0",
+    "R02_Chemical_Cabinet_1_Handle_-45.0",
+    "R02_Chemical_Cabinet_1_Handle_45.0",
+    "R02_Research_Console_Screen",
+    "R02_Research_Console_Data_0",
+    "R02_Research_Console_Data_1",
+    "R02_Research_Console_Data_2",
+    "R02_Research_Console_Data_3",
+    "R02_Research_Console_Keyboard",
+    "R02_Shutdown_Button",
+    "R02_Pipe_Bracket_570_-6200",
+    "R02_Pipe_Bracket_570_-5600",
+    "R02_Pipe_Bracket_570_-4800",
+    "R02_Pipe_Bracket_570_-4300",
+    "R02_Pipe_Bracket_1700_-6200",
+    "R02_Pipe_Bracket_1700_-5600",
+    "R02_Pipe_Bracket_1700_-4800",
+    "R02_Pipe_Bracket_1700_-4300",
+    "R02_Dropped_Instrument_0",
+    "R02_Dropped_Instrument_1",
+    "R02_Dropped_Instrument_2",
+    "R02_Disconnected_Hose_0",
+    "R02_Disconnected_Hose_1",
+    "R02_Disconnected_Hose_2",
+    "R02_Disconnected_Hose_3",
+    "R02_East_Drain_Bar_0",
+    "R02_East_Drain_Bar_1",
+    "R02_East_Drain_Bar_2",
+    "R02_East_Drain_Bar_3",
+    "R02_East_Drain_Bar_4",
+    "R02_East_Drain_Bar_5",
+    "R02_East_Drain_Bar_6",
+    "R02_East_Drain_Bar_7",
+    "R02_East_Drain_Bar_8",
+    "R02_East_Drain_Bar_9",
+    "R02_East_Drain_Bar_10",
+    "R02_East_Drain_Bar_11",
+    "R02_East_Drain_Bar_12",
+    "R02_East_Drain_Bar_13",
+    "R02_East_Drain_Bar_14",
+    "R02_East_Drain_Bar_15",
+    "R02_East_Drain_Bar_16",
+    "R02_East_Drain_Bar_17",
+    "R02_East_Drain_Bar_18",
+    "R03_West_Observation_1_Bowl_Contents_0",
+    "R03_West_Observation_1_Bowl_Contents_1",
+    "R03_West_Display_0",
+    "R03_West_Observation_2_Bowl_Contents_0",
+    "R03_West_Observation_2_Bowl_Contents_1",
+    "R03_West_Display_1",
+    "R03_West_Observation_3_Bowl_Contents_0",
+    "R03_West_Observation_3_Bowl_Contents_1",
+    "R03_West_Display_2",
+    "R03_West_Drain_Bar_0",
+    "R03_West_Drain_Bar_1",
+    "R03_West_Drain_Bar_2",
+    "R03_West_Drain_Bar_3",
+    "R03_West_Drain_Bar_4",
+    "R03_West_Drain_Bar_5",
+    "R03_West_Drain_Bar_6",
+    "R03_West_Drain_Bar_7",
+    "R03_West_Drain_Bar_8",
+    "R03_West_Drain_Bar_9",
+    "R03_West_Drain_Bar_10",
+    "R03_West_Drain_Bar_11",
+    "R03_West_Drain_Bar_12",
+    "R03_West_Drain_Bar_13",
+    "R03_West_Drain_Bar_14",
+    "R03_West_Drain_Bar_15",
+    "R03_West_Drain_Bar_16",
+    "R03_West_Drain_Bar_17",
+    "R03_West_Drain_Bar_18",
+    "R03_West_Drain_Bar_19",
+    "R03_West_Drain_Bar_20",
+    "R03_West_Drain_Bar_21",
+    "R03_West_Drain_Bar_22",
+    "R03_West_Drain_Bar_23",
+    "R03_West_Drain_Bar_24",
+    "R03_West_Drain_Bar_25",
+    "R03_West_Drain_Bar_26",
+    "R03_West_Drain_Bar_27",
+    "R03_West_Drain_Bar_28",
+    "R03_West_Drain_Bar_29",
+    "R03_West_Drain_Bar_30",
+    "R03_West_Drain_Bar_31",
+    "R03_West_Drain_Bar_32",
+    "R03_West_Drain_Bar_33",
+    "R03_West_Drain_Bar_34",
+    "R03_West_Drain_Bar_35",
+    "R03_West_Drain_Bar_36",
+    "R03_West_Drain_Bar_37",
+    "R03_West_Drain_Bar_38",
+    "R03_West_Drain_Bar_39",
+    "R03_West_Drain_Bar_40",
+    "R03_West_Drain_Bar_41",
+    "R03_West_Drain_Bar_42",
+    "R03_West_Drain_Bar_43",
+    "R03_West_Drain_Bar_44",
+    "R03_West_Drain_Bar_45",
+    "R03_West_Drain_Bar_46",
+    "R03_West_Drain_Bar_47",
+    "R03_West_Drain_Bar_48",
+    "R03_West_Drain_Bar_49",
+    "R03_West_Drain_Bar_50",
+    "R03_West_Drain_Bar_51",
+    "R03_West_Drain_Bar_52",
+    "R03_West_Drain_Bar_53",
+    "R03_West_Drain_Bar_54",
+    "R03_West_Drain_Bar_55",
+    "R03_West_Drain_Bar_56",
+    "R03_West_Drain_Bar_57",
+    "R03_West_Drain_Bar_58",
+    "R03_West_Drain_Bar_59",
+    "R03_West_Drain_Bar_60",
+    "R03_West_Drain_Bar_61",
+    "R03_West_Drain_Bar_62",
+    "R03_West_Drain_Bar_63",
+    "R03_West_Drain_Bar_64",
+    "R03_West_Drain_Bar_65",
+    "R03_West_Drain_Bar_66",
+    "R03_West_Drain_Bar_67",
+    "R03_West_Drain_Bar_68",
+    "R03_West_Drain_Bar_69",
+    "R03_West_Drain_Bar_70",
+    "R03_West_Drain_Bar_71",
+    "R03_West_Drain_Bar_72",
+    "R03_West_Drain_Bar_73",
+    "R03_West_Drain_Bar_74",
+    "R03_West_Drain_Bar_75",
+    "R03_West_Drain_Bar_76",
+    "R03_West_Drain_Bar_77",
+    "R03_West_Drain_Bar_78",
+    "R03_East_Observation_1_Bowl_Contents_0",
+    "R03_East_Observation_1_Bowl_Contents_1",
+    "R03_East_Display_0",
+    "R03_East_Observation_2_Bowl_Contents_0",
+    "R03_East_Observation_2_Bowl_Contents_1",
+    "R03_East_Display_1",
+    "R03_East_Observation_3_Bowl_Contents_0",
+    "R03_East_Observation_3_Bowl_Contents_1",
+    "R03_East_Display_2",
+    "R03_East_Drain_Bar_0",
+    "R03_East_Drain_Bar_1",
+    "R03_East_Drain_Bar_2",
+    "R03_East_Drain_Bar_3",
+    "R03_East_Drain_Bar_4",
+    "R03_East_Drain_Bar_5",
+    "R03_East_Drain_Bar_6",
+    "R03_East_Drain_Bar_7",
+    "R03_East_Drain_Bar_8",
+    "R03_East_Drain_Bar_9",
+    "R03_East_Drain_Bar_10",
+    "R03_East_Drain_Bar_11",
+    "R03_East_Drain_Bar_12",
+    "R03_East_Drain_Bar_13",
+    "R03_East_Drain_Bar_14",
+    "R03_East_Drain_Bar_15",
+    "R03_East_Drain_Bar_16",
+    "R03_East_Drain_Bar_17",
+    "R03_East_Drain_Bar_18",
+    "R03_East_Drain_Bar_19",
+    "R03_East_Drain_Bar_20",
+    "R03_East_Drain_Bar_21",
+    "R03_East_Drain_Bar_22",
+    "R03_East_Drain_Bar_23",
+    "R03_East_Drain_Bar_24",
+    "R03_East_Drain_Bar_25",
+    "R03_East_Drain_Bar_26",
+    "R03_East_Drain_Bar_27",
+    "R03_East_Drain_Bar_28",
+    "R03_East_Drain_Bar_29",
+    "R03_East_Drain_Bar_30",
+    "R03_East_Drain_Bar_31",
+    "R03_East_Drain_Bar_32",
+    "R03_East_Drain_Bar_33",
+    "R03_East_Drain_Bar_34",
+    "R03_East_Drain_Bar_35",
+    "R03_East_Drain_Bar_36",
+    "R03_East_Drain_Bar_37",
+    "R03_East_Drain_Bar_38",
+    "R03_East_Drain_Bar_39",
+    "R03_East_Drain_Bar_40",
+    "R03_East_Drain_Bar_41",
+    "R03_East_Drain_Bar_42",
+    "R03_East_Drain_Bar_43",
+    "R03_East_Drain_Bar_44",
+    "R03_East_Drain_Bar_45",
+    "R03_East_Drain_Bar_46",
+    "R03_East_Drain_Bar_47",
+    "R03_East_Drain_Bar_48",
+    "R03_East_Drain_Bar_49",
+    "R03_East_Drain_Bar_50",
+    "R03_East_Drain_Bar_51",
+    "R03_East_Drain_Bar_52",
+    "R03_East_Drain_Bar_53",
+    "R03_East_Drain_Bar_54",
+    "R03_East_Drain_Bar_55",
+    "R03_East_Drain_Bar_56",
+    "R03_East_Drain_Bar_57",
+    "R03_East_Drain_Bar_58",
+    "R03_East_Drain_Bar_59",
+    "R03_East_Drain_Bar_60",
+    "R03_East_Drain_Bar_61",
+    "R03_East_Drain_Bar_62",
+    "R03_East_Drain_Bar_63",
+    "R03_East_Drain_Bar_64",
+    "R03_East_Drain_Bar_65",
+    "R03_East_Drain_Bar_66",
+    "R03_East_Drain_Bar_67",
+    "R03_East_Drain_Bar_68",
+    "R03_East_Drain_Bar_69",
+    "R03_East_Drain_Bar_70",
+    "R03_East_Drain_Bar_71",
+    "R03_East_Drain_Bar_72",
+    "R03_East_Drain_Bar_73",
+    "R03_East_Drain_Bar_74",
+    "R03_East_Drain_Bar_75",
+    "R03_East_Drain_Bar_76",
+    "R03_East_Drain_Bar_77",
+    "R03_East_Drain_Bar_78",
+    "R03_Monitoring_Station_Screen",
+    "R03_Monitoring_Station_Data_0",
+    "R03_Monitoring_Station_Data_1",
+    "R03_Monitoring_Station_Data_2",
+    "R03_Monitoring_Station_Data_3",
+    "R03_Monitoring_Station_Keyboard",
+    "R03_Supply_Cabinet_Handle_-57.0",
+    "R03_Supply_Cabinet_Handle_57.0",
+    "R03_Scattered_Record_0",
+    "R03_Scattered_Record_1",
+    "R03_Scattered_Record_2",
+    "R03_Scattered_Record_3",
+    "R04_Packing_Tape_0_0_-1",
+    "R04_Packing_Tape_0_0_0",
+    "R04_Packing_Tape_0_0_1",
+    "R04_Packing_Tape_0_2_-1",
+    "R04_Packing_Tape_0_2_0",
+    "R04_Packing_Tape_0_2_1",
+    "R04_Packing_Tape_1_0_-1",
+    "R04_Packing_Tape_1_0_0",
+    "R04_Packing_Tape_1_0_1",
+    "R04_Packing_Tape_1_2_-1",
+    "R04_Packing_Tape_1_2_0",
+    "R04_Packing_Tape_1_2_1",
+    "R04_Medical_Marking",
+    "R04_Medical_Marking_Vertical",
+    "R04_Broken_Case_Flap",
+    "R04_Discarded_Lid",
+    "R05_West_Holding_1_Bowl_Contents_0",
+    "R05_West_Holding_1_Bowl_Contents_1",
+    "R05_West_Holding_2_Bowl_Contents_0",
+    "R05_West_Holding_2_Bowl_Contents_1",
+    "R05_East_Holding_1_Broken_Latch",
+    "R05_East_Holding_1_Bowl_Contents_0",
+    "R05_East_Holding_1_Bowl_Contents_1",
+    "R05_East_Holding_2_Bowl_Contents_0",
+    "R05_East_Holding_2_Bowl_Contents_1",
+    "R05_Crate_Vent_0_-40",
+    "R05_Crate_Vent_0_0",
+    "R05_Crate_Vent_0_40",
+    "R05_Crate_Handle_0",
+    "R05_Crate_Vent_1_-40",
+    "R05_Crate_Vent_1_0",
+    "R05_Crate_Vent_1_40",
+    "R05_Crate_Handle_1",
+    "R05_Floor_Drain_1710_Bar_0",
+    "R05_Floor_Drain_1710_Bar_1",
+    "R05_Floor_Drain_1710_Bar_2",
+    "R05_Floor_Drain_1710_Bar_3",
+    "R05_Floor_Drain_1710_Bar_4",
+    "R05_Floor_Drain_1710_Bar_5",
+    "R05_Floor_Drain_1710_Bar_6",
+    "R05_Floor_Drain_1710_Bar_7",
+    "R05_Floor_Drain_1710_Bar_8",
+    "R05_Floor_Drain_1710_Bar_9",
+    "R05_Floor_Drain_1710_Bar_10",
+    "R05_Floor_Drain_1710_Bar_11",
+    "R05_Floor_Drain_1710_Bar_12",
+    "R05_Floor_Drain_1710_Bar_13",
+    "R05_Floor_Drain_1710_Bar_14",
+    "R05_Floor_Drain_1710_Bar_15",
+    "R05_Floor_Drain_1710_Bar_16",
+    "R05_Floor_Drain_1710_Bar_17",
+    "R05_Floor_Drain_1710_Bar_18",
+    "R05_Floor_Drain_1710_Bar_19",
+    "R05_Floor_Drain_1710_Bar_20",
+    "R05_Floor_Drain_1710_Bar_21",
+    "R05_Floor_Drain_1710_Bar_22",
+    "R05_Floor_Drain_1710_Bar_23",
+    "R05_Floor_Drain_1710_Bar_24",
+    "R05_Floor_Drain_1710_Bar_25",
+    "R05_Floor_Drain_1710_Bar_26",
+    "R05_Floor_Drain_1710_Bar_27",
+    "R05_Floor_Drain_1710_Bar_28",
+    "R05_Floor_Drain_1710_Bar_29",
+    "R05_Floor_Drain_1710_Bar_30",
+    "R05_Floor_Drain_1710_Bar_31",
+    "R05_Floor_Drain_1710_Bar_32",
+    "R05_Floor_Drain_1710_Bar_33",
+    "R05_Floor_Drain_1710_Bar_34",
+    "R05_Floor_Drain_1710_Bar_35",
+    "R05_Floor_Drain_1710_Bar_36",
+    "R05_Floor_Drain_1710_Bar_37",
+    "R05_Floor_Drain_1710_Bar_38",
+    "R05_Floor_Drain_1710_Bar_39",
+    "R05_Floor_Drain_1710_Bar_40",
+    "R05_Floor_Drain_1710_Bar_41",
+    "R05_Floor_Drain_1710_Bar_42",
+    "R05_Floor_Drain_2430_Bar_0",
+    "R05_Floor_Drain_2430_Bar_1",
+    "R05_Floor_Drain_2430_Bar_2",
+    "R05_Floor_Drain_2430_Bar_3",
+    "R05_Floor_Drain_2430_Bar_4",
+    "R05_Floor_Drain_2430_Bar_5",
+    "R05_Floor_Drain_2430_Bar_6",
+    "R05_Floor_Drain_2430_Bar_7",
+    "R05_Floor_Drain_2430_Bar_8",
+    "R05_Floor_Drain_2430_Bar_9",
+    "R05_Floor_Drain_2430_Bar_10",
+    "R05_Floor_Drain_2430_Bar_11",
+    "R05_Floor_Drain_2430_Bar_12",
+    "R05_Floor_Drain_2430_Bar_13",
+    "R05_Floor_Drain_2430_Bar_14",
+    "R05_Floor_Drain_2430_Bar_15",
+    "R05_Floor_Drain_2430_Bar_16",
+    "R05_Floor_Drain_2430_Bar_17",
+    "R05_Floor_Drain_2430_Bar_18",
+    "R05_Floor_Drain_2430_Bar_19",
+    "R05_Floor_Drain_2430_Bar_20",
+    "R05_Floor_Drain_2430_Bar_21",
+    "R05_Floor_Drain_2430_Bar_22",
+    "R05_Floor_Drain_2430_Bar_23",
+    "R05_Floor_Drain_2430_Bar_24",
+    "R05_Floor_Drain_2430_Bar_25",
+    "R05_Floor_Drain_2430_Bar_26",
+    "R05_Floor_Drain_2430_Bar_27",
+    "R05_Floor_Drain_2430_Bar_28",
+    "R05_Floor_Drain_2430_Bar_29",
+    "R05_Floor_Drain_2430_Bar_30",
+    "R05_Floor_Drain_2430_Bar_31",
+    "R05_Floor_Drain_2430_Bar_32",
+    "R05_Floor_Drain_2430_Bar_33",
+    "R05_Floor_Drain_2430_Bar_34",
+    "R05_Floor_Drain_2430_Bar_35",
+    "R05_Floor_Drain_2430_Bar_36",
+    "R05_Floor_Drain_2430_Bar_37",
+    "R05_Floor_Drain_2430_Bar_38",
+    "R05_Floor_Drain_2430_Bar_39",
+    "R05_Floor_Drain_2430_Bar_40",
+    "R05_Floor_Drain_2430_Bar_41",
+    "R05_Floor_Drain_2430_Bar_42",
+    "R05_Emergency_Lens_0",
+    "R05_Emergency_Lens_1",
+    "R05_Escaped_Cage_Scrape_0",
+    "R05_Escaped_Cage_Scrape_1",
+    "R05_Escaped_Cage_Scrape_2",
+    "R06_Control_Desk_0_Screen",
+    "R06_Control_Desk_0_Data_0",
+    "R06_Control_Desk_0_Data_1",
+    "R06_Control_Desk_0_Data_2",
+    "R06_Control_Desk_0_Data_3",
+    "R06_Control_Desk_0_Keyboard",
+    "R06_Radio_Antenna_0",
+    "R06_Control_Desk_1_Screen",
+    "R06_Control_Desk_1_Data_0",
+    "R06_Control_Desk_1_Data_1",
+    "R06_Control_Desk_1_Data_2",
+    "R06_Control_Desk_1_Data_3",
+    "R06_Control_Desk_1_Keyboard",
+    "R06_Radio_Antenna_1",
+    "R06_Server_Rack_A_Handle_-54.0",
+    "R06_Server_Rack_A_Handle_54.0",
+    "R06_Server_Rack_B_Handle_-54.0",
+    "R06_Server_Rack_B_Handle_54.0",
+    "R06_Server_Status_0_0",
+    "R06_Server_Status_0_1",
+    "R06_Server_Status_0_2",
+    "R06_Server_Status_0_3",
+    "R06_Server_Status_0_4",
+    "R06_Server_Status_0_5",
+    "R06_Server_Status_0_6",
+    "R06_Server_Status_1_0",
+    "R06_Server_Status_1_1",
+    "R06_Server_Status_1_2",
+    "R06_Server_Status_1_3",
+    "R06_Server_Status_1_4",
+    "R06_Server_Status_1_5",
+    "R06_Server_Status_1_6",
+    "R06_Emergency_Stop",
+    "R06_Abandoned_Log_0",
+    "R06_Abandoned_Log_1",
+    "R06_Abandoned_Log_2",
+    "R06_Abandoned_Log_3",
+    "R06_Dropped_Headset",
+    "R07_Tank_Status_0",
+    "R07_Tank_Status_1",
+    "R07_Valve_Wheel_650",
+    "R07_Valve_Wheel_1450",
+    "R07_Pump_Control_Screen",
+    "R07_Pump_Control_Data_0",
+    "R07_Pump_Control_Data_1",
+    "R07_Pump_Control_Data_2",
+    "R07_Pump_Control_Data_3",
+    "R07_Pump_Control_Keyboard",
+    "R07_Waterline_Debris_0",
+    "R07_Waterline_Debris_1",
+    "R07_Waterline_Debris_2",
+    "R07_Waterline_Debris_3",
+    "R08_Specimen_Refrigerator_Handle_-57.0",
+    "R08_Specimen_Refrigerator_Handle_57.0",
+    "R08_Chemical_Cabinet_Handle_-54.0",
+    "R08_Chemical_Cabinet_Handle_54.0",
+    "R08_Glass_Reagent_Jar_0",
+    "R08_Reagent_Core_0",
+    "R08_Glass_Reagent_Jar_1",
+    "R08_Reagent_Core_1",
+    "R08_Glass_Reagent_Jar_2",
+    "R08_Reagent_Core_2",
+    "R08_Research_Computer_Screen",
+    "R08_Research_Computer_Data_0",
+    "R08_Research_Computer_Data_1",
+    "R08_Research_Computer_Data_2",
+    "R08_Research_Computer_Data_3",
+    "R08_Research_Computer_Keyboard",
+    "R08_Analyser_Display",
+    "R08_Pinned_Record_0",
+    "R08_Pinned_Record_1",
+    "R08_Pinned_Record_2",
+    "R08_Pinned_Record_3",
+    "R08_Pinned_Record_4",
+    "R08_Pinned_Record_5",
+    "R08_Loose_Research_Record_0",
+    "R08_Loose_Research_Record_1",
+    "R08_Loose_Research_Record_2",
+    "R08_Loose_Research_Record_3",
+    "R08_Shelf_Bracket_0_970",
+    "R08_Shelf_Bracket_0_1190",
+    "R08_Instrument_Case_Label_0_-1",
+    "R08_Instrument_Case_Label_0_0",
+    "R08_Instrument_Case_Label_0_1",
+    "R08_Shelf_Bracket_1_970",
+    "R08_Shelf_Bracket_1_1190",
+    "R08_Instrument_Case_Label_1_-1",
+    "R08_Instrument_Case_Label_1_0",
+    "R08_Instrument_Case_Label_1_1",
+    "R08_Shelf_Bracket_2_970",
+    "R08_Shelf_Bracket_2_1190",
+    "R08_Instrument_Case_Label_2_-1",
+    "R08_Instrument_Case_Label_2_0",
+    "R08_Instrument_Case_Label_2_1",
+    "R09_Primary_Desk_Screen",
+    "R09_Primary_Desk_Data_0",
+    "R09_Primary_Desk_Data_1",
+    "R09_Primary_Desk_Data_2",
+    "R09_Primary_Desk_Data_3",
+    "R09_Primary_Desk_Keyboard",
+    "R09_Records_Desk_Screen",
+    "R09_Records_Desk_Data_0",
+    "R09_Records_Desk_Data_1",
+    "R09_Records_Desk_Data_2",
+    "R09_Records_Desk_Data_3",
+    "R09_Records_Desk_Keyboard",
+    "R09_Filing_Cabinet_A_Handle_-48.0",
+    "R09_Filing_Cabinet_A_Handle_48.0",
+    "R09_Filing_Cabinet_B_Handle_-48.0",
+    "R09_Filing_Cabinet_B_Handle_48.0",
+    "R09_Pinned_Report_0",
+    "R09_Pinned_Report_1",
+    "R09_Pinned_Report_2",
+    "R09_Pinned_Report_3",
+    "R09_Pinned_Report_4",
+    "R09_Pinned_Report_5",
+    "R09_Desk_Lamp_Diffuser",
+    "R09_Research_Paper_0",
+    "R09_Research_Paper_1",
+    "R09_Research_Paper_2",
+    "R09_Research_Paper_3",
+    "R09_Research_Paper_4",
+    "R10_Bunk_1_Locker_Handle",
+    "R10_Bunk_2_Locker_Handle",
+    "R10_Bunk_3_Locker_Handle",
+    "R10_Bunk_4_Locker_Handle",
+    "R10_Bunk_5_Locker_Handle",
+    "R10_Staff_Locker_0_Handle_-45.0",
+    "R10_Staff_Locker_0_Handle_45.0",
+    "R10_Staff_Locker_1_Handle_-45.0",
+    "R10_Staff_Locker_1_Handle_45.0",
+    "R10_Staff_Locker_2_Handle_-45.0",
+    "R10_Staff_Locker_2_Handle_45.0",
+    "R10_East_Locker_Handle_-39.0",
+    "R10_East_Locker_Handle_39.0",
+    "R10_Closed_Notebook",
+    "R10_Thermos",
+    "R10_Bag_Handle",
+    "R10_Supply_Cross_Horizontal",
+    "R10_Supply_Cross_Vertical",
+    "R11_Shower_Arm_0",
+    "R11_Shower_Head_0",
+    "R11_Shower_Valve_0_-22",
+    "R11_Shower_Valve_0_22",
+    "R11_Soap_Tray_0",
+    "R11_Shower_Arm_1",
+    "R11_Shower_Head_1",
+    "R11_Shower_Valve_1_-22",
+    "R11_Shower_Valve_1_22",
+    "R11_Soap_Tray_1",
+    "R11_Shower_Arm_2",
+    "R11_Shower_Head_2",
+    "R11_Shower_Valve_2_-22",
+    "R11_Shower_Valve_2_22",
+    "R11_Soap_Tray_2",
+    "R11_Tap_Spout_0",
+    "R11_Tap_Spout_1",
+    "R11_Shower_Drain_Bar_0",
+    "R11_Shower_Drain_Bar_1",
+    "R11_Shower_Drain_Bar_2",
+    "R11_Shower_Drain_Bar_3",
+    "R11_Shower_Drain_Bar_4",
+    "R11_Shower_Drain_Bar_5",
+    "R11_Shower_Drain_Bar_6",
+    "R11_Shower_Drain_Bar_7",
+    "R11_Shower_Drain_Bar_8",
+    "R11_Shower_Drain_Bar_9",
+    "R11_Shower_Drain_Bar_10",
+    "R11_Shower_Drain_Bar_11",
+    "R11_Shower_Drain_Bar_12",
+    "R11_Shower_Drain_Bar_13",
+    "R11_Shower_Drain_Bar_14",
+    "R11_Shower_Drain_Bar_15",
+    "R11_Shower_Drain_Bar_16",
+    "R11_Shower_Drain_Bar_17",
+    "R11_Shower_Drain_Bar_18",
+    "R11_Shower_Drain_Bar_19",
+    "R11_Shower_Drain_Bar_20",
+    "R11_Shower_Drain_Bar_21",
+    "R11_Shower_Drain_Bar_22",
+    "R11_Shower_Drain_Bar_23",
+    "R11_Shower_Drain_Bar_24",
+    "R11_Shower_Drain_Bar_25",
+    "R11_Shower_Drain_Bar_26",
+    "R11_Shower_Drain_Bar_27",
+    "R11_Shower_Drain_Bar_28",
+    "R11_Shower_Drain_Bar_29",
+    "R11_Shower_Drain_Bar_30",
+    "R11_Shower_Drain_Bar_31",
+    "R11_Shower_Drain_Bar_32",
+    "R11_Shower_Drain_Bar_33",
+    "R11_Shower_Drain_Bar_34",
+    "R11_Shower_Drain_Bar_35",
+    "R11_West_Service_Drain_Bar_0",
+    "R11_West_Service_Drain_Bar_1",
+    "R11_West_Service_Drain_Bar_2",
+    "R11_West_Service_Drain_Bar_3",
+    "R11_West_Service_Drain_Bar_4",
+    "R11_West_Service_Drain_Bar_5",
+    "R11_West_Service_Drain_Bar_6",
+    "R11_West_Service_Drain_Bar_7",
+    "R11_West_Service_Drain_Bar_8",
+    "R11_West_Service_Drain_Bar_9",
+    "R11_West_Service_Drain_Bar_10",
+    "R11_West_Service_Drain_Bar_11",
+    "R11_West_Service_Drain_Bar_12",
+    "R11_West_Service_Drain_Bar_13",
+    "R11_West_Service_Drain_Bar_14",
+    "R11_West_Service_Drain_Bar_15",
+    "R11_West_Service_Drain_Bar_16",
+    "R11_West_Service_Drain_Bar_17",
+    "R11_West_Service_Drain_Bar_18",
+    "R11_West_Service_Drain_Bar_19",
+    "R11_West_Service_Drain_Bar_20",
+    "R11_West_Service_Drain_Bar_21",
+    "R11_West_Service_Drain_Bar_22",
+    "R11_West_Service_Drain_Bar_23",
+    "R11_West_Service_Drain_Bar_24",
+    "R11_West_Service_Drain_Bar_25",
+    "R11_West_Service_Drain_Bar_26",
+    "R11_West_Service_Drain_Bar_27",
+    "R11_West_Service_Drain_Bar_28",
+    "R11_West_Service_Drain_Bar_29",
+    "R11_West_Service_Drain_Bar_30",
+    "R11_West_Service_Drain_Bar_31",
+    "R11_West_Service_Drain_Bar_32",
+    "R11_West_Service_Drain_Bar_33",
+    "R11_West_Service_Drain_Bar_34",
+    "R11_West_Service_Drain_Bar_35",
+    "R11_West_Service_Drain_Bar_36",
+    "R12_Sterile_Storage_A_Handle_-45.0",
+    "R12_Sterile_Storage_A_Handle_45.0",
+    "R12_Sterile_Storage_B_Handle_-45.0",
+    "R12_Sterile_Storage_B_Handle_45.0",
+    "R12_Medical_Monitor_Display_0",
+    "R12_Monitor_Readout_0_0",
+    "R12_Monitor_Readout_0_1",
+    "R12_Monitor_Readout_0_2",
+    "R12_Monitor_Readout_0_3",
+    "R12_Specimen_Vial_0_-1",
+    "R12_Specimen_Cap_0_-1",
+    "R12_Specimen_Vial_0_1",
+    "R12_Specimen_Cap_0_1",
+    "R12_Medical_Monitor_Display_1",
+    "R12_Monitor_Readout_1_0",
+    "R12_Monitor_Readout_1_1",
+    "R12_Monitor_Readout_1_2",
+    "R12_Monitor_Readout_1_3",
+    "R12_Specimen_Vial_1_-1",
+    "R12_Specimen_Cap_1_-1",
+    "R12_Specimen_Vial_1_1",
+    "R12_Specimen_Cap_1_1",
+    "R12_Wash_Tap_Spout",
+    "R12_Abandoned_Tool_0",
+    "R12_Abandoned_Tool_1",
+    "R12_Abandoned_Tool_2",
+    "R12_Abandoned_Tool_3",
+    "R12_Abandoned_Tool_4",
+    "R12_Procedure_Record_0",
+    "R12_Procedure_Record_1",
+    "R12_Procedure_Record_2",
+    "R13_Electrical_Cabinet_Handle_-48.0",
+    "R13_Electrical_Cabinet_Handle_48.0",
+    "R13_Tool_Handle_0",
+    "R13_Tool_Head_0",
+    "R13_Tool_Handle_1",
+    "R13_Tool_Head_1",
+    "R13_Tool_Handle_2",
+    "R13_Tool_Head_2",
+    "R13_Tool_Handle_3",
+    "R13_Tool_Head_3",
+    "R13_Isolation_Valve",
+    "R13_Circulation_Pump",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_25",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_50",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_72",
+    "R14_Repair_Bench_Drawer_102.00000000000001_25",
+    "R14_Repair_Bench_Drawer_102.00000000000001_50",
+    "R14_Repair_Bench_Drawer_102.00000000000001_72",
+    "R14_Assembly_Bench_Drawer_-156.4_25",
+    "R14_Assembly_Bench_Drawer_-156.4_50",
+    "R14_Assembly_Bench_Drawer_-156.4_72",
+    "R14_Assembly_Bench_Drawer_156.4_25",
+    "R14_Assembly_Bench_Drawer_156.4_50",
+    "R14_Assembly_Bench_Drawer_156.4_72",
+    "R14_Rack_Handle_0",
+    "R14_Rack_Ring_0",
+    "R14_Rack_Handle_1",
+    "R14_Rack_Ring_1",
+    "R14_Rack_Handle_2",
+    "R14_Rack_Ring_2",
+    "R14_Rack_Handle_3",
+    "R14_Rack_Ring_3",
+    "R14_Rack_Handle_4",
+    "R14_Rack_Ring_4",
+    "R14_Rack_Handle_5",
+    "R14_Rack_Ring_5",
+    "R14_Hammer_Handle_0",
+    "R14_Hammer_Head_0",
+    "R14_Hammer_Handle_1",
+    "R14_Hammer_Head_1",
+    "R14_Hammer_Handle_2",
+    "R14_Hammer_Head_2",
+    "R14_Hammer_Handle_3",
+    "R14_Hammer_Head_3",
+    "R14_Hammer_Handle_4",
+    "R14_Hammer_Head_4",
+    "R14_Drill_Bit",
+    "R14_Bin_Label_0_0",
+    "R14_Bin_Label_0_1",
+    "R14_Bin_Label_0_2",
+    "R14_Bin_Label_1_0",
+    "R14_Bin_Label_1_1",
+    "R14_Bin_Label_1_2",
+    "R14_Bin_Label_2_0",
+    "R14_Bin_Label_2_1",
+    "R14_Bin_Label_2_2",
+    "R14_Bin_Label_3_0",
+    "R14_Bin_Label_3_1",
+    "R14_Bin_Label_3_2",
+    "R14_Spare_Bearing_0",
+    "R14_Spare_Bearing_1",
+    "R14_Spare_Bearing_2",
+    "R14_Task_Lamp_Diffuser",
+    "R15_A_Drain_Bar_0",
+    "R15_A_Drain_Bar_1",
+    "R15_A_Drain_Bar_2",
+    "R15_A_Drain_Bar_3",
+    "R15_A_Drain_Bar_4",
+    "R15_A_Drain_Bar_5",
+    "R15_A_Drain_Bar_6",
+    "R15_A_Drain_Bar_7",
+    "R15_A_Drain_Bar_8",
+    "R15_A_Drain_Bar_9",
+    "R15_A_Drain_Bar_10",
+    "R15_A_Drain_Bar_11",
+    "R15_A_Drain_Bar_12",
+    "R15_A_Drain_Bar_13",
+    "R15_A_Drain_Bar_14",
+    "R15_A_Drain_Bar_15",
+    "R15_A_Drain_Bar_16",
+    "R15_A_Drain_Bar_17",
+    "R15_A_Drain_Bar_18",
+    "R15_A_Drain_Bar_19",
+    "R15_A_Drain_Bar_20",
+    "R15_A_Drain_Bar_21",
+    "R15_A_Drain_Bar_22",
+    "R15_A_Drain_Bar_23",
+    "R15_A_Drain_Bar_24",
+    "R15_A_Drain_Bar_25",
+    "R15_A_Drain_Bar_26",
+    "R15_A_Drain_Bar_27",
+    "R15_A_Drain_Bar_28",
+    "R15_A_Drain_Bar_29",
+    "R15_A_Drain_Bar_30",
+    "R15_A_Drain_Bar_31",
+    "R15_A_Drain_Bar_32",
+    "R15_A_Drain_Bar_33",
+    "R15_A_Drain_Bar_34",
+    "R15_A_Drain_Bar_35",
+    "R15_A_Drain_Bar_36",
+    "R15_A_Drain_Bar_37",
+    "R15_A_Drain_Bar_38",
+    "R15_A_Drain_Bar_39",
+    "R15_A_Drain_Bar_40",
+    "R15_A_Drain_Bar_41",
+    "R15_A_Drain_Bar_42",
+    "R15_A_Drain_Bar_43",
+    "R15_A_Drain_Bar_44",
+    "R15_A_Drain_Bar_45",
+    "R15_A_Drain_Bar_46",
+    "R15_A_Drain_Bar_47",
+    "R15_A_Drain_Bar_48",
+    "R15_A_Drain_Bar_49",
+    "R15_A_Drain_Bar_50",
+    "R15_A_Diffuser_0",
+    "R15_A_Diffuser_1",
+    "R15_A_Diffuser_2",
+    "R15_A_Diffuser_3",
+    "R15_A_Access_Display",
+    "R15_B_Drain_Bar_0",
+    "R15_B_Drain_Bar_1",
+    "R15_B_Drain_Bar_2",
+    "R15_B_Drain_Bar_3",
+    "R15_B_Drain_Bar_4",
+    "R15_B_Drain_Bar_5",
+    "R15_B_Drain_Bar_6",
+    "R15_B_Drain_Bar_7",
+    "R15_B_Drain_Bar_8",
+    "R15_B_Drain_Bar_9",
+    "R15_B_Drain_Bar_10",
+    "R15_B_Drain_Bar_11",
+    "R15_B_Drain_Bar_12",
+    "R15_B_Drain_Bar_13",
+    "R15_B_Drain_Bar_14",
+    "R15_B_Drain_Bar_15",
+    "R15_B_Drain_Bar_16",
+    "R15_B_Drain_Bar_17",
+    "R15_B_Drain_Bar_18",
+    "R15_B_Drain_Bar_19",
+    "R15_B_Drain_Bar_20",
+    "R15_B_Drain_Bar_21",
+    "R15_B_Drain_Bar_22",
+    "R15_B_Drain_Bar_23",
+    "R15_B_Drain_Bar_24",
+    "R15_B_Drain_Bar_25",
+    "R15_B_Drain_Bar_26",
+    "R15_B_Drain_Bar_27",
+    "R15_B_Drain_Bar_28",
+    "R15_B_Drain_Bar_29",
+    "R15_B_Drain_Bar_30",
+    "R15_B_Drain_Bar_31",
+    "R15_B_Drain_Bar_32",
+    "R15_B_Drain_Bar_33",
+    "R15_B_Drain_Bar_34",
+    "R15_B_Drain_Bar_35",
+    "R15_B_Drain_Bar_36",
+    "R15_B_Drain_Bar_37",
+    "R15_B_Drain_Bar_38",
+    "R15_B_Drain_Bar_39",
+    "R15_B_Drain_Bar_40",
+    "R15_B_Drain_Bar_41",
+    "R15_B_Drain_Bar_42",
+    "R15_B_Drain_Bar_43",
+    "R15_B_Drain_Bar_44",
+    "R15_B_Drain_Bar_45",
+    "R15_B_Drain_Bar_46",
+    "R15_B_Drain_Bar_47",
+    "R15_B_Diffuser_0",
+    "R15_B_Diffuser_1",
+    "R15_B_Diffuser_2",
+    "R15_B_Diffuser_3",
+    "R15_B_Access_Display",
+    "R15_C_Drain_Bar_0",
+    "R15_C_Drain_Bar_1",
+    "R15_C_Drain_Bar_2",
+    "R15_C_Drain_Bar_3",
+    "R15_C_Drain_Bar_4",
+    "R15_C_Drain_Bar_5",
+    "R15_C_Drain_Bar_6",
+    "R15_C_Drain_Bar_7",
+    "R15_C_Drain_Bar_8",
+    "R15_C_Drain_Bar_9",
+    "R15_C_Drain_Bar_10",
+    "R15_C_Drain_Bar_11",
+    "R15_C_Drain_Bar_12",
+    "R15_C_Drain_Bar_13",
+    "R15_C_Drain_Bar_14",
+    "R15_C_Drain_Bar_15",
+    "R15_C_Drain_Bar_16",
+    "R15_C_Drain_Bar_17",
+    "R15_C_Drain_Bar_18",
+    "R15_C_Drain_Bar_19",
+    "R15_C_Drain_Bar_20",
+    "R15_C_Drain_Bar_21",
+    "R15_C_Drain_Bar_22",
+    "R15_C_Drain_Bar_23",
+    "R15_C_Drain_Bar_24",
+    "R15_C_Drain_Bar_25",
+    "R15_C_Drain_Bar_26",
+    "R15_C_Drain_Bar_27",
+    "R15_C_Drain_Bar_28",
+    "R15_C_Drain_Bar_29",
+    "R15_C_Drain_Bar_30",
+    "R15_C_Drain_Bar_31",
+    "R15_C_Drain_Bar_32",
+    "R15_C_Drain_Bar_33",
+    "R15_C_Drain_Bar_34",
+    "R15_C_Drain_Bar_35",
+    "R15_C_Drain_Bar_36",
+    "R15_C_Drain_Bar_37",
+    "R15_C_Drain_Bar_38",
+    "R15_C_Drain_Bar_39",
+    "R15_C_Drain_Bar_40",
+    "R15_C_Drain_Bar_41",
+    "R15_C_Drain_Bar_42",
+    "R15_C_Drain_Bar_43",
+    "R15_C_Drain_Bar_44",
+    "R15_C_Drain_Bar_45",
+    "R15_C_Drain_Bar_46",
+    "R15_C_Drain_Bar_47",
+    "R15_C_Drain_Bar_48",
+    "R15_C_Drain_Bar_49",
+    "R15_C_Drain_Bar_50",
+    "R15_C_Drain_Bar_51",
+    "R15_C_Drain_Bar_52",
+    "R15_C_Drain_Bar_53",
+    "R15_C_Drain_Bar_54",
+    "R15_C_Drain_Bar_55",
+    "R15_C_Drain_Bar_56",
+    "R15_C_Drain_Bar_57",
+    "R15_C_Drain_Bar_58",
+    "R15_C_Drain_Bar_59",
+    "R15_C_Drain_Bar_60",
+    "R15_C_Drain_Bar_61",
+    "R15_C_Drain_Bar_62",
+    "R15_C_Drain_Bar_63",
+    "R15_C_Drain_Bar_64",
+    "R15_C_Drain_Bar_65",
+    "R15_C_Drain_Bar_66",
+    "R15_C_Drain_Bar_67",
+    "R15_C_Drain_Bar_68",
+    "R15_C_Drain_Bar_69",
+    "R15_C_Drain_Bar_70",
+    "R15_C_Drain_Bar_71",
+    "R15_C_Drain_Bar_72",
+    "R15_C_Drain_Bar_73",
+    "R15_C_Drain_Bar_74",
+    "R15_C_Drain_Bar_75",
+    "R15_C_Drain_Bar_76",
+    "R15_C_Drain_Bar_77",
+    "R15_C_Drain_Bar_78",
+    "R15_C_Diffuser_0",
+    "R15_C_Diffuser_1",
+    "R15_C_Diffuser_2",
+    "R15_C_Diffuser_3",
+    "R15_C_Diffuser_4",
+    "R15_C_Diffuser_5",
+    "R15_D_Drain_Bar_0",
+    "R15_D_Drain_Bar_1",
+    "R15_D_Drain_Bar_2",
+    "R15_D_Drain_Bar_3",
+    "R15_D_Drain_Bar_4",
+    "R15_D_Drain_Bar_5",
+    "R15_D_Drain_Bar_6",
+    "R15_D_Drain_Bar_7",
+    "R15_D_Drain_Bar_8",
+    "R15_D_Drain_Bar_9",
+    "R15_D_Drain_Bar_10",
+    "R15_D_Drain_Bar_11",
+    "R15_D_Drain_Bar_12",
+    "R15_D_Drain_Bar_13",
+    "R15_D_Drain_Bar_14",
+    "R15_D_Drain_Bar_15",
+    "R15_D_Drain_Bar_16",
+    "R15_D_Drain_Bar_17",
+    "R15_D_Drain_Bar_18",
+    "R15_D_Drain_Bar_19",
+    "R15_D_Drain_Bar_20",
+    "R15_D_Drain_Bar_21",
+    "R15_D_Drain_Bar_22",
+    "R15_D_Drain_Bar_23",
+    "R15_D_Drain_Bar_24",
+    "R15_D_Drain_Bar_25",
+    "R15_D_Drain_Bar_26",
+    "R15_D_Drain_Bar_27",
+    "R15_D_Drain_Bar_28",
+    "R15_D_Drain_Bar_29",
+    "R15_D_Drain_Bar_30",
+    "R15_D_Drain_Bar_31",
+    "R15_D_Drain_Bar_32",
+    "R15_D_Drain_Bar_33",
+    "R15_D_Drain_Bar_34",
+    "R15_D_Drain_Bar_35",
+    "R15_D_Drain_Bar_36",
+    "R15_D_Drain_Bar_37",
+    "R15_D_Drain_Bar_38",
+    "R15_D_Drain_Bar_39",
+    "R15_D_Drain_Bar_40",
+    "R15_D_Drain_Bar_41",
+    "R15_D_Drain_Bar_42",
+    "R15_D_Drain_Bar_43",
+    "R15_D_Drain_Bar_44",
+    "R15_D_Drain_Bar_45",
+    "R15_D_Drain_Bar_46",
+    "R15_D_Drain_Bar_47",
+    "R15_D_Drain_Bar_48",
+    "R15_D_Drain_Bar_49",
+    "R15_D_Diffuser_0",
+    "R15_D_Diffuser_1",
+    "R15_D_Diffuser_2",
+    "R15_D_Diffuser_3",
+    "R15_D_Access_Display",
+    "R16_Hanging_Cable_2",
+    "R16_Broken_Diffuser",
+    "R16_Emergency_Fixture_0",
+    "R16_Emergency_Fixture_1",
+    "R16_Emergency_Fixture_2",
+    "R16_Emergency_Fixture_3",
+    "R17_NW_Monitor_Display",
+    "R17_NW_Emergency_Button",
+    "R17_NW_Abandoned_Tray",
+    "R17_NE_Monitor_Display",
+    "R17_NE_Emergency_Button",
+    "R17_NE_Abandoned_Tray",
+    "R17_SW_Monitor_Display",
+    "R17_SW_Emergency_Button",
+    "R17_SW_Abandoned_Tray",
+    "R17_SE_Monitor_Display",
+    "R17_SE_Emergency_Button",
+    "R17_SE_Abandoned_Tray",
+    "R17_SE_Scratched_Plate_0",
+    "R17_SE_Scratched_Plate_1",
+    "R17_SE_Scratched_Plate_2",
+    "R17_SE_Detached_Lock_Cover",
+    "R18_Gate_Emergency_Lens_675",
+    "R18_Gate_Emergency_Lens_1545"
+  ],
+  "shadow_point_lights_after": 56,
+  "saved": true
+}

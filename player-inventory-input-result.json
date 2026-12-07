@@ -1,0 +1,1 @@
+{"input": "I inventory, F flashlight, Interact Started", "BeginPlay_preserved": ["AddEvent|EventBeginPlay", "UserInterface|CreateWidget", "|SetInteractionWidget", "UserInterface|Viewport|AddToViewport", "Widget|SetVisibility"], "damage_event": "AddEvent|Game|Damage|EventAnyDamage", "compiled": true}

@@ -1,0 +1,44 @@
+{
+  "override": [
+    "<Object '/Game/StarterContent/Materials/M_Concrete_Panels.M_Concrete_Panels' (0x000001C5D97D5400) Class 'Material'>"
+  ],
+  "custom_input": "Custom Input\r\n\r\n**C++ Source:**\r\n\r\n- **Module**: Engine\r\n- **File**: MaterialExpressionCustom.h\r\n\r\n**Editor Properties:** (see get_editor_property/set_editor_property)\r\n\r\n- ``input_name`` (Name):  [Read-Write]",
+  "expression_input": "\r\nwarning:: FExpressionInput is mirrored in MaterialShared.h and manually \"subclassed\" in Material.h (FMaterialInput)\r\n\r\n**C++ Source:**\r\n\r\n- **Module**: Engine\r\n- **File**: MaterialExpression.h\r\n",
+  "navigation_api": [
+    "find_path_to_actor_synchronously",
+    "find_path_to_location_synchronously",
+    "get_navigation_system",
+    "get_path_cost",
+    "get_path_length",
+    "get_path_name",
+    "get_random_location_in_navigable_radius",
+    "get_random_point_in_navigable_radius",
+    "is_navigation_being_built",
+    "is_navigation_being_built_or_locked",
+    "navigation_raycast",
+    "on_navigation_bounds_updated",
+    "on_navigation_generation_finished_delegate",
+    "project_point_to_navigation",
+    "register_navigation_invoker",
+    "unregister_navigation_invoker"
+  ],
+  "nav_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.NavMeshBoundsVolume_0",
+  "nav_bounds": [
+    [
+      550.0,
+      400.0,
+      700.0
+    ],
+    [
+      100.0,
+      100.0,
+      100.0
+    ]
+  ],
+  "nav_components": [
+    "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.NavMeshBoundsVolume_0.BrushComponent0' (0x000001C5182C7E00) Class 'BrushComponent'>"
+  ],
+  "navprops": [
+    "brush_component"
+  ]
+}

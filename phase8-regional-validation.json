@@ -1,0 +1,38 @@
+{
+  "bounds_errors": [],
+  "closed_armour": [],
+  "room_counts": {
+    "17": 73,
+    "18": 70
+  },
+  "exit_approach_routes": [
+    {
+      "target": [
+        1510,
+        6930,
+        10
+      ],
+      "valid": true,
+      "partial": false
+    },
+    {
+      "target": [
+        1110,
+        7310,
+        10
+      ],
+      "valid": true,
+      "partial": false
+    },
+    {
+      "target": [
+        1800,
+        7080,
+        10
+      ],
+      "valid": true,
+      "partial": false
+    }
+  ],
+  "saved": true
+}

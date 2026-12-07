@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn InitializeInventorySystems ()\\n  (bind _self self)\\n  (Utilities|Time|SetTimerbyFunctionName self \\\"RefreshNearbyItemPrompt\\\" 0.1 true)\\n  (Utilities|Time|SetTimerbyFunctionName _self \\\"DrainFlashlight\\\" 1.0 true)\\n  (Variables|Default|SetLastSurvivalUpdate (Utilities|Time|GetGameTimeInSeconds))\\n  (Utilities|Time|SetTimerbyFunctionName _self \\\"UpdateSurvivalSystems\\\" 0.1 true)\\n  (bind _asbp_shadow_escape_game_state (Utilities|Casting|CastToBP_ShadowEscapeGameState (Game|GetGameState)))\\n  (Class|BPShadowEscapeGameState|StartSession _asbp_shadow_escape_game_state))\\n\"}"
+      }
+    ]
+  }
+}

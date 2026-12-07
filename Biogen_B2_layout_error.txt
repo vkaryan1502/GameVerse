@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\vk285\Documents\New folder\build-biogen-b2-layout.py", line 132, in <module>
+    run()
+  File "C:\Users\vk285\Documents\New folder\build-biogen-b2-layout.py", line 129, in run
+    assert report['saved']
+AssertionError

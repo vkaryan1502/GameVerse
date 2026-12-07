@@ -1,0 +1,12 @@
+{
+  "/Game/Blueprints/Weapons/BP_Pistol": {
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "saved": true
+  },
+  "/Game/Blueprints/Characters/BP_Player": {
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "saved": true
+  },
+  "drop_graph": "(fn DropFromPlayer ()\n  (bind _asbp_player (Utilities|Casting|CastToBP_Player (Variables|Default|GetWeaponOwner)))\n  (CallFunction|StopFiring)\n  (Utilities|Time|ClearTimerbyFunctionName self \"CompleteReload\")\n  (Variables|Default|SetIsReloading false)\n  (Transformation|DetachFromActor \"KeepWorld\" \"KeepWorld\" \"KeepWorld\")\n  (Rendering|SetActorHiddenInGame false)\n  (Transformation|SetActorLocation (Math|Vector|vector+vector (Math|Vector|vector+vector (Transformation|GetActorLocation _asbp_player) (Math|Vector|vector*vector (Transformation|GetActorForwardVector _asbp_player) 100.0)) (Math|Vector|MakeVector 0.0 0.0 35.0)) false true)\n  (Variables|Default|SetIsEquipped false)\n  (Variables|Default|SetIsCollected false)\n  (Class|BPPlayer|SetIsPistolAiming false _asbp_player)\n  (Class|BPPlayer|SetEquippedPistol 0 _asbp_player)\n  (Actor|SetOwner 0)\n  (Variables|Default|SetWeaponOwner 0)\n  (CallFunction|EnableWorldPistolPhysics)\n  (CallFunction|RefreshWeaponHUD))\n",
+  "player_graph": "(fn DropOwnedPistol ())\n"
+}

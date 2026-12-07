@@ -1,0 +1,58 @@
+{
+  "fire": {
+    "path": "/Game/Audio/Kenney/freesound_community-9mm-pistol-shot-6349.freesound_community-9mm-pistol-shot-6349",
+    "duration": 1.6979591846466064,
+    "saved": true
+  },
+  "reload": {
+    "path": "/Game/Audio/Kenney/freesound_community-9mm-pistol-load-and-chamber-98830.freesound_community-9mm-pistol-load-and-chamber-98830",
+    "duration": 2.2204082012176514,
+    "saved": true
+  },
+  "PlayPistolShotFeedback": [
+    "|PlayPistolShotFeedback",
+    "Transformation|GetActorTransform",
+    "Math|Vector|MakeVector",
+    "Math|Transform|TransformLocation",
+    "Audio|PlaySoundAtLocation",
+    "Math|Vector|MakeVector",
+    "Effects|SpawnEmitterAtLocation"
+  ],
+  "PlayPistolReloadFeedback": [
+    "|PlayPistolReloadFeedback",
+    "Transformation|GetActorLocation",
+    "Audio|PlaySoundAtLocation"
+  ],
+  "FinishGuardMagazineReload": [
+    "|FinishGuardMagazineReload",
+    "|GetMagazineCapacity",
+    "|SetCurrentMagazineAmmo",
+    "|SetIsReloading"
+  ],
+  "ConsumeGuardRound": [
+    "|ConsumeGuardRound",
+    "Variables|Self-Reference",
+    "|GetInfiniteAmmo",
+    "Math|Boolean|NOTBoolean",
+    "Utilities|FlowControl|Branch",
+    "|ReturnNode",
+    "|GetCurrentMagazineAmmo",
+    "Math|Integer|integer<=integer",
+    "Math|Integer|MakeLiteralInt",
+    "Utilities|FlowControl|Branch",
+    "|SetIsReloading",
+    "|PlayPistolReloadFeedback",
+    "|GetReloadDuration",
+    "Utilities|Time|SetTimerbyFunctionName",
+    "|ReturnNode",
+    "|GetCurrentMagazineAmmo",
+    "Math|Integer|int-int",
+    "Math|Integer|MakeLiteralInt",
+    "|SetCurrentMagazineAmmo",
+    "|ReturnNode"
+  ],
+  "TryFire_feedback_calls": 7,
+  "Reload_feedback_calls": 1,
+  "guard_gates": 7,
+  "saved": true
+}

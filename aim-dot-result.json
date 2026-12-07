@@ -1,0 +1,13 @@
+{
+  "/Game/Blueprints/Weapons/BP_Pistol": {
+    "saved": true,
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+  },
+  "/Game/UI/WBP_GameplayHUD": {
+    "saved": true,
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+  },
+  "GetPlayerShotDirection": "(fn GetPlayerShotDirection ())\n",
+  "GetPlayerShotTarget": "(fn GetPlayerShotTarget ())\n",
+  "UpdateAimDot": "(fn UpdateAimDot ())\n"
+}

@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "route": "07_north_access_down",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.94272618365042,
+      "feet_z": 182.15000438690186,
+      "goal_z": 190.0,
+      "seconds": 1.1410000000032596,
+      "waypoints": 2
+    },
+    {
+      "route": "07_south_access_up",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.18118753748308,
+      "feet_z": 282.1413878967369,
+      "goal_z": 290.0,
+      "seconds": 1.1089999999967404,
+      "waypoints": 2
+    }
+  ]
+}

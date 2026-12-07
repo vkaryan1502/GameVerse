@@ -1,0 +1,19 @@
+{
+  "player shot": true,
+  "guard last round": true,
+  "muzzle effects spawned": 2,
+  "player reload begins": true,
+  "guard empty attack starts reload": true,
+  "guard blocked while reloading": true,
+  "reload diagnostics": {
+    "player_duration": 1.1,
+    "guard_duration_override": 0.0,
+    "player_reserve": 0,
+    "player_mag": 7,
+    "guard_mag": 12,
+    "guard_reloading": false
+  },
+  "player reload added rounds": true,
+  "guard magazine refilled": true,
+  "guard fires after reload": true
+}

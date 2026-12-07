@@ -1,0 +1,10 @@
+{
+  "functions": {},
+  "graphs": {
+    "/Game/Blueprints/BP_ShadowEscapeGameState.BP_ShadowEscapeGameState:RefreshMission": "(fn RefreshMission (CurrentKeycards)\n(Variables|Default|SetCollectedKeycardCount (Math|Integer|Max(Integer) :A CurrentKeycards :B 0))\n(if (not (Variables|Default|GetSessionEnded))\n (if (and (== (Variables|Default|GetObjectiveIndex) 1) (< (Variables|Default|GetCollectedKeycardCount) (Variables|Default|GetRequiredKeycards))) (Variables|Default|SetObjectiveIndex 0))\n (if (and (== (Variables|Default|GetObjectiveIndex) 0) (and (> (Variables|Default|GetRequiredKeycards) 0) (>= (Variables|Default|GetCollectedKeycardCount) (Variables|Default|GetRequiredKeycards)))) (CallFunction|AdvanceObjective)))\n(Default|CallOnMissionChanged))",
+    "/Game/Blueprints/Items/BP_Ammo.BP_Ammo:UserConstructionScript": "(fn ConstructionScript () (CallFunction|ConfigureWorldDrop :Data (Variables|Default|GetItemData)))",
+    "/Game/Blueprints/Items/BP_Keycard_Base.BP_Keycard_Base:UserConstructionScript": "(fn ConstructionScript () (CallFunction|ConfigureWorldDrop :Data (Variables|Default|GetItemData)))",
+    "/Game/Blueprints/Items/BP_Medkit.BP_Medkit:UserConstructionScript": "(fn ConstructionScript () (CallFunction|ConfigureWorldDrop :Data (Variables|Default|GetItemData)))",
+    "/Game/Blueprints/Items/BP_Battery.BP_Battery:UserConstructionScript": "(fn ConstructionScript ()\n(bind (id label category count stack icon consumable value description) (Utilities|Struct|BreakSTInventoryItem (Variables|Default|GetItemData)))\n(if (<= value 0.0) (Variables|Default|SetItemData (Utilities|Struct|MakeSTInventoryItem id label category count stack icon true 25.0 description)) (else (Variables|Default|SetItemData (Utilities|Struct|MakeSTInventoryItem id label category count stack icon true value description))))\n(CallFunction|ConfigureWorldDrop :Data (Variables|Default|GetItemData)))"
+  }
+}

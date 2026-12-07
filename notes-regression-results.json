@@ -1,0 +1,40 @@
+{
+  "phase": "keycard",
+  "at": 884204.703,
+  "tests": [
+    {
+      "name": "Door still opens through E after reading",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Door still closes through E after reading",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Ammo pickup still adds rounds through E",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "Pistol pickup still equips through E",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Keycard pickup still collects through E",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "ammo_before": 0,
+  "card": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Keycard_Blue_C_0",
+  "complete": true,
+  "passed": true
+}

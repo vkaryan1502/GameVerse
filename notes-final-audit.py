@@ -1,0 +1,9 @@
+import unreal,json,pathlib
+from editor_toolset.toolsets.blueprint import BlueprintTools as BT
+R=pathlib.Path('C:/Users/vk285/Documents/New folder');r={'blueprints':{},'input':{},'notes':[]}
+for path in ['/Game/Blueprints/Characters/BP_Player','/Game/Blueprints/Items/BP_InteractableNote','/Game/UI/WBP_NoteReader','/Game/UI/WBP_NoteJournalEntry']:
+ b=unreal.load_asset(path);BT.compile_blueprint(b,True);r['blueprints'][path]=str(b.get_editor_property('status'))
+g=unreal.load_object(None,'/Game/Blueprints/Characters/BP_Player.BP_Player:EventGraph');events=[BT._get_node_info(n) for n in BT.find_nodes(g) if 'IA_NotesJournal' in BT._get_node_info(n).type_id];r['input']['journal_events']=len(events);r['input']['started_connections']=[len(p.connected_pins) for n in events for p in n.output_pins if p.name=='Started'];imc=unreal.load_asset('/Game/Input/IMC_Default');ms=imc.get_editor_property('default_key_mappings').get_editor_property('mappings');r['input']['journal_mappings']=[{'action':m.action.get_path_name(),'key':str(m.key.get_editor_property('key_name'))} for m in ms if 'IA_NotesJournal' in m.action.get_path_name()]
+for a in unreal.get_editor_subsystem(unreal.EditorActorSubsystem).get_all_level_actors():
+ if 'BP_InteractableNote' in a.get_class().get_name():r['notes'].append({'title':str(a.get_editor_property('NoteTitle')),'id':str(a.get_editor_property('NoteID')),'discovered':a.get_editor_property('bIsDiscovered'),'readable':a.get_editor_property('bPlayerCanRead'),'mesh':str(a.get_editor_property('ItemMesh').get_editor_property('static_mesh'))})
+r['saved']=unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True,True);r['map']=str(unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_path_name());(R/'notes-final-audit.json').write_text(json.dumps(r,indent=2))

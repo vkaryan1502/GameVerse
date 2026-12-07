@@ -1,0 +1,9 @@
+{
+  "assets": [
+    "/Game/Blueprints/Items/BP_InteractableNote.BP_InteractableNote",
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader",
+    "/Game/UI/WBP_NoteJournalEntry.WBP_NoteJournalEntry"
+  ],
+  "player": "/Game/Blueprints/Characters/BP_Player.BP_Player",
+  "status": "declared"
+}

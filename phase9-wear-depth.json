@@ -1,0 +1,20 @@
+{
+  "size": [
+    80.0,
+    130.0,
+    168.0
+  ],
+  "location": [
+    3225.0,
+    4722.0,
+    5.0
+  ],
+  "rotation": "<Struct 'Rotator' (0x000001C5DE6F3C10) {pitch: 90.000000, yaw: 0.000000, roll: 0.000000}>",
+  "visible": true,
+  "material": "<Object '/Game/Maps/Underground_City_Geometry/M_Facility_Localized_Grime_Decal.M_Facility_Localized_Grime_Decal' (0x000001C705D23800) Class 'Material'>",
+  "scale": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

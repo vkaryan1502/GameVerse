@@ -1,0 +1,66 @@
+{
+  "map": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall",
+  "room_actor_count": 233,
+  "units": 4,
+  "room02_tanks_preserved": true,
+  "architecture": {
+    "Floor": {
+      "min": [
+        1280.0,
+        -819.9999999999999,
+        200.0
+      ],
+      "max": [
+        2320.0,
+        819.9999999999999,
+        240.0
+      ],
+      "blocking_profile": "BlockAll",
+      "visible": true
+    },
+    "Full_Roof": {
+      "min": [
+        1260.0,
+        -840.0,
+        750.0
+      ],
+      "max": [
+        2340.0,
+        840.0,
+        790.0
+      ],
+      "blocking_profile": "BlockAll",
+      "visible": true
+    },
+    "Connection_Floor": {
+      "min": [
+        1000.0,
+        -120.0,
+        200.0
+      ],
+      "max": [
+        1280.0,
+        120.0,
+        240.0
+      ],
+      "blocking_profile": "BlockAll",
+      "visible": true
+    },
+    "Connection_Roof": {
+      "min": [
+        1000.0,
+        -140.0,
+        750.0
+      ],
+      "max": [
+        1280.0,
+        140.0,
+        790.0
+      ],
+      "blocking_profile": "BlockAll",
+      "visible": true
+    }
+  },
+  "central_aisle_bounds_blockers": [],
+  "potential_animal_assets": []
+}

@@ -1,0 +1,195 @@
+{
+  "replaced": [
+    {
+      "actor": "R01_West_1_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 85.0,
+      "scale": 0.06538461538461539
+    },
+    {
+      "actor": "R01_West_2_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 85.0,
+      "scale": 0.06538461538461539
+    },
+    {
+      "actor": "R01_East_1_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 85.0,
+      "scale": 0.06538461538461539
+    },
+    {
+      "actor": "R01_East_2_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 85.0,
+      "scale": 0.06538461538461539
+    },
+    {
+      "actor": "R02_Research_Console_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.00000000000001,
+      "scale": 0.06307692307692309
+    },
+    {
+      "actor": "R03_West_Monitor_0",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_West_Monitor_1",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_West_Monitor_2",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_East_Monitor_0",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_East_Monitor_1",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_East_Monitor_2",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R03_Monitoring_Station_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.0,
+      "scale": 0.06307692307692307
+    },
+    {
+      "actor": "R06_Control_Desk_0_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.00000000000001,
+      "scale": 0.06307692307692309
+    },
+    {
+      "actor": "R06_Control_Desk_1_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.00000000000001,
+      "scale": 0.06307692307692309
+    },
+    {
+      "actor": "R07_Pump_Control_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.0,
+      "scale": 0.06307692307692307
+    },
+    {
+      "actor": "R08_Research_Computer_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.00000000000001,
+      "scale": 0.06307692307692309
+    },
+    {
+      "actor": "R09_Primary_Desk_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 82.0,
+      "scale": 0.06307692307692307
+    },
+    {
+      "actor": "R09_Records_Desk_Monitor",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 81.99999999999996,
+      "scale": 0.06307692307692304
+    },
+    {
+      "actor": "R12_Medical_Monitor_0",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 75.0,
+      "scale": 0.6696429483744687
+    },
+    {
+      "actor": "R12_Medical_Monitor_1",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 75.0,
+      "scale": 0.6696429483744687
+    },
+    {
+      "actor": "R17_NW_Monitor_Back",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R17_NE_Monitor_Back",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R17_SW_Monitor_Back",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R17_SE_Monitor_Back",
+      "mesh": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252.1b7eff20a86b4cc692bc4222ac1ac252",
+      "width_cm": 65.0,
+      "scale": 0.5803572219245395
+    },
+    {
+      "actor": "R06_Ref_East_Monitor_0",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 114.99999999999999,
+      "scale": 0.08846153846153845
+    },
+    {
+      "actor": "R06_Ref_East_Monitor_1",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 114.99999999999999,
+      "scale": 0.08846153846153845
+    },
+    {
+      "actor": "R06_Ref_East_Monitor_2",
+      "mesh": "/Game/SketchFab/led_tv/StaticMeshes/led_tv.led_tv",
+      "width_cm": 114.99999999999999,
+      "scale": 0.08846153846153845
+    }
+  ],
+  "hidden_parts": [
+    "R01_West_1_Display",
+    "R01_West_1_Display_Back",
+    "R01_West_1_Display_Rail_845",
+    "R01_West_1_Monitor_Stand",
+    "R01_West_2_Display",
+    "R01_West_2_Display_Back",
+    "R01_West_2_Display_Rail_845",
+    "R01_West_2_Monitor_Stand",
+    "R01_East_1_Display",
+    "R01_East_1_Display_Back",
+    "R01_East_1_Display_Rail_845",
+    "R01_East_1_Monitor_Stand",
+    "R01_East_2_Display",
+    "R01_East_2_Display_Back",
+    "R01_East_2_Display_Rail_845",
+    "R01_East_2_Monitor_Stand",
+    "R02_Research_Console_Screen",
+    "R06_Control_Desk_0_Screen",
+    "R06_Control_Desk_1_Screen",
+    "R07_Pump_Control_Screen",
+    "R08_Research_Computer_Screen",
+    "R09_Primary_Desk_Screen",
+    "R09_Records_Desk_Screen",
+    "R06_Ref_East_Monitor_Stand_0",
+    "R06_Ref_East_Monitor_Stand_1",
+    "R06_Ref_East_Monitor_Stand_2"
+  ],
+  "saved": true
+}

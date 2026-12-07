@@ -1,0 +1,86 @@
+{
+  "variables": [
+    "Default Camera Height",
+    "IsCrouched",
+    "IsSprinting",
+    "IsHidden",
+    "CollectedKeyCards",
+    "CanIntract",
+    "FootStep",
+    "InteractionDistance",
+    "Start",
+    "End",
+    "InteractionWidget",
+    "Item ID",
+    "Keycard Type"
+  ],
+  "defaults": "{\"Default Camera Height\":350,\"IsCrouched\":false,\"IsSprinting\":false,\"IsHidden\":false,\"CollectedKeyCards\":0,\"CanIntract\":false,\"FootStep\":\"None\",\"InteractionDistance\":500,\"Start\":{\"x\":0,\"y\":0,\"z\":0},\"End\":{\"x\":0,\"y\":0,\"z\":0},\"InteractionWidget\":{\"refPath\":\"/Game/Blueprints/Characters/BP_Player.Default__BP_Player_C:WBP_Interaction_C_0\"},\"Item ID\":\"None\",\"Keycard Type\":\"None\"}",
+  "graphs": [
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:UserConstructionScript"
+      },
+      "dsl": "(fn ConstructionScript ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:Move"
+      },
+      "dsl": "(fn Move (X Axis Y Axis)\n  (Pawn|Input|AddMovementInput (Math|Vector|GetRightVector (Pawn|GetControlRotation) 0.0 (Pawn|GetControlRotation)) X Axis)\n  (Pawn|Input|AddMovementInput (Math|Vector|GetForwardVector 0.0 0.0 (Pawn|GetControlRotation)) Y Axis))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:Aim"
+      },
+      "dsl": "(fn Aim (X Axis Y Axis)\n  (Pawn|Input|AddControllerYawInput X Axis)\n  (Pawn|Input|AddControllerPitchInput Y Axis))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:StartSprint"
+      },
+      "dsl": "(fn StartSprint ()\n  (Variables|Default|SetIsSprinting true)\n  (Class|CharacterMovementComponent|SetMaxWalkSpeed 600.000000 (Variables|Character|GetCharacterMovement)))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:StopSprint"
+      },
+      "dsl": "(fn StopSprint ()\n  (Variables|Default|SetIsSprinting false)\n  (Class|CharacterMovementComponent|SetMaxWalkSpeed 350.000000 (Variables|Character|GetCharacterMovement)))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:StartCrouch"
+      },
+      "dsl": "(fn StartCrouch ()\n  (Variables|Default|SetIsCrouched true)\n  (Character|Crouch))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:StopCrouch"
+      },
+      "dsl": "(fn StopCrouch ()\n  (Variables|Default|SetIsCrouched false)\n  (Character|UnCrouch))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:ReportFootstepNoise"
+      },
+      "dsl": "(fn ReportFootstepNoise (Loudness)\n  (AI|Perception|ReportNoiseEvent (Transformation|GetActorLocation) Loudness self 0.000000 (Variables|Default|GetFootStep)))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:Interact"
+      },
+      "dsl": "(fn Interact (Interactor)\n  (bind _hitactor (Collision|BreakHitResult (Collision|LineTraceByChannel (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector+vector (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector*vector (Transformation|GetForwardVector (Variables|Camera|GetFollowCamera)) (Variables|Default|GetInteractionDistance))) \"TraceTypeQuery1\" false 0 \"ForDuration\" false)))\n  (bind _followcamera (Variables|Camera|GetFollowCamera))\n  (bind _output_get (Variables|Default|SetStart (Transformation|GetWorldLocation _followcamera)))\n  (bind (_outhit _returnvalue) (Collision|LineTraceByChannel _output_get (Math|Vector|vector+vector _output_get (Math|Vector|vector*vector (Transformation|GetForwardVector _followcamera) (Variables|Default|GetInteractionDistance))) \"TraceTypeQuery1\" false 0 \"ForDuration\" false))\n  (if _returnvalue\n    (if (Utilities|DoesObjectImplementInterface _hitactor \"/Game/Blueprints/Interfaces/BPI_Interactable.BPI_Interactable_C\")\n      (Development|PrintString \"\\\"TRACE HIT\\\"\")\n      (Class|BPIInteractable|Interact _hitactor self))\n    (else\n      (Development|PrintString \"\\\"TRACE Miss\"))))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:UpdateInteractionPrompt"
+      },
+      "dsl": "(fn UpdateInteractionPrompt (Prompt Requirement)\n  (Class|WBPInteraction|UpdatePrompt (Variables|Default|GetInteractionWidget) Prompt Requirement))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Characters/BP_Player.BP_Player:EventGraph"
+      },
+      "dsl": "(event EventBeginPlay\n  (bind _returnvalue (UserInterface|CreateWidget \"/Game/UI/WBP_Interaction.WBP_Interaction_C\" (Game|GetPlayerController 0)))\n  (bind _output_get (Variables|Default|SetInteractionWidget _returnvalue))\n  (UserInterface|Viewport|AddToViewport _output_get)\n  (Widget|SetVisibility _output_get \"Hidden\"))\n\n(event EnhancedInputActionIA_Move (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\n\n(event EnhancedInputActionIA_Look (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\n\n(event Touch|EventPrimaryThumbstick (Axis_X Axis_Y)\n  (CallFunction|Move Axis_X Axis_Y))\n\n(event Touch|EventSecondaryThumbstick (Axis_X Axis_Y)\n  (CallFunction|Aim Axis_X Axis_Y))\n\n(event EnhancedInputActionIA_MouseLook (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\n\n(event EnhancedInputActionIA_Jump (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\n\n(event EnhancedInputActionIA_Sprint (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\n\n(event EnhancedInputActionIA_Crouch (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\n\n(event Touch|EventTouchJumpStart\n  (Character|Jump))\n\n(event Touch|EventTouchJumpEnd\n  (Character|StopJumping))\n\n(event EnhancedInputActionIA_Interact (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\n\n(event N (Key))\n\n(event Custom|ShowInteractionWidget\n  (Widget|SetVisibility (Variables|Default|GetInteractionWidget)))\n\n(event Custom|HideInteractionWidget\n  (Widget|SetVisibility (Variables|Default|GetInteractionWidget) \"Hidden\"))\n"
+    }
+  ]
+}

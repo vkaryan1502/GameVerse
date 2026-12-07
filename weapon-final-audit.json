@@ -1,0 +1,183 @@
+{
+  "blueprints": {
+    "/Game/Blueprints/Weapons/BP_Pistol": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "UserConstructionScript",
+        "TryEquip",
+        "EquipGuard",
+        "TryFire",
+        "FireFromPlayer",
+        "CanWeaponAct",
+        "Reload",
+        "CompleteReload",
+        "StopFiring",
+        "GetReserveAmmo",
+        "RefreshWeaponHUD",
+        "EventGraph"
+      ]
+    },
+    "/Game/Blueprints/Weapons/BP_GuardPistol": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/Blueprints/Characters/BP_Player": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "UserConstructionScript",
+        "Move",
+        "Aim",
+        "StartSprint",
+        "StopSprint",
+        "StartCrouch",
+        "StopCrouch",
+        "ReportFootstepNoise",
+        "Interact",
+        "UpdateInteractionPrompt",
+        "RechargeFlashlight",
+        "Heal",
+        "ToggleFlashlight",
+        "DrainFlashlight",
+        "InitializeInventorySystems",
+        "ApplyHealthDamage",
+        "ToggleInventory",
+        "CloseInventory",
+        "ShowInventory",
+        "UpdateSurvivalSystems",
+        "CompleteGameplay",
+        "CanPerformGameplay",
+        "Die",
+        "FinalizeDeathPose",
+        "BeginDeathRagdoll",
+        "RefreshNearbyItemPrompt",
+        "TryInteractNearbyItem",
+        "ToggleLevelMap",
+        "QuickHeal",
+        "FootstepContact",
+        "PlayJumpFeedback",
+        "PlayLandFeedback",
+        "StartGameplayAudio",
+        "FireEquippedPistol",
+        "ReloadEquippedPistol",
+        "EventGraph",
+        "OnVitalsChanged"
+      ]
+    },
+    "/Game/Blueprints/AI/AI_Character/BP_Guard": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "UserConstructionScript",
+        "IsPlayerDetected",
+        "GetNextSearchPoint",
+        "StartSearch",
+        "MoveToNextSearchPoint",
+        "Move",
+        "EvaluateStealthSight",
+        "UpdateStealthAI",
+        "PublishStealthState",
+        "CanAttackTarget",
+        "TryStartAttack",
+        "TickGuardAttack",
+        "CancelGuardAttack",
+        "BuildSearchPoints",
+        "FinishGuardInvestigation",
+        "PumpStealthAI",
+        "HasLivingPlayer",
+        "UpdateCombatFocus",
+        "CleanupGuardResources",
+        "BeginGuardInspection",
+        "RefreshGuardInspection",
+        "UpdateInspectionLook",
+        "ApplyInspectionPresentation",
+        "TryGenerateSearchCandidate",
+        "FootstepContact",
+        "TryRangedAttack",
+        "TakeGuardDamage",
+        "DieGuard",
+        "IsWeaponReferenceValid",
+        "InitializeGuardPistol",
+        "EventGraph"
+      ]
+    },
+    "/Game/Blueprints/Components/BPC_Inventory": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "AddItem",
+        "RemoveItem",
+        "HasItem",
+        "GetItemQuantity",
+        "GetInventory",
+        "AddKeycard",
+        "HasKeycard",
+        "PrintOwnedKeycards",
+        "UseItem",
+        "DropItem",
+        "CanUseItem",
+        "GetMaximumQuantity",
+        "GetTypeQuantity",
+        "GetRemainingCapacity",
+        "CanAddItem",
+        "AddItemQuantity",
+        "DropItemQuantity",
+        "PublishFeedback",
+        "GetBatteryQuantity",
+        "GetAmmunitionQuantity",
+        "GetMedkitQuantity",
+        "CanOwnerAct",
+        "RefreshKeycardMission",
+        "SpawnDropPickup",
+        "ConsumeAmmunition",
+        "EventGraph",
+        "OnInventoryChanged",
+        "OnInventoryFeedback"
+      ]
+    },
+    "/Game/UI/WBP_GameplayHUD": {
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "functions": [
+        "BuildHUD",
+        "InitializeHUD",
+        "UpdateHealth",
+        "UpdateStamina",
+        "UpdateInventory",
+        "UpdateMission",
+        "UpdateTime",
+        "UpdateWeapon",
+        "ClearDamageFeedback",
+        "SetWeaponPresentation",
+        "ShowInventoryFeedback",
+        "ClearInventoryFeedback",
+        "BuildFacilityMap",
+        "ToggleFacilityMap",
+        "UpdateFacilityMap",
+        "BuildGameOver",
+        "ShowGameOver",
+        "EvaluateGameOver",
+        "RetryLevel",
+        "EventGraph"
+      ]
+    }
+  },
+  "controls": {
+    "IA_FirePistol": [],
+    "IA_ReloadPistol": []
+  },
+  "placement": [
+    {
+      "label": "WeaponSystem_Ammo_Pickup",
+      "class": "/Game/Blueprints/Items/BP_Ammo.BP_Ammo_C",
+      "position": "<Struct 'Vector' (0x000001828FF2E400) {x: 1328.841675, y: 2009.013317, z: 19.800100}>"
+    },
+    {
+      "label": "WeaponSystem_Pistol_Pickup",
+      "class": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol_C",
+      "position": "<Struct 'Vector' (0x000001828FF2E450) {x: 1323.916775, y: 1924.013317, z: 28.135422}>"
+    }
+  ],
+  "mapping_context": {},
+  "map": "/Game/Maps/LVL_Facility.LVL_Facility",
+  "saved": true
+}

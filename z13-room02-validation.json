@@ -1,0 +1,72 @@
+{
+  "map": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall",
+  "room_actor_count": 246,
+  "checks": [
+    {
+      "point": [
+        0,
+        -1100
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        0,
+        -1300
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        0,
+        -1400
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        300,
+        -1800
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        0,
+        -2000
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        -280,
+        -2250
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "point": [
+        280,
+        -2450
+      ],
+      "floor": false,
+      "roof": false
+    },
+    {
+      "side_route": -280,
+      "clear": true
+    },
+    {
+      "side_route": 280,
+      "clear": true
+    }
+  ],
+  "tanks": 2,
+  "gate_removed": true
+}

@@ -1,0 +1,8 @@
+{
+  "door_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_2",
+  "locked": false,
+  "door_materials": [
+    "<Object '/Game/Maps/Underground_City_Geometry/M_Lab_Brushed_Alloy.M_Lab_Brushed_Alloy' (0x000001C719FCE000) Class 'Material'>",
+    "<Object '/Game/Maps/Underground_City_Geometry/M_Lab_Brushed_Alloy.M_Lab_Brushed_Alloy' (0x000001C719FCE000) Class 'Material'>"
+  ]
+}

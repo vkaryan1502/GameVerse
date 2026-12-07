@@ -1,0 +1,17 @@
+{
+  "removed_obscuring_backplates": [
+    "R01_Ref_Identification_Plaque_TextRenderActor_12",
+    "R02_Ref_Identification_Plaque_TextRenderActor_20",
+    "R04_Ref_Identification_Plaque_TextRenderActor_31",
+    "R05_Ref_Identification_Plaque_TextRenderActor_36",
+    "R06_Ref_Identification_Plaque_TextRenderActor_44",
+    "R08_Ref_Identification_Plaque_TextRenderActor_56",
+    "R09_Ref_Identification_Plaque_TextRenderActor_65",
+    "R10_Ref_Identification_Plaque_TextRenderActor_74",
+    "R11_Ref_Identification_Plaque_TextRenderActor_78",
+    "R12_Ref_Identification_Plaque_TextRenderActor_82",
+    "R13_Ref_Identification_Plaque_TextRenderActor_84",
+    "R14_Ref_Identification_Plaque_TextRenderActor_85"
+  ],
+  "original_stencil_text_preserved": true
+}

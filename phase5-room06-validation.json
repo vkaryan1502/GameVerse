@@ -1,0 +1,31 @@
+{
+  "routes": [
+    {
+      "target": "control_aisle",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "desk_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "east_door_approach",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "south_stairs",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 107,
+  "saved": true
+}

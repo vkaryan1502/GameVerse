@@ -1,0 +1,172 @@
+{
+  "missing_original": [],
+  "original_transform_changes": [],
+  "total_actors": 3037,
+  "original_count": 1907,
+  "room_counts": {
+    "02": 105,
+    "03": 573,
+    "04": 86,
+    "05": 366
+  },
+  "routes": [
+    {
+      "floor": "Floor_Sleeping_Cell_NW",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SW",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Crosspassage",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Upper_Main",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_South",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_East_Hall_Down_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_East_South_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_NE",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SE",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Central_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Upper_Nook",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Left_Middle_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Main",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Middle_Lower_Across",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_North_East_Recess",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Left_Middle_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_West_North_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Central_Hall",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_Spine",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_North_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_North",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_West_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Upper_Right_Annex",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_West_South_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_North_West_Recess",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Main_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_East_North_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_East_Vestibule",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Central_West_Spine",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_South_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Upper_Chamber",
+      "valid": true,
+      "partial": false
+    }
+  ],
+  "new_mesh_bounds_errors": [],
+  "saved": true,
+  "dirty_maps": []
+}

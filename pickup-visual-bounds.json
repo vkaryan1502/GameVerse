@@ -1,0 +1,220 @@
+{
+  "key": {
+    "origin": "<Struct 'Vector' (0x000001EB6D2C2840) {x: 7.194580, y: 38.265625, z: 15596.449463}>",
+    "extent": "<Struct 'Vector' (0x000001EB6D2C2858) {x: 2192.087402, y: 7564.014160, z: 20725.999756}>",
+    "sphere": 20726.166334110334
+  },
+  "battery": {
+    "origin": "<Struct 'Vector' (0x000001EB6D2C7C80) {x: 0.000000, y: 139.171600, z: 8.832878}>",
+    "extent": "<Struct 'Vector' (0x000001EB6D2C7C98) {x: 47.918003, y: 47.917999, z: 250.049110}>",
+    "sphere": 254.03136006001634
+  },
+  "BP_Ammo_C_1": {
+    "data": {
+      "ItemData": {
+        "itemId": "Ammo",
+        "displayName": "Ammo",
+        "itemType": "Ammo",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EB636752D0) {x: 358.458964, y: -40.422929, z: 19.500120}>, <Struct 'Vector' (0x000001EBD2DA6540) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Ammo_C_3": {
+    "data": {
+      "ItemData": {
+        "itemId": "Ammo",
+        "displayName": "Ammo",
+        "itemType": "Ammo",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EB636752D0) {x: 418.173534, y: -182.538262, z: 19.500090}>, <Struct 'Vector' (0x000001EBD2DA6540) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Keycard_Blue_C_0": {
+    "data": {
+      "ItemData": {
+        "itemId": "BlueKeycard",
+        "displayName": "Blue Security Keycard",
+        "itemType": "Keycard",
+        "quantity": 1,
+        "canStack": false,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EBD2DA6540) {x: -1074.960343, y: -81.839511, z: 404.079757}>, <Struct 'Vector' (0x000001EBD2DA64F0) {x: 2487.119971, y: 907.681699, z: 503.729937}>)"
+  },
+  "BP_Keycard_Blue_C_4": {
+    "data": {
+      "ItemData": {
+        "itemId": "BlueKeycard",
+        "displayName": "Blue Security Keycard",
+        "itemType": "Keycard",
+        "quantity": 1,
+        "canStack": false,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EBD2DA5FA0) {x: -1202.796954, y: -81.839511, z: 404.079756}>, <Struct 'Vector' (0x000001EBD2DA57D0) {x: 2487.119971, y: 907.681699, z: 503.729937}>)"
+  },
+  "BP_Keycard_Green_C_1": {
+    "data": {
+      "ItemData": {
+        "itemId": "GreenKeycard",
+        "displayName": "Green Security Keycard",
+        "itemType": "Keycard",
+        "quantity": 1,
+        "canStack": false,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EB65A81550) {x: -1136.101619, y: -655.546411, z: 404.079796}>, <Struct 'Vector' (0x000001EC67BE9050) {x: 2487.119971, y: 907.681699, z: 503.729937}>)"
+  },
+  "BP_Keycard_Red_C_3": {
+    "data": {
+      "ItemData": {
+        "itemId": "RedKeycard",
+        "displayName": "Red Security Keycard",
+        "itemType": "Keycard",
+        "quantity": 1,
+        "canStack": false,
+        "icon": "None",
+        "consumable": false,
+        "useValue": 0,
+        "description": ""
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB6310) {x: -925.859067, y: -541.903835, z: 404.079797}>, <Struct 'Vector' (0x000001EC77DB63B0) {x: 2487.119971, y: 907.681699, z: 503.729937}>)"
+  },
+  "BP_Medkit_C_5": {
+    "data": {
+      "ItemData": {
+        "itemId": "Medkit",
+        "displayName": "Medkit",
+        "itemType": "Medkit",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 25,
+        "description": "Restores health. Preserved when health is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 261.439475, y: 486.803342, z: 19.500085}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Medkit_C_6": {
+    "data": {
+      "ItemData": {
+        "itemId": "Medkit",
+        "displayName": "Medkit",
+        "itemType": "Medkit",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 25,
+        "description": "Restores health. Preserved when health is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 316.053565, y: 486.803342, z: 19.500085}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Medkit_C_7": {
+    "data": {
+      "ItemData": {
+        "itemId": "Medkit",
+        "displayName": "Medkit",
+        "itemType": "Medkit",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 25,
+        "description": "Restores health. Preserved when health is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 387.991050, y: 486.803342, z: 19.500085}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Medkit_C_4": {
+    "data": {
+      "ItemData": {
+        "itemId": "Medkit",
+        "displayName": "Medkit",
+        "itemType": "Medkit",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 25,
+        "description": "Restores health. Preserved when health is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 212.373237, y: 486.803342, z: 19.500085}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Battery_C_2": {
+    "data": {
+      "ItemData": {
+        "itemId": "Battery",
+        "displayName": "Battery",
+        "itemType": "Battery",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 50,
+        "description": "Restores flashlight power. Preserved when the flashlight is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 517.226613, y: 834.265553, z: 19.500101}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Battery_C_3": {
+    "data": {
+      "ItemData": {
+        "itemId": "Battery",
+        "displayName": "Battery",
+        "itemType": "Battery",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 50,
+        "description": "Restores flashlight power. Preserved when the flashlight is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 389.996907, y: 834.265553, z: 19.500101}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  },
+  "BP_Battery_C_1": {
+    "data": {
+      "ItemData": {
+        "itemId": "Battery",
+        "displayName": "Battery",
+        "itemType": "Battery",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 50,
+        "description": "Restores flashlight power. Preserved when the flashlight is full."
+      }
+    },
+    "bounds": "(<Struct 'Vector' (0x000001EC77DB63B0) {x: 270.072934, y: 834.265553, z: 19.500101}>, <Struct 'Vector' (0x000001EC77DB6400) {x: 128.000000, y: 128.000000, z: 128.000000}>)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "unarmed aim blocked": true,
+  "pickup": true,
+  "attachment socket": "WeaponSocket",
+  "mesh scale": "<Struct 'Vector' (0x00000198E74AB5B0) {x: 0.090000, y: 0.090000, z: 0.090000}>",
+  "attachment location": "<Struct 'Vector' (0x00000199508BEF80) {x: 0.000000, y: 0.000000, z: 0.000000}>",
+  "attachment rotation": "<Struct 'Rotator' (0x00000199508BEF98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+  "aim zoom": true,
+  "aim release restores FOV": true,
+  "holstered": true,
+  "holster exits aim": true,
+  "holstered fire blocked": true,
+  "equipped": true,
+  "same pistol": true,
+  "same ammo": true,
+  "duplicate blocked": true,
+  "equipped shot consumes exactly one round": true,
+  "existing fire montage played": true,
+  "death exits aim": true,
+  "death blocks fire": true
+}

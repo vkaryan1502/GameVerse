@@ -1,0 +1,12 @@
+{
+  "DisplayNote": {
+    "before": "(fn DisplayNote (Note))\n",
+    "nodes": 1,
+    "after": "(fn DisplayNote (Note))\n"
+  },
+  "RefreshJournal": {
+    "before": "(fn RefreshJournal ())\n",
+    "nodes": 1,
+    "after": "(fn RefreshJournal ())\n"
+  }
+}

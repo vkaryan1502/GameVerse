@@ -1,0 +1,2 @@
+import unreal
+m=unreal.load_asset('/Game/Maps/Underground_City_Geometry/M_Facility_Localized_Grime_Decal');ml=unreal.MaterialEditingLibrary;m.set_editor_property('blend_mode',unreal.BlendMode.BLEND_TRANSLUCENT);v=ml.create_material_expression(m,unreal.MaterialExpressionConstant,-100,500);v.set_editor_property('r',.28);assert ml.connect_material_property(v,'',unreal.MaterialProperty.MP_OPACITY);assert not list(ml.recompile_material(m));unreal.EditorAssetLibrary.save_loaded_asset(m)

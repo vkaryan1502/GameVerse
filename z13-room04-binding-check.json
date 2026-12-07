@@ -1,0 +1,21 @@
+{
+  "bindings": [
+    {
+      "actor": "R04_Z13_Toolbox_Interactive",
+      "component": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall:PersistentLevel.BP_InteractiveStorage_C_0.TRASH_SceneComponent_2",
+      "variable": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall:PersistentLevel.BP_InteractiveStorage_C_0.TRASH_SceneComponent_2",
+      "bound_rotation": "<Struct 'Rotator' (0x000002BB09F3F498) {pitch: 0.000000, yaw: 90.000000, roll: -100.000000}>",
+      "motion": 1,
+      "alpha": 1.0
+    },
+    {
+      "actor": "R04_Z13_Storage_R04_Door",
+      "component": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall:PersistentLevel.BP_InteractiveStorage_C_1.TRASH_SceneComponent_2",
+      "variable": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall:PersistentLevel.BP_InteractiveStorage_C_1.TRASH_SceneComponent_2",
+      "bound_rotation": "<Struct 'Rotator' (0x000002BB09F3E898) {pitch: -0.000000, yaw: -90.000000, roll: -0.000000}>",
+      "motion": 0,
+      "alpha": 1.0
+    }
+  ],
+  "saved": true
+}

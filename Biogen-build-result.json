@@ -1,0 +1,77 @@
+{
+  "map": "/Game/Maps/LVL_ResearchFacility",
+  "imports": {
+    "desktop_monitor": [
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Bezel_frame.Bezel_frame",
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Rear_housing.Rear_housing",
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Screen.Screen",
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Stand.Stand",
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Status_light.Status_light",
+      "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor/StaticMeshes/Vents_and_ports.Vents_and_ports"
+    ],
+    "security_camera_01": [
+      "/Game/ResearchFacility/CCTV/security_camera_01/security_camera_01/StaticMeshes/security_camera_01.security_camera_01"
+    ],
+    "steel_frame_shelves_01": [
+      "/Game/ResearchFacility/Security/steel_frame_shelves_01/steel_frame_shelves_01/StaticMeshes/steel_frame_shelves_01.steel_frame_shelves_01"
+    ],
+    "korean_fire_extinguisher_01": [
+      "/Game/ResearchFacility/Safety/korean_fire_extinguisher_01/korean_fire_extinguisher_01/StaticMeshes/korean_fire_extinguisher_01.korean_fire_extinguisher_01"
+    ],
+    "calathea_orbifolia_01": [
+      "/Game/ResearchFacility/Reception/calathea_orbifolia_01/calathea_orbifolia_01/StaticMeshes/calathea_orbifolia_01_a.calathea_orbifolia_01_a",
+      "/Game/ResearchFacility/Reception/calathea_orbifolia_01/calathea_orbifolia_01/StaticMeshes/calathea_orbifolia_01_b.calathea_orbifolia_01_b",
+      "/Game/ResearchFacility/Reception/calathea_orbifolia_01/calathea_orbifolia_01/StaticMeshes/calathea_orbifolia_01_c.calathea_orbifolia_01_c",
+      "/Game/ResearchFacility/Reception/calathea_orbifolia_01/calathea_orbifolia_01/StaticMeshes/calathea_orbifolia_01_d.calathea_orbifolia_01_d",
+      "/Game/ResearchFacility/Reception/calathea_orbifolia_01/calathea_orbifolia_01/StaticMeshes/calathea_orbifolia_01_e.calathea_orbifolia_01_e"
+    ],
+    "industrial_coffee_table": [
+      "/Game/ResearchFacility/Reception/industrial_coffee_table/industrial_coffee_table/StaticMeshes/industrial_coffee_table.industrial_coffee_table"
+    ],
+    "modern_arm_chair_01": [
+      "/Game/ResearchFacility/Furniture/modern_arm_chair_01/modern_arm_chair_01/StaticMeshes/modern_arm_chair_01.modern_arm_chair_01"
+    ],
+    "drawer_cabinet": [
+      "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet/StaticMeshes/drawer_cabinet.drawer_cabinet",
+      "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet/StaticMeshes/drawer_cabinet_drawer_01.drawer_cabinet_drawer_01",
+      "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet/StaticMeshes/drawer_cabinet_drawer_02.drawer_cabinet_drawer_02",
+      "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet/StaticMeshes/drawer_cabinet_drawer_03.drawer_cabinet_drawer_03",
+      "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet/StaticMeshes/drawer_cabinet_drawer_04.drawer_cabinet_drawer_04"
+    ],
+    "office_notepads": [
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_yellow_sheet.office_notepads_yellow_sheet",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_yellow_pad.office_notepads_yellow_pad",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_note_stack.office_notepads_note_stack",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_sticky_stack.office_notepads_sticky_stack",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_sticky_sheet.office_notepads_sticky_sheet",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_note_sheet.office_notepads_note_sheet",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_a4_stack.office_notepads_a4_stack",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_a4_a.office_notepads_a4_a",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_a4_b.office_notepads_a4_b",
+      "/Game/ResearchFacility/Props/office_notepads/office_notepads/StaticMeshes/office_notepads_a4_c.office_notepads_a4_c"
+    ],
+    "wall_clock": [
+      "/Game/ResearchFacility/Props/wall_clock/wall_clock/StaticMeshes/wall_clock_minute_hand.wall_clock_minute_hand",
+      "/Game/ResearchFacility/Props/wall_clock/wall_clock/StaticMeshes/wall_clock_second_hand.wall_clock_second_hand",
+      "/Game/ResearchFacility/Props/wall_clock/wall_clock/StaticMeshes/wall_clock_hours_hand.wall_clock_hours_hand",
+      "/Game/ResearchFacility/Props/wall_clock/wall_clock/StaticMeshes/wall_clock.wall_clock"
+    ],
+    "rollershutter_door": [
+      "/Game/ResearchFacility/Architecture/rollershutter_door/rollershutter_door/StaticMeshes/rollershutter_door.rollershutter_door",
+      "/Game/ResearchFacility/Architecture/rollershutter_door/rollershutter_door/StaticMeshes/rollershutter_door_graffiti.rollershutter_door_graffiti"
+    ]
+  },
+  "placed": {
+    "Architecture": 70,
+    "Reception": 5,
+    "CCTV": 16,
+    "Furniture": 6,
+    "Decorations": 3,
+    "Security": 1,
+    "Safety": 1,
+    "Signage": 5,
+    "Lighting": 24
+  },
+  "warnings": [],
+  "saved": true
+}

@@ -1,0 +1,25 @@
+{
+  "phase": "close",
+  "at": 861733.39,
+  "tests": [
+    {
+      "name": "E interaction opens unlocked door",
+      "before": false,
+      "after": true,
+      "passed": true
+    },
+    {
+      "name": "E interaction closes same door",
+      "after": false,
+      "passed": true
+    }
+  ],
+  "info": {
+    "door": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3",
+    "location": "<Struct 'Vector' (0x0000018269EE9910) {x: -169.428504, y: 1050.312942, z: 19.500200}>",
+    "mesh_location": "<Struct 'Vector' (0x000001823DB2B080) {x: -169.428504, y: 1097.024387, z: 19.500200}>",
+    "forward": "<Struct 'Vector' (0x00000183687934E0) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+  },
+  "complete": true,
+  "passed": true
+}

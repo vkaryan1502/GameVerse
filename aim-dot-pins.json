@@ -1,0 +1,57 @@
+{
+  "Viewport|ProjectWorldLocationtoWidgetPosition": {
+    "in": [
+      [
+        "PlayerController",
+        "Player Controller Object Reference"
+      ],
+      [
+        "WorldLocation",
+        "Vector"
+      ],
+      [
+        "bPlayerViewportRelative",
+        "Boolean"
+      ]
+    ],
+    "out": [
+      [
+        "ScreenPosition",
+        "Vector 2D Structure"
+      ],
+      [
+        "ReturnValue",
+        "Boolean"
+      ]
+    ]
+  },
+  "Camera|GetCameraLocation": {
+    "in": [
+      [
+        "self",
+        "Player Camera Manager Object Reference"
+      ]
+    ],
+    "out": [
+      [
+        "ReturnValue",
+        "Vector"
+      ]
+    ]
+  },
+  "Camera|GetCameraRotation": {
+    "in": [
+      [
+        "self",
+        "Player Camera Manager Object Reference"
+      ]
+    ],
+    "out": [
+      [
+        "ReturnValue",
+        "Rotator"
+      ]
+    ]
+  },
+  "add_object_variable": "Adds a member or local variable that holds an object reference to a Blueprint.\n\n        Args:\n            blueprint: The Blueprint to add the variable to.\n            name: The variable name.\n            object_class: The class of object this variable will reference.\n            graph: If provided, adds a local variable to this function graph instead of a\n                member variable.\n            container_type: Container type for the variable. MAP uses string as the key type.\n        "
+}

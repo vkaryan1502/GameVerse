@@ -1,0 +1,3770 @@
+{
+  "TryCloseCombat": [
+    {
+      "n": "K2Node_FunctionEntry_0",
+      "type": "|TryCloseCombat",
+      "pins": []
+    },
+    {
+      "n": "K2Node_Self_1",
+      "type": "Variables|Self-Reference",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_20",
+      "type": "|CanPerformGameplay",
+      "pins": [
+        [
+          "execute",
+          [],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_21",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_20",
+              1
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_8",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_20",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_21",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_10",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_8",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_5",
+      "type": "|GetIsInventoryOpen",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_6",
+      "type": "|GetIsReadingNote",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_3",
+      "type": "Math|Boolean|ORBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableGet_5",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_6",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_9",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_8",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_3",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_11",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_9",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_22",
+      "type": "Transformation|GetActorLocation",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_23",
+      "type": "Math|Vector|MakeVector",
+      "pins": [
+        [
+          "X",
+          [],
+          "0.0"
+        ],
+        [
+          "Y",
+          [],
+          "0.0"
+        ],
+        [
+          "Z",
+          [],
+          "24.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_9",
+      "type": "Math|Vector|vector+vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_22",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_23",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_24",
+      "type": "Transformation|GetActorForwardVector",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_10",
+      "type": "Math|Vector|vector*vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_24",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_25",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_25",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "120.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_11",
+      "type": "Math|Vector|vector+vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_9",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_PromotableOperator_10",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_26",
+      "type": "Collision|SphereTraceByChannel",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_9",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Start",
+          [
+            [
+              "K2Node_PromotableOperator_9",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "End",
+          [
+            [
+              "K2Node_PromotableOperator_11",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "Radius",
+          [],
+          "22.0"
+        ],
+        [
+          "TraceChannel",
+          [],
+          "TraceTypeQuery1"
+        ],
+        [
+          "bTraceComplex",
+          [],
+          "false"
+        ],
+        [
+          "ActorsToIgnore",
+          [],
+          ""
+        ],
+        [
+          "DrawDebugType",
+          [],
+          "None"
+        ],
+        [
+          "bIgnoreSelf",
+          [],
+          "true"
+        ],
+        [
+          "TraceColor",
+          [],
+          "(R=1.000000,G=0.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "TraceHitColor",
+          [],
+          "(R=0.000000,G=1.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "DrawTime",
+          [],
+          "5.000000"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_27",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_26",
+              2
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_10",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_26",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_27",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_12",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_10",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_28",
+      "type": "Collision|BreakHitResult",
+      "pins": [
+        [
+          "Hit",
+          [
+            [
+              "K2Node_CallFunction_26",
+              1
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_DynamicCast_1",
+      "type": "Utilities|Casting|CastToBP_Guard",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_10",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Object",
+          [
+            [
+              "K2Node_CallFunction_28",
+              9
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_7",
+      "type": "|GetGuardIsDead",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_11",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_VariableGet_7",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_13",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_11",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_29",
+      "type": "Transformation|GetDistanceTo",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ],
+        [
+          "OtherActor",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_12",
+      "type": "Math|Float|float>float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_29",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_30",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_30",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "150.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_12",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_11",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_12",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_14",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_12",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_31",
+      "type": "Utilities|Time|GetGameTimeInSeconds",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_8",
+      "type": "|GetNextCloseCombatTime",
+      "pins": []
+    },
+    {
+      "n": "K2Node_PromotableOperator_13",
+      "type": "Math|Float|float<float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_31",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_8",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_13",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_12",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_13",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_15",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_13",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_32",
+      "type": "Transformation|GetHorizontalDotProductTo",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ],
+        [
+          "OtherActor",
+          [
+            [
+              "K2Node_Self_1",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_14",
+      "type": "Math|Float|float<=float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_29",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_33",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_33",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "110.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_15",
+      "type": "Math|Float|float<float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_32",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_34",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_34",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "-0.5"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_9",
+      "type": "|GetbPlayerDetected",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_35",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableGet_9",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_4",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_15",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_35",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_5",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_14",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_4",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_36",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_5",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_6",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_36",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_14",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_13",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_6",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_16",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_14",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_37",
+      "type": "Animation|PlayAnimMontage",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_14",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_Self_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "AnimMontage",
+          [],
+          "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage.MM_Attack_01_Montage"
+        ],
+        [
+          "InPlayRate",
+          [],
+          "1.000000"
+        ],
+        [
+          "StartSectionName",
+          [],
+          "None"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_16",
+      "type": "Math|Float|float<=float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_37",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_38",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_38",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_15",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_37",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_16",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_17",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_15",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_17",
+      "type": "Math|Float|float+float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_31",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_37",
+              1
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableSet_1",
+      "type": "|SetNextCloseCombatTime",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_15",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "NextCloseCombatTime",
+          [
+            [
+              "K2Node_PromotableOperator_17",
+              0
+            ]
+          ],
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_16",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_VariableSet_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_39",
+      "type": "|DieGuard",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_16",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_40",
+      "type": "|TakeGuardDamage",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_16",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              2
+            ]
+          ],
+          ""
+        ],
+        [
+          "Amount",
+          [],
+          "35.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_18",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_39",
+              0
+            ],
+            [
+              "K2Node_CallFunction_40",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_19",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_DynamicCast_1",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_Self_2",
+      "type": "Variables|Self-Reference",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_41",
+      "type": "|CanPerformGameplay",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_42",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_41",
+              1
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_17",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_41",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_42",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_20",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_17",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_10",
+      "type": "|GetIsInventoryOpen",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_11",
+      "type": "|GetIsReadingNote",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_7",
+      "type": "Math|Boolean|ORBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableGet_10",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_11",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_18",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_17",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_7",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_21",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_18",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_43",
+      "type": "Transformation|GetActorLocation",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_44",
+      "type": "Math|Vector|MakeVector",
+      "pins": [
+        [
+          "X",
+          [],
+          "0.0"
+        ],
+        [
+          "Y",
+          [],
+          "0.0"
+        ],
+        [
+          "Z",
+          [],
+          "24.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_18",
+      "type": "Math|Vector|vector+vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_43",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_44",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_45",
+      "type": "Transformation|GetActorForwardVector",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_19",
+      "type": "Math|Vector|vector*vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_45",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_46",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_46",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "120.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_20",
+      "type": "Math|Vector|vector+vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_18",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_PromotableOperator_19",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_47",
+      "type": "Collision|SphereTraceByChannel",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_18",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Start",
+          [
+            [
+              "K2Node_PromotableOperator_18",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "End",
+          [
+            [
+              "K2Node_PromotableOperator_20",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "Radius",
+          [],
+          "22.0"
+        ],
+        [
+          "TraceChannel",
+          [],
+          "TraceTypeQuery1"
+        ],
+        [
+          "bTraceComplex",
+          [],
+          "false"
+        ],
+        [
+          "ActorsToIgnore",
+          [],
+          ""
+        ],
+        [
+          "DrawDebugType",
+          [],
+          "None"
+        ],
+        [
+          "bIgnoreSelf",
+          [],
+          "true"
+        ],
+        [
+          "TraceColor",
+          [],
+          "(R=1.000000,G=0.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "TraceHitColor",
+          [],
+          "(R=0.000000,G=1.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "DrawTime",
+          [],
+          "5.000000"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_48",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_47",
+              2
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_19",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_47",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_48",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_22",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_19",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_49",
+      "type": "Collision|BreakHitResult",
+      "pins": [
+        [
+          "Hit",
+          [
+            [
+              "K2Node_CallFunction_47",
+              1
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_DynamicCast_2",
+      "type": "Utilities|Casting|CastToBP_Guard",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_19",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Object",
+          [
+            [
+              "K2Node_CallFunction_49",
+              9
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_12",
+      "type": "|GetGuardIsDead",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_20",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_VariableGet_12",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_23",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_20",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_50",
+      "type": "Transformation|GetDistanceTo",
+      "pins": [
+        [
+          "self",
+          [],
+          ""
+        ],
+        [
+          "OtherActor",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_21",
+      "type": "Math|Float|float>float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_50",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_51",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_51",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "150.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_21",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_20",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_21",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_24",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_21",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_52",
+      "type": "Utilities|Time|GetGameTimeInSeconds",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_13",
+      "type": "|GetNextCloseCombatTime",
+      "pins": []
+    },
+    {
+      "n": "K2Node_PromotableOperator_22",
+      "type": "Math|Float|float<float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_52",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_13",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_22",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_21",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_22",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_25",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_22",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_53",
+      "type": "Transformation|GetHorizontalDotProductTo",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ],
+        [
+          "OtherActor",
+          [
+            [
+              "K2Node_Self_2",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_23",
+      "type": "Math|Float|float<=float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_50",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_54",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_54",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "110.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_24",
+      "type": "Math|Float|float<float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_53",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_55",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_55",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "-0.5"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_14",
+      "type": "|GetbPlayerDetected",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_56",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableGet_14",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_8",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_24",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_56",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_9",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_PromotableOperator_23",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_8",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_57",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_9",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_10",
+      "type": "Math|Boolean|ANDBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_57",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_23",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_22",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_10",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_26",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_23",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_58",
+      "type": "Animation|PlayAnimMontage",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_23",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_Self_2",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "AnimMontage",
+          [],
+          "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage.MM_Attack_01_Montage"
+        ],
+        [
+          "InPlayRate",
+          [],
+          "1.000000"
+        ],
+        [
+          "StartSectionName",
+          [],
+          "None"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_25",
+      "type": "Math|Float|float<=float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_58",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_59",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_59",
+      "type": "Math|Float|MakeLiteralFloat",
+      "pins": [
+        [
+          "Value",
+          [],
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_24",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_58",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_25",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_27",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_24",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_26",
+      "type": "Math|Float|float+float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_52",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_CallFunction_58",
+              1
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableSet_2",
+      "type": "|SetNextCloseCombatTime",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_24",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "NextCloseCombatTime",
+          [
+            [
+              "K2Node_PromotableOperator_26",
+              0
+            ]
+          ],
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_25",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_VariableSet_2",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              1
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_60",
+      "type": "|DieGuard",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_25",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_61",
+      "type": "|TakeGuardDamage",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_25",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              2
+            ]
+          ],
+          ""
+        ],
+        [
+          "Amount",
+          [],
+          "35.0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_28",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_60",
+              0
+            ],
+            [
+              "K2Node_CallFunction_61",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_29",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_DynamicCast_2",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Handled",
+          [],
+          "false"
+        ]
+      ]
+    }
+  ],
+  "Interact": [
+    {
+      "n": "K2Node_FunctionEntry_0",
+      "type": "|Interact",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_0",
+      "type": "|GetFollowCamera",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_0",
+      "type": "Transformation|GetWorldLocation",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_VariableGet_0",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_1",
+      "type": "Transformation|GetForwardVector",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_VariableGet_0",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_0",
+      "type": "Math|Vector|vector*vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_3",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_3",
+      "type": "|GetInteractionDistance",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableSet_1",
+      "type": "|SetStart",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_2",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Start",
+          [
+            [
+              "K2Node_CallFunction_0",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_PromotableOperator_1",
+      "type": "Math|Vector|vector+vector",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableSet_1",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_PromotableOperator_0",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableSet_2",
+      "type": "|SetEnd",
+      "pins": [
+        [
+          "execute",
+          [],
+          ""
+        ],
+        [
+          "End",
+          [],
+          "0, 0, 0"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_2",
+      "type": "Collision|LineTraceByChannel",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_VariableSet_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Start",
+          [
+            [
+              "K2Node_VariableSet_1",
+              1
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "End",
+          [
+            [
+              "K2Node_PromotableOperator_1",
+              0
+            ]
+          ],
+          "0, 0, 0"
+        ],
+        [
+          "TraceChannel",
+          [],
+          "TraceTypeQuery1"
+        ],
+        [
+          "bTraceComplex",
+          [],
+          "false"
+        ],
+        [
+          "ActorsToIgnore",
+          [],
+          ""
+        ],
+        [
+          "DrawDebugType",
+          [],
+          "None"
+        ],
+        [
+          "bIgnoreSelf",
+          [],
+          "true"
+        ],
+        [
+          "TraceColor",
+          [],
+          "(R=1.000000,G=0.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "TraceHitColor",
+          [],
+          "(R=0.000000,G=1.000000,B=0.000000,A=1.000000)"
+        ],
+        [
+          "DrawTime",
+          [],
+          "5.000000"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_3",
+      "type": "Collision|BreakHitResult",
+      "pins": [
+        [
+          "Hit",
+          [
+            [
+              "K2Node_CallFunction_2",
+              1
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_4",
+      "type": "Utilities|DoesObjectImplementInterface",
+      "pins": [
+        [
+          "TestObject",
+          [
+            [
+              "K2Node_CallFunction_3",
+              9
+            ]
+          ],
+          ""
+        ],
+        [
+          "Interface",
+          [],
+          "/Game/Blueprints/Interfaces/BPI_Interactable.BPI_Interactable_C"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_0",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_2",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_2",
+              2
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_Message_0",
+      "type": "|Interact",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_5",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_Knot_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Interactor",
+          [
+            [
+              "K2Node_Self_0",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_Self_0",
+      "type": "Variables|Self-Reference",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_5",
+      "type": "Development|PrintString",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_1",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "InString",
+          [],
+          "\"TRACE HIT\""
+        ],
+        [
+          "bPrintToScreen",
+          [],
+          "false"
+        ],
+        [
+          "bPrintToLog",
+          [],
+          "false"
+        ],
+        [
+          "TextColor",
+          [],
+          "(R=0.000000,G=0.660000,B=1.000000,A=1.000000)"
+        ],
+        [
+          "Duration",
+          [],
+          "2.000000"
+        ],
+        [
+          "Key",
+          [],
+          "None"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_6",
+      "type": "Development|PrintString",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_27",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "InString",
+          [],
+          "\"TRACE Miss"
+        ],
+        [
+          "bPrintToScreen",
+          [],
+          "false"
+        ],
+        [
+          "bPrintToLog",
+          [],
+          "false"
+        ],
+        [
+          "TextColor",
+          [],
+          "(R=0.000000,G=0.660000,B=1.000000,A=1.000000)"
+        ],
+        [
+          "Duration",
+          [],
+          "2.000000"
+        ],
+        [
+          "Key",
+          [],
+          "None"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_1",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_4",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_2",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_3",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_VariableGet_4",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_4",
+      "type": "|GetIsInventoryOpen",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_14",
+      "type": "|CanPerformGameplay",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_4",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_3",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_14",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_14",
+              1
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_23",
+      "type": "|TryInteractNearbyItem",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_5",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_4",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_23",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_23",
+              1
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_27",
+      "type": "|InteractNearbyDoor",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_0",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_28",
+      "type": "|InteractNearbyDoor",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_1",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_Knot_0",
+      "type": "|RerouteNode",
+      "pins": [
+        [
+          "InputPin",
+          [
+            [
+              "K2Node_CallFunction_3",
+              9
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_6",
+      "type": "|GetIsReadingNote",
+      "pins": []
+    },
+    {
+      "n": "K2Node_IfThenElse_5",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_6",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_VariableGet_6",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_0",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_5",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_6",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_8",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_8",
+              1
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_8",
+      "type": "|TryCloseCombat",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ],
+        [
+          "TakedownOnly",
+          [],
+          "true"
+        ]
+      ]
+    }
+  ],
+  "FireEquippedPistol": [
+    {
+      "n": "K2Node_FunctionEntry_0",
+      "type": "|FireEquippedPistol",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CallFunction_0",
+      "type": "|CanPerformGameplay",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_FunctionEntry_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_1",
+      "type": "Math|Boolean|NOTBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_0",
+              1
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_1",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_CallFunction_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CallFunction_1",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_1",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_1",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_1",
+      "type": "|GetIsInventoryOpen",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_2",
+      "type": "|GetIsReadingNote",
+      "pins": []
+    },
+    {
+      "n": "K2Node_CommutativeAssociativeBinaryOperator_0",
+      "type": "Math|Boolean|ORBoolean",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_VariableGet_1",
+              0
+            ]
+          ],
+          "false"
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_2",
+              0
+            ]
+          ],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_2",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_1",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_CommutativeAssociativeBinaryOperator_0",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_2",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_2",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_2",
+      "type": "Utilities|Time|GetGameTimeInSeconds",
+      "pins": []
+    },
+    {
+      "n": "K2Node_VariableGet_3",
+      "type": "|GetNextCloseCombatTime",
+      "pins": []
+    },
+    {
+      "n": "K2Node_PromotableOperator_0",
+      "type": "Math|Float|float<float",
+      "pins": [
+        [
+          "A",
+          [
+            [
+              "K2Node_CallFunction_2",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "B",
+          [
+            [
+              "K2Node_VariableGet_3",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_3",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_2",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_PromotableOperator_0",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_FunctionResult_3",
+      "type": "|ReturnNode",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_3",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_4",
+      "type": "|GetEquippedPistol",
+      "pins": []
+    },
+    {
+      "n": "K2Node_MacroInstance_0",
+      "type": "Utilities|IsValid",
+      "pins": [
+        [
+          "exec",
+          [
+            [
+              "K2Node_IfThenElse_3",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "InputObject",
+          [
+            [
+              "K2Node_VariableGet_4",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_VariableGet_5",
+      "type": "|GetIsEquipped",
+      "pins": [
+        [
+          "self",
+          [
+            [
+              "K2Node_VariableGet_4",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_IfThenElse_4",
+      "type": "Utilities|FlowControl|Branch",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_MacroInstance_0",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "Condition",
+          [
+            [
+              "K2Node_VariableGet_5",
+              0
+            ]
+          ],
+          "true"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_3",
+      "type": "|FireFromPlayer",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_4",
+              0
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [
+            [
+              "K2Node_VariableGet_4",
+              0
+            ]
+          ],
+          ""
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_4",
+      "type": "|TryCloseCombat",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_IfThenElse_4",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ],
+        [
+          "TakedownOnly",
+          [],
+          "false"
+        ]
+      ]
+    },
+    {
+      "n": "K2Node_CallFunction_5",
+      "type": "|TryCloseCombat",
+      "pins": [
+        [
+          "execute",
+          [
+            [
+              "K2Node_MacroInstance_0",
+              1
+            ]
+          ],
+          ""
+        ],
+        [
+          "self",
+          [],
+          ""
+        ],
+        [
+          "TakedownOnly",
+          [],
+          "false"
+        ]
+      ]
+    }
+  ]
+}

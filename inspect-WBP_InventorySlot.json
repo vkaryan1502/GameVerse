@@ -1,0 +1,12 @@
+{
+  "variables": [],
+  "defaults": "{}",
+  "graphs": [
+    {
+      "graph": {
+        "refPath": "/Game/UI/WBP_InventorySlot.WBP_InventorySlot:EventGraph"
+      },
+      "dsl": "(event UserInterface|EventPreConstruct (IsDesignTime))\n\n(event UserInterface|EventConstruct)\n\n(event UserInterface|EventTick (MyGeometry InDeltaTime))\n"
+    }
+  ]
+}

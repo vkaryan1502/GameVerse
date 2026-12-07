@@ -1,0 +1,11 @@
+import json
+B='editor_toolset.toolsets.blueprint.BlueprintTools.'
+O='editor_toolset.toolsets.object.ObjectTools.'
+def call(n,a):return execute_tool(B+n,json.dumps(a)).get('returnValue')
+def run():
+ paths=PATHS
+ out={}
+ for p in paths:
+  bp={'refPath':p+'.'+p.rsplit('/',1)[1]};vs=call('list_variables',{'blueprint':bp});gs=call('list_graphs',{'blueprint':bp})
+  out[p]={'variables':vs,'parent':call('get_parent',{'blueprint':bp}),'defaults':execute_tool(O+'get_properties',json.dumps({'instance':bp,'properties':vs}))['returnValue'] if vs else '{}','graphs':gs}
+ return {'assets':out}

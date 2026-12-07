@@ -1,0 +1,100 @@
+{
+  "samples": [
+    {
+      "time": 0.314,
+      "health": 100.0,
+      "requested": false,
+      "consumed": false,
+      "attacking": true
+    },
+    {
+      "time": 0.419,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.519,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.619,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.719,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.847,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.954,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 1.062,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 1.174,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.283,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.39,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.49,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.591,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    }
+  ],
+  "mode": "final saved Blueprint combat smoke; no fixture functions or manual hit request",
+  "started": true,
+  "montage_playing": true,
+  "passed": true,
+  "elapsed_game_seconds": 1.6075623109936714
+}

@@ -1,0 +1,34 @@
+{
+  "map": "/Game/Maps/LVL_ResearchFacility",
+  "imports": {
+    "reception_counter": "/Game/ResearchFacility/Reception/reception_counter/reception_counter_assembled/StaticMeshes/reception_counter_assembled.reception_counter_assembled",
+    "desktop_monitor": "/Game/ResearchFacility/CCTV/desktop_monitor/desktop_monitor_assembled/StaticMeshes/desktop_monitor_assembled.desktop_monitor_assembled",
+    "wall_display": "/Game/ResearchFacility/CCTV/wall_display/wall_display_assembled/StaticMeshes/wall_display_assembled.wall_display_assembled",
+    "office_chair": "/Game/ResearchFacility/Furniture/office_chair/office_chair_assembled/StaticMeshes/office_chair_assembled.office_chair_assembled",
+    "drawer_cabinet": "/Game/ResearchFacility/Furniture/drawer_cabinet/drawer_cabinet_assembled/StaticMeshes/drawer_cabinet_assembled.drawer_cabinet_assembled",
+    "wall_clock": "/Game/ResearchFacility/Props/wall_clock/wall_clock_assembled/StaticMeshes/wall_clock_assembled.wall_clock_assembled",
+    "phone": "/Game/ResearchFacility/Props/phone/phone_assembled/StaticMeshes/phone_assembled.phone_assembled",
+    "keyboard": "/Game/ResearchFacility/Props/keyboard/keyboard_assembled/StaticMeshes/keyboard_assembled.keyboard_assembled",
+    "mouse": "/Game/ResearchFacility/Props/mouse/mouse_assembled/StaticMeshes/mouse_assembled.mouse_assembled",
+    "card_reader": "/Game/ResearchFacility/Security/card_reader/card_reader_assembled/StaticMeshes/card_reader_assembled.card_reader_assembled",
+    "turnstile": "/Game/ResearchFacility/Security/turnstile/turnstile_assembled/StaticMeshes/turnstile_assembled.turnstile_assembled",
+    "access_gate": "/Game/ResearchFacility/Security/access_gate/access_gate_assembled/StaticMeshes/access_gate_assembled.access_gate_assembled",
+    "server_rack": "/Game/ResearchFacility/CCTV/server_rack/server_rack_assembled/StaticMeshes/server_rack_assembled.server_rack_assembled",
+    "dome_camera": "/Game/ResearchFacility/CCTV/dome_camera/dome_camera_assembled/StaticMeshes/dome_camera_assembled.dome_camera_assembled",
+    "industrial_portal": "/Game/ResearchFacility/Architecture/industrial_portal/industrial_portal_assembled/StaticMeshes/industrial_portal_assembled.industrial_portal_assembled",
+    "ventilation": "/Game/ResearchFacility/Architecture/ventilation/ventilation_assembled/StaticMeshes/ventilation_assembled.ventilation_assembled"
+  },
+  "warnings": [],
+  "placed": {
+    "Reception": 7,
+    "CCTV": 16,
+    "Furniture": 2,
+    "Decorations": 1,
+    "Security": 5,
+    "Signage": 1,
+    "Architecture": 3
+  },
+  "central_clearance_obstructions": [],
+  "actor_count": 150,
+  "saved": true
+}

@@ -1,0 +1,23 @@
+{
+  "animation_tests": [
+    {
+      "actor": "R04_Z13_Toolbox_Interactive",
+      "open_target_reached": true,
+      "closed_target_reached": true
+    },
+    {
+      "actor": "R04_Z13_Storage_R04_Door",
+      "open_target_reached": true,
+      "closed_target_reached": true
+    }
+  ],
+  "hardware_attached": [
+    "R04_Z13_Lock_Block",
+    "R04_Z13_Handle",
+    "R04_Z13_Door_Reinforcement",
+    "R04_Z13_Door_Reinforcement",
+    "R04_Z13_Door_Hinge",
+    "R04_Z13_Door_Hinge"
+  ],
+  "saved": true
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "description": "Populates a Blueprint graph with nodes from a DSL script and compiles the Blueprint.\n\n        Call get_graph_dsl_docs() for the full syntax reference and examples.\n\n        Args:\n            graph: The graph to populate with nodes.\n            code: The S-expression DSL script to convert into Blueprint nodes.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.write_graph_dsl",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "code": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "graph",
+        "code"
+      ]
+    }
+  },
+  {
+    "description": "Adds a member or local variable to a Blueprint.\n\n        Supported type names:\n          Primitives: 'bool', 'int', 'float', 'byte', 'string', 'name', 'text'\n          Structs:    'Vector', 'Rotator', 'Transform', 'Vector2D', 'LinearColor'\n\n        Args:\n            blueprint: The Blueprint to add the variable to.\n            name: The variable name.\n            type_name: The variable type as a string (see above).\n            graph: If provided, adds a local variable to this function graph instead of a\n                member variable.\n            container_type: Container type for the variable. MAP uses string as the key type.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_variable",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "type_name": {
+          "type": "string"
+        },
+        "graph": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "container_type": {
+          "default": null,
+          "type": "string",
+          "title": "ContainerType",
+          "enum": [
+            "ARRAY",
+            "SET",
+            "MAP"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "name",
+        "type_name"
+      ]
+    }
+  },
+  {
+    "description": "Lists all graphs in the Blueprint.\n\n        Args:\n            blueprint: The Blueprint asset with the graphs to list.\n\n        Returns:\n            list of graphs in the Blueprint.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.list_graphs",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "blueprint"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "title": "/Script/Engine.EdGraph",
+            "properties": {
+              "refPath": {
+                "type": "string",
+                "description": "The reference stored as a soft path string."
+              }
+            },
+            "required": [
+              "refPath"
+            ]
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  }
+]

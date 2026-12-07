@@ -1,0 +1,15 @@
+{
+  "routes": {
+    "foyer": true,
+    "garage left": true,
+    "garage middle": true,
+    "garage right": true
+  },
+  "tread_support": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  }
+}

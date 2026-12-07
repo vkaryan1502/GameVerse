@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(event UserInterface|EventPreConstruct (IsDesignTime))\\n\\n(event UserInterface|EventConstruct\\n  (CallFunction|InitializeHUD))\\n\\n(event UserInterface|EventTick (MyGeometry InDeltaTime))\\n\\n(event UserInterface|EventDestruct\\n  (bind _self self)\\n  (Utilities|Time|ClearTimerbyFunctionName _self \\\"ClearInventoryFeedback\\\")\\n  (Utilities|Time|ClearTimerbyFunctionName _self \\\"InitializeHUD\\\")\\n  (Utilities|Time|ClearTimerbyFunctionName _self \\\"ClearDamageFeedback\\\")\\n  (if (Variables|Default|GetHUDInitialized)\\n    (Default|UnbindEventfromOnVitalsChanged (Variables|Default|GetPlayerReference) (EventDispatchers|CreateEvent _self))\\n    (Default|UnbindEventfromOnStaminaChanged (Variables|Default|GetStaminaReference) (EventDispatchers|CreateEvent _self))\\n    (Default|UnbindEventfromOnInventoryChanged (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))\\n    (Default|UnbindEventfromOnMissionChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))\\n    (Default|UnbindEventfromOnTimeChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))\\n    (Default|UnbindEventfromOnInventoryFeedback (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))\\n    (Variables|Default|SetHUDInitialized false)))\\n\"}"
+      }
+    ]
+  }
+}

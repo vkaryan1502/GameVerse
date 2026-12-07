@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "route": "Main_corridor",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 43.48608497861225,
+      "feet_z": 362.150001916708,
+      "goal_z": 370.0,
+      "seconds": 10.327999999979511,
+      "waypoints": 4
+    },
+    {
+      "route": "Research_annex",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 42.95066282783577,
+      "feet_z": 902.1398957245087,
+      "goal_z": 910.0,
+      "seconds": 7.797000000020489,
+      "waypoints": 3
+    },
+    {
+      "route": "West_workstation",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 45.248323140684455,
+      "feet_z": 722.1500015258789,
+      "goal_z": 730.0,
+      "seconds": 2.7660000000032596,
+      "waypoints": 2
+    },
+    {
+      "route": "East_workstation",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.68976696957524,
+      "feet_z": 722.1500067361646,
+      "goal_z": 730.0,
+      "seconds": 5.907000000006519,
+      "waypoints": 3
+    },
+    {
+      "route": "North_archive",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 42.53485959658513,
+      "feet_z": 722.1500015258789,
+      "goal_z": 730.0,
+      "seconds": 2.172000000020489,
+      "waypoints": 2
+    },
+    {
+      "route": "Platform_crossing",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 46.078658229969875,
+      "feet_z": 722.1499959618393,
+      "goal_z": 730.0,
+      "seconds": 5.172000000020489,
+      "waypoints": 4
+    }
+  ]
+}

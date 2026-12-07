@@ -1,0 +1,101 @@
+{
+  "missing_original": [],
+  "original_transform_changes": [],
+  "original_count": 4569,
+  "total_actors": 4640,
+  "rooms": {
+    "01": 386,
+    "02": 105,
+    "03": 573,
+    "04": 86,
+    "05": 366,
+    "06": 107,
+    "07": 176,
+    "08": 104,
+    "09": 117,
+    "10": 162,
+    "11": 136,
+    "12": 100,
+    "13": 46,
+    "14": 90,
+    "15": 314,
+    "16": 37,
+    "17": 73,
+    "18": 70
+  },
+  "architecture_collision_errors": [],
+  "missing_meshes": [],
+  "missing_materials": [],
+  "architecture_checked": 616,
+  "new_decal_count": 0,
+  "new_prop_count": 70,
+  "surface_wear_count": 62,
+  "point_lights": 152,
+  "shadow_point_lights": 56,
+  "new_lights_added": 0,
+  "local_exposure": {
+    "unbound": false,
+    "bias": -0.8500000238418579,
+    "bloom": 0.15000000596046448,
+    "bounds": [
+      [
+        500.0,
+        600.0,
+        650.0
+      ],
+      [
+        3800.0,
+        7800.0,
+        850.0
+      ]
+    ]
+  },
+  "door_states": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R15_A_Security_Door",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R17_NW_Isolation_Door",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R17_NE_Isolation_Door",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R17_SW_Isolation_Door",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R17_SE_Isolation_Door",
+      "open": false,
+      "locked": false
+    },
+    {
+      "label": "R18_Lower_Exit_Gate",
+      "open": false,
+      "locked": false
+    }
+  ],
+  "decal_material_compile_errors": [],
+  "runtime_floor_paths": 31,
+  "runtime_all_complete": true,
+  "player_tests_passed": 29,
+  "saved": true,
+  "dirty_maps": []
+}

@@ -1,0 +1,7 @@
+{
+  "compile": "None",
+  "saved": true,
+  "EnableWorldPistolPhysics": "(fn EnableWorldPistolPhysics ()\n  (bind _itemmesh (Variables|Default|GetItemMesh))\n  (if (not (Variables|Default|GetIsCollected))\n    (Collision|SetActorEnableCollision false)\n    (Collision|SetCollisionProfileName _itemmesh \"PhysicsActor\")\n    (Collision|SetCollisionResponseToChannel _itemmesh \"ECC_Pawn\")\n    (Collision|SetCollisionResponseToChannel _itemmesh \"ECC_Camera\")\n    (Physics|SetEnableGravity _itemmesh true)\n    (Physics|SetUseCCD _itemmesh true)\n    (Physics|SetMassOverrideInKg _itemmesh \"None\" 0.9)\n    (Physics|SetSimulatePhysics _itemmesh true)))\n",
+  "PreparePistolForEquip": "(fn PreparePistolForEquip ()\n  (bind _itemmesh (Variables|Default|GetItemMesh))\n  (Physics|SetSimulatePhysics _itemmesh)\n  (Collision|SetCollisionEnabled _itemmesh)\n  (Transformation|AttachComponentToComponent _itemmesh (Variables|Transformation|GetRootComponent) \"None\" \"KeepRelative\" \"KeepRelative\" \"KeepWorld\" false)\n  (Transformation|SetRelativeLocation _itemmesh (Math|Vector|MakeVector 0.0) false true)\n  (Transformation|SetRelativeRotation _itemmesh (Math|Rotator|MakeRotator 0.0) false true))\n",
+  "SyncWorldPistolPhysics": "(fn SyncWorldPistolPhysics ()\n  (bind _itemmesh (Variables|Default|GetItemMesh))\n  (if (Variables|Default|GetIsCollected)\n    _\n    (elif (Physics|IsSimulatingPhysics _itemmesh)\n      (Transformation|SetActorLocation (Transformation|GetWorldLocation _itemmesh) false true))))\n"
+}

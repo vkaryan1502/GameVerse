@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\vk285\Documents\New folder\close-real-key-test.py", line 43, in tick
+    result.update(health=g.get_editor_property('GuardHealth'),dead=g.get_editor_property('GuardIsDead'),cooldown=p.get_editor_property('NextCloseCombatTime'))
+                         ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get_editor_property'

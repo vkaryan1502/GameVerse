@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn ApplyHealthDamage (Amount)\\n  (if (not (or (Variables|Default|GetIsDead) (<= Amount 0.0)))\\n    (Variables|Default|SetHealth (Math|Float|Clamp(Float) (- (Variables|Default|GetHealth) Amount) 0.0 (Variables|Default|GetMaxHealth)))\\n    (if (<= (Variables|Default|GetHealth) 0.0)\\n      (CallFunction|Die)\\n      (else\\n        (Default|CallOnVitalsChanged)))))\\n\"}"
+      }
+    ]
+  }
+}

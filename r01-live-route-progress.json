@@ -1,0 +1,44 @@
+{
+  "phase": "walking",
+  "at": 792397.984,
+  "results": [
+    {
+      "route": "Hall central route",
+      "nav_complete": true,
+      "walked": true,
+      "end": [
+        -1530.0,
+        -6412.41532988083,
+        812.1500086784363
+      ],
+      "seconds": 4.44
+    },
+    {
+      "route": "Across circular mechanism",
+      "nav_complete": true,
+      "walked": true,
+      "end": [
+        -639.2753939005336,
+        -5312.203246298187,
+        812.1500067710876
+      ],
+      "seconds": 3.22
+    },
+    {
+      "route": "East Room02 stair connection",
+      "nav_complete": true,
+      "walked": true,
+      "end": [
+        1099.3054928114016,
+        -5201.651810947332,
+        994.6238510234739
+      ],
+      "seconds": 4.42
+    }
+  ],
+  "wp": 2,
+  "label": "East Room02 stair connection",
+  "last_distance": 1000000000.0,
+  "stuck_at": 792402.39,
+  "complete": true
+}

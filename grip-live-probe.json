@@ -1,0 +1,344 @@
+{
+  "TwoBoneIK": [
+    "Utilities|Struct|BreakRigUnitTwoBoneIKSimpleDebugSettings",
+    "Utilities|Struct|MakeRigUnitTwoBoneIKSimpleDebugSettings",
+    "Utilities|Struct|SetmembersinRigUnitTwoBoneIKSimpleDebugSettings",
+    "Animation|SkeletalControls|TwoBoneIK",
+    "Animation|Utilities|TwoBoneIKFunction"
+  ],
+  "LocalToComponent": [
+    "Animation|ConvertSpaces|LocalToComponent"
+  ],
+  "ComponentToLocal": [
+    "Animation|ConvertSpaces|ComponentToLocal"
+  ],
+  "Transform(Modify)Bone": [
+    "Animation|SkeletalControls|Transform(Modify)Bone"
+  ],
+  "graph": [
+    {
+      "type": "Misc.|OutputPose",
+      "class": "AnimGraphNode_Root"
+    },
+    {
+      "type": "Animation|StateMachines|Locomotion",
+      "class": "AnimGraphNode_StateMachine"
+    },
+    {
+      "type": "Animation|CachedPoses|Savecachedpose'Locomotion'",
+      "class": "AnimGraphNode_SaveCachedPose"
+    },
+    {
+      "type": "Animation|StateMachines|MainStates",
+      "class": "AnimGraphNode_StateMachine"
+    },
+    {
+      "type": "Animation|Montage|Slot'DefaultSlot'",
+      "class": "AnimGraphNode_Slot"
+    },
+    {
+      "type": "|GetIsFalling",
+      "class": "K2Node_VariableGet"
+    },
+    {
+      "type": "Math|Boolean|NOTBoolean",
+      "class": "K2Node_CallFunction"
+    },
+    {
+      "type": "Misc.|ControlRig",
+      "class": "AnimGraphNode_ControlRig"
+    },
+    {
+      "type": "Animation|StateMachines|Crouch",
+      "class": "AnimGraphNode_StateMachine"
+    },
+    {
+      "type": "Animation|CachedPoses|Savecachedpose'Crouch'",
+      "class": "AnimGraphNode_SaveCachedPose"
+    },
+    {
+      "type": "Animation|Sequences|SequencePlayer'MF_Pistol_Idle_ADS'",
+      "class": "AnimGraphNode_SequencePlayer"
+    },
+    {
+      "type": "Animation|Blends|Layeredblendperbone",
+      "class": "AnimGraphNode_LayeredBoneBlend"
+    },
+    {
+      "type": "Animation|Montage|Slot'Arms'",
+      "class": "AnimGraphNode_Slot"
+    },
+    {
+      "type": "|GetPistolPoseAlpha",
+      "class": "K2Node_VariableGet"
+    }
+  ],
+  "weapon": {
+    "pos": [
+      1286.715258654976,
+      1872.5971180092297,
+      172.762787882319
+    ],
+    "rot": "<Struct 'Quat' (0x00000196137BADF0) {x: -0.006148, y: 0.414809, z: 0.652093, w: 0.634563}>",
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "component": {
+    "pos": [
+      1286.715258654976,
+      1872.5971180092297,
+      172.762787882319
+    ],
+    "rot": "<Struct 'Quat' (0x00000196137BADF0) {x: -0.006148, y: 0.414809, z: 0.652093, w: 0.634563}>",
+    "scale": [
+      0.09,
+      0.09,
+      0.09
+    ]
+  },
+  "meshlocal": {
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": "<Struct 'Quat' (0x00000196137BADF0) {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}>",
+    "scale": [
+      0.09,
+      0.09,
+      0.09
+    ]
+  },
+  "bones": {
+    "hand_r": [
+      392.4622617462692,
+      23.494071805719894,
+      2.412433660427143
+    ],
+    "hand_l": [
+      339.7081286210634,
+      136.16405207906175,
+      317.0967585014771
+    ],
+    "index_01_r": [
+      85.03813495586246,
+      -56.426949580212046,
+      -40.606951153264944
+    ],
+    "index_02_r": [
+      -49.53402252564581,
+      -110.21425466613842,
+      17.203568894695625
+    ],
+    "index_03_r": [
+      -105.17848260589585,
+      -83.35705436399674,
+      74.29599656298528
+    ],
+    "middle_01_r": [
+      127.34689269821196,
+      -126.90741531935271,
+      12.176314926188173
+    ],
+    "middle_02_r": [
+      -4.545625955406255,
+      -165.5092275896527,
+      109.11315019274525
+    ],
+    "middle_03_r": [
+      -6.305026383518693,
+      -93.3212153499627,
+      168.35992676892806
+    ],
+    "ring_02_r": [
+      57.417767854245504,
+      -161.87464193072304,
+      163.05556951098816
+    ],
+    "pinky_02_r": [
+      128.018091208074,
+      -154.54154001981604,
+      202.7953826943878
+    ],
+    "thumb_02_r": [
+      137.56652751404096,
+      138.3007354378608,
+      26.855979659776686
+    ],
+    "thumb_03_r": [
+      50.78281908606941,
+      109.3222350332254,
+      44.835414811855294
+    ],
+    "index_01_l": [
+      54.11708147594534,
+      55.44322820421323,
+      200.0306431761118
+    ],
+    "index_02_l": [
+      -62.449830141513864,
+      -41.90553014518523,
+      201.46624474286062
+    ],
+    "index_03_l": [
+      -97.26079754416904,
+      -110.53436573686308,
+      180.39864020223317
+    ],
+    "middle_01_l": [
+      78.3126084399899,
+      -12.185120061530005,
+      266.0081998991869
+    ],
+    "middle_02_l": [
+      -45.245847811276604,
+      -113.4346445105239,
+      229.2862968847241
+    ],
+    "middle_03_l": [
+      -14.429821520542077,
+      -168.71778664998433,
+      157.8881389519607
+    ],
+    "thumb_02_l": [
+      122.59487887036512,
+      138.45518762646705,
+      149.1865397722342
+    ],
+    "thumb_03_l": [
+      36.20353729398443,
+      107.22873753797572,
+      133.970675408918
+    ],
+    "lowerarm_l": [
+      811.6380677144275,
+      338.3203226548615,
+      1033.2196406042947
+    ],
+    "upperarm_l": [
+      1058.904393345209,
+      887.5883119705449,
+      382.23578269615706
+    ],
+    "ik_hand_gun": [
+      2689.1767338175673,
+      -519.8280308507813,
+      546.2245588110475
+    ],
+    "ik_hand_l": [
+      1717.0271825716725,
+      310.7380025252427,
+      1995.4764115845765
+    ],
+    "ik_hand_r": [
+      2689.1767338175673,
+      -519.8280308507813,
+      546.2245588110475
+    ]
+  },
+  "bounds": "<Struct 'BoxSphereBounds' (0x000001983F20B940) {origin: {x: -1.074352, y: -0.197101, z: 2.982933}, box_extent: {x: 120.042614, y: 16.699868, z: 78.959900}, sphere_radius: 137.951534}>",
+  "mesh_projection": [
+    "__class__",
+    "__delattr__",
+    "__dir__",
+    "__doc__",
+    "__eq__",
+    "__format__",
+    "__ge__",
+    "__getattribute__",
+    "__getstate__",
+    "__gt__",
+    "__hash__",
+    "__init__",
+    "__init_subclass__",
+    "__le__",
+    "__lt__",
+    "__ne__",
+    "__new__",
+    "__reduce__",
+    "__reduce_ex__",
+    "__repr__",
+    "__setattr__",
+    "__sizeof__",
+    "__str__",
+    "__subclasshook__",
+    "_post_init",
+    "_wrapper_meta_data",
+    "acquire_editor_element_handle",
+    "call_method",
+    "cast",
+    "compute_triangle_barycentric_coords",
+    "get_all_split_u_vs_at_vertex",
+    "get_all_triangle_i_ds",
+    "get_all_triangle_indices",
+    "get_all_uv_seam_edges",
+    "get_all_vertex_i_ds",
+    "get_all_vertex_positions",
+    "get_all_vertex_positions_at_edges",
+    "get_class",
+    "get_default_object",
+    "get_editor_property",
+    "get_fname",
+    "get_full_name",
+    "get_has_material_i_ds",
+    "get_has_polygroups",
+    "get_has_triangle_id_gaps",
+    "get_has_triangle_normals",
+    "get_has_vertex_colors",
+    "get_has_vertex_id_gaps",
+    "get_interpolated_triangle_normal",
+    "get_interpolated_triangle_normal_tangents",
+    "get_interpolated_triangle_position",
+    "get_interpolated_triangle_uv",
+    "get_interpolated_triangle_vertex_color",
+    "get_is_closed_mesh",
+    "get_is_dense_mesh",
+    "get_mesh_bounding_box",
+    "get_mesh_has_attribute_set",
+    "get_mesh_info_string",
+    "get_mesh_uv_area",
+    "get_mesh_volume_area",
+    "get_mesh_volume_area_center",
+    "get_name",
+    "get_num_connected_components",
+    "get_num_extended_polygroup_layers",
+    "get_num_open_border_edges",
+    "get_num_open_border_loops",
+    "get_num_triangle_i_ds",
+    "get_num_uv_islands",
+    "get_num_uv_sets",
+    "get_num_vertex_i_ds",
+    "get_outer",
+    "get_outermost",
+    "get_package",
+    "get_path_name",
+    "get_triangle_face_normal",
+    "get_triangle_indices",
+    "get_triangle_normal_tangents",
+    "get_triangle_normals",
+    "get_triangle_positions",
+    "get_triangle_u_vs",
+    "get_triangle_vertex_colors",
+    "get_typed_outer",
+    "get_uv_set_bounding_box",
+    "get_vertex_connected_triangles",
+    "get_vertex_connected_vertices",
+    "get_vertex_count",
+    "get_vertex_position",
+    "get_weight_map_handle",
+    "get_world",
+    "is_editor_property_overridden",
+    "is_package_external",
+    "is_valid_triangle_id",
+    "is_valid_vertex_id",
+    "modify",
+    "rename",
+    "reset_editor_property",
+    "set_editor_properties",
+    "set_editor_property",
+    "static_class"
+  ]
+}

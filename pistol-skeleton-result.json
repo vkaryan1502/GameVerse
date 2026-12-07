@@ -1,0 +1,16 @@
+{
+  "mesh": "/Game/SketchFab/9mm_pistol/SkeletalMeshes/SKM_9mm_pistol.SKM_9mm_pistol",
+  "skeleton": "/Game/SketchFab/9mm_pistol/SkeletalMeshes/SK_9mm_pistol.SK_9mm_pistol",
+  "physics_asset": "/Game/SketchFab/9mm_pistol/SkeletalMeshes/SKM_9mm_pistol_Physics.SKM_9mm_pistol_Physics",
+  "saved": {
+    "SKM_9mm_pistol": true,
+    "SK_9mm_pistol": true,
+    "SKM_9mm_pistol_Physics": true
+  },
+  "bones": 1,
+  "bone_names": [
+    "Root"
+  ],
+  "materials": 2,
+  "physics_matches": true
+}

@@ -1,0 +1,2230 @@
+{
+  "nav_api": {
+    "find_path_to_location_synchronously": "X.find_path_to_location_synchronously(world_context_object, path_start, path_end, pathfinding_context=None, filter_class=None) -> NavigationPath\r\nFinds path instantly, in a FindPath Synchronously.\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    path_start (Vector): \r\n    path_end (Vector): \r\n    pathfinding_context (Actor): could be one of following: NavigationData (like Navmesh actor), Pawn or Controller. This parameter determines parameters of specific pathfinding query\r\n    filter_class (type(Class)): \r\n\r\nReturns:\r\n    NavigationPath:",
+    "project_point_to_navigation": "X.project_point_to_navigation(world_context_object, point, nav_data, filter_class, query_extent=[0.000000, 0.000000, 0.000000]) -> Vector or None\r\nProject a point onto the NavigationData\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    point (Vector): \r\n    nav_data (NavigationData): \r\n    filter_class (type(Class)): \r\n    query_extent (Vector): \r\n\r\nReturns:\r\n    Vector or None: \r\n\r\n    projected_location (Vector):",
+    "get_navigation_system": "X.get_navigation_system(world_context_object) -> NavigationSystemV1\r\nBlueprint functions\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n\r\nReturns:\r\n    NavigationSystemV1:",
+    "navigation_raycast": "X.navigation_raycast(world_context_object, ray_start, ray_end, filter_class=None, querier=None) -> Vector or None\r\nPerforms navigation raycast on NavigationData appropriate for given Querier.\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    ray_start (Vector): \r\n    ray_end (Vector): \r\n    filter_class (type(Class)): \r\n    querier (Controller): if not passed default navigation data will be used\r\n\r\nReturns:\r\n    Vector or None: true if line from RayStart to RayEnd was obstructed. Also, true when no navigation data present\r\n\r\n    hit_location (Vector): if line was obstructed this will be set to hit location. Otherwise it contains SegmentEnd"
+  },
+  "doors": {
+    "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_1": {
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "transform": "<Struct 'Transform' (0x000001EC506DCE70) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -169.428504, y: 732.009063, z: 19.500200}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+      "components": {
+        "BillboardComponent_2": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EC6EC4B800) {x: -169.428504, y: 732.009063, z: 19.500200}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorFrame": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA796E0) {x: -12.418910, y: -56.996338, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA79730) {x: 12.418910, y: 56.996338, z: 211.996338}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA796E0) {x: -169.428504, y: 734.450027, z: 19.500200}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001EB473E3800) Class 'StaticMesh'>"
+        },
+        "InteractionBox": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA786F0) {x: -169.428504, y: 738.195998, z: 132.563312}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryOnly",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "OverlapAllDynamic",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "WorldStatic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "WorldDynamic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Pawn",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "PhysicsBody",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Vehicle",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Destructible",
+                    "response": "ECR_Overlap"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA7B760) {x: -9.241638, y: -90.000000, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA7B7B0) {x: 9.241638, y: 0.000000, z: 200.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7B760) {x: -169.428504, y: 778.720508, z: 19.500200}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_Door.SM_Door' (0x000001EB473E2800) Class 'StaticMesh'>"
+        },
+        " DoorIndicatorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA7B850) {x: -160.000000, y: -160.000000, z: -160.000000}>, <Struct 'Vector' (0x000001EBEFA7B8A0) {x: 160.000000, y: 160.000000, z: 160.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7B850) {x: -169.428504, y: 732.009063, z: 258.740549}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAllDynamic",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001EA3A7E1000) Class 'StaticMesh'>"
+        },
+        "BillboardComponent_3": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA4E720) {x: -165.460158, y: 732.009063, z: 258.740549}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        }
+      }
+    },
+    "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3": {
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "transform": "<Struct 'Transform' (0x000001EC506DCBA0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -169.428504, y: 1050.312942, z: 19.500200}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+      "components": {
+        "BillboardComponent_2": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA4E270) {x: -169.428504, y: 1050.312942, z: 19.500200}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorFrame": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA4C060) {x: -12.418910, y: -56.996338, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA4C8D0) {x: 12.418910, y: 56.996338, z: 211.996338}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA4C060) {x: -169.428504, y: 1052.753906, z: 19.500200}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001EB473E3800) Class 'StaticMesh'>"
+        },
+        "InteractionBox": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA4F530) {x: -169.428504, y: 1056.499877, z: 132.563311}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryOnly",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "OverlapAllDynamic",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "WorldStatic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "WorldDynamic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Pawn",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "PhysicsBody",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Vehicle",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Destructible",
+                    "response": "ECR_Overlap"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA4EF90) {x: -9.241638, y: -90.000000, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA4EFE0) {x: 9.241638, y: 0.000000, z: 200.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA4EF90) {x: -169.428504, y: 1097.024387, z: 19.500200}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_Door.SM_Door' (0x000001EB473E2800) Class 'StaticMesh'>"
+        },
+        " DoorIndicatorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFAA1640) {x: -160.000000, y: -160.000000, z: -160.000000}>, <Struct 'Vector' (0x000001EBEFAA25E0) {x: 160.000000, y: 160.000000, z: 160.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFAA1640) {x: -169.428504, y: 1050.312942, z: 258.740549}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAllDynamic",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001EA3A7E1000) Class 'StaticMesh'>"
+        },
+        "BillboardComponent_3": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFAA1280) {x: -165.460158, y: 1050.312942, z: 258.740549}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        }
+      }
+    },
+    "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_2": {
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "transform": "<Struct 'Transform' (0x000001EC506DD020) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -166.610692, y: 469.087287, z: 19.500122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+      "components": {
+        "BillboardComponent_2": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFAA0420) {x: -166.610692, y: 469.087287, z: 19.500122}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorFrame": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFAA1460) {x: -12.418910, y: -56.996338, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFAA1410) {x: 12.418910, y: 56.996338, z: 211.996338}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFAA1460) {x: -166.610692, y: 471.528251, z: 19.500122}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001EB473E3800) Class 'StaticMesh'>"
+        },
+        "InteractionBox": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFAA2680) {x: -166.610692, y: 475.274223, z: 132.563234}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryOnly",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "OverlapAllDynamic",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "WorldStatic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "WorldDynamic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Pawn",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "PhysicsBody",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Vehicle",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Destructible",
+                    "response": "ECR_Overlap"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EC6EC55190) {x: -9.241638, y: -90.000000, z: 0.000000}>, <Struct 'Vector' (0x000001EC6EC57760) {x: 9.241638, y: 0.000000, z: 200.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EC6EC55190) {x: -166.610692, y: 515.798732, z: 19.500122}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_Door.SM_Door' (0x000001EB473E2800) Class 'StaticMesh'>"
+        },
+        " DoorIndicatorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA65EB0) {x: -160.000000, y: -160.000000, z: -160.000000}>, <Struct 'Vector' (0x000001EBEFA65E60) {x: 160.000000, y: 160.000000, z: 160.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA65EB0) {x: -166.610692, y: 469.087287, z: 258.740471}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAllDynamic",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001EA3A7E1000) Class 'StaticMesh'>"
+        },
+        "BillboardComponent_3": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA67120) {x: -162.642346, y: 469.087287, z: 258.740471}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        }
+      }
+    },
+    "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_4": {
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "transform": "<Struct 'Transform' (0x000001EC506DCB10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -166.610692, y: 240.153007, z: 19.500122}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+      "components": {
+        "BillboardComponent_2": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA65A50) {x: -166.610692, y: 240.153007, z: 19.500122}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorFrame": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA7C0B0) {x: -12.418910, y: -56.996338, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA7C100) {x: 12.418910, y: 56.996338, z: 211.996338}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7C0B0) {x: -166.610692, y: 242.593970, z: 19.500122}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001EB473E3800) Class 'StaticMesh'>"
+        },
+        "InteractionBox": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7EE00) {x: -166.610692, y: 246.339942, z: 132.563233}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryOnly",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "OverlapAllDynamic",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "WorldStatic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "WorldDynamic",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Pawn",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "PhysicsBody",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Vehicle",
+                    "response": "ECR_Overlap"
+                  },
+                  {
+                    "channel": "Destructible",
+                    "response": "ECR_Overlap"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        },
+        "DoorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA7E6D0) {x: -9.241638, y: -90.000000, z: 0.000000}>, <Struct 'Vector' (0x000001EBEFA7EB80) {x: 9.241638, y: 0.000000, z: 200.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7E6D0) {x: -166.610692, y: 286.864451, z: 19.500122}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAll",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Game/StarterContent/Props/SM_Door.SM_Door' (0x000001EB473E2800) Class 'StaticMesh'>"
+        },
+        " DoorIndicatorMesh": {
+          "bounds": "(<Struct 'Vector' (0x000001EBEFA7CAB0) {x: -160.000000, y: -160.000000, z: -160.000000}>, <Struct 'Vector' (0x000001EBEFA7CB00) {x: 160.000000, y: 160.000000, z: 160.000000}>)",
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7CAB0) {x: -166.610692, y: 240.153007, z: 258.740471}>",
+          "nav": true,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldDynamic",
+              "collisionEnabled": "QueryAndPhysics",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "BlockAllDynamic",
+              "collisionResponses": {
+                "responseArray": []
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3599.999755859375,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": true,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001EA3A7E1000) Class 'StaticMesh'>"
+        },
+        "BillboardComponent_3": {
+          "bounds": null,
+          "world_location": "<Struct 'Vector' (0x000001EBEFA7D730) {x: -162.642346, y: 240.153007, z: 258.740471}>",
+          "nav": false,
+          "body": {
+            "bodyInstance": {
+              "positionSolverIterationCount": 8,
+              "velocitySolverIterationCount": 2,
+              "projectionSolverIterationCount": 1,
+              "objectType": "ECC_WorldStatic",
+              "collisionEnabled": "NoCollision",
+              "sleepFamily": "Normal",
+              "dOFMode": "Default",
+              "bUseCCD": false,
+              "bUseMACD": false,
+              "bAllowPartialIslandSleep": true,
+              "bIgnoreAnalyticCollisions": false,
+              "bNotifyRigidBodyCollision": false,
+              "bSmoothEdgeCollisions": false,
+              "bLockTranslation": true,
+              "bLockRotation": true,
+              "bLockXTranslation": false,
+              "bLockYTranslation": false,
+              "bLockZTranslation": false,
+              "bLockXRotation": false,
+              "bLockYRotation": false,
+              "bLockZRotation": false,
+              "bOverrideMaxAngularVelocity": false,
+              "bOverrideMaxDepenetrationVelocity": false,
+              "bOverrideWalkableSlopeOnInstance": false,
+              "bOverrideIterationCounts": false,
+              "bInterpolateWhenSubStepping": true,
+              "bInertiaConditioning": true,
+              "bOneWayInteraction": false,
+              "bOverrideSolverAsyncDeltaTime": false,
+              "solverAsyncDeltaTime": 0.01666666753590107,
+              "collisionProfileName": "NoCollision",
+              "collisionResponses": {
+                "responseArray": [
+                  {
+                    "channel": "Visibility",
+                    "response": "ECR_Ignore"
+                  },
+                  {
+                    "channel": "Camera",
+                    "response": "ECR_Ignore"
+                  }
+                ]
+              },
+              "maxDepenetrationVelocity": 0,
+              "massInKgOverride": 100,
+              "linearDamping": 0.009999999776482582,
+              "angularDamping": 0,
+              "customDOFPlaneNormal": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "cOMNudge": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "massScale": 1,
+              "gravityGroupIndex": 0,
+              "inertiaTensorScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "walkableSlopeOverride": {
+                "walkableSlopeBehavior": "WalkableSlope_Default",
+                "walkableSlopeAngle": 0
+              },
+              "physMaterialOverride": "None",
+              "maxAngularVelocity": 3600,
+              "customSleepThresholdMultiplier": 1,
+              "stabilizationThresholdMultiplier": 1,
+              "physicsBlendWeight": 0,
+              "bSimulatePhysics": false,
+              "bOverrideMass": false,
+              "bEnableGravity": true,
+              "bUpdateKinematicFromSimulation": false,
+              "bGyroscopicTorqueEnabled": false,
+              "bAutoWeld": false,
+              "bStartAwake": true,
+              "bGenerateWakeEvents": false,
+              "bUpdateMassWhenScaleChanges": true
+            }
+          },
+          "mesh": null
+        }
+      }
+    }
+  }
+}

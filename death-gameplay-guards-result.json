@@ -1,0 +1,46 @@
+{
+  "Move": "guarded existing entry; retained all original nodes",
+  "Aim": "guarded existing entry; retained all original nodes",
+  "StartSprint": "guarded existing entry; retained all original nodes",
+  "StartCrouch": "guarded existing entry; retained all original nodes",
+  "StopCrouch": "guarded existing entry; retained all original nodes",
+  "Interact": "guarded existing entry; retained all original nodes",
+  "UpdateInteractionPrompt": "guarded existing entry; retained all original nodes",
+  "ToggleInventory": "guarded existing entry; retained all original nodes",
+  "ShowInventory": "guarded existing entry; retained all original nodes",
+  "ToggleFlashlight": "guarded existing entry; retained all original nodes",
+  "RechargeFlashlight": "guarded existing entry; retained all original nodes",
+  "Heal": "guarded existing entry; retained all original nodes",
+  "ReportFootstepNoise": "guarded existing entry; retained all original nodes",
+  "CompleteGameplay": "guarded existing entry; retained all original nodes",
+  "inventory UseItem": "guarded existing entry; retained all original nodes",
+  "inventory CanUseItem": "guarded existing entry; retained all original nodes",
+  "inventory AddItemQuantity": "guarded existing entry; retained all original nodes",
+  "inventory AddKeycard": "guarded existing entry; retained all original nodes",
+  "/Game/Blueprints/Characters/BP_Player.BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "previous_ammo_default": {
+    "itemId": "Ammo",
+    "displayName": "Ammo",
+    "itemType": "Ammo",
+    "quantity": 5,
+    "canStack": true,
+    "icon": "None",
+    "consumable": false,
+    "useValue": 0,
+    "description": ""
+  },
+  "ammo_default": {
+    "ItemData": {
+      "itemId": "Ammo",
+      "displayName": "Ammo",
+      "itemType": "Ammo",
+      "quantity": 5,
+      "canStack": true,
+      "icon": "None",
+      "consumable": false,
+      "useValue": 0,
+      "description": ""
+    }
+  }
+}

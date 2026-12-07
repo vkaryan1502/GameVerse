@@ -1,0 +1,20 @@
+{
+  "paths": [
+    "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01.SM_utility_box_01"
+  ],
+  "bounds": {
+    "min": [
+      -26.000011444091797,
+      -21.599998474121094,
+      0.0
+    ],
+    "max": [
+      26.000011444091797,
+      21.599998474121094,
+      112.03334045410156
+    ]
+  },
+  "slots": [
+    "utility_box_01"
+  ]
+}

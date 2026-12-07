@@ -1,0 +1,33 @@
+{
+  "saved": true,
+  "central_aisle_floor_checks": [
+    {
+      "y": -2700,
+      "floor_support": true
+    },
+    {
+      "y": -2400,
+      "floor_support": true
+    },
+    {
+      "y": -2100,
+      "floor_support": true
+    },
+    {
+      "y": -1800,
+      "floor_support": true
+    },
+    {
+      "y": -1500,
+      "floor_support": true
+    },
+    {
+      "y": -1200,
+      "floor_support": true
+    },
+    {
+      "y": -900,
+      "floor_support": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "receives_decals": true,
+  "floor_decal_response": "<MaterialDecalResponse.MDR_COLOR_NORMAL_ROUGHNESS: 1>",
+  "decal_bounds": [
+    [
+      3225.0,
+      4722.0,
+      -51.0
+    ],
+    [
+      128.0,
+      128.0,
+      184.0
+    ]
+  ],
+  "errors": []
+}

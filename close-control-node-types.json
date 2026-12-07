@@ -1,0 +1,16 @@
+{
+  "GetControlRotation": [
+    "Pawn|GetControlRotation",
+    "Pawn|GetControlRotation"
+  ],
+  "GetForwardVector": [
+    "Transformation|GetForwardVector",
+    "Math|Vector|GetForwardVector"
+  ],
+  "SetActorRotation": [
+    "Transformation|SetActorRotation"
+  ],
+  "GetHorizontalDotProductTo": [
+    "Transformation|GetHorizontalDotProductTo"
+  ]
+}

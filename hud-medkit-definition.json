@@ -1,0 +1,1 @@
+{"medkit_restored": {"itemId": "Medkit", "displayName": "Medkit", "itemType": "Medkit", "quantity": 1, "canStack": true, "icon": "None", "consumable": true, "useValue": 50.0, "description": "Restores health. Preserved when health is full."}}

@@ -1,0 +1,1 @@
+{"room":"16","start":[1785,4000,10],"targets":[["main_service_spine",[1785,6200,10]],["office_branch",[3540,4530,10]],["washroom_branch",[3540,6000,10]],["narrow_service_spine",[660,6100,10],[660,5450,10]],["utility_connection",[670,4800,10],[660,5450,10]],["workshop_connection",[660,6500,10],[660,5450,10]]]} 

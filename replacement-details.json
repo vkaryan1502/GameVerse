@@ -1,0 +1,77 @@
+{
+  "R18_Lower_Exit_Gate": {
+    "properties": "{\"bIsLocked\":false}",
+    "components": [
+      {
+        "name": "DoorFrame",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.500000, y: 3.555556, z: 1.600000}}>",
+        "bounds": "(<Struct 'Vector' (0x000002376C53E180) {x: 1110.000000, y: 7470.000000, z: 164.796000}>, <Struct 'Vector' (0x000002377D8424A0) {x: 181.333333, y: 9.000000, z: 164.804000}>, 245.2001953125)"
+      },
+      {
+        "name": "DoorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.777778, z: 1.142857}}>",
+        "bounds": "(<Struct 'Vector' (0x000002376C53E180) {x: 1109.995556, y: 7478.750000, z: 159.997143}>, <Struct 'Vector' (0x000002377D8424A0) {x: 160.004444, y: 19.750000, z: 160.002857}>, 227.1396026611328)"
+      },
+      {
+        "name": " DoorIndicatorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -24.000000, y: -0.000000, z: 355.000000}, scale3d: {x: 0.120000, y: 0.500000, z: 0.120000}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424A0) {x: 1110.000000, y: 7446.000000, z: 355.000000}>, <Struct 'Vector' (0x000002377D8424F0) {x: 25.000000, y: 6.000000, z: 6.000000}>, 26.4007568359375)"
+      }
+    ]
+  },
+  "R09_Filing_Cabinet_A_Body_Interactive": {
+    "properties": "{\"bIsLocked\":false,\"StorageLabel\":\"Filing Cabinet A\"}",
+    "components": [
+      {
+        "name": "DoorFrame",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424A0) {x: 3080.000000, y: 4081.797223, z: 110.000000}>, <Struct 'Vector' (0x000002377D8424F0) {x: 80.000000, y: 31.597223, z: 110.000000}>, 139.63661193847656)"
+      },
+      {
+        "name": "DoorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -74.399966, y: -24.675928, z: -29.455518}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424A0) {x: 3083.353825, y: 4111.287962, z: 118.803913}>, <Struct 'Vector' (0x000002377D8424F0) {x: 74.123065, y: 3.912038, z: 89.348394}>, 116.15794372558594)"
+      },
+      {
+        "name": " DoorIndicatorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424F0) {x: 3080.000000, y: 4082.700000, z: 239.240349}>, <Struct 'Vector' (0x000002377D842540) {x: 8.000000, y: 8.000000, z: 8.000000}>, 8.000001907348633)"
+      }
+    ]
+  },
+  "R06_Control_Desk_0_Worktop_Interactive": {
+    "properties": "{\"bIsLocked\":false,\"StorageLabel\":\"Workstation Drawers\"}",
+    "components": [
+      {
+        "name": "DoorFrame",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424F0) {x: -2391.351933, y: 1090.000000, z: 407.000000}>, <Struct 'Vector' (0x000002377D842540) {x: 41.148067, y: 92.500000, z: 47.000000}>, 111.61726379394531)"
+      },
+      {
+        "name": "DoorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D8424F0) {x: -2382.642882, y: 1089.946969, z: 415.748505}>, <Struct 'Vector' (0x000002377D842540) {x: 35.142882, y: 85.472448, z: 29.270409}>, 96.93976593017578)"
+      },
+      {
+        "name": " DoorIndicatorMesh",
+        "relative": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>",
+        "bounds": "(<Struct 'Vector' (0x000002377D842540) {x: -2390.000000, y: 1090.000000, z: 599.240349}>, <Struct 'Vector' (0x000002377D842590) {x: 8.000000, y: 8.000000, z: 8.000000}>, 8.000001907348633)"
+      }
+    ]
+  },
+  "game_model_of_almira": [
+    "/Game/SketchFab/game_model_of_almira/Materials/blinn6SG.blinn6SG",
+    "/Game/SketchFab/game_model_of_almira/Materials/blinn4SG.blinn4SG",
+    "/Game/SketchFab/game_model_of_almira/Materials/blinn5SG.blinn5SG"
+  ],
+  "computer_table": [
+    "/Game/SketchFab/computer_table/Materials/blinn2SG.blinn2SG",
+    "/Game/SketchFab/computer_table/Materials/blinn3SG.blinn3SG"
+  ],
+  "electric_door_electric_door_key_14mb": [
+    "/Game/SketchFab/electric_door_electric_door_key_14mb/Materials/wall.wall",
+    "/Game/SketchFab/electric_door_electric_door_key_14mb/Materials/Electric_door_key.Electric_door_key",
+    "/Game/SketchFab/electric_door_electric_door_key_14mb/Materials/electric_door.electric_door"
+  ],
+  "options": "Geometry Script Create New Static Mesh Asset Options\r\n\r\n**C++ Source:**\r\n\r\n- **Plugin**: GeometryScripting\r\n- **Module**: GeometryScriptingEditor\r\n- **File**: CreateNewAssetUtilityFunctions.h\r\n\r\n**Editor Properties:** (see get_editor_property/set_editor_property)\r\n\r\n- ``collision_mode`` (CollisionTraceFlag):  [Read-Write]\r\n- ``enable_collision`` (bool):  [Read-Write]\r\n- ``enable_nanite`` (bool):  [Read-Write]\r\n- ``enable_recompute_normals`` (bool):  [Read-Write]\r\n- ``enable_recompute_tangents`` (bool):  [Read-Write]\r\n- ``nanite_proxy_triangle_percent`` (float):  [Read-Write] Replaced NaniteProxyTrianglePercent with usage of Engine FMeshNaniteSettings, use NaniteSettings property instead\r\n- ``nanite_settings`` (MeshNaniteSettings):  [Read-Write] Nanite settings to set on new StaticMesh Asset\r\n- ``use_original_vertex_order`` (bool):  [Read-Write] Use the original vertex order found in the source data. This is useful if the inbound mesh was originally non-manifold, and needs to keep\r\n  the non-manifold structure when re-created."
+}

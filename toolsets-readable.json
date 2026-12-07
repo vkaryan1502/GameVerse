@@ -1,0 +1,31 @@
+- ToolsetRegistry.AgentSkillToolset: Provides tools for listing, reading, and creating/updating skills.
+- EditorToolset.EditorAppToolset: Tools for querying and modifying Unreal Editor state: console variables, asset imaging,
+actor and asset selection, viewport camera, content browser navigation, and Play-In-Editor
+session control.
+- EditorToolset.LogsToolset: Provides tools for reading the Unreal Engine output log and controlling
+log category verbosity.
+- editor_toolset.toolsets.actor.ActorTools: Provides tools for inspecting and modifying actors, including
+    their transforms, labels, parent-child relationships, and components.
+- editor_toolset.toolsets.asset.AssetTools: Provides tools for interacting with assets in the Unreal project and files on disk.
+- editor_toolset.toolsets.blueprint.BlueprintTools: Provides tools for working with Blueprints.
+- editor_toolset.toolsets.curve_table.CurveTableTools: Provides tools for creating and editing CurveTable assets.
+- editor_toolset.toolsets.data_asset.DataAssetTools: Provides tools for working with Data Assets.
+- editor_toolset.toolsets.data_table.DataTableTools: Provides tools for creating and editing DataTable assets.
+- editor_toolset.toolsets.material.MaterialTools: Provides tools for creating and editing Material and MaterialFunction assets.
+- editor_toolset.toolsets.material_instance.MaterialInstanceTools: Provides tools for creating and modifying MaterialInstanceConstant assets.
+- editor_toolset.toolsets.object.ObjectTools: Provides tools for inspecting and modifying the properties of
+    Unreal Objects and Unreal Classes, including those in Blueprints.
+    Also use this toolset to discover available classes and subclasses.
+- editor_toolset.toolsets.primitive.PrimitiveTools: Provides tools for adding primitive geometry components to actors.
+- editor_toolset.toolsets.scene.SceneTools: Provides tools for working with the currently loaded level, including
+    loading levels, placing and removing actors, controlling the level camera,
+    and organizing actors in the outliner.
+- editor_toolset.toolsets.skeletal_mesh.SkeletalMeshTools: Provides tools for inspecting and modifying skeletal mesh assets, including
+    the mesh/materials, bone hierarchies, and sockets.
+- editor_toolset.toolsets.static_mesh.StaticMeshTools: Provides tools for inspecting and modifying static mesh assets.
+- editor_toolset.toolsets.string_table.StringTableTools: Provides tools for creating and editing StringTable assets.
+- editor_toolset.toolsets.programmatic.ProgrammaticToolset: Batches calls to other registered tools through a small sandboxed Python
+    script that glues them together with custom logic. The script's purpose is
+    tool orchestration, not general Python execution.
+- editor_toolset.toolsets.texture.TextureTools: Provides tools for working with Texture assets.
+

@@ -1,0 +1,12 @@
+{
+  "initial_sim": true,
+  "start_z": 350.0,
+  "landed_z": 26.374757111526733,
+  "simulating": true,
+  "root_distance": 0.2083587744006969,
+  "mass": 0.8999999165534973,
+  "fell": true,
+  "simulation_disabled_for_equip": true,
+  "mesh_reattached": true,
+  "relative_location": "<Struct 'Vector' (0x0000020B68B90B80) {x: 0.000000, y: -0.000000, z: 0.000000}>"
+}

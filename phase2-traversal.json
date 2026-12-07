@@ -1,0 +1,181 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "name": "Right_Main_South_Link_up",
+      "passed": true,
+      "distance": 44.49713129868842,
+      "feet_height": 182.04310611033134,
+      "target_height": 190.0,
+      "seconds": 6.26600000000326
+    },
+    {
+      "name": "Right_Main_South_Link_down",
+      "passed": true,
+      "distance": 40.61911043098843,
+      "feet_height": 2.1499996185302734,
+      "target_height": 10.0,
+      "seconds": 6.4689999999827705
+    },
+    {
+      "name": "Left_Middle_South_Link_up",
+      "passed": false,
+      "distance": 1695.1005340747788,
+      "feet_height": -57.85000413698708,
+      "target_height": 358.1466486729645,
+      "seconds": 7.01500000001397
+    },
+    {
+      "name": "Left_Middle_South_Link_down",
+      "passed": false,
+      "distance": 135.08390073927194,
+      "feet_height": 2.149999407675182,
+      "target_height": -50.0,
+      "seconds": 7.01500000001397
+    },
+    {
+      "name": "Upper_Annex_Link_up",
+      "passed": true,
+      "distance": 42.433859522017315,
+      "feet_height": 902.150014683252,
+      "target_height": 910.0,
+      "seconds": 4.4689999999827705
+    },
+    {
+      "name": "Upper_Annex_Link_down",
+      "passed": true,
+      "distance": 42.74020500850588,
+      "feet_height": 722.1500082015991,
+      "target_height": 747.0249444952332,
+      "seconds": 2.6089999999967404
+    },
+    {
+      "name": "East_Hall_Across_Link_up",
+      "passed": true,
+      "distance": 42.36196000201187,
+      "feet_height": 362.14054402670104,
+      "target_height": 377.04453441295544,
+      "seconds": 3.3119999999762513
+    },
+    {
+      "name": "East_Hall_Across_Link_down",
+      "passed": true,
+      "distance": 42.190172780383364,
+      "feet_height": 182.15000840816418,
+      "target_height": 190.0,
+      "seconds": 3.297000000020489
+    },
+    {
+      "name": "Sleeping_South_Link_up",
+      "passed": true,
+      "distance": 40.59567715845424,
+      "feet_height": 181.96502030201174,
+      "target_height": 190.0,
+      "seconds": 2.610000000044238
+    },
+    {
+      "name": "Sleeping_South_Link_down",
+      "passed": true,
+      "distance": 41.92438867257806,
+      "feet_height": 2.149998664855957,
+      "target_height": 43.53079053910079,
+      "seconds": 2.6089999999967404
+    },
+    {
+      "name": "Sleeping_Entry_up",
+      "passed": true,
+      "distance": 42.3634611145485,
+      "feet_height": 362.15000405162925,
+      "target_height": 349.6505433624547,
+      "seconds": 2.6089999999967404
+    },
+    {
+      "name": "Sleeping_Entry_down",
+      "passed": true,
+      "distance": 44.36715839689714,
+      "feet_height": 2.150003105954454,
+      "target_height": 34.21052631578947,
+      "seconds": 2.6089999999967404
+    },
+    {
+      "name": "Right_Upper_Nook_Link_up",
+      "passed": true,
+      "distance": 39.318496208050874,
+      "feet_height": 542.1338123255989,
+      "target_height": 550.0,
+      "seconds": 2.625
+    },
+    {
+      "name": "Right_Upper_Nook_Link_down",
+      "passed": true,
+      "distance": 43.1565354860486,
+      "feet_height": 362.1500062942505,
+      "target_height": 393.4965034965035,
+      "seconds": 2.60999999998603
+    },
+    {
+      "name": "Main_Stair_Plan_Link_up",
+      "passed": true,
+      "distance": 41.72975476559304,
+      "feet_height": 722.1353034943002,
+      "target_height": 730.0,
+      "seconds": 2.625
+    },
+    {
+      "name": "Main_Stair_Plan_Link_down",
+      "passed": true,
+      "distance": 38.70528996417215,
+      "feet_height": 362.150004863739,
+      "target_height": 370.0,
+      "seconds": 2.625
+    },
+    {
+      "name": "Lower_West_East_Link_up",
+      "passed": true,
+      "distance": 40.90327937068275,
+      "feet_height": 182.1499992136969,
+      "target_height": 190.0,
+      "seconds": 2.7959999999729916
+    },
+    {
+      "name": "Lower_West_East_Link_down",
+      "passed": true,
+      "distance": 40.15277824422844,
+      "feet_height": 2.1500039100646973,
+      "target_height": 18.137651821862363,
+      "seconds": 2.797000000020489
+    },
+    {
+      "name": "Entrance_Steps_up",
+      "passed": true,
+      "distance": 43.549110393966245,
+      "feet_height": 2.1500039364954944,
+      "target_height": 10.0,
+      "seconds": 2.6089999999967404
+    },
+    {
+      "name": "Entrance_Steps_down",
+      "passed": true,
+      "distance": 41.93788654261017,
+      "feet_height": -57.849998803008475,
+      "target_height": -47.38517547894165,
+      "seconds": 2.625
+    },
+    {
+      "name": "Right_Upper_Link_up",
+      "passed": true,
+      "distance": 44.348388053054464,
+      "feet_height": 362.1492751189783,
+      "target_height": 370.0,
+      "seconds": 2.60999999998603
+    },
+    {
+      "name": "Right_Upper_Link_down",
+      "passed": true,
+      "distance": 39.272130090003884,
+      "feet_height": 182.1500072479248,
+      "target_height": 202.1528912469069,
+      "seconds": 2.6089999999967404
+    }
+  ]
+}

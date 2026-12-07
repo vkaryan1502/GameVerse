@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "GetObjectProperties on '/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin' (Skeleton): the following properties could not be read: Sockets"
+      }
+    ],
+    "isError": true
+  }
+}

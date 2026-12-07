@@ -1,0 +1,6 @@
+{
+  "asset": "/Game/Maps/Underground_City_Geometry/M_Facility_Localized_Grime_Decal.M_Facility_Localized_Grime_Decal",
+  "compile_errors": [],
+  "domain": "Surface",
+  "opacity": "world-position feathered grime, maximum 0.30"
+}

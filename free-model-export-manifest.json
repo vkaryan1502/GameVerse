@@ -1,0 +1,862 @@
+[
+  {
+    "id": "utility_box_01",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "materials": {
+      "utility_box_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\utility_box_01_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\utility_box_01_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\utility_box_01_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\utility_box_01_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -26.00001096725464,
+        -21.59999907016754,
+        0.0
+      ],
+      "max": [
+        26.00001096725464,
+        21.59999907016754,
+        112.03334331512451
+      ]
+    },
+    "dimensions_cm": [
+      52.00002193450928,
+      43.19999814033508,
+      112.03334331512451
+    ],
+    "pivot_cm": [
+      24.1799995303154,
+      -16.4000004529953,
+      15.000000596046448
+    ],
+    "motion": 0,
+    "angle": 100
+  },
+  {
+    "id": "old_military_crate",
+    "source": "https://polyhaven.com/a/old_military_crate",
+    "materials": {
+      "military_crate_m_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\old_military_crate_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\old_military_crate_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\old_military_crate_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\old_military_crate_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -40.76928496360779,
+        -26.881232857704163,
+        0.0
+      ],
+      "max": [
+        40.76928794384003,
+        26.881232857704163,
+        30.093282461166382
+      ]
+    },
+    "dimensions_cm": [
+      81.53856992721558,
+      53.762465715408325,
+      30.093282461166382
+    ],
+    "pivot_cm": [
+      0.0,
+      26.881197094917297,
+      24.396532773971558
+    ],
+    "motion": 1,
+    "angle": -100
+  },
+  {
+    "id": "medical_box",
+    "source": "https://polyhaven.com/a/medical_box",
+    "materials": {
+      "medical_box": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\medical_box_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\medical_box_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\medical_box_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\medical_box_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -26.274073123931885,
+        -17.50846356153488,
+        0.0
+      ],
+      "max": [
+        26.274073123931885,
+        17.50846356153488,
+        9.75121483206749
+      ]
+    },
+    "dimensions_cm": [
+      52.54814624786377,
+      35.01692712306976,
+      9.75121483206749
+    ],
+    "pivot_cm": [
+      0.0,
+      17.200274765491486,
+      6.422578543424606
+    ],
+    "motion": 1,
+    "angle": -100
+  },
+  {
+    "id": "SchoolChair_01",
+    "source": "https://polyhaven.com/a/SchoolChair_01",
+    "materials": {
+      "SchoolChair_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SchoolChair_01_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SchoolChair_01_metallic_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SchoolChair_01_roughness_1k.jpg",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SchoolChair_01_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SM_SchoolChair_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -28.292664885520935,
+        -33.762744069099426,
+        0.0
+      ],
+      "max": [
+        28.292664885520935,
+        33.762744069099426,
+        100.6035566329956
+      ]
+    },
+    "dimensions_cm": [
+      56.58532977104187,
+      67.52548813819885,
+      100.6035566329956
+    ]
+  },
+  {
+    "id": "steel_frame_shelves_01",
+    "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+    "materials": {
+      "steel_frame_shelves_01": {
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\steel_frame_shelves_01_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\steel_frame_shelves_01_nor_gl_1k.png",
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\steel_frame_shelves_01_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\steel_frame_shelves_01_metal_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\SM_steel_frame_shelves_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -54.87074255943298,
+        -25.105881690979004,
+        0.0
+      ],
+      "max": [
+        54.87074255943298,
+        25.105881690979004,
+        214.05010223388672
+      ]
+    },
+    "dimensions_cm": [
+      109.74148511886597,
+      50.21176338195801,
+      214.05010223388672
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "source": "https://polyhaven.com/a/metal_tool_chest",
+    "materials": {
+      "metal_tool_chest": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\metal_tool_chest_diff_1k.jpg",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\metal_tool_chest_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\metal_tool_chest_nor_gl_1k.png",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\metal_tool_chest_metal_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -34.26942229270935,
+        -20.357662439346313,
+        0.0
+      ],
+      "max": [
+        34.26942229270935,
+        20.357662439346313,
+        65.1835560798645
+      ]
+    },
+    "dimensions_cm": [
+      68.5388445854187,
+      40.71532487869263,
+      65.1835560798645
+    ],
+    "pivot_cm": [
+      0.0,
+      20.357662439346313,
+      33.91592502593994
+    ],
+    "motion": 1,
+    "angle": -100
+  },
+  {
+    "id": "metal_toolbox",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "materials": {
+      "metal_toolbox": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\metal_toolbox_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\metal_toolbox_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\metal_toolbox_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\metal_toolbox_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -20.00049501657486,
+        -13.526654243469238,
+        0.0
+      ],
+      "max": [
+        20.00049501657486,
+        13.526654243469238,
+        30.47237992286682
+      ]
+    },
+    "dimensions_cm": [
+      40.00099003314972,
+      27.053308486938477,
+      30.47237992286682
+    ],
+    "pivot_cm": [
+      0.0,
+      11.625342071056366,
+      11.706594377756119
+    ],
+    "motion": 1,
+    "angle": -100
+  },
+  {
+    "id": "Barrel_01",
+    "source": "https://polyhaven.com/a/Barrel_01",
+    "materials": {
+      "Barrel_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\Barrel_01_explosive_diff_1k.png",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\Barrel_01_explosive_metallic_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\Barrel_01_explosive_roughness_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\Barrel_01_explosive_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\SM_Barrel_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -28.151756525039673,
+        -28.15176248550415,
+        0.0
+      ],
+      "max": [
+        28.151756525039673,
+        28.15176248550415,
+        87.99999952316284
+      ]
+    },
+    "dimensions_cm": [
+      56.303513050079346,
+      56.3035249710083,
+      87.99999952316284
+    ]
+  },
+  {
+    "id": "Barrel_02",
+    "source": "https://polyhaven.com/a/Barrel_02",
+    "materials": {
+      "Barrel_02": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\Barrel_02_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\Barrel_02_metallic_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\Barrel_02_roughness_1k.jpg",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\Barrel_02_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\SM_Barrel_02.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -24.40877854824066,
+        -24.230822920799255,
+        0.0
+      ],
+      "max": [
+        24.40877854824066,
+        24.230822920799255,
+        87.99999952316284
+      ]
+    },
+    "dimensions_cm": [
+      48.81755709648132,
+      48.46164584159851,
+      87.99999952316284
+    ]
+  },
+  {
+    "id": "propane_tank",
+    "source": "https://polyhaven.com/a/propane_tank",
+    "materials": {
+      "propane_tank": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\propane_tank_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\propane_tank_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\propane_tank_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\propane_tank_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\SM_propane_tank.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -16.86808466911316,
+        -16.86808466911316,
+        0.0
+      ],
+      "max": [
+        16.86808466911316,
+        16.86808466911316,
+        55.37950396537781
+      ]
+    },
+    "dimensions_cm": [
+      33.73616933822632,
+      33.73616933822632,
+      55.37950396537781
+    ]
+  },
+  {
+    "id": "industrial_wall_lamp",
+    "source": "https://polyhaven.com/a/industrial_wall_lamp",
+    "materials": {
+      "industrial_wall_lamp_glass": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_glass_diff_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_glass_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_glass_nor_gl_1k.png",
+        "alpha": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_glass_alpha_1k.png"
+      },
+      "industrial_wall_lamp": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_diff_1k.jpg",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_nor_gl_1k.png",
+        "emissive": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\industrial_wall_lamp_emissive_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\SM_industrial_wall_lamp.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -13.673040270805359,
+        -7.01892226934433,
+        0.0
+      ],
+      "max": [
+        13.673040270805359,
+        7.01892226934433,
+        42.990660667419434
+      ]
+    },
+    "dimensions_cm": [
+      27.346080541610718,
+      14.03784453868866,
+      42.990660667419434
+    ]
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+    "materials": {
+      "hanging_industrial_lamp": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_nor_gl_1k.png",
+        "emissive": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_emissive_1k.png"
+      },
+      "hanging_industrial_lamp_glass": {
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\hanging_industrial_lamp_glass_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\SM_hanging_industrial_lamp.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -27.48032510280609,
+        -27.480322122573853,
+        0.0
+      ],
+      "max": [
+        27.48032510280609,
+        27.480322122573853,
+        135.5350136756897
+      ]
+    },
+    "dimensions_cm": [
+      54.96065020561218,
+      54.960644245147705,
+      135.5350136756897
+    ]
+  },
+  {
+    "id": "portable_generator",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "materials": {
+      "portable_generator_glass": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_nor_gl_1k.png",
+        "alpha": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_alpha_1k.png"
+      },
+      "portable_generator": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\portable_generator_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\SM_portable_generator.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -40.917038917541504,
+        -28.200000524520874,
+        0.0
+      ],
+      "max": [
+        40.917038917541504,
+        28.200000524520874,
+        57.69232511520386
+      ]
+    },
+    "dimensions_cm": [
+      81.83407783508301,
+      56.40000104904175,
+      57.69232511520386
+    ]
+  },
+  {
+    "id": "adjustable_wrench",
+    "source": "https://polyhaven.com/a/adjustable_wrench",
+    "materials": {
+      "adjustable_wrench": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\adjustable_wrench_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\adjustable_wrench_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\adjustable_wrench_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\adjustable_wrench_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\SM_adjustable_wrench.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -3.4172091633081436,
+        -1.5295172110199928,
+        0.0
+      ],
+      "max": [
+        3.4172095358371735,
+        1.5295172110199928,
+        25.41303038597107
+      ]
+    },
+    "dimensions_cm": [
+      6.834419071674347,
+      3.0590344220399857,
+      25.41303038597107
+    ]
+  },
+  {
+    "id": "pipe_wrench",
+    "source": "https://polyhaven.com/a/pipe_wrench",
+    "materials": {
+      "pipe_wrench": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\pipe_wrench_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\pipe_wrench_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\pipe_wrench_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\pipe_wrench_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\SM_pipe_wrench.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.198968410491943,
+        -1.7172444611787796,
+        0.0
+      ],
+      "max": [
+        4.198968410491943,
+        1.7172444611787796,
+        40.466517210006714
+      ]
+    },
+    "dimensions_cm": [
+      8.397936820983887,
+      3.434488922357559,
+      40.466517210006714
+    ]
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "materials": {
+      "book_encyclopedia_set_01_cover": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_cover_diff_1k.png",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_cover_metallic_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_cover_roughness_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_cover_nor_gl_1k.png"
+      },
+      "book_encyclopedia_set_01_paper": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_paper_diff_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_paper_roughness_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\book_encyclopedia_set_01_paper_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\SM_book_encyclopedia_set_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -1.9344430416822433,
+        -8.153115957975388,
+        0.0
+      ],
+      "max": [
+        1.9344430416822433,
+        8.153115957975388,
+        23.741817474365234
+      ]
+    },
+    "dimensions_cm": [
+      3.8688860833644867,
+      16.306231915950775,
+      23.741817474365234
+    ]
+  },
+  {
+    "id": "bleach_bottle",
+    "source": "https://polyhaven.com/a/bleach_bottle",
+    "materials": {
+      "bleach_bottle": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\bleach_bottle\\bleach_bottle_01_diff_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\bleach_bottle\\bleach_bottle_01_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\bleach_bottle\\bleach_bottle_01_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\bleach_bottle\\SM_bleach_bottle.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.419559612870216,
+        -3.060544654726982,
+        0.0
+      ],
+      "max": [
+        4.419554024934769,
+        3.060544654726982,
+        29.373949766159058
+      ]
+    },
+    "dimensions_cm": [
+      8.839114010334015,
+      6.121089309453964,
+      29.373949766159058
+    ]
+  },
+  {
+    "id": "multi_cleaner_bottle",
+    "source": "https://polyhaven.com/a/multi_cleaner_bottle",
+    "materials": {
+      "multi_cleaner_bottle": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\multi_cleaner_bottle\\multi_cleaner_bottle_diff_1k.jpg",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\multi_cleaner_bottle\\multi_cleaner_bottle_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\multi_cleaner_bottle\\multi_cleaner_bottle_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\multi_cleaner_bottle\\SM_multi_cleaner_bottle.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.423609375953674,
+        -4.487574100494385,
+        0.0
+      ],
+      "max": [
+        4.423609375953674,
+        4.487574100494385,
+        22.856293618679047
+      ]
+    },
+    "dimensions_cm": [
+      8.847218751907349,
+      8.97514820098877,
+      22.856293618679047
+    ]
+  },
+  {
+    "id": "old_bed_frame",
+    "source": "https://polyhaven.com/a/old_bed_frame",
+    "materials": {
+      "old_bed_frame": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\old_bed_frame_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\old_bed_frame_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\old_bed_frame_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\old_bed_frame_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\SM_old_bed_frame.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -45.23289203643799,
+        -100.08630752563477,
+        0.0
+      ],
+      "max": [
+        45.23289203643799,
+        100.08630752563477,
+        120.14838457107544
+      ]
+    },
+    "dimensions_cm": [
+      90.46578407287598,
+      200.17261505126953,
+      120.14838457107544
+    ]
+  },
+  {
+    "id": "tool_cart",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "materials": {
+      "tool_cart": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\tool_cart_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\tool_cart_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\tool_cart_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\tool_cart_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\SM_tool_cart.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -63.67126703262329,
+        -37.68153190612793,
+        0.0
+      ],
+      "max": [
+        63.67126703262329,
+        37.68153190612793,
+        96.4644730091095
+      ]
+    },
+    "dimensions_cm": [
+      127.34253406524658,
+      75.36306381225586,
+      96.4644730091095
+    ]
+  },
+  {
+    "id": "plastic_crate_01",
+    "source": "https://polyhaven.com/a/plastic_crate_01",
+    "materials": {
+      "plastic_crate_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\plastic_crate_01_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\plastic_crate_01_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\plastic_crate_01_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\plastic_crate_01_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\SM_plastic_crate_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -14.900031685829163,
+        -20.400206744670868,
+        0.0
+      ],
+      "max": [
+        14.900031685829163,
+        20.400206744670868,
+        26.416942477226257
+      ]
+    },
+    "dimensions_cm": [
+      29.800063371658325,
+      40.800413489341736,
+      26.416942477226257
+    ]
+  },
+  {
+    "id": "wooden_crate_02",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "materials": {
+      "wooden_crate_02": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\wooden_crate_02_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\wooden_crate_02_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\wooden_crate_02_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\wooden_crate_02_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -58.31629037857056,
+        -26.455050706863403,
+        0.0
+      ],
+      "max": [
+        58.31629037857056,
+        26.455050706863403,
+        46.39545381069183
+      ]
+    },
+    "dimensions_cm": [
+      116.63258075714111,
+      52.91010141372681,
+      46.39545381069183
+    ],
+    "pivot_cm": [
+      0.0,
+      23.9130437374115,
+      39.66958224773407
+    ],
+    "motion": 1,
+    "angle": -100
+  },
+  {
+    "id": "metal_office_desk",
+    "source": "https://polyhaven.com/a/metal_office_desk",
+    "materials": {
+      "metal_office_desk": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\metal_office_desk_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\metal_office_desk_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\metal_office_desk_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\metal_office_desk_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -100.00002384185791,
+        -47.360676527023315,
+        0.0
+      ],
+      "max": [
+        100.00002384185791,
+        47.360676527023315,
+        78.75000238418579
+      ]
+    },
+    "dimensions_cm": [
+      200.00004768371582,
+      94.72135305404663,
+      78.75000238418579
+    ],
+    "pivot_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "motion": 2,
+    "angle": -100
+  },
+  {
+    "id": "power_box_01",
+    "source": "https://polyhaven.com/a/power_box_01",
+    "materials": {
+      "power_box_01": {
+        "diff": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\power_box_01_diff_1k.jpg",
+        "metal": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\power_box_01_metal_1k.png",
+        "rough": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\power_box_01_rough_1k.png",
+        "nor_gl": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\power_box_01_nor_gl_1k.png"
+      }
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -18.874603509902954,
+        -20.9228515625,
+        0.0
+      ],
+      "max": [
+        18.874603509902954,
+        20.9228515625,
+        50.3142774105072
+      ]
+    },
+    "dimensions_cm": [
+      37.74920701980591,
+      41.845703125,
+      50.3142774105072
+    ],
+    "pivot_cm": [
+      -18.874603509902954,
+      -20.9228515625,
+      0.6109848618507385
+    ],
+    "motion": 0,
+    "angle": 100
+  }
+]

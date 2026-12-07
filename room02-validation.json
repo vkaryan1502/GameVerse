@@ -1,0 +1,89 @@
+{
+  "temporary_roof_cutaway": [
+    "Ceiling_001",
+    "Ceiling_007",
+    "Ceiling_008",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_224_B",
+    "Facility_Crown_Wall_Elevated_Corridors_214",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_221_B",
+    "Facility_Crown_Wall_Elevated_Corridors_213",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_224_A",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_222_A",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_254_B_A",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_223",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_254_A_A",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_254_A_B",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_254_B_B",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_222_B",
+    "Facility_Crown_Wall_Elevated_Main_Chamber_221_A",
+    "R02_Ref_0_Supply_2",
+    "R02_Ref_0_Service_Clamp_0",
+    "R02_Ref_0_Service_Clamp_1",
+    "R02_Ref_0_Service_Clamp_2",
+    "R02_Ref_0_Service_Clamp_3",
+    "R02_Ref_0_Service_Clamp_4",
+    "R02_Ref_0_Service_Clamp_5",
+    "R02_Ref_0_Service_Clamp_6",
+    "R02_Ref_0_Service_Clamp_7",
+    "R02_Ref_0_Service_Clamp_8",
+    "R02_Ref_Tray_Hanger_0_0_-34",
+    "R02_Ref_Tray_Hanger_0_0_34",
+    "R02_Ref_Tray_Hanger_0_3_-34",
+    "R02_Ref_Tray_Hanger_0_3_34",
+    "R02_Ref_Tray_Hanger_0_6_-34",
+    "R02_Ref_Tray_Hanger_0_6_34",
+    "R02_Ref_Tray_Hanger_0_9_-34",
+    "R02_Ref_Tray_Hanger_0_9_34"
+  ],
+  "floor_checks": [
+    {
+      "point": [
+        850,
+        -6000
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1450,
+        -6000
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1140,
+        -5700
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1140,
+        -5200
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        850,
+        -4500
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1450,
+        -4500
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        570,
+        -5160
+      ],
+      "floor_support": true
+    }
+  ]
+}

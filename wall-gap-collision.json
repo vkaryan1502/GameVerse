@@ -1,0 +1,69 @@
+{
+  "seam_tests": [
+    {
+      "x": -1480,
+      "z": 365,
+      "blocked": true
+    },
+    {
+      "x": -1480,
+      "z": 500,
+      "blocked": true
+    },
+    {
+      "x": -1480,
+      "z": 700,
+      "blocked": true
+    },
+    {
+      "x": -1480,
+      "z": 850,
+      "blocked": true
+    },
+    {
+      "x": -1440,
+      "z": 365,
+      "blocked": true
+    },
+    {
+      "x": -1440,
+      "z": 500,
+      "blocked": true
+    },
+    {
+      "x": -1440,
+      "z": 700,
+      "blocked": true
+    },
+    {
+      "x": -1440,
+      "z": 850,
+      "blocked": true
+    },
+    {
+      "x": -1395,
+      "z": 365,
+      "blocked": true
+    },
+    {
+      "x": -1395,
+      "z": 500,
+      "blocked": true
+    },
+    {
+      "x": -1395,
+      "z": 700,
+      "blocked": true
+    },
+    {
+      "x": -1395,
+      "z": 850,
+      "blocked": true
+    }
+  ],
+  "player": {
+    "blocked": true,
+    "distance_short_of_target": 131.15500010550022
+  },
+  "passed": true
+}

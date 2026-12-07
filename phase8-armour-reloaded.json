@@ -1,0 +1,87 @@
+[
+  {
+    "label": "R17_NW_Isolation_Door_Armour_Lower",
+    "loc": [
+      -570.0,
+      4900.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hidden": false,
+    "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box' (0x000001C689EC2800) Class 'StaticMesh'>",
+    "bounds": "(<Struct 'Vector' (0x000001C5DE6F2360) {x: -570.000000, y: 4900.000000, z: 0.000000}>, <Struct 'Vector' (0x000001C5DE6F30D0) {x: 50.000000, y: 50.000000, z: 50.000000}>)",
+    "parent": "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_3.DoorPivot' (0x000001C6493DA500) Class 'SceneComponent'>"
+  },
+  {
+    "label": "R17_NW_Isolation_Door_Armour_Upper",
+    "loc": [
+      -570.0,
+      4900.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hidden": false,
+    "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box' (0x000001C689EC2800) Class 'StaticMesh'>",
+    "bounds": "(<Struct 'Vector' (0x000001C5DE6F2360) {x: -570.000000, y: 4900.000000, z: 0.000000}>, <Struct 'Vector' (0x000001C5DE6F30D0) {x: 50.000000, y: 50.000000, z: 50.000000}>)",
+    "parent": "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_3.DoorPivot' (0x000001C6493DA500) Class 'SceneComponent'>"
+  },
+  {
+    "label": "R17_NW_Isolation_Door_Armour_Left",
+    "loc": [
+      -570.0,
+      4900.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hidden": false,
+    "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box' (0x000001C689EC2800) Class 'StaticMesh'>",
+    "bounds": "(<Struct 'Vector' (0x000001C5DE6F2360) {x: -570.000000, y: 4900.000000, z: 0.000000}>, <Struct 'Vector' (0x000001C5DE6F30D0) {x: 50.000000, y: 50.000000, z: 50.000000}>)",
+    "parent": "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_3.DoorPivot' (0x000001C6493DA500) Class 'SceneComponent'>"
+  },
+  {
+    "label": "R17_NW_Isolation_Door_Armour_Right",
+    "loc": [
+      -570.0,
+      4900.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hidden": false,
+    "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box' (0x000001C689EC2800) Class 'StaticMesh'>",
+    "bounds": "(<Struct 'Vector' (0x000001C5DE6F2360) {x: -570.000000, y: 4900.000000, z: 0.000000}>, <Struct 'Vector' (0x000001C5DE6F30D0) {x: 50.000000, y: 50.000000, z: 50.000000}>)",
+    "parent": "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_3.DoorPivot' (0x000001C6493DA500) Class 'SceneComponent'>"
+  },
+  {
+    "label": "R17_NW_Isolation_Door_Armour_Observation_Glass",
+    "loc": [
+      -570.0,
+      4900.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "hidden": false,
+    "mesh": "<Object '/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box' (0x000001C689EC2800) Class 'StaticMesh'>",
+    "bounds": "(<Struct 'Vector' (0x000001C5DE6F2360) {x: -570.000000, y: 4900.000000, z: 0.000000}>, <Struct 'Vector' (0x000001C5DE6F30D0) {x: 50.000000, y: 50.000000, z: 50.000000}>)",
+    "parent": "<Object '/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_3.DoorPivot' (0x000001C6493DA500) Class 'SceneComponent'>"
+  }
+]

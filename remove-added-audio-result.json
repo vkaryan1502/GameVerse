@@ -1,0 +1,71 @@
+{
+  "cleared_graphs": [
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayHeal",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayDamage",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayDeath",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayOpen",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayClose",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayInventory",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayLand",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayJump",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:PlayFootstep",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:StartMenuMusic",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:StartGameplayMusic",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:StopMusic",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:ApplyAudioSettings",
+    "/Game/Blueprints/Characters/BP_Player:StartGameplayAudio",
+    "/Game/Blueprints/Characters/BP_Player:PlayJumpFeedback",
+    "/Game/Blueprints/Characters/BP_Player:PlayLandFeedback"
+  ],
+  "removed_notify_tracks": [
+    "/Game/Animations/Crouch_Fwd",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Right",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Right",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Right",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Right",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Right",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Left",
+    "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Right"
+  ],
+  "cleared_sound_references": [
+    "/Game/Blueprints/Components/BPC_GameplayAudio:HealSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:DamageSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:DeathSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:OpenSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:CloseSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:InventorySound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:WalkSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:RunSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:SprintSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:CrouchSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:LandSound",
+    "/Game/Blueprints/Components/BPC_GameplayAudio:JumpSound",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:MenuMusic",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:GameplayMusic",
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance:MusicComponent"
+  ],
+  "compiled": [
+    {
+      "asset": "/Game/Blueprints/Components/BPC_GameplayAudio",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    },
+    {
+      "asset": "/Game/Blueprints/BP_ShadowEscapeGameInstance",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    },
+    {
+      "asset": "/Game/Blueprints/Characters/BP_Player",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    }
+  ],
+  "saved": true
+}

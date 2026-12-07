@@ -1,0 +1,1382 @@
+[
+  {
+    "name": "StaticMeshActor_2244",
+    "label": "R03_East_Observation_3_Floor",
+    "location": [
+      -810.0,
+      -1130.0,
+      365.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3AFE0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1130.0,
+      365.0
+    ],
+    "extent": [
+      221.0,
+      180.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2245",
+    "label": "R03_East_Observation_3_Roof",
+    "location": [
+      -810.0,
+      -1130.0,
+      610.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1130.0,
+      610.0
+    ],
+    "extent": [
+      221.0,
+      180.0,
+      6.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2246",
+    "label": "R03_East_Observation_3_Post_-260.0_-180.0",
+    "location": [
+      -1031.0,
+      -1310.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -1031.0,
+      -1310.0,
+      485.0
+    ],
+    "extent": [
+      5.099999999999909,
+      6.0,
+      125.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2247",
+    "label": "R03_East_Observation_3_Post_-260.0_180.0",
+    "location": [
+      -1031.0,
+      -950.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -1031.0,
+      -950.0,
+      485.0
+    ],
+    "extent": [
+      5.099999999999909,
+      6.0,
+      125.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2248",
+    "label": "R03_East_Observation_3_Post_260.0_-180.0",
+    "location": [
+      -589.0,
+      -1310.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -589.0,
+      -1310.0,
+      485.0
+    ],
+    "extent": [
+      5.100000000000023,
+      6.0,
+      125.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2249",
+    "label": "R03_East_Observation_3_Post_260.0_180.0",
+    "location": [
+      -589.0,
+      -950.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -589.0,
+      -950.0,
+      485.0
+    ],
+    "extent": [
+      5.100000000000023,
+      6.0,
+      125.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2250",
+    "label": "R03_East_Observation_3_Midrail_-180.0",
+    "location": [
+      -640.0,
+      -1200.0,
+      460.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -640.0,
+      -1200.0,
+      460.0
+    ],
+    "extent": [
+      260.0,
+      4.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2251",
+    "label": "R03_East_Observation_3_Bar_-180.0_1",
+    "location": [
+      -865.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -865.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2252",
+    "label": "R03_East_Observation_3_Bar_-180.0_2",
+    "location": [
+      -830.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -830.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2253",
+    "label": "R03_East_Observation_3_Bar_-180.0_3",
+    "location": [
+      -795.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -795.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2254",
+    "label": "R03_East_Observation_3_Bar_-180.0_4",
+    "location": [
+      -760.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -760.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2255",
+    "label": "R03_East_Observation_3_Bar_-180.0_5",
+    "location": [
+      -725.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -725.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2256",
+    "label": "R03_East_Observation_3_Bar_-180.0_6",
+    "location": [
+      -690.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -690.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2257",
+    "label": "R03_East_Observation_3_Bar_-180.0_7",
+    "location": [
+      -655.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -655.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2258",
+    "label": "R03_East_Observation_3_Bar_-180.0_8",
+    "location": [
+      -620.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -620.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2259",
+    "label": "R03_East_Observation_3_Bar_-180.0_9",
+    "location": [
+      -585.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -585.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2260",
+    "label": "R03_East_Observation_3_Bar_-180.0_10",
+    "location": [
+      -550.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -550.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2261",
+    "label": "R03_East_Observation_3_Bar_-180.0_11",
+    "location": [
+      -515.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -515.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2262",
+    "label": "R03_East_Observation_3_Bar_-180.0_12",
+    "location": [
+      -480.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -480.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2263",
+    "label": "R03_East_Observation_3_Bar_-180.0_13",
+    "location": [
+      -445.0,
+      -1200.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -445.0,
+      -1200.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2264",
+    "label": "R03_East_Observation_3_Midrail_180.0",
+    "location": [
+      -640.0,
+      -840.0,
+      460.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -640.0,
+      -840.0,
+      460.0
+    ],
+    "extent": [
+      260.0,
+      4.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2265",
+    "label": "R03_East_Observation_3_Bar_180.0_1",
+    "location": [
+      -865.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -865.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2266",
+    "label": "R03_East_Observation_3_Bar_180.0_2",
+    "location": [
+      -830.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -830.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2267",
+    "label": "R03_East_Observation_3_Bar_180.0_3",
+    "location": [
+      -795.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -795.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2268",
+    "label": "R03_East_Observation_3_Bar_180.0_4",
+    "location": [
+      -760.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -760.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2269",
+    "label": "R03_East_Observation_3_Bar_180.0_5",
+    "location": [
+      -725.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -725.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2270",
+    "label": "R03_East_Observation_3_Bar_180.0_6",
+    "location": [
+      -690.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -690.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2271",
+    "label": "R03_East_Observation_3_Bar_180.0_7",
+    "location": [
+      -655.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -655.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2272",
+    "label": "R03_East_Observation_3_Bar_180.0_8",
+    "location": [
+      -620.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -620.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2273",
+    "label": "R03_East_Observation_3_Bar_180.0_9",
+    "location": [
+      -585.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -585.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2274",
+    "label": "R03_East_Observation_3_Bar_180.0_10",
+    "location": [
+      -550.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -550.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2275",
+    "label": "R03_East_Observation_3_Bar_180.0_11",
+    "location": [
+      -515.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -515.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2276",
+    "label": "R03_East_Observation_3_Bar_180.0_12",
+    "location": [
+      -480.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -480.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2277",
+    "label": "R03_East_Observation_3_Bar_180.0_13",
+    "location": [
+      -445.0,
+      -840.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -445.0,
+      -840.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2278",
+    "label": "R03_East_Observation_3_Side_Rail_-260.0",
+    "location": [
+      -900.0,
+      -1020.0,
+      460.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -1020.0,
+      460.0
+    ],
+    "extent": [
+      4.0,
+      180.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2279",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_1",
+    "location": [
+      -900.0,
+      -1155.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -1155.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2280",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_2",
+    "location": [
+      -900.0,
+      -1110.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -1110.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2281",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_3",
+    "location": [
+      -900.0,
+      -1065.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -1065.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2282",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_4",
+    "location": [
+      -900.0,
+      -1020.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -1020.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2283",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_5",
+    "location": [
+      -900.0,
+      -975.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -975.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2284",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_6",
+    "location": [
+      -900.0,
+      -930.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -930.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2285",
+    "label": "R03_East_Observation_3_Side_Bar_-260.0_7",
+    "location": [
+      -900.0,
+      -885.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -900.0,
+      -885.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2286",
+    "label": "R03_East_Observation_3_Side_Rail_260.0",
+    "location": [
+      -380.0,
+      -1020.0,
+      460.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -1020.0,
+      460.0
+    ],
+    "extent": [
+      4.0,
+      180.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2287",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_1",
+    "location": [
+      -380.0,
+      -1155.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -1155.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2288",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_2",
+    "location": [
+      -380.0,
+      -1110.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -1110.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2289",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_3",
+    "location": [
+      -380.0,
+      -1065.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -1065.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2290",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_4",
+    "location": [
+      -380.0,
+      -1020.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -1020.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2291",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_5",
+    "location": [
+      -380.0,
+      -975.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -975.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2292",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_6",
+    "location": [
+      -380.0,
+      -930.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -930.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2293",
+    "label": "R03_East_Observation_3_Side_Bar_260.0_7",
+    "location": [
+      -380.0,
+      -885.0,
+      485.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -380.0,
+      -885.0,
+      485.0
+    ],
+    "extent": [
+      2.0,
+      2.0,
+      119.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2294",
+    "label": "R03_East_Observation_3_Gate_Jamb_-90",
+    "location": [
+      -886.5,
+      -1315.0,
+      475.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -886.5,
+      -1315.0,
+      475.0
+    ],
+    "extent": [
+      4.25,
+      4.0,
+      112.5
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2295",
+    "label": "R03_East_Observation_3_Gate_Jamb_90",
+    "location": [
+      -733.5,
+      -1315.0,
+      475.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -733.5,
+      -1315.0,
+      475.0
+    ],
+    "extent": [
+      4.25,
+      4.0,
+      112.5
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2296",
+    "label": "R03_East_Observation_3_Gate_Header",
+    "location": [
+      -810.0,
+      -1315.0,
+      588.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39870) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1315.0,
+      588.0
+    ],
+    "extent": [
+      80.75,
+      4.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2297",
+    "label": "R03_East_Observation_3_Lock",
+    "location": [
+      -733.5,
+      -1322.0,
+      470.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3BE40) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -733.5,
+      -1322.0,
+      470.0
+    ],
+    "extent": [
+      9.350000000000023,
+      10.0,
+      16.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2298",
+    "label": "R03_East_Observation_3_Bedding",
+    "location": [
+      -907.24,
+      -1076.0,
+      373.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B3F0) {pitch: 0.000000, yaw: 7.000000, roll: -0.000000}>",
+    "bounds_origin": [
+      -907.24,
+      -1076.0,
+      373.0
+    ],
+    "extent": [
+      60.01762197290179,
+      48.91649266789068,
+      3.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2299",
+    "label": "R03_East_Observation_3_Bowl_0",
+    "location": [
+      -924.9200000000001,
+      -1184.0,
+      372.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B7B0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -924.9200000000001,
+      -1184.0,
+      377.0
+    ],
+    "extent": [
+      18.700000000000045,
+      22.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2300",
+    "label": "R03_East_Observation_3_Bowl_Contents_0",
+    "location": [
+      -924.9200000000001,
+      -1184.0,
+      382.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39E60) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -924.9200000000001,
+      -1184.0,
+      382.5
+    ],
+    "extent": [
+      14.875,
+      17.5,
+      0.5
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2301",
+    "label": "R03_East_Observation_3_Bowl_1",
+    "location": [
+      -695.0799999999999,
+      -1184.0,
+      372.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B7B0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -695.0799999999999,
+      -1184.0,
+      377.0
+    ],
+    "extent": [
+      18.700000000000045,
+      22.0,
+      5.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2302",
+    "label": "R03_East_Observation_3_Bowl_Contents_1",
+    "location": [
+      -695.0799999999999,
+      -1184.0,
+      382.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39F00) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -695.0799999999999,
+      -1184.0,
+      382.5
+    ],
+    "extent": [
+      14.875,
+      17.5,
+      0.5
+    ]
+  },
+  {
+    "name": "StaticMeshActor_5331",
+    "label": "R03_Ref_East_Observation_Window_2",
+    "location": [
+      -640.0,
+      -1203.0,
+      490.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B7B0) {pitch: 0.000000, yaw: 0.000000, roll: -0.000000}>",
+    "bounds_origin": [
+      -640.0,
+      -1203.0,
+      490.0
+    ],
+    "extent": [
+      240.0,
+      1.0000000000002274,
+      110.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2481",
+    "label": "R03_Z13_A-03_Glass_Inspection_Face",
+    "location": [
+      -1031.0,
+      -1130.0,
+      490.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E39F00) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -1031.0,
+      -1130.0,
+      490.0
+    ],
+    "extent": [
+      1.0,
+      170.0,
+      115.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2482",
+    "label": "R03_Z13_A-03_End_Glass",
+    "location": [
+      -810.0,
+      -1305.0,
+      490.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3AAE0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1305.0,
+      490.0
+    ],
+    "extent": [
+      212.5,
+      1.0,
+      115.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2483",
+    "label": "R03_Z13_A-03_End_Glass",
+    "location": [
+      -810.0,
+      -955.0,
+      490.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3AE00) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -955.0,
+      490.0
+    ],
+    "extent": [
+      212.5,
+      1.0,
+      115.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2484",
+    "label": "R03_Z13_A-03_Examination_Pad",
+    "location": [
+      -810.0,
+      -1130.0,
+      389.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3AEA0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1130.0,
+      389.0
+    ],
+    "extent": [
+      155.0,
+      105.0,
+      13.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2485",
+    "label": "R03_Z13_A-03_Ceiling_Strip",
+    "location": [
+      -810.0,
+      -1130.0,
+      594.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3A6D0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1130.0,
+      594.0
+    ],
+    "extent": [
+      175.0,
+      5.0,
+      2.5
+    ]
+  },
+  {
+    "name": "PointLight_14",
+    "label": "R03_Z13_A-03_Interior",
+    "location": [
+      -810.0,
+      -1130.0,
+      535.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3A360) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1130.0,
+      535.0
+    ],
+    "extent": [
+      128.0,
+      128.0,
+      128.0
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2486",
+    "label": "R03_Z13_A-03_Status_Housing",
+    "location": [
+      -1045.0,
+      -1260.0,
+      455.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B8F0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -1045.0,
+      -1260.0,
+      455.0
+    ],
+    "extent": [
+      12.5,
+      22.5,
+      32.5
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2487",
+    "label": "R03_Z13_A-03_Status_Lens",
+    "location": [
+      -1060.0,
+      -1260.0,
+      470.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E3B990) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -1060.0,
+      -1260.0,
+      470.0
+    ],
+    "extent": [
+      1.5,
+      12.5,
+      6.0
+    ]
+  },
+  {
+    "name": "TextRenderActor_48",
+    "label": "R03_Z13_A-03_ID",
+    "location": [
+      -810.0,
+      -1312.0,
+      570.0
+    ],
+    "rotation": "<Struct 'Rotator' (0x0000025D95E38330) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "bounds_origin": [
+      -810.0,
+      -1312.0,
+      570.0
+    ],
+    "extent": [
+      128.0,
+      128.0,
+      128.0
+    ]
+  }
+]

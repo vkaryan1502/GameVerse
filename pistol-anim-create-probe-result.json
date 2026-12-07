@@ -1,0 +1,79 @@
+{
+  "ads": {
+    "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_SequencePlayer_0",
+    "type": "Animation|Sequences|SequencePlayer'MF_Pistol_Idle_ADS'",
+    "node": "<Struct 'AnimNode_SequencePlayer' (0x000001837D9D84D0) {blend_weight: 0.000000, internal_time_accumulator: 0.000000}>",
+    "pins": [
+      {
+        "name": "Pose",
+        "type": "Pose Link Structure"
+      }
+    ]
+  },
+  "layer": {
+    "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_LayeredBoneBlend_0",
+    "type": "Animation|Blends|Layeredblendperbone",
+    "node": "<Struct 'AnimNode_LayeredBoneBlend' (0x000001837D9DB1B0) {base_pose: {}, blend_poses: (()), blend_weights: (1.000000), lod_threshold: -1, mesh_space_rotation_blend: False, root_space_rotation_blend: False, mesh_space_scale_blend: False, curve_blend_option: Override, update_base_pose_first: False}>",
+    "pins": [
+      {
+        "name": "BasePose",
+        "type": "Pose Link Structure"
+      },
+      {
+        "name": "BlendPoses_0",
+        "type": "Pose Link Structure"
+      },
+      {
+        "name": "BlendWeights_0",
+        "type": "Float (single-precision)"
+      },
+      {
+        "name": "Pose",
+        "type": "Pose Link Structure"
+      }
+    ]
+  },
+  "arms": {
+    "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Slot_1",
+    "type": "Animation|Montage|Slot'DefaultSlot'",
+    "node": "<Struct 'AnimNode_Slot' (0x00000182FF860AA8) {source: {}, slot_name: \"DefaultSlot\", always_update_source_pose: False}>",
+    "pins": [
+      {
+        "name": "Source",
+        "type": "Pose Link Structure"
+      },
+      {
+        "name": "Pose",
+        "type": "Pose Link Structure"
+      }
+    ]
+  },
+  "/Game/Animations/ABP_Player.ABP_Player:EventGraph": [
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:EventGraph.K2Node_Event_0",
+      "type": "AddEvent|EventBlueprintUpdateAnimation"
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:EventGraph.K2Node_Event_1",
+      "type": "AddEvent|EventBlueprintInitializeAnimation"
+    }
+  ],
+  "/Game/Animations/ABP_Guard.ABP_Guard:EventGraph": [
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:EventGraph.K2Node_Event_0",
+      "type": "AddEvent|EventBlueprintUpdateAnimation"
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:EventGraph.K2Node_Event_1",
+      "type": "AddEvent|EventBlueprintInitializeAnimation"
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:EventGraph.K2Node_Event_3",
+      "type": "AddEvent|AnimNotify_EnableWeaponCollision"
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:EventGraph.K2Node_Event_4",
+      "type": "AddEvent|AnimNotify_DisableWeaponCollision"
+    }
+  ]
+}

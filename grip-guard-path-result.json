@@ -1,0 +1,13 @@
+{
+  "SetActorRelativeLocation": {
+    "X": "-120.0",
+    "Y": "0.0",
+    "Z": "155.0"
+  },
+  "SetActorRelativeRotation": {
+    "Roll": "0.0",
+    "Pitch": "-25.0",
+    "Yaw": "0.0"
+  },
+  "saved": true
+}

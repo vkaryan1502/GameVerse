@@ -1,0 +1,3 @@
+{
+  "fire": "(fn FireFromPlayer ()\n  (bind _asbp_player (Utilities|Casting|CastToBP_Player (Variables|Default|GetWeaponOwner))\n    (:then\n      (bind _fired (CallFunction|TryFire (Transformation|GetWorldLocation (Class|BPPlayer|GetFollowCamera _asbp_player)) (Transformation|GetForwardVector (Class|BPPlayer|GetFollowCamera _asbp_player))))\n      (return _fired))\n    (:CastFailed\n      (return false))))\n"
+}

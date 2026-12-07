@@ -1,0 +1,6 @@
+line 14: RuntimeError: Script error in editor_toolset.toolsets.blueprint.BlueprintTools.write_graph_dsl:
+Utilities|Array|MakeArray received 2 positional arg(s) but has 1 data input pin(s). Available: ['[0]']
+  in: (bind ignored (Utilities|Array|MakeArray (Variables|Default|GetWeaponOwner) s...
+  in: (fn TryFire)
+Traceback (script frames only):
+  File "<script>", line 14, in run

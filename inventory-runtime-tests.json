@@ -1,0 +1,392 @@
+{
+  "tests": [
+    {
+      "name": "A Single battery",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "power": 65,
+        "health": 35,
+        "quantities": []
+      },
+      "expected": {
+        "success": true,
+        "power": 65,
+        "health": 35,
+        "quantities": []
+      }
+    },
+    {
+      "name": "B Battery stack",
+      "passed": true,
+      "actual": [
+        {
+          "success": true,
+          "power": 65,
+          "health": 35,
+          "quantities": [
+            2
+          ]
+        },
+        {
+          "success": true,
+          "power": 90,
+          "health": 35,
+          "quantities": [
+            1
+          ]
+        },
+        {
+          "success": true,
+          "power": 100,
+          "health": 35,
+          "quantities": []
+        }
+      ],
+      "expected": [
+        {
+          "success": true,
+          "power": 65,
+          "health": 35,
+          "quantities": [
+            2
+          ]
+        },
+        {
+          "success": true,
+          "power": 90,
+          "health": 35,
+          "quantities": [
+            1
+          ]
+        },
+        {
+          "success": true,
+          "power": 100,
+          "health": 35,
+          "quantities": []
+        }
+      ]
+    },
+    {
+      "name": "C Full power preserves battery",
+      "passed": true,
+      "actual": {
+        "success": false,
+        "power": 100,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      },
+      "expected": {
+        "success": false,
+        "power": 100,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      }
+    },
+    {
+      "name": "D Medkit",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "power": 40,
+        "health": 85,
+        "quantities": [
+          1
+        ]
+      },
+      "expected": {
+        "success": true,
+        "power": 40,
+        "health": 85,
+        "quantities": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "E Full health preserves medkit",
+      "passed": true,
+      "actual": {
+        "success": false,
+        "power": 40,
+        "health": 100,
+        "quantities": [
+          2
+        ]
+      },
+      "expected": {
+        "success": false,
+        "power": 40,
+        "health": 100,
+        "quantities": [
+          2
+        ]
+      }
+    },
+    {
+      "name": "F Keycard manual use",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "G Quest manual use",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "H Pickup once, duplicate rejected",
+      "passed": true,
+      "actual": [
+        true,
+        false,
+        [
+          1
+        ]
+      ],
+      "expected": [
+        true,
+        false,
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "name": "I Three compatible pickups stack",
+      "passed": true,
+      "actual": [
+        3
+      ],
+      "expected": [
+        3
+      ]
+    },
+    {
+      "name": "J Invalid indices",
+      "passed": true,
+      "actual": {
+        "results": [
+          false,
+          false
+        ],
+        "power": 40,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      },
+      "expected": {
+        "results": [
+          false,
+          false
+        ],
+        "power": 40,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      }
+    },
+    {
+      "name": "H Invalid pickup stays in world",
+      "passed": true,
+      "actual": [
+        true,
+        0
+      ],
+      "expected": [
+        true,
+        0
+      ]
+    },
+    {
+      "name": "H Medkit world pickup and use",
+      "passed": true,
+      "actual": [
+        true,
+        85,
+        0
+      ],
+      "expected": [
+        true,
+        85,
+        0
+      ]
+    },
+    {
+      "name": "N Drop preserves full stack in world",
+      "passed": true,
+      "actual": [
+        true,
+        0,
+        true
+      ],
+      "expected": [
+        true,
+        0,
+        true
+      ]
+    },
+    {
+      "name": "K Grid populated",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "K UI use and refresh",
+      "passed": true,
+      "actual": {
+        "power": 65,
+        "quantities": [
+          2,
+          2
+        ],
+        "slots": 2,
+        "selection": -1
+      },
+      "expected": {
+        "power": 65,
+        "quantities": [
+          2,
+          2
+        ],
+        "slots": 2,
+        "selection": -1
+      }
+    },
+    {
+      "name": "K Removed selection cannot consume shifted medkit",
+      "passed": true,
+      "actual": {
+        "power": 65,
+        "health": 35,
+        "quantities": [
+          2
+        ],
+        "selection": -1
+      },
+      "expected": {
+        "power": 65,
+        "health": 35,
+        "quantities": [
+          2
+        ],
+        "selection": -1
+      }
+    },
+    {
+      "name": "L Reopen reuses widget",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "L Close restores controls",
+      "passed": true,
+      "actual": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "F Blue keycard authorization",
+      "passed": true,
+      "actual": [
+        [
+          "Blue"
+        ],
+        1
+      ],
+      "expected": [
+        [
+          "Blue"
+        ],
+        1
+      ]
+    },
+    {
+      "name": "F Door still unlocks after rejected manual use",
+      "passed": true,
+      "actual": [
+        false,
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        false,
+        1
+      ]
+    },
+    {
+      "name": "Damage event uses same health",
+      "passed": true,
+      "actual": 80,
+      "expected": 80
+    },
+    {
+      "name": "M Missing flashlight disables use",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "M Missing flashlight preserves item",
+      "passed": true,
+      "actual": {
+        "success": false,
+        "power": 40,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      },
+      "expected": {
+        "success": false,
+        "power": 40,
+        "health": 35,
+        "quantities": [
+          2
+        ]
+      }
+    }
+  ],
+  "player": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0",
+  "component": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0.BPC_Inventory",
+  "passed": 23,
+  "total": 23
+}

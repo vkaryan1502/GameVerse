@@ -1,0 +1,390 @@
+{
+  "targets": [
+    {
+      "actor": "R02_Chemical_Cabinet_0_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R02_Chemical_Cabinet_1_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R03_Supply_Cabinet_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R06_Server_Rack_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R06_Server_Rack_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R08_Specimen_Refrigerator_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+        "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R08_Chemical_Cabinet_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R09_Filing_Cabinet_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R09_Filing_Cabinet_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R10_Staff_Locker_0_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R10_Staff_Locker_1_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R10_Staff_Locker_2_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R10_East_Locker_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R12_Sterile_Storage_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R12_Sterile_Storage_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Storage_0_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Storage_1_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Storage_2_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Storage_3_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Ref_Service_West_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Ref_Service_West_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Ref_Service_West_C_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Ref_Service_East_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_Ref_Service_East_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Body.SM_game_model_of_almira_Body",
+        "/Game/SketchFab/game_model_of_almira/StaticMeshes/SM_game_model_of_almira_Moving.SM_game_model_of_almira_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_West_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_West_2_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_East_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R01_East_2_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R02_Research_Console_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R03_Monitoring_Station_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R06_Control_Desk_0_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R06_Control_Desk_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R07_Pump_Control_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R08_Research_Computer_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R09_Primary_Desk_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R09_Records_Desk_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "meshes": [
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Body.SM_computer_table_Body",
+        "/Game/SketchFab/computer_table/StaticMeshes/SM_computer_table_Moving.SM_computer_table_Moving",
+        "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere"
+      ],
+      "collision": true
+    },
+    {
+      "actor": "R18_Lower_Exit_Gate",
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "meshes": [
+        "/Game/SketchFab/electric_door_electric_door_key_14mb/StaticMeshes/SM_electric_door_electric_door_key_14mb_Body.SM_electric_door_electric_door_key_14mb_Body",
+        "/Game/SketchFab/electric_door_electric_door_key_14mb/StaticMeshes/SM_electric_door_electric_door_key_14mb_Moving.SM_electric_door_electric_door_key_14mb_Moving",
+        "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box"
+      ],
+      "collision": true
+    }
+  ],
+  "unrelated_equipment": [
+    {
+      "actor": "R06_Server_Rack_A_Body_Interactive",
+      "restored": true
+    },
+    {
+      "actor": "R06_Server_Rack_B_Body_Interactive",
+      "restored": true
+    },
+    {
+      "actor": "R08_Specimen_Refrigerator_Body_Interactive",
+      "restored": true
+    }
+  ],
+  "monitor_count": 27,
+  "saved": true
+}

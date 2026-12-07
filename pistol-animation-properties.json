@@ -1,0 +1,69 @@
+{
+  "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire": {
+    "additive_anim_type": "<AdditiveAnimationType.AAT_ROTATION_OFFSET_MESH_SPACE: 2>",
+    "ref_pose_type": "<AdditiveBasePoseType.ABPT_LOCAL_ANIM_FRAME: 4>",
+    "ref_pose_seq": "None",
+    "ref_frame_index": "24",
+    "sequence_length": "0.6666666865348816",
+    "skeleton": "<Object '/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin' (0x00000181D5E8D800) Class 'Skeleton'>",
+    "enable_root_motion": "False"
+  },
+  "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage": {
+    "sequence_length": "0.6666666865348816",
+    "blend_in": "<Struct 'AlphaBlend' (0x00000182DAD80900) {}>",
+    "blend_out": "<Struct 'AlphaBlend' (0x00000182DAD80938) {}>",
+    "slot_anim_tracks": "[{slot_name: \"Arms\", anim_track: {anim_segments: ((CachedPlayLength=0.666667,AnimReference=\"/Script/Engine.AnimSequence'/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire.MM_Pistol_Fire'\",AnimEndTime=0.666667))}}]",
+    "skeleton": "<Object '/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin' (0x00000181D5E8D800) Class 'Skeleton'>"
+  },
+  "/Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS": {
+    "additive_anim_type": "<AdditiveAnimationType.AAT_NONE: 0>",
+    "ref_pose_type": "<AdditiveBasePoseType.ABPT_NONE: 0>",
+    "ref_pose_seq": "None",
+    "ref_frame_index": "0",
+    "sequence_length": "9.033333778381348",
+    "skeleton": "<Object '/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin' (0x00000181D5E8D800) Class 'Skeleton'>",
+    "enable_root_motion": "False"
+  },
+  "animation_methods": [
+    "get_anim_pose_at_frame",
+    "get_anim_pose_at_time"
+  ],
+  "nodeedit_methods": [
+    "add_branch_node",
+    "add_call_function_node",
+    "add_comment_node",
+    "add_comment_to_nodes",
+    "add_component_bound_event_node",
+    "add_custom_event_node",
+    "add_dispatcher_event_node",
+    "add_get_local_variable_node",
+    "add_get_member_variable_node",
+    "add_graph_input_parameter",
+    "add_graph_output_parameter",
+    "add_macro_node",
+    "add_node_pin",
+    "add_return_node",
+    "add_set_local_variable_node",
+    "add_set_member_variable_node",
+    "create_and_edit_function_graph",
+    "create_node_from_name",
+    "find_event_node",
+    "find_graph_entry_pin",
+    "get_graph",
+    "get_graph_editor",
+    "get_graph_editor_by_name",
+    "list_all_nodes",
+    "list_available_nodes",
+    "list_comment_nodes",
+    "list_nodes_of_class",
+    "list_nodes_with_errors",
+    "list_nodes_with_notes",
+    "list_nodes_with_warnings",
+    "remove_comment_node",
+    "remove_graph_input_parameter",
+    "remove_graph_output_parameter",
+    "remove_node_pin",
+    "remove_nodes",
+    "retarget_node_class"
+  ]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "movement": {
+      "velocity": {
+        "x": -13.230088687164173,
+        "y": 179.51313253723248,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -211.09827332796522,
+        "y": -229.33193963612743,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": -13.230088687163787,
+        "y": 179.51313253723131,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -213.34155923470186,
+        "y": -198.89380049609082,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": -13.230088687162047,
+        "y": 179.51313253723185,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -215.76708431948055,
+        "y": -165.98293978215196,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": -13.230088687162397,
+        "y": 179.51313253723185,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -217.58097841854266,
+        "y": -141.37102526570587,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -218.35213458099517,
+        "y": -130.90755357850793,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 94.21507263183597,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 121.54395781927886,
+        "y": -29.19253770664584,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -206.92962373065174,
+        "y": -133.65102256442844,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 30.997867584228526,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 175.02252669731106,
+        "y": -42.0370687428228,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -179.87434409943555,
+        "y": -140.1491840935478,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": -13.505523681640623,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "movement": {
+      "velocity": {
+        "x": 175.02252669731106,
+        "y": -42.0370687428228,
+        "z": 0
+      },
+      "maxWalkSpeed": 180
+    },
+    "state": {
+      "AIState": "Patrol"
+    },
+    "transform": {
+      "location": {
+        "x": -156.4820237827453,
+        "y": -145.76757274192713,
+        "z": 109.65010019038789
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": -13.505523681640623,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  }
+]

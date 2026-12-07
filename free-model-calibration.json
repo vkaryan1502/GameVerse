@@ -1,0 +1,33 @@
+{
+  "materials_fixed": [
+    "/Game/Art/PolyHaven/steel_frame_shelves_01/M_PH_steel_frame_shelves_01.M_PH_steel_frame_shelves_01",
+    "/Game/Art/PolyHaven/book_encyclopedia_set_01/M_PH_book_encyclopedia_set_01_cover.M_PH_book_encyclopedia_set_01_cover",
+    "/Game/Art/PolyHaven/Barrel_01/M_PH_Barrel_01.M_PH_Barrel_01",
+    "/Game/Art/PolyHaven/wooden_crate_02/M_PH_wooden_crate_02.M_PH_wooden_crate_02",
+    "/Game/Art/PolyHaven/old_bed_frame/M_PH_old_bed_frame.M_PH_old_bed_frame",
+    "/Game/Art/PolyHaven/old_military_crate/M_PH_military_crate_m_01.M_PH_military_crate_m_01",
+    "/Game/Art/PolyHaven/portable_generator/M_PH_portable_generator_glass.M_PH_portable_generator_glass",
+    "/Game/Art/PolyHaven/hanging_industrial_lamp/M_PH_hanging_industrial_lamp_glass.M_PH_hanging_industrial_lamp_glass",
+    "/Game/Art/PolyHaven/medical_box/M_PH_medical_box.M_PH_medical_box",
+    "/Game/Art/PolyHaven/tool_cart/M_PH_tool_cart.M_PH_tool_cart",
+    "/Game/Art/PolyHaven/Barrel_02/M_PH_Barrel_02.M_PH_Barrel_02",
+    "/Game/Art/PolyHaven/adjustable_wrench/M_PH_adjustable_wrench.M_PH_adjustable_wrench",
+    "/Game/Art/PolyHaven/portable_generator/M_PH_portable_generator.M_PH_portable_generator",
+    "/Game/Art/PolyHaven/book_encyclopedia_set_01/M_PH_book_encyclopedia_set_01_paper.M_PH_book_encyclopedia_set_01_paper",
+    "/Game/Art/PolyHaven/metal_toolbox/M_PH_metal_toolbox.M_PH_metal_toolbox",
+    "/Game/Art/PolyHaven/industrial_wall_lamp/M_PH_industrial_wall_lamp.M_PH_industrial_wall_lamp",
+    "/Game/Art/PolyHaven/hanging_industrial_lamp/M_PH_hanging_industrial_lamp.M_PH_hanging_industrial_lamp",
+    "/Game/Art/PolyHaven/industrial_wall_lamp/M_PH_industrial_wall_lamp_glass.M_PH_industrial_wall_lamp_glass",
+    "/Game/Art/PolyHaven/bleach_bottle/M_PH_bleach_bottle.M_PH_bleach_bottle",
+    "/Game/Art/PolyHaven/pipe_wrench/M_PH_pipe_wrench.M_PH_pipe_wrench",
+    "/Game/Art/PolyHaven/propane_tank/M_PH_propane_tank.M_PH_propane_tank",
+    "/Game/Art/PolyHaven/utility_box_01/M_PH_utility_box_01.M_PH_utility_box_01",
+    "/Game/Art/PolyHaven/metal_office_desk/M_PH_metal_office_desk.M_PH_metal_office_desk",
+    "/Game/Art/PolyHaven/multi_cleaner_bottle/M_PH_multi_cleaner_bottle.M_PH_multi_cleaner_bottle",
+    "/Game/Art/PolyHaven/plastic_crate_01/M_PH_plastic_crate_01.M_PH_plastic_crate_01",
+    "/Game/Art/PolyHaven/power_box_01/M_PH_power_box_01.M_PH_power_box_01",
+    "/Game/Art/PolyHaven/metal_tool_chest/M_PH_metal_tool_chest.M_PH_metal_tool_chest",
+    "/Game/Art/PolyHaven/SchoolChair_01/M_PH_SchoolChair_01.M_PH_SchoolChair_01"
+  ],
+  "models_calibrated": 24
+}

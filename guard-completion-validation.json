@@ -1,0 +1,58 @@
+{
+  "guard-runtime-tests.json": {
+    "passed": 31,
+    "total": 31,
+    "error": null,
+    "saved": null,
+    "compiled": null,
+    "temporary_graphs_remaining": null
+  },
+  "guard-live-tree-test.json": {
+    "passed": 7,
+    "total": 7,
+    "error": null,
+    "saved": null,
+    "compiled": null,
+    "temporary_graphs_remaining": null
+  },
+  "guard-live-montage-test.json": {
+    "passed": true,
+    "total": null,
+    "error": null,
+    "saved": null,
+    "compiled": null,
+    "temporary_graphs_remaining": null
+  },
+  "guard-teardown-test.json": {
+    "passed": true,
+    "total": null,
+    "error": null,
+    "saved": null,
+    "compiled": null,
+    "temporary_graphs_remaining": null
+  },
+  "guard-final-combat-smoke.json": {
+    "passed": true,
+    "total": null,
+    "error": null,
+    "saved": null,
+    "compiled": null,
+    "temporary_graphs_remaining": null
+  },
+  "guard-teardown-final-validation.json": {
+    "passed": null,
+    "total": null,
+    "error": null,
+    "saved": true,
+    "compiled": null,
+    "temporary_graphs_remaining": []
+  },
+  "guard-snapshot-identity-result.json": {
+    "passed": null,
+    "total": null,
+    "error": null,
+    "saved": true,
+    "compiled": true,
+    "temporary_graphs_remaining": null
+  }
+}

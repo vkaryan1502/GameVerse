@@ -1,0 +1,9 @@
+{
+  "actors": 5401,
+  "expected": 5401,
+  "removed": 849,
+  "new": 312,
+  "original_actors_preserved": 5089,
+  "errors": [],
+  "passed": true
+}

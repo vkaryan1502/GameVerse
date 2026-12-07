@@ -1,0 +1,26 @@
+{
+  "doors": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "door": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Solid_Security_Door.SM_SM_Facility_Solid_Security_Door",
+      "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+      "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "pivot_yaw": 89.99999999999999
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "door": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Solid_Security_Door.SM_SM_Facility_Solid_Security_Door",
+      "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+      "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "pivot_yaw": 89.99999999999999
+    },
+    {
+      "label": "R15_A_Security_Door",
+      "door": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Solid_Security_Door.SM_SM_Facility_Solid_Security_Door",
+      "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+      "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+      "pivot_yaw": 90.00000000000001
+    }
+  ],
+  "trace_docs": "X.line_trace_single(world_context_object, start, end, trace_channel, trace_complex, actors_to_ignore, draw_debug_type, ignore_self=True, trace_color=[1.000000, 0.000000, 0.000000, 1.000000], trace_hit_color=[0.000000, 1.000000, 0.000000, 1.000000], draw_time=5.000000) -> HitResult or None\r\nDoes a collision trace along the given line and returns the first blocking hit encountered.\nThis trace finds the objects that RESPONDS to the given TraceChannel\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    start (Vector): Start of line segment.\r\n    end (Vector): End of line segment.\r\n    trace_channel (TraceTypeQuery): \r\n    trace_complex (bool): True to test against complex collision, false to test against simplified collision.\r\n    actors_to_ignore (Array[Actor]): \r\n    draw_debug_type (DrawDebugTrace): \r\n    ignore_self (bool): \r\n    trace_color (LinearColor): \r\n    trace_hit_color (LinearColor): \r\n    draw_time (float): \r\n\r\nReturns:\r\n    HitResult or None: True if there was a hit, false otherwise.\r\n\r\n    out_hit (HitResult): Properties of the trace hit."
+}

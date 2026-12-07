@@ -1,0 +1,480 @@
+[
+  {
+    "animation": "/Game/Animations/Crouch_Fwd",
+    "length": 3.700000047683716,
+    "contacts": [
+      [
+        0.4333,
+        "ik_foot_r"
+      ],
+      [
+        0.9167,
+        "ik_foot_l"
+      ],
+      [
+        1.35,
+        "ik_foot_r"
+      ],
+      [
+        1.8333,
+        "ik_foot_l"
+      ],
+      [
+        2.2833,
+        "ik_foot_r"
+      ],
+      [
+        2.75,
+        "ik_foot_l"
+      ],
+      [
+        3.1833,
+        "ik_foot_r"
+      ],
+      [
+        3.6833,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.2,
+        "ik_foot_l"
+      ],
+      [
+        0.45,
+        "ik_foot_r"
+      ],
+      [
+        0.7167,
+        "ik_foot_l"
+      ],
+      [
+        0.9667,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ],
+      [
+        1.4833,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Left",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.2,
+        "ik_foot_l"
+      ],
+      [
+        0.45,
+        "ik_foot_r"
+      ],
+      [
+        0.7167,
+        "ik_foot_l"
+      ],
+      [
+        0.9667,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ],
+      [
+        1.4833,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Right",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.2,
+        "ik_foot_l"
+      ],
+      [
+        0.45,
+        "ik_foot_r"
+      ],
+      [
+        0.7167,
+        "ik_foot_l"
+      ],
+      [
+        0.9667,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ],
+      [
+        1.4833,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd",
+    "length": 1.7666666507720947,
+    "contacts": [
+      [
+        0.2019,
+        "ik_foot_r"
+      ],
+      [
+        0.4879,
+        "ik_foot_l"
+      ],
+      [
+        0.774,
+        "ik_foot_r"
+      ],
+      [
+        1.0937,
+        "ik_foot_l"
+      ],
+      [
+        1.346,
+        "ik_foot_r"
+      ],
+      [
+        1.6657,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Left",
+    "length": 1.7666666507720947,
+    "contacts": [
+      [
+        0.2019,
+        "ik_foot_r"
+      ],
+      [
+        0.4879,
+        "ik_foot_l"
+      ],
+      [
+        0.774,
+        "ik_foot_r"
+      ],
+      [
+        1.0937,
+        "ik_foot_l"
+      ],
+      [
+        1.346,
+        "ik_foot_r"
+      ],
+      [
+        1.6657,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Right",
+    "length": 1.7666666507720947,
+    "contacts": [
+      [
+        0.2019,
+        "ik_foot_r"
+      ],
+      [
+        0.4879,
+        "ik_foot_l"
+      ],
+      [
+        0.774,
+        "ik_foot_r"
+      ],
+      [
+        1.0937,
+        "ik_foot_l"
+      ],
+      [
+        1.346,
+        "ik_foot_r"
+      ],
+      [
+        1.6657,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Left",
+    "length": 1.5333333015441895,
+    "contacts": [
+      [
+        0.2527,
+        "ik_foot_r"
+      ],
+      [
+        0.5055,
+        "ik_foot_l"
+      ],
+      [
+        0.7582,
+        "ik_foot_r"
+      ],
+      [
+        1.011,
+        "ik_foot_l"
+      ],
+      [
+        1.23,
+        "ik_foot_r"
+      ],
+      [
+        1.4996,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Right",
+    "length": 1.7333333492279053,
+    "contacts": [
+      [
+        0.2333,
+        "ik_foot_l"
+      ],
+      [
+        0.4667,
+        "ik_foot_r"
+      ],
+      [
+        0.8167,
+        "ik_foot_l"
+      ],
+      [
+        1.0333,
+        "ik_foot_r"
+      ],
+      [
+        1.3667,
+        "ik_foot_l"
+      ],
+      [
+        1.6167,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd",
+    "length": 2.133333444595337,
+    "contacts": [
+      [
+        0.2667,
+        "ik_foot_l"
+      ],
+      [
+        0.6,
+        "ik_foot_r"
+      ],
+      [
+        0.9833,
+        "ik_foot_l"
+      ],
+      [
+        1.35,
+        "ik_foot_r"
+      ],
+      [
+        1.6833,
+        "ik_foot_l"
+      ],
+      [
+        2.0667,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Left",
+    "length": 2.133333444595337,
+    "contacts": [
+      [
+        0.2667,
+        "ik_foot_l"
+      ],
+      [
+        0.6,
+        "ik_foot_r"
+      ],
+      [
+        0.9833,
+        "ik_foot_l"
+      ],
+      [
+        1.35,
+        "ik_foot_r"
+      ],
+      [
+        1.6833,
+        "ik_foot_l"
+      ],
+      [
+        2.0667,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Right",
+    "length": 2.133333444595337,
+    "contacts": [
+      [
+        0.2667,
+        "ik_foot_l"
+      ],
+      [
+        0.6,
+        "ik_foot_r"
+      ],
+      [
+        0.9833,
+        "ik_foot_l"
+      ],
+      [
+        1.35,
+        "ik_foot_r"
+      ],
+      [
+        1.6833,
+        "ik_foot_l"
+      ],
+      [
+        2.0667,
+        "ik_foot_r"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.1,
+        "ik_foot_r"
+      ],
+      [
+        0.45,
+        "ik_foot_l"
+      ],
+      [
+        0.8333,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Left",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.1,
+        "ik_foot_r"
+      ],
+      [
+        0.45,
+        "ik_foot_l"
+      ],
+      [
+        0.8333,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Right",
+    "length": 1.5,
+    "contacts": [
+      [
+        0.1,
+        "ik_foot_r"
+      ],
+      [
+        0.45,
+        "ik_foot_l"
+      ],
+      [
+        0.8333,
+        "ik_foot_r"
+      ],
+      [
+        1.2167,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Left",
+    "length": 1.5333333015441895,
+    "contacts": [
+      [
+        0.0,
+        "ik_foot_r"
+      ],
+      [
+        0.3707,
+        "ik_foot_l"
+      ],
+      [
+        0.7751,
+        "ik_foot_r"
+      ],
+      [
+        1.1795,
+        "ik_foot_l"
+      ]
+    ]
+  },
+  {
+    "animation": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Right",
+    "length": 1.5333333015441895,
+    "contacts": [
+      [
+        0.1179,
+        "ik_foot_l"
+      ],
+      [
+        0.5055,
+        "ik_foot_r"
+      ],
+      [
+        0.893,
+        "ik_foot_l"
+      ],
+      [
+        1.2806,
+        "ik_foot_r"
+      ]
+    ]
+  }
+]

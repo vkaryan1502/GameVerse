@@ -1,0 +1,33 @@
+{
+  "time": 102.36077422648668,
+  "paused": false,
+  "gun": {
+    "IsReloading": "False",
+    "CurrentMagazineAmmo": "0",
+    "WeaponOwner": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0' (0x00000182D47ADC00) Class 'BP_Player_C'>"
+  },
+  "spawn": {
+    "GameplayStatics": [
+      "spawn_decal_at_location",
+      "spawn_decal_attached",
+      "spawn_dialogue2d",
+      "spawn_dialogue_at_location",
+      "spawn_dialogue_attached",
+      "spawn_emitter_at_location",
+      "spawn_emitter_attached",
+      "spawn_force_feedback_at_location",
+      "spawn_force_feedback_attached",
+      "spawn_sound2d",
+      "spawn_sound_at_location",
+      "spawn_sound_attached"
+    ],
+    "Actor": [
+      "spawn_collision_handling_method"
+    ],
+    "World": [],
+    "EditorLevelLibrary": [
+      "spawn_actor_from_class",
+      "spawn_actor_from_object"
+    ]
+  }
+}

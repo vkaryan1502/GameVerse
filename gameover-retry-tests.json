@@ -1,0 +1,48 @@
+{
+  "tests": [
+    {
+      "name": "Retry creates a fresh player",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Health restored and alive",
+      "passed": true,
+      "actual": [
+        100.0,
+        false
+      ],
+      "expected": [
+        100.0,
+        false
+      ]
+    },
+    {
+      "name": "Fresh HUD without Game Over",
+      "passed": true,
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "name": "Mouse cursor restored for gameplay",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Player movement available",
+      "passed": true,
+      "actual": "<MovementMode.MOVE_WALKING: 1>",
+      "expected": "<MovementMode.MOVE_WALKING: 1>"
+    }
+  ],
+  "invoked": "button OnClicked broadcast",
+  "passed": true
+}

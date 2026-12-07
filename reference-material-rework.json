@@ -1,0 +1,10 @@
+{
+  "materials": [
+    "M_Facility_Wall_WorldScale",
+    "M_Facility_Floor_WorldScale",
+    "M_Lab_Equipment_Charcoal",
+    "M_Lab_Brushed_Alloy",
+    "M_R01_Aged_Concrete"
+  ],
+  "bevel_doc": "X.apply_mesh_polygroup_bevel(target_mesh, options, debug=None) -> DynamicMesh\r\nApply a Mesh Bevel operation to all PolyGroup Edges.\r\n\r\nArgs:\r\n    target_mesh (DynamicMesh): \r\n    options (GeometryScriptMeshBevelOptions): \r\n    debug (GeometryScriptDebug): \r\n\r\nReturns:\r\n    DynamicMesh:"
+}

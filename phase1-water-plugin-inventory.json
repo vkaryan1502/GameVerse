@@ -1,0 +1,650 @@
+{
+  "count": 247,
+  "materials": [
+    {
+      "path": "/Water/Caustics/Materials/Functions/CausticsBaseMeshPreview_VS",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/MPC/MPC_Water",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEC3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialParameterCollection\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterZoneData",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF7F3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/SampleBakedFluidSimulation",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF863C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/HighQualityTextureFiltering",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterBodyData",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDB3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/Wetness",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFED3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/CausticsBaseMesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE53C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/DefaultPhysMat",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC73C) {package_name: \"/Script/PhysicsCore\", asset_name: \"PhysicalMaterial\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Debug/DebugTilingTexture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC8BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Debug/DebugWaterTime",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD3BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Debug/LF",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCFBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/GetDistortionUV",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCCBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/GetGerstnerWaves",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC93C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_GerstnerWaves",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFAC3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_GerstnerWaves_PreviewOnly",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_Static",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE5BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_SubUVAnimation",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDABC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_SubUVAnimation_Depth",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEDBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_Volumetric",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE0BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Functions/WaterCaustics_Volumetric_Fluidsim",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8C3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/CausticsMeshScatter",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC7BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/CausticsMeshScatter_UseTexture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5BBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/CausticsPreview",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEA3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/Caustics_SubUV_Frame_Copy",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD8BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/DownsampleMax",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDBBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/DownsampleRT",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF27BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/ExtractTilingTextureFromOverscan",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE23C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/GenerateSpectrumTable",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF753C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/ModulateLuminance",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEFBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/NormalizeLuminance",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFECBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Generation/RenderTilingWaterNormal",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD03C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/LightFunctions/lf-05",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE4BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/LightFunctions/M_Caustics_LightFunction_SubUV",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/LightFunctions/M_Caustics_LightFunction_Sun",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/CausticsBaseMesh_NoVS",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC63C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/WaterCausticsPreview",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/WaterCausticsPreview_Analytical",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8CBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/WaterCausticsPreview_NoCaustics",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE4BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/WaterCausticsPreview_SubUV",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD03C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Caustics/Materials/Preview/WaterCausticsPreview_Texture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFECBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Effects/Niagara/Shoreline/Materials/Shoreline",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEDBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/M_Fluid_Display_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE63C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/M_OceanTest",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDA3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/M_Underside",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEBBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/M_Underwater_CrossSection_Test",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEE3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_Advect_Height_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE53C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_Advect_Height_SceneCapture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDB3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_Advect_Height_TerrainSystem",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_Advect_Velocity",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD9BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_CalcDivergence",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF863C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_ComputeNormal",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF7F3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_ComputeNormal_SceneCapture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDEBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_ComputeNormal_TerrainDepthOnly",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDFBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_ComputeNormal_TerrainSystem",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEABC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/M_GravAcceleration",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD4BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/Custom/M_Advect_Height_FoamRocks",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD83C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/Custom/M_Advect_Height_ShoreSim",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE2BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/Custom/M_Advect_Height_ShoreSim_SceneCapture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEC3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Advect/Custom/M_Advect_Velocity_ShoreSim",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE9BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Debug/M_DebugForceInfo",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE43C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Debug/M_ForceDisplay_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE9BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Debug/PerfTestNoiseMaterial",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE2BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Effects/M_Rain_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD4BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Effects/M_Rain_01_Inst",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF2E3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Effects/SimForceCapsule",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEABC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Examples/M_Simple_Water_With_Sim",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDEBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Forces/M_Fluid_Force_Skelmesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF7F3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Forces/M_Fluid_Sim_Force_Boat_Component",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE3BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Forces/M_Fluid_Sim_Force_Component",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD9BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Forces/M_Fluid_Sim_Force_Impulse",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE6BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/Fluidsim_RenderTargetWorldPosition",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/Fluidsim_WorldPosition_to_UV",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDB3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/MF_Simulation_Caustics_Test",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE53C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/PointSampleFluidSimUVs",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFED3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/PointSampleFluidSimUVs1",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEE3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/WaveFoamSim_RenderTargetWorldPosition",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5B3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Functions/WaveFoamSim_WorldPosition_to_UV",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEBBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/MPC/MPC_FluidSim",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDA3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialParameterCollection\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Seed/M_SeedWater_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE63C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Simulation/M_Fluid_Sim_01",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEB3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Simulation/M_Fluid_Sim_01_NoTerrain",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC73C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Simulation/M_Fluid_Sim_01_Reflect",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE8BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Simulation/M_RT_Normals",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEEBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/ComputeVoronoiDistance",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC6BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/CopyRT",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC8BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/MakeEdgeMask",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD3BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/M_Calc_Terrain_Intersection",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCFBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/M_Combine_Waves_Landscape",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCCBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/Materials/Utility/M_Render_Wave_Heightmap",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC93C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/WaveFoam/DrawWaveCrests",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF2C3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/WaveFoam/FoamDeltaCopy",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE5BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/FluidSimulation/WaveFoam/FoamDiffuse",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDABC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/CanvasDrawing",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEA3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/CompositeWaterBodyTexture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCA3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/FinalizeWaterTexture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD8BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/MeshBrush_Angle",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDBBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/MeshBrush_Island",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF27BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/MeshBrush_Weightmap",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE23C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/MeshBrush_Weightmap_Max",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCC3C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Brushes/MeshBrush_Width",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF753C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/CustomDepthSort",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFECBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/DebugMPC",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEFBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/DebugRefraction",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD03C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Debug_Absorption",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF773C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Debug_Absorption_SceneColor",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE4BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Debug_Waves_Z_Only",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Debug_Z_Height",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Deform_To_Terrain",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC63C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/GersterWaveRender",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Grid",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8CBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/InvisibleWater",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE4BC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Parallax",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF773C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/RenderGerstnerWaveData",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD03C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Debug/Single_Gerstner_Wave",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEFBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/CatmullRomTexture",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFECBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/ClipDynamicBounds",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF753C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/ComputeGerstnerWaves",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCC3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/ComputeWavesAttenuationFactor",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE23C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/GetWaterTime",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDBBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/GetWaveData",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD8BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/SampleFluidSimulation",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCA3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/SetWaveAttributes",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEA3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterCoefficientMask",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5BBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterHeightMappingVS",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC7BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterOpacityMaskFromDepth",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF75BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterRiverFlowmaps",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF8C3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterTextureSurface",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE0BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaterTextureWaves",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF2EBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/Water_Underside",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEDBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaveDepthFalloff",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDABC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaveDepthFalloff_Custom",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE5BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaveDepthFalloff_Overrides",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF2C3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaveDistanceFieldReaction",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC83C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WaveVelocityMask",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFAC3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WorldNormalBehindWater",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFACBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Functions/WorldPositionBehindWater",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC93C) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/HLOD/HLODWater",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCCBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/Layers/BeachFoam",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFCFBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/Layers/WaterAttributes",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD3BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialFunction\"}>"
+    },
+    {
+      "path": "/Water/Materials/MPC/MPC_GoldenWatefall",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC8BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialParameterCollection\"}>"
+    },
+    {
+      "path": "/Water/Materials/PostProcessing/MI_UnderWater_PostProcess_Volume_Custom",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC6BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/PostProcessing/MPP_Water_ChromaticAbberation",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE33C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/PostProcessing/M_UnderWater_PostProcess_Mesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFD33C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/PostProcessing/M_UnderWater_PostProcess_Volume",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFC73C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterInfo/DrawWaterInfo",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE63C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_FarMesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDA3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEBBC) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material_CustomMesh",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF5B3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material_Inst",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEE3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material_Lake",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFED3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material_Ocean",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE53C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_Material_River",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDB3C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Water_PanningTextures",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE83C) {package_name: \"/Script/Engine\", asset_name: \"Material\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/LODs/Water_Material_Lake_LOD",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE6BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/LODs/Water_Material_Ocean_LOD",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFE3BC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/LODs/Water_Material_River_LOD",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CF863C) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Transitions/Water_Material_River_To_Lake_Transition",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFEABC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    },
+    {
+      "path": "/Water/Materials/WaterSurface/Transitions/Water_Material_River_To_Ocean_Transition",
+      "class": "<Struct 'TopLevelAssetPath' (0x000001C608CFDFBC) {package_name: \"/Script/Engine\", asset_name: \"MaterialInstanceConstant\"}>"
+    }
+  ],
+  "meshes": [
+    "/Water/Meshes/LakeMesh",
+    "/Water/Meshes/RiverMesh",
+    "/Water/Caustics/Meshes/CausticPhotonMeshGrid",
+    "/Water/Caustics/Meshes/CausticsPreviewBase",
+    "/Water/Caustics/Meshes/CausticsPreviewIsland",
+    "/Water/Meshes/S_WaterPlane_256",
+    "/Water/Meshes/S_WaterPlane_FarPlane"
+  ]
+}

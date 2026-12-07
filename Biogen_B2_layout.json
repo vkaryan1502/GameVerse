@@ -1,0 +1,322 @@
+{
+  "rooms": [
+    [
+      "01 Main Entrance",
+      -240,
+      240,
+      -2450,
+      -1640,
+      -204
+    ],
+    [
+      "03 Locker and Decontamination",
+      -1050,
+      240,
+      1640,
+      2600,
+      0
+    ],
+    [
+      "04 Staff Dormitory",
+      -2700,
+      -1550,
+      1800,
+      3200,
+      0
+    ],
+    [
+      "05 Mess and Common Area",
+      -2400,
+      -650,
+      3590,
+      4630,
+      0
+    ],
+    [
+      "06 Utility and Maintenance",
+      -2800,
+      -1330,
+      -750,
+      600,
+      0
+    ],
+    [
+      "07 Medical Research",
+      840,
+      2320,
+      6160,
+      7040,
+      408
+    ],
+    [
+      "08 Water Containment",
+      620,
+      2450,
+      4660,
+      5680,
+      204
+    ],
+    [
+      "09 Chemical Storage",
+      1230,
+      2200,
+      7390,
+      8020,
+      408
+    ],
+    [
+      "10 Secondary Research Lab",
+      200,
+      1500,
+      8060,
+      9380,
+      408
+    ],
+    [
+      "11 Animal Observation",
+      -2500,
+      -560,
+      5220,
+      6820,
+      204
+    ],
+    [
+      "12 Secret Research Chamber",
+      -2500,
+      -510,
+      7340,
+      8940,
+      408
+    ],
+    [
+      "13 Equipment Workshop",
+      1290,
+      2430,
+      1600,
+      2600,
+      0
+    ],
+    [
+      "13 Workshop Support Bay",
+      1290,
+      2430,
+      2770,
+      3460,
+      0
+    ],
+    [
+      "02 Reception",
+      -900,
+      900,
+      -800,
+      800,
+      0
+    ]
+  ],
+  "connectors": [
+    [
+      "West utility connector",
+      -1330,
+      -900,
+      -370,
+      -30,
+      0
+    ],
+    [
+      "Utility to dormitory",
+      -2270,
+      -1930,
+      600,
+      1800,
+      0
+    ],
+    [
+      "Dormitory to decontamination",
+      -1550,
+      -1050,
+      2010,
+      2350,
+      0
+    ],
+    [
+      "Dormitory to mess",
+      -2180,
+      -1840,
+      3200,
+      3590,
+      0
+    ],
+    [
+      "Reception north junction",
+      -240,
+      240,
+      1160,
+      1640,
+      0
+    ],
+    [
+      "Reception service connector",
+      240,
+      950,
+      1160,
+      1500,
+      0
+    ],
+    [
+      "Service spine",
+      950,
+      1290,
+      1160,
+      4180,
+      0
+    ],
+    [
+      "Mess cross connector",
+      -650,
+      950,
+      3830,
+      4170,
+      0
+    ],
+    [
+      "Observation to water bridge",
+      -560,
+      620,
+      5320,
+      5660,
+      204
+    ],
+    [
+      "Medical to chemical connector",
+      1550,
+      1890,
+      7040,
+      7390,
+      408
+    ],
+    [
+      "Main to secondary research bridge",
+      -510,
+      200,
+      8230,
+      8570,
+      408
+    ]
+  ],
+  "stairs": [
+    [
+      "Entrance stair",
+      -240,
+      240,
+      -1640,
+      -1160,
+      -204,
+      0
+    ],
+    [
+      "Mess to observation stair",
+      -2170,
+      -1830,
+      4630,
+      5220,
+      0,
+      204
+    ],
+    [
+      "Service to water stair",
+      950,
+      1290,
+      4180,
+      4660,
+      0,
+      204
+    ],
+    [
+      "Water to medical stair",
+      1510,
+      1850,
+      5680,
+      6160,
+      204,
+      408
+    ],
+    [
+      "Observation to main research stair",
+      -1700,
+      -1300,
+      6820,
+      7340,
+      204,
+      408
+    ]
+  ],
+  "checks": {
+    "placed": {
+      "02 Connection": 3,
+      "01 Main Entrance": 5,
+      "03 Locker and Decontamination": 7,
+      "04 Staff Dormitory": 9,
+      "05 Mess and Common Area": 9,
+      "06 Utility and Maintenance": 8,
+      "07 Medical Research": 8,
+      "08 Water Containment": 9,
+      "09 Chemical Storage": 7,
+      "10 Secondary Research Lab": 7,
+      "11 Animal Observation": 9,
+      "12 Secret Research Chamber": 8,
+      "13 Equipment Workshop": 5,
+      "13 Workshop Support Bay": 5,
+      "West utility connector": 4,
+      "Utility to dormitory": 4,
+      "Dormitory to decontamination": 4,
+      "Dormitory to mess": 4,
+      "Reception north junction": 4,
+      "Reception service connector": 4,
+      "Service spine": 8,
+      "Mess cross connector": 4,
+      "Observation to water bridge": 4,
+      "Medical to chemical connector": 4,
+      "Main to secondary research bridge": 4,
+      "Entrance stair": 16,
+      "Mess to observation stair": 16,
+      "Service to water stair": 16,
+      "Water to medical stair": 16,
+      "Observation to main research stair": 16
+    },
+    "floors": {
+      "01 Main Entrance": true,
+      "03 Locker and Decontamination": true,
+      "04 Staff Dormitory": true,
+      "05 Mess and Common Area": true,
+      "06 Utility and Maintenance": true,
+      "07 Medical Research": true,
+      "08 Water Containment": true,
+      "09 Chemical Storage": true,
+      "10 Secondary Research Lab": true,
+      "11 Animal Observation": true,
+      "12 Secret Research Chamber": true,
+      "13 Equipment Workshop": true,
+      "13 Workshop Support Bay": true,
+      "West utility connector": true,
+      "Utility to dormitory": true,
+      "Dormitory to decontamination": true,
+      "Dormitory to mess": true,
+      "Reception north junction": true,
+      "Reception service connector": true,
+      "Service spine": true,
+      "Mess cross connector": true,
+      "Observation to water bridge": true,
+      "Medical to chemical connector": true,
+      "Main to secondary research bridge": true
+    },
+    "stairs": {
+      "Entrance stair": 12,
+      "Mess to observation stair": 12,
+      "Service to water stair": 12,
+      "Water to medical stair": 12,
+      "Observation to main research stair": 12
+    },
+    "west_clear": true,
+    "saved": true
+  }
+}

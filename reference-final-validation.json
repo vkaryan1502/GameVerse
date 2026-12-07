@@ -1,0 +1,88 @@
+{
+  "total_actors": 5939,
+  "rooms": {
+    "01": 602,
+    "02": 168,
+    "03": 688,
+    "04": 131,
+    "05": 421,
+    "06": 168,
+    "07": 241,
+    "08": 177,
+    "09": 151,
+    "10": 227,
+    "11": 168,
+    "12": 157,
+    "13": 83,
+    "14": 130,
+    "15": 490,
+    "16": 138,
+    "17": 155,
+    "18": 114
+  },
+  "protected_layout_changes": [],
+  "protected_layout_checked": 616,
+  "architecture_collision_errors": [],
+  "missing_meshes": [],
+  "missing_materials": [],
+  "door_states": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/StarterContent/Props/SM_Door.SM_Door"
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/StarterContent/Props/SM_Door.SM_Door"
+    },
+    {
+      "label": "R15_A_Security_Door",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/StarterContent/Props/SM_Door.SM_Door"
+    },
+    {
+      "label": "R17_NW_Isolation_Door",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Reinforced_Isolation_Bar_Door.SM_SM_Reinforced_Isolation_Bar_Door"
+    },
+    {
+      "label": "R17_NE_Isolation_Door",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Reinforced_Isolation_Bar_Door.SM_SM_Reinforced_Isolation_Bar_Door"
+    },
+    {
+      "label": "R17_SW_Isolation_Door",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Reinforced_Isolation_Bar_Door.SM_SM_Reinforced_Isolation_Bar_Door"
+    },
+    {
+      "label": "R17_SE_Isolation_Door",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Reinforced_Isolation_Bar_Door.SM_SM_Reinforced_Isolation_Bar_Door"
+    },
+    {
+      "label": "R18_Lower_Exit_Gate",
+      "open": false,
+      "locked": false,
+      "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Industrial_Exit_Grille_Door.SM_SM_Industrial_Exit_Grille_Door"
+    }
+  ],
+  "light_counts": {
+    "point": 100,
+    "spot": 111
+  },
+  "player_tests_passed": 29,
+  "navigation_floor_count": 31,
+  "all_navigation_complete": true,
+  "door_mesh_runtime_passed": true,
+  "saved": true,
+  "dirty_maps": []
+}

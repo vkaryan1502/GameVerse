@@ -1,0 +1,18 @@
+{
+  "initialized": true,
+  "constructed": true,
+  "initial_visible": false,
+  "after_toggle": true,
+  "root_visibility": "<SlateVisibility.HIT_TEST_INVISIBLE: 3>",
+  "marker": [
+    211.8000030517578,
+    191.0
+  ],
+  "player": [
+    -1500.0,
+    -6000.0,
+    812.229133605957
+  ],
+  "hud_status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "player_status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

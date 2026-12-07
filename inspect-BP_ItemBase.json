@@ -1,0 +1,26 @@
+{
+  "variables": [
+    "ItemData"
+  ],
+  "defaults": "{\"ItemData\":{\"itemId\":\"None\",\"displayName\":\"\",\"itemType\":\"Keycard\",\"quantity\":1,\"canStack\":true,\"icon\":\"None\"}}",
+  "graphs": [
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:UserConstructionScript"
+      },
+      "dsl": "(fn ConstructionScript ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:PickupItem"
+      },
+      "dsl": "(fn PickupItem (Player)\n  (bind _success (ListView|AddItem (Actor|GetComponentByClass Player \"/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C\") (Variables|Default|GetItemData)))\n  (return _success))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:EventGraph"
+      },
+      "dsl": "(event EventBeginPlay)\n\n(event Collision|EventActorBeginOverlap (OtherActor))\n\n(event EventTick (DeltaSeconds))\n\n(event EventInteract (Interactor)\n  (bind _asbp_player (Utilities|Casting|CastToBP_Player Interactor))\n  (CallFunction|PickupItem _asbp_player)\n  (Actor|DestroyActor))\n"
+    }
+  ]
+}

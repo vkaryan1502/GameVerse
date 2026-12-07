@@ -1,0 +1,21 @@
+(event UserInterface|EventPreConstruct (IsDesignTime))
+
+(event UserInterface|EventConstruct
+  (CallFunction|InitializeHUD))
+
+(event UserInterface|EventTick (MyGeometry InDeltaTime))
+
+(event UserInterface|EventDestruct
+  (bind _self self)
+  (Utilities|Time|ClearTimerbyFunctionName _self "ClearInventoryFeedback")
+  (Utilities|Time|ClearTimerbyFunctionName _self "InitializeHUD")
+  (Utilities|Time|ClearTimerbyFunctionName _self "ClearDamageFeedback")
+  (if (Variables|Default|GetHUDInitialized)
+    (Default|UnbindEventfromOnVitalsChanged (Variables|Default|GetPlayerReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnStaminaChanged (Variables|Default|GetStaminaReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnInventoryChanged (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnMissionChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnTimeChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnInventoryFeedback (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))
+    (Variables|Default|SetHUDInitialized false)))
+

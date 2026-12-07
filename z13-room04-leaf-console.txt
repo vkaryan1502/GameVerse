@@ -1,0 +1,192 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Mode=ValidatePlatforms -OutputSDKs  -AllPlatforms  -project="C:/Users/vk285/Documents/Shadow_Escape/ShadowEscape.uproject" -log="C:/Users/vk285/Documents/Shadow_Escape/Saved/Logs/AutoSDKInfo.txt" -verbose -timestamps
+Log file: C:\Users\vk285\Documents\Shadow_Escape\Saved\Logs\AutoSDKInfo.txt
+##PlatformValidate: Win64 VALID 10.0.22621.0
+##PlatformValidate: Mac INVALID 26.1.1
+##PlatformValidate: IOS INVALID 26.1.1
+##PlatformValidate: Android INVALID r27c
+##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+##PlatformValidate: TVOS INVALID 26.1.1
+##PlatformValidate: VisionOS INVALID <UNKNOWN>
+Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+Trace written to file C:\Users\vk285\AppData\Local\UnrealBuildTool\Trace.uba with size 347b
+[2026.11.01-18.23.39:678][  0]LogInit: Display: Running engine for game: ShadowEscape
+[2026.11.01-18.23.39:678][  0]LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+[2026.11.01-18.23.39:678][  0]LogTrace: Display: Control listening on port 33949
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : platform="Windows"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : config="Development"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.8-CL-58902052"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : engineversion="5.8.4-58902052+++UE5+Release-5.8"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.8.4"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : os="Windows 11 (25H2) [10.0.26200.9711] "
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|12th Gen Intel(R) Core(TM) i5-12500H"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : asan="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : compacttset="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : commandline="" C:/Users/vk285/Documents/Shadow_Escape/ShadowEscape.uproject -run=pythonscript -script=C:\Users\vk285\AppData\Local\Temp\codex-r04-leaf.py -nullrhi -unattended -nosplash -nosound""
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : loginid="7e09bc5f4b5b464ab4cbfec69c5d3d6c"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : llm="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : zenstreaming="0"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+[2026.11.01-18.23.39:678][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+[2026.11.01-18.23.39:678][  0]LogAudio: Display: Audio Device Manager not initializing due to all audio being disabled. If this is not intentional, please check command line arguments for "-nosound".
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading IOS ini files took 0.14 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading Android ini files took 0.14 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading VulkanPC ini files took 0.14 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading Mac ini files took 0.14 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading Windows ini files took 0.17 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading Unix ini files took 0.17 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading VisionOS ini files took 0.17 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading TVOS ini files took 0.17 seconds
+[2026.11.01-18.23.39:678][  0]LogConfig: Display: Loading Linux ini files took 0.18 seconds
+[2026.11.01-18.23.39:678][  0]LogAsyncCompilation: Display: MemorySharingInfo: UsedMemory=318MiB, MaxMemoryAvailable=30956MiB
+[2026.11.01-18.23.39:678][  0]RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+[2026.11.01-18.23.39:678][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+[2026.11.01-18.23.39:678][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+[2026.11.01-18.23.39:678][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+[2026.11.01-18.23.39:678][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Log is disabled for this application
+[2026.11.01-18.23.39:678][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.CSV is disabled for this application
+[2026.11.01-18.23.39:679][  0]LogAnalytics: Display: Provider StudioTelemetry.Provider.Horde is disabled for this application
+[2026.11.01-18.23.39:679][  0]LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false
+[2026.11.01-18.23.39:679][  0]LogHAL: Display: Platform has ~ 8 GB [8259358720 / 8589934592 / 8], which maps to Default [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.11.01-18.23.39:679][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.11.01-18.23.39:679][  0]LogObj: Display: Attempting to load config data for Default__DownlinkBandwidthManagerConfig before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.11.01-18.23.40:620][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="Null"
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : rhiname="Null"
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : gpu=""
+[2026.11.01-18.23.41:359][  0]LogCsvProfiler: Display: Metadata set : gpudriver=""
+[2026.11.01-18.23.41:413][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.11.01-18.23.41:413][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.11.01-18.23.41:413][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.11.01-18.23.41:413][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.11.01-18.23.41:413][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.11.01-18.23.41:413][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.16
+[2026.11.01-18.23.41:413][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.16.dll
+[2026.11.01-18.23.41:419][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.11.01-18.23.41:419][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.11.01-18.23.41:565][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Android'
+[2026.11.01-18.23.41:633][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'IOS'
+[2026.11.01-18.23.41:707][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Linux'
+[2026.11.01-18.23.41:786][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'Mac'
+[2026.11.01-18.23.41:793][  0]LogTargetPlatformManager: Display: Failed to SetupSDK for platform 'TVOS'
+[2026.11.01-18.23.41:872][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.11.01-18.23.41:872][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.11.01-18.23.41:872][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.11.01-18.23.41:872][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.11.01-18.23.41:872][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.11.01-18.23.41:896][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.11.01-18.23.42:623][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1666 MiB)
+[2026.11.01-18.23.42:642][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/zen.exe service status'.
+[2026.11.01-18.23.43:132][  0]LogZenServiceInstance: Display: Writing plugin version info to 'C:/Users/vk285/AppData/Local/UnrealEngine/Common/Zen/Install/zen_plugin_versions.json'
+[2026.11.01-18.23.43:135][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/vk285/AppData/Local/UnrealEngine/5.8/Saved/Zen/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.01-18.23.43:137][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/vk285/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.8.13-202605190912-windows-x64-release-094f62c2'
+[2026.11.01-18.23.43:137][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/vk285/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.11.01-18.23.43:830][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.11.01-18.23.43:866][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc. Status: OK!.
+[2026.11.01-18.23.43:937][  0]LogDerivedDataCache: Display: C:/Users/vk285/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.17ms. RandomReadSpeed=35.18MBs, RandomWriteSpeed=23.83MBs. Assigned SpeedClass 'Local'
+[2026.11.01-18.23.43:952][  0]LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+[2026.11.01-18.23.43:952][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.11.01-18.23.43:952][  0]LogShaderCompilers: Display: Using 13 local workers for shader compilation
+[2026.11.01-18.23.44:103][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/vk285/Documents/Shadow_Escape/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.11.01-18.23.44:105][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.11.01-18.23.46:342][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.11.01-18.23.47:432][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.11.01-18.23.47:432][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.11.01-18.23.47:549][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.11.01-18.23.47:579][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.01-18.23.47:686][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: Final (cook).
+[2026.11.01-18.23.47:686][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.11.01-18.23.47:686][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.11.01-18.23.47:865][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.11.01-18.23.47:865][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.11.01-18.23.47:865][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.11.01-18.23.47:865][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.11.01-18.23.48:840][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Users/vk285/Documents/Shadow_Escape/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.11.01-18.23.48:841][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
+[2026.11.01-18.23.48:841][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.11.01-18.23.48:841][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.11.01-18.23.49:366][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.11.01-18.23.49:384][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 17.522 ms
+[2026.11.01-18.23.50:266][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.11.01-18.23.50:282][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.11.01-18.23.53:847][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.01-18.23.53:847][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.11.01-18.23.56:956][  0]LogAssetEditorSubsystem: Display: Something went wrong while loading recent assets! Num Recent Assets  = 30, Num Recent Asset Editors = 29
+[2026.11.01-18.23.56:984][  0]LogToolsetRegistry: Display: Registering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.11.01-18.23.57:134][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PreLoad): 1 .ref files found, 1 referenced binaries
+[2026.11.01-18.23.57:135][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.11.01-18.23.57:136][  0]LogAssetRegistry: Display: FindShardedCacheFiles: 1 via .ref, 0 via migration fallback, 1 total
+[2026.11.01-18.23.57:136][  0]LogAssetRegistry: Display: LoadCacheFiles: loading 1 cache files, memory-mapping=enabled
+[2026.11.01-18.23.57:518][  0]LogAssetRegistry: Display: Asset registry cache read as 138.1 MiB from ../../../../../../Users/vk285/Documents/Shadow_Escape/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_D77329A14767005D347DE4B608C495F8.bin (memory-mapped=yes)
+[2026.11.01-18.23.57:519][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.385s loading caches from ../../../../../../Users/vk285/Documents/Shadow_Escape/Intermediate/CachedAssetRegistry.
+[2026.11.01-18.23.57:791][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.11.01-18.23.58:284][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.11.01-18.23.58:996][  0]LogCsvProfiler: Display: Metadata set : raytracing="0"
+[2026.11.01-18.23.59:742][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.EditorAppToolset
+[2026.11.01-18.23.59:743][  0]LogToolsetRegistry: Display: Registering Toolset EditorToolset.LogsToolset
+[2026.11.01-18.23.59:892][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Experimental/Toolsets/EditorToolset/Content/Python/init_unreal.py... started...
+[2026.11.01-18.24.00:347][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.actor.ActorTools
+[2026.11.01-18.24.00:349][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.asset.AssetTools
+[2026.11.01-18.24.00:364][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.blueprint.BlueprintTools
+[2026.11.01-18.24.00:365][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.curve_table.CurveTableTools
+[2026.11.01-18.24.00:365][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.data_asset.DataAssetTools
+[2026.11.01-18.24.00:367][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.data_table.DataTableTools
+[2026.11.01-18.24.00:371][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.material.MaterialTools
+[2026.11.01-18.24.00:374][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.material_instance.MaterialInstanceTools
+[2026.11.01-18.24.00:375][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.object.ObjectTools
+[2026.11.01-18.24.00:378][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.primitive.PrimitiveTools
+[2026.11.01-18.24.00:383][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.scene.SceneTools
+[2026.11.01-18.24.00:388][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.skeletal_mesh.SkeletalMeshTools
+[2026.11.01-18.24.00:391][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.static_mesh.StaticMeshTools
+[2026.11.01-18.24.00:392][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.string_table.StringTableTools
+[2026.11.01-18.24.00:392][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.programmatic.ProgrammaticToolset
+[2026.11.01-18.24.00:392][  0]LogToolsetRegistry: Display: Registering Toolset editor_toolset.toolsets.texture.TextureTools
+[2026.11.01-18.24.00:392][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Experimental/Toolsets/EditorToolset/Content/Python/init_unreal.py... took 500.450 ms
+[2026.11.01-18.24.00:393][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Experimental/ToolsetRegistry/Content/Python/init_unreal.py... started...
+[2026.11.01-18.24.00:440][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Experimental/ToolsetRegistry/Content/Python/init_unreal.py... took 46.569 ms (total: 547.019 ms)
+[2026.11.01-18.24.00:440][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... started...
+[2026.11.01-18.24.00:452][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... took 11.686 ms (total: 558.706 ms)
+[2026.11.01-18.24.00:452][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2026.11.01-18.24.00:509][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 58.055 ms (total: 616.761 ms)
+[2026.11.01-18.24.00:510][  0]LogPythonScriptCommandlet: Display: Running Python script: C:\Users\vk285\AppData\Local\Temp\codex-r04-leaf.py
+[2026.11.01-18.24.00:530][  0]LogUObjectGlobals: Warning: Failed to find object 'Object /Game/Maps/Underground_City_Geometry/SM_R04_Reinforced_Storage_Leaf'
+[2026.11.01-18.24.00:591][  0]LogStaticMesh: Display: Building static mesh SM_R04_Reinforced_Storage_Leaf (Required Memory Estimate: 0.146399 MB)...
+[2026.11.01-18.24.00:602][  0]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/Maps/Underground_City_Geometry/SM_R04_Reinforced_Storage_Leaf) ...
+[2026.11.01-18.24.00:863][  0]LogSourceControl: Display: Uncontrolled Changelist persistency file loaded ../../../../../../Users/vk285/Documents/Shadow_Escape/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.01-18.24.05:706][  0]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 288.835938 MiB 
+[2026.11.01-18.24.05:707][  0]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 288.382812 MiB 
+[2026.11.01-18.24.06:427][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Interactions/Takedowns/PSD_Interaction_takedown_Walk.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Interactions/Takedowns/PSD_Interaction_takedown_stand.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/MotionMatchingData/Databases/PSD_Ragdoll.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Interactions/Tackle/PSD_Interaction_Tackle.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Ragdoll/CHT_GetUpMontages.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Interactions/Takedowns/PSD_Interaction_takedown_Run.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:428][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Traversal/CHT_TraversalMontages_Mover.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:429][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/Interactions/Shoves/PSD_Interaction_Shove.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.06:430][  0]LogAssetRegistry: Display: Package C:/Users/vk285/Documents/Shadow_Escape/Content/Animations/Animations/ExperimentalStateMachineData/CHT_MoverCharacterAnimations_PoseMatch.uasset uses an unknown custom version and cannot be loaded for the AssetRegistry
+[2026.11.01-18.24.07:443][  0]LogPythonScriptCommandlet: Display: Python script executed successfully
+[2026.11.01-18.24.07:444][  0]LogInit: Display: 
+[2026.11.01-18.24.07:444][  0]LogInit: Display: Warning/Error Summary (Unique only)
+[2026.11.01-18.24.07:444][  0]LogInit: Display: -----------------------------------
+[2026.11.01-18.24.07:444][  0]LogInit: Display: LogUObjectGlobals: Warning: Failed to find object 'Object /Game/Maps/Underground_City_Geometry/SM_R04_Reinforced_Storage_Leaf'
+[2026.11.01-18.24.07:444][  0]LogInit: Display: 
+[2026.11.01-18.24.07:444][  0]LogInit: Display: Success - 0 error(s), 1 warning(s)
+[2026.11.01-18.24.07:444][  0]LogInit: Display: 
+
+Execution of commandlet took:  7.56 seconds, PeakPhysMemoryMB=876 MB, PeakVirtMemoryMB=1786 MB
+[2026.11.01-18.24.07:613][  0]LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.11.01-18.24.08:313][  0]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/blueprint_PY.ContainerType' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.01-18.24.08:313][  0]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/material_instance_PY.MaterialParameterType' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.01-18.24.08:313][  0]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.01-18.24.08:399][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.11.01-18.24.08:400][  0]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.11.01-18.24.09:963][  0]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.11.01-18.24.10:309][  0]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/vk285/Documents/Shadow_Escape/Saved/SourceControl/UncontrolledChangelists.json

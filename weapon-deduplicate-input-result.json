@@ -1,0 +1,13 @@
+{
+  "IA_FirePistol": {
+    "before": 5,
+    "removed": 4,
+    "after": 1
+  },
+  "IA_ReloadPistol": {
+    "before": 5,
+    "removed": 4,
+    "after": 1
+  },
+  "saved": true
+}

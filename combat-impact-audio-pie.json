@@ -1,0 +1,7 @@
+{
+  "player fires": true,
+  "guard damaged": true,
+  "guard fires": true,
+  "player damaged": true,
+  "takedown guard defeated": true
+}

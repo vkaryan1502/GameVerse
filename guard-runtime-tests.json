@@ -1,0 +1,248 @@
+{
+  "tests": [
+    {
+      "name": "Unobstructed in-cone visibility",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Distant detection accumulates gradually",
+      "passed": true,
+      "actual": 20,
+      "expected": 20.0
+    },
+    {
+      "name": "Suspicion threshold state",
+      "passed": true,
+      "actual": "Suspicious",
+      "expected": "Suspicious"
+    },
+    {
+      "name": "Sustained visibility acquires chase",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        "Chase"
+      ],
+      "expected": [
+        true,
+        true,
+        "Chase"
+      ]
+    },
+    {
+      "name": "Loss of sight clears current target but retains memory",
+      "passed": true,
+      "actual": [
+        true,
+        false,
+        true
+      ],
+      "expected": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Detection hysteresis remains latched above release",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Reacquisition resumes chase",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Visible near-range instant detection",
+      "passed": true,
+      "actual": 100,
+      "expected": 100.0
+    },
+    {
+      "name": "Near range still respects field of view",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Sight range enforced",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Existing concealment flag respected",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Crouching reduces detection",
+      "passed": true,
+      "actual": 0.45,
+      "expected": 0.45
+    },
+    {
+      "name": "Solid wall blocks sight",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Wall prevents detection gain",
+      "passed": true,
+      "actual": 0,
+      "expected": 0.0
+    },
+    {
+      "name": "Valid attack starts",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Windup does not immediately damage",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "Hit uses existing player health",
+      "passed": true,
+      "actual": 80.0,
+      "expected": 80.0
+    },
+    {
+      "name": "One hit maximum per attack",
+      "passed": true,
+      "actual": 80.0,
+      "expected": 80.0
+    },
+    {
+      "name": "Attack cannot restart during recovery",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Attack cooldown persists after cancellation",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Leaving range during windup prevents damage",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "Wall inserted during windup prevents damage",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "Facing revalidated at hit",
+      "passed": true,
+      "actual": 100.0,
+      "expected": 100.0
+    },
+    {
+      "name": "Unseen subthreshold detection decays gradually",
+      "passed": true,
+      "actual": 16.5,
+      "expected": 16.5
+    },
+    {
+      "name": "Search timeout clears memory",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Patrol Blackboard keys remain independent",
+      "passed": true,
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Detection state remains independent",
+      "passed": true,
+      "actual": 13.0,
+      "expected": 13.0
+    },
+    {
+      "name": "Assigned patrol route preserved",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Search point generation bounded",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Search candidate uniqueness",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Player defeat stops attack and clears target",
+      "passed": true,
+      "actual": [
+        false,
+        true,
+        false
+      ],
+      "expected": [
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "mode": "PIE Blueprint functions; deterministic boundary checks within one editor frame",
+  "controller_class": "/Game/Blueprints/AI/Controller/BP_GuardAIController.BP_GuardAIController_C",
+  "guard": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_7",
+  "route_count": 3,
+  "generated_search_points": [
+    {
+      "x": 365.397819672621,
+      "y": -518.8002916299166,
+      "z": 21.085455618504284
+    },
+    {
+      "x": -401.41937206356556,
+      "y": -650.0597397960491,
+      "z": 21.085455618504284
+    },
+    {
+      "x": 157.22603877870253,
+      "y": -301.61098777135174,
+      "z": 21.085455618504284
+    },
+    {
+      "x": 32.48023470736568,
+      "y": 197.79413178389166,
+      "z": 21.085455618504284
+    }
+  ],
+  "passed": 31,
+  "total": 31
+}

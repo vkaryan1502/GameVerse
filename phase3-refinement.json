@@ -1,0 +1,22 @@
+{
+  "material_errors": [],
+  "walls_changed": [
+    "Wall_Elevated_Main_Chamber_017_A_B",
+    "Wall_Elevated_Main_Chamber_016_A_B",
+    "Wall_Elevated_Main_Chamber_019_A",
+    "Wall_Elevated_Main_Chamber_017_A_A",
+    "Wall_Elevated_Main_Chamber_016_B_B",
+    "Wall_Elevated_Main_Chamber_016_B_A",
+    "Wall_Elevated_Main_Chamber_173_A",
+    "Wall_Elevated_Main_Chamber_019_B",
+    "Wall_Elevated_Main_Chamber_017_B_A",
+    "Wall_Elevated_Main_Chamber_172_A",
+    "Wall_Elevated_Main_Chamber_173_B",
+    "Wall_Elevated_Main_Chamber_172_B",
+    "Wall_Elevated_Main_Chamber_018_B",
+    "Wall_Elevated_Main_Chamber_016_A_A",
+    "Wall_Elevated_Main_Chamber_018_A",
+    "Wall_Elevated_Main_Chamber_017_B_B"
+  ],
+  "bounds": []
+}

@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 40,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "run() must return a dict[str, Any], returned str"
+      }
+    ],
+    "isError": true
+  }
+}

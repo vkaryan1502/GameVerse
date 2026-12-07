@@ -1,0 +1,50 @@
+{
+  "worktop_support": {
+    "Visitor reception monitor 1": [
+      -267,
+      -298,
+      76.57
+    ],
+    "Visitor reception monitor 2": [
+      -192,
+      -298,
+      74.86
+    ],
+    "Visitor registration keyboard": [
+      -235,
+      -308,
+      76.57
+    ],
+    "Visitor registration mouse": [
+      -207,
+      -304,
+      76.57
+    ],
+    "Visitor reception visitor paperwork": [
+      -284,
+      -286,
+      76.57
+    ],
+    "Visitor registration phone": [
+      -171,
+      -282,
+      76.57
+    ]
+  },
+  "floor_support": {
+    "-1080": true,
+    "-940": true,
+    "-770": true,
+    "-460": true,
+    "0": true,
+    "460": true,
+    "770": true,
+    "940": true,
+    "1080": true
+  },
+  "walking_strip": {
+    "-45": false,
+    "0": false,
+    "45": false
+  }
+}

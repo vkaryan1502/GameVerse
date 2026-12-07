@@ -1,0 +1,187 @@
+{
+  "floor_center_checks": [
+    {
+      "floor": "Floor_Sleeping_Cell_NW",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SW",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_Crosspassage",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Upper_Main",
+      "surface_z_cm": 720.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Right_South",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_East_Hall_Down_Link",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_East_South_Wing",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_NE",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SE",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Central_Chamber",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Right_Upper_Nook",
+      "surface_z_cm": 540.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Left_Middle_Link",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_Main",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Middle_Lower_Across",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_North_East_Recess",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Left_Middle_Chamber",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_West_North_Wing",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Central_Hall",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Right_Spine",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Right_North_Link",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Right_North",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_West_Chamber",
+      "surface_z_cm": 180.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Upper_Right_Annex",
+      "surface_z_cm": 900.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_West_South_Wing",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_North_West_Recess",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Right_Main_Chamber",
+      "surface_z_cm": 180.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Hall_East_North_Wing",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Sleeping_East_Vestibule",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Central_West_Spine",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Lower_Right_South_Link",
+      "surface_z_cm": 0.0,
+      "center_headroom_cm": 500.0
+    },
+    {
+      "floor": "Floor_Right_Upper_Chamber",
+      "surface_z_cm": 360.0,
+      "center_headroom_cm": 500.0
+    }
+  ],
+  "floor_surfaces_cm": [
+    0.0,
+    180.0,
+    360.0,
+    540.0,
+    720.0,
+    900.0
+  ],
+  "wall_heights": {
+    "500.0": 319,
+    "540.0": 48
+  },
+  "collision_modes": {
+    "<CollisionEnabled.QUERY_AND_PHYSICS: 3>": 609
+  },
+  "stair_groups": [
+    "Underground_City/Stairs/East_Hall_Across_Link",
+    "Underground_City/Stairs/Entrance_Steps",
+    "Underground_City/Stairs/Left_Middle_South_Link",
+    "Underground_City/Stairs/Lower_West_East_Link",
+    "Underground_City/Stairs/Main_Stair_Plan_Link",
+    "Underground_City/Stairs/Right_Main_South_Link",
+    "Underground_City/Stairs/Right_Upper_Link",
+    "Underground_City/Stairs/Right_Upper_Nook_Link",
+    "Underground_City/Stairs/Sleeping_Entry",
+    "Underground_City/Stairs/Sleeping_South_Link",
+    "Underground_City/Stairs/Upper_Annex_Link"
+  ]
+}

@@ -1,0 +1,3209 @@
+{
+  "samples": [
+    {
+      "time": 0.04,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -6.97,
+        "y": -979.22,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 0.315,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -14.14,
+        "y": -947.44,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 0.576,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -24.48,
+        "y": -901.63,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 0.826,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -34.41,
+        "y": -857.65,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 1.092,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -44.92,
+        "y": -811.08,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 1.358,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -55.49,
+        "y": -764.26,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 1.615,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -65.67,
+        "y": -719.16,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 1.883,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -76.28,
+        "y": -672.15,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 2.134,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -86.24,
+        "y": -628.03,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 2.39,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -96.39,
+        "y": -583.05,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 2.668,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -107.39,
+        "y": -534.31,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 2.947,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -118.47,
+        "y": -485.26,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 3.201,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -128.52,
+        "y": -440.72,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 3.455,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -138.59,
+        "y": -396.09,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 3.731,
+      "phase": "patrol",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -149.53,
+        "y": -347.63,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 4.008,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -160.49,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 4.258,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -149.73,
+        "y": -280.14,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 4.534,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -80.89,
+        "y": -285.59,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 4.808,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 5.076,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 5.347,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 5.599,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 5.855,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 6.107,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 6.363,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 6.622,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -26.78,
+        "y": -289.88,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": true,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 6.874,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": -25.33,
+        "y": -289.87,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 7.137,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 19.85,
+        "y": -289.73,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 7.397,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 66.77,
+        "y": -289.59,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 7.674,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 116.55,
+        "y": -289.43,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 7.925,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 161.73,
+        "y": -289.29,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 8.197,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 210.7,
+        "y": -289.14,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 8.463,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 258.56,
+        "y": -288.99,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 8.722,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 8.974,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 9.246,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 9.497,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 9.765,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 10.037,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 10.291,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 10.565,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 305.26,
+        "y": -288.85,
+        "z": 109.65
+      },
+      "index": 1,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD3F90AF00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 10.836,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 304.64,
+        "y": -290.24,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 11.104,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 285.89,
+        "y": -332.32,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 11.354,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 267.57,
+        "y": -373.42,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 11.629,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 247.41,
+        "y": -418.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 11.888,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 228.4,
+        "y": -461.31,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 12.138,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 210.07,
+        "y": -502.43,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 12.39,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 191.65,
+        "y": -543.76,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 12.655,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 172.23,
+        "y": -587.33,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 12.93,
+      "phase": "hearing",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 152.06,
+        "y": -632.58,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 13.189,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 13.444,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 13.718,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 13.987,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 14.253,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 14.516,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 14.771,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 15.044,
+      "phase": "search",
+      "state": "Investigate",
+      "location": {
+        "x": 142.93,
+        "y": -653.07,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 15.318,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 122.92,
+        "y": -681.97,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 15.575,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 86.24,
+        "y": -734.91,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 15.849,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 47.25,
+        "y": -791.22,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 16.124,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 8.15,
+        "y": -847.67,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 16.377,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -27.92,
+        "y": -899.75,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 16.655,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -67.43,
+        "y": -956.79,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 16.928,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -80.05,
+        "y": -975.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 17.198,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -80.05,
+        "y": -975.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 17.472,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -80.05,
+        "y": -975.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 17.728,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -80.05,
+        "y": -975.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 18.004,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -80.05,
+        "y": -975.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 18.279,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -70.77,
+        "y": -963.0,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 18.531,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -32.29,
+        "y": -913.15,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 18.789,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 7.24,
+        "y": -861.94,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 19.043,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 46.02,
+        "y": -811.7,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 19.323,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 88.71,
+        "y": -756.4,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 19.574,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 127.07,
+        "y": -706.7,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 19.826,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 165.66,
+        "y": -656.71,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 20.098,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 207.2,
+        "y": -602.89,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 20.369,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 248.57,
+        "y": -549.3,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 20.647,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 277.92,
+        "y": -511.28,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 20.918,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 277.92,
+        "y": -511.28,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 21.186,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 277.92,
+        "y": -511.28,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 1,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 21.462,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 236.94,
+        "y": -539.91,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 21.712,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 185.68,
+        "y": -575.73,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 21.987,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 129.42,
+        "y": -615.05,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 22.26,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 73.46,
+        "y": -654.15,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 22.512,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 21.76,
+        "y": -690.28,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 22.77,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -31.07,
+        "y": -727.2,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 23.046,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -76.09,
+        "y": -758.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 23.321,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -76.09,
+        "y": -758.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 23.597,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -76.09,
+        "y": -758.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 23.872,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -76.09,
+        "y": -758.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 24.141,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -76.09,
+        "y": -758.66,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 2,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 24.411,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": -61.11,
+        "y": -760.83,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 24.668,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 2.47,
+        "y": -770.02,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 24.918,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 64.35,
+        "y": -778.97,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 25.171,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 126.78,
+        "y": -788.0,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 25.421,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 188.76,
+        "y": -796.96,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 25.674,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 251.35,
+        "y": -806.01,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 25.93,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 314.66,
+        "y": -815.17,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 26.205,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 382.62,
+        "y": -825.0,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 26.471,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 448.43,
+        "y": -834.51,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 26.746,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 516.47,
+        "y": -844.35,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 27.021,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 568.93,
+        "y": -851.94,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 27.28,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 568.93,
+        "y": -851.94,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 3,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 27.542,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 568.93,
+        "y": -851.94,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 4,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 27.793,
+      "phase": "search",
+      "state": "Search",
+      "location": {
+        "x": 568.93,
+        "y": -851.94,
+        "z": 109.65
+      },
+      "index": 2,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD3F908C00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": true,
+      "search_index": 4,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 28.062,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 567.91,
+        "y": -850.8,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 28.338,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 536.17,
+        "y": -815.28,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 28.613,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 503.2,
+        "y": -778.38,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 28.872,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 472.06,
+        "y": -743.53,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 29.123,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 441.94,
+        "y": -709.82,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 29.377,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 411.53,
+        "y": -675.79,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 29.65,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 378.72,
+        "y": -639.07,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 29.903,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 348.43,
+        "y": -605.17,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 30.154,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 318.34,
+        "y": -571.5,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 30.429,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 285.39,
+        "y": -534.61,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 30.68,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 255.28,
+        "y": -500.92,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 30.944,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 223.61,
+        "y": -465.47,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 31.209,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 191.79,
+        "y": -429.86,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 31.459,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 161.77,
+        "y": -396.27,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 31.716,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 130.94,
+        "y": -361.76,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 31.982,
+      "phase": "search",
+      "state": "ReturnToPatrol",
+      "location": {
+        "x": 99.15,
+        "y": -326.18,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": false,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 32.235,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 32.511,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 32.786,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 33.059,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": false
+    },
+    {
+      "time": 33.313,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 100.0,
+      "attacking": true
+    },
+    {
+      "time": 33.569,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": true
+    },
+    {
+      "time": 33.823,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": true
+    },
+    {
+      "time": 34.095,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": true
+    },
+    {
+      "time": 34.372,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": false
+    },
+    {
+      "time": 34.65,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": false
+    },
+    {
+      "time": 34.903,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": false
+    },
+    {
+      "time": 35.156,
+      "phase": "attack",
+      "state": "Chase",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": false
+    },
+    {
+      "time": 35.428,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": true
+    },
+    {
+      "time": 35.7,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 80.0,
+      "attacking": true
+    },
+    {
+      "time": 35.971,
+      "phase": "attack",
+      "state": "Attack",
+      "location": {
+        "x": 94.88,
+        "y": -321.41,
+        "z": 109.65
+      },
+      "index": 3,
+      "patrol_target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD3F905A00) Class 'TargetPoint'>",
+      "noise": false,
+      "noise_location": {
+        "x": 89.51,
+        "y": -299.08,
+        "z": 109.65
+      },
+      "searching": false,
+      "search_index": 0,
+      "memory": true,
+      "health": 60.0,
+      "attacking": true
+    }
+  ],
+  "tests": [
+    {
+      "name": "Live patrol moves along assigned route",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Existing footstep report reaches hearing",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Heard location remains the reported location",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live tree enters search",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live search advances candidates",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Search returns to patrol within budget",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Tree attack uses actual montage hit",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "mode": "live existing Behavior Tree; patrol, reported footstep, bounded search, attack",
+  "reported_noise": {
+    "x": 89.51,
+    "y": -299.08,
+    "z": 109.65
+  },
+  "attack_visible": true,
+  "passed": 7,
+  "total": 7,
+  "elapsed_game_seconds": 36.027918703854084
+}

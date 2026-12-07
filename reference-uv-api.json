@@ -1,0 +1,23 @@
+{
+  "uv_methods": [
+    "add_uv_element_to_mesh",
+    "apply_texel_density_uv_scaling",
+    "clear_uv_channel",
+    "compute_mesh_local_uv_param",
+    "copy_mesh_to_mesh_uv_layer",
+    "copy_mesh_uv_layer_to_mesh",
+    "copy_uv_set",
+    "get_mesh_triangle_uv_element_i_ds",
+    "get_mesh_uv_element_position",
+    "get_mesh_uv_size_info",
+    "intersects_uv_box2d",
+    "set_mesh_triangle_uv_element_i_ds",
+    "set_mesh_uv_element_position",
+    "set_num_uv_sets",
+    "set_uv_seams_along_selected_edges"
+  ],
+  "copy": "X.copy_mesh_from_static_mesh(from_static_mesh_asset, to_dynamic_mesh, asset_options, requested_lod, debug=None) -> (DynamicMesh, outcome=GeometryScriptOutcomePins)\r\nExtracts a Dynamic Mesh from a Static Mesh Asset, using section indices for the material IDs -- use GetSectionMaterialListFromStaticMesh to get the corresponding materials.\n\nNote that the LOD Index in RequestedLOD will be silently clamped to the available number of LODs (SourceModel or RenderData)\r\n\r\nArgs:\r\n    from_static_mesh_asset (StaticMesh): \r\n    to_dynamic_mesh (DynamicMesh): \r\n    asset_options (GeometryScriptCopyMeshFromAssetOptions): \r\n    requested_lod (GeometryScriptMeshReadLOD): \r\n    debug (GeometryScriptDebug): \r\n\r\nReturns:\r\n    GeometryScriptOutcomePins: \r\n\r\n    outcome (GeometryScriptOutcomePins):",
+  "queries": [
+    "GeometryScriptSpatialQueryOptions"
+  ]
+}

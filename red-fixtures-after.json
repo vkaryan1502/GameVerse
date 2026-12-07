@@ -1,0 +1,82 @@
+[
+  {
+    "label": "R05_Emergency_0",
+    "transform": {
+      "location": {
+        "x": 1400,
+        "y": -2234.8,
+        "z": 722.4623031616211
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "label": "R05_Emergency_Lens_0",
+    "transform": {
+      "location": {
+        "x": 1400,
+        "y": -2269.8,
+        "z": 724.436351776123
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "scale": {
+        "x": 0.32,
+        "y": 0.2,
+        "z": 0.22
+      }
+    }
+  },
+  {
+    "label": "R05_Emergency_1",
+    "transform": {
+      "location": {
+        "x": 2800,
+        "y": -1005.2,
+        "z": 670
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  },
+  {
+    "label": "R05_Emergency_Lens_1",
+    "transform": {
+      "location": {
+        "x": 2800,
+        "y": -970.2,
+        "z": 670
+      },
+      "rotation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "scale": {
+        "x": 0.32,
+        "y": 0.2,
+        "z": 0.22
+      }
+    }
+  }
+]

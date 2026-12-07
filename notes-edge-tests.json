@@ -1,0 +1,41 @@
+{
+  "tests": [
+    {
+      "name": "Unreadable note refuses reader",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Out-of-range note refuses world reading",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Leaving range clears note target",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Reading still opens after rejected attempts",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Death closes note reader",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "Death removes reader from viewport",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

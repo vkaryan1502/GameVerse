@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "target": "workshop_aisle",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "fridge_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "instrument_bench",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "door_approach",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "south_stairs",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 77,
+  "saved": true
+}

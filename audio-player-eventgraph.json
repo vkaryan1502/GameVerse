@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(event EventBeginPlay\\n  (bind _returnvalue (UserInterface|CreateWidget \\\"/Game/UI/WBP_Interaction.WBP_Interaction_C\\\" (Game|GetPlayerController 0)))\\n  (bind _output_get (Variables|Default|SetInteractionWidget _returnvalue))\\n  (UserInterface|Viewport|AddToViewport _output_get)\\n  (Widget|SetVisibility _output_get \\\"Hidden\\\")\\n  (CallFunction|InitializeInventorySystems))\\n\\n(event EnhancedInputActionIA_Move (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event EnhancedInputActionIA_Look (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event Touch|EventPrimaryThumbstick (Axis_X Axis_Y)\\n  (Class|BPGuard|Move Axis_X Axis_Y))\\n\\n(event Touch|EventSecondaryThumbstick (Axis_X Axis_Y)\\n  (CallFunction|Aim Axis_X Axis_Y))\\n\\n(event EnhancedInputActionIA_MouseLook (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event EnhancedInputActionIA_Jump (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event EnhancedInputActionIA_Sprint (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event EnhancedInputActionIA_Crouch (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event Touch|EventTouchJumpStart\\n  (Character|Jump))\\n\\n(event Touch|EventTouchJumpEnd\\n  (Character|StopJumping))\\n\\n(event EnhancedInputActionIA_Interact (ActionValue ElapsedSeconds TriggeredSeconds InputAction))\\n\\n(event N (Key))\\n\\n(event Custom|ShowInteractionWidget\\n  (Widget|SetVisibility (Variables|Default|GetInteractionWidget)))\\n\\n(event Custom|HideInteractionWidget\\n  (Widget|SetVisibility (Variables|Default|GetInteractionWidget) \\\"Hidden\\\"))\\n\\n(event I (Key))\\n\\n(event F (Key))\\n\\n(event Game|Damage|EventAnyDamage (Damage DamageType InstigatedBy DamageCauser)\\n  (CallFunction|ApplyHealthDamage Damage))\\n\\n(event M (Key))\\n\\n(event H (Key))\\n\"}"
+      }
+    ]
+  }
+}

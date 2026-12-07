@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":[{\"name\":\"AddItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"RemoveItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"HasItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetItemQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetInventory\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"AddKeycard\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"HasKeycard\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"PrintOwnedKeycards\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"UseItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"DropItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"CanUseItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetMaximumQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetTypeQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetRemainingCapacity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"CanAddItem\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"AddItemQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"DropItemQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"PublishFeedback\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetBatteryQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetAmmunitionQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"GetMedkitQuantity\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"CanOwnerAct\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"RefreshKeycardMission\",\"description\":\"\",\"bIsImplemented\":true},{\"name\":\"SpawnDropPickup\",\"description\":\"\",\"bIsImplemented\":true}]}"
+      }
+    ]
+  }
+}

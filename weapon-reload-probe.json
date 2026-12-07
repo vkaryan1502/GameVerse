@@ -1,0 +1,9 @@
+{
+  "canplayer": true,
+  "inventoryopen": false,
+  "canweapon": false,
+  "reserve": 0,
+  "consume": 5,
+  "after": 5,
+  "reloading": false
+}

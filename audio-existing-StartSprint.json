@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn StartSprint ()\\n  (bind _allowed (CallFunction|CanPerformGameplay))\\n  (if _allowed\\n    (bind _asbpc_stamina (Utilities|Casting|CastToBPC_Stamina (Actor|GetComponentByClass self \\\"/Game/Blueprints/Components/BPC_Stamina.BPC_Stamina_C\\\")))\\n    (bind _allowed_1 (Class|BPCStamina|CanSprint _asbpc_stamina))\\n    (if (and _allowed_1 (> (Variables|Default|GetHealth) 0.0))\\n      (Variables|Default|SetIsSprinting true)\\n      (Class|CharacterMovementComponent|SetMaxWalkSpeed 600.0 (Variables|Character|GetCharacterMovement)))))\\n\"}"
+      }
+    ]
+  }
+}

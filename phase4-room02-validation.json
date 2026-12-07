@@ -1,0 +1,31 @@
+{
+  "routes": [
+    {
+      "target": "central_console",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "north_unit",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "south_unit",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "return_to_hall",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 105,
+  "saved": true
+}

@@ -1,0 +1,24 @@
+{
+  "map": "/Game/Maps/LVL_Facility.LVL_Facility",
+  "notes": [
+    {
+      "path": "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_InteractableNote_C_0",
+      "id": "Z13_DIRECTIVE_04",
+      "title": "Containment Protocol",
+      "length": 4194
+    },
+    {
+      "path": "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_InteractableNote_C_1",
+      "id": "Z13_OBSERVATION_17",
+      "title": "The Last Observation",
+      "length": 371
+    },
+    {
+      "path": "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_InteractableNote_C_2",
+      "id": "Z13_LOWER_GATE_ROUTE",
+      "title": "Lower Gate Route",
+      "length": 305
+    }
+  ],
+  "saved": true
+}

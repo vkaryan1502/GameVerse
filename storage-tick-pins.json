@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":{\"output_pins\":[{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Output\",\"index_id\":0,\"node\":{\"refPath\":\"/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage:ToggleStorage.K2Node_CallFunction_7\"}},\"type_id\":\"Exec\",\"name\":\"then\"}],\"input_pins\":[{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":0,\"node\":{\"refPath\":\"/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage:ToggleStorage.K2Node_CallFunction_7\"}},\"type_id\":\"Exec\",\"name\":\"execute\"},{\"value\":\"\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":1,\"node\":{\"refPath\":\"/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage:ToggleStorage.K2Node_CallFunction_7\"}},\"type_id\":\"Actor Object Reference\",\"name\":\"self\"},{\"value\":\"false\",\"connected_pins\":[],\"pin_id\":{\"direction\":\"EGPD_Input\",\"index_id\":2,\"node\":{\"refPath\":\"/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage:ToggleStorage.K2Node_CallFunction_7\"}},\"type_id\":\"Boolean\",\"name\":\"bEnabled\"}],\"position\":{\"x\":0,\"y\":0},\"node\":{\"refPath\":\"/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage:ToggleStorage.K2Node_CallFunction_7\"},\"type_id\":\"Actor|Tick|SetActorTickEnabled\"}}"
+      }
+    ]
+  }
+}

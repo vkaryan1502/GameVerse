@@ -1,0 +1,105 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "route": "NW_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 47.61443923618481,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.7339999999967404,
+      "waypoints": 2
+    },
+    {
+      "route": "NE_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.55735407224711,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.7189999999827705,
+      "waypoints": 2
+    },
+    {
+      "route": "SW_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.586988850106536,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.625,
+      "waypoints": 2
+    },
+    {
+      "route": "SE_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.78915615830738,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.625,
+      "waypoints": 2
+    },
+    {
+      "route": "cell_passage",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.059323934578515,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 5.764999999955762,
+      "waypoints": 2
+    },
+    {
+      "route": "exit_approach",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.34259664368604,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 4.125,
+      "waypoints": 3
+    },
+    {
+      "route": "gate_crossing",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.76021619435414,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.5939999999827705,
+      "waypoints": 2
+    },
+    {
+      "route": "exterior_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 47.944645142099034,
+      "feet_z": -27.849997997283936,
+      "goal_z": -50.0,
+      "seconds": 1.672000000020489,
+      "waypoints": 2
+    },
+    {
+      "route": "return_from_exterior",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.70225065952218,
+      "feet_z": 2.067889250390863,
+      "goal_z": 10.0,
+      "seconds": 3.062999999965541,
+      "waypoints": 2
+    },
+    {
+      "route": "full_facility_exit",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 47.529365454925816,
+      "feet_z": -27.849994903751508,
+      "goal_z": -50.0,
+      "seconds": 51.84399999998277,
+      "waypoints": 13
+    }
+  ]
+}

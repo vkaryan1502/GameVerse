@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "utility_box_01",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "materials": {
+      "utility_box_01": "/Game/Art/PolyHaven/utility_box_01/M_PH_utility_box_01.M_PH_utility_box_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\utility_box_01\\SM_utility_box_01_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -26.00001096725464,
+        -21.59999907016754,
+        0.0
+      ],
+      "max": [
+        26.00001096725464,
+        21.59999907016754,
+        112.03334331512451
+      ]
+    },
+    "dimensions_cm": [
+      52.00002193450928,
+      43.19999814033508,
+      112.03334331512451
+    ],
+    "pivot_cm": [
+      24.1799995303154,
+      -16.4000004529953,
+      15.000000596046448
+    ],
+    "motion": 0,
+    "angle": 100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01.SM_utility_box_01",
+      "body": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+      "moving": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -26.000011444091797,
+          -21.599998474121094,
+          0.0
+        ],
+        "max": [
+          26.000011444091797,
+          21.599998474121094,
+          112.03334045410156
+        ]
+      },
+      "body": {
+        "min": [
+          -26.000011444091797,
+          -21.599998474121094,
+          0.0
+        ],
+        "max": [
+          26.000011444091797,
+          20.399999618530273,
+          112.03334045410156
+        ]
+      },
+      "moving": {
+        "min": [
+          -23.00001335144043,
+          16.39999771118164,
+          15.000000953674316
+        ],
+        "max": [
+          25.18000030517578,
+          21.599998474121094,
+          105.99999237060547
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      24.1799995303154,
+      16.4000004529953,
+      15.000000596046448
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "old_military_crate",
+    "source": "https://polyhaven.com/a/old_military_crate",
+    "materials": {
+      "military_crate_m_01": "/Game/Art/PolyHaven/old_military_crate/M_PH_military_crate_m_01.M_PH_military_crate_m_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_military_crate\\SM_old_military_crate_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -40.76928496360779,
+        -26.881232857704163,
+        0.0
+      ],
+      "max": [
+        40.76928794384003,
+        26.881232857704163,
+        30.093282461166382
+      ]
+    },
+    "dimensions_cm": [
+      81.53856992721558,
+      53.762465715408325,
+      30.093282461166382
+    ],
+    "pivot_cm": [
+      0.0,
+      26.881197094917297,
+      24.396532773971558
+    ],
+    "motion": 1,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate.SM_old_military_crate",
+      "body": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+      "moving": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -40.769283294677734,
+          -26.88123321533203,
+          0.0
+        ],
+        "max": [
+          40.769287109375,
+          26.88123321533203,
+          30.09328269958496
+        ]
+      },
+      "body": {
+        "min": [
+          -40.769283294677734,
+          -26.88123321533203,
+          0.0
+        ],
+        "max": [
+          40.769287109375,
+          26.88123321533203,
+          26.914464950561523
+        ]
+      },
+      "moving": {
+        "min": [
+          -37.9656867980957,
+          -26.881196975708008,
+          24.39653205871582
+        ],
+        "max": [
+          39.034263610839844,
+          19.34262466430664,
+          30.09328269958496
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -26.881197094917297,
+      24.396532773971558
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "medical_box",
+    "source": "https://polyhaven.com/a/medical_box",
+    "materials": {
+      "medical_box": "/Game/Art/PolyHaven/medical_box/M_PH_medical_box.M_PH_medical_box"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\medical_box\\SM_medical_box_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -26.274073123931885,
+        -17.50846356153488,
+        0.0
+      ],
+      "max": [
+        26.274073123931885,
+        17.50846356153488,
+        9.75121483206749
+      ]
+    },
+    "dimensions_cm": [
+      52.54814624786377,
+      35.01692712306976,
+      9.75121483206749
+    ],
+    "pivot_cm": [
+      0.0,
+      17.200274765491486,
+      6.422578543424606
+    ],
+    "motion": 1,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/medical_box/SM_medical_box.SM_medical_box",
+      "body": "/Game/Art/PolyHaven/medical_box/SM_medical_box_body.SM_medical_box_body",
+      "moving": "/Game/Art/PolyHaven/medical_box/SM_medical_box_moving.SM_medical_box_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -26.274072647094727,
+          -17.50846290588379,
+          0.0
+        ],
+        "max": [
+          26.274072647094727,
+          17.50846290588379,
+          9.751214981079102
+        ]
+      },
+      "body": {
+        "min": [
+          -25.83698844909668,
+          -17.50846290588379,
+          0.0
+        ],
+        "max": [
+          25.83698844909668,
+          17.207059860229492,
+          7.81861686706543
+        ]
+      },
+      "moving": {
+        "min": [
+          -26.274072647094727,
+          -17.200275421142578,
+          6.42257833480835
+        ],
+        "max": [
+          26.274072647094727,
+          17.50846290588379,
+          9.751214981079102
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -17.200274765491486,
+      6.422578543424606
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "SchoolChair_01",
+    "source": "https://polyhaven.com/a/SchoolChair_01",
+    "materials": {
+      "SchoolChair_01": "/Game/Art/PolyHaven/SchoolChair_01/M_PH_SchoolChair_01.M_PH_SchoolChair_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\SchoolChair_01\\SM_SchoolChair_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -28.292664885520935,
+        -33.762744069099426,
+        0.0
+      ],
+      "max": [
+        28.292664885520935,
+        33.762744069099426,
+        100.6035566329956
+      ]
+    },
+    "dimensions_cm": [
+      56.58532977104187,
+      67.52548813819885,
+      100.6035566329956
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -28.292665481567383,
+          -33.76274490356445,
+          0.0
+        ],
+        "max": [
+          28.292665481567383,
+          33.76274490356445,
+          100.60355377197266
+        ]
+      }
+    }
+  },
+  {
+    "id": "steel_frame_shelves_01",
+    "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+    "materials": {
+      "steel_frame_shelves_01": "/Game/Art/PolyHaven/steel_frame_shelves_01/M_PH_steel_frame_shelves_01.M_PH_steel_frame_shelves_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\steel_frame_shelves_01\\SM_steel_frame_shelves_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -54.87074255943298,
+        -25.105881690979004,
+        0.0
+      ],
+      "max": [
+        54.87074255943298,
+        25.105881690979004,
+        214.05010223388672
+      ]
+    },
+    "dimensions_cm": [
+      109.74148511886597,
+      50.21176338195801,
+      214.05010223388672
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/steel_frame_shelves_01/SM_steel_frame_shelves_01.SM_steel_frame_shelves_01"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -54.87074279785156,
+          -25.105880737304688,
+          0.0
+        ],
+        "max": [
+          54.87074279785156,
+          25.105880737304688,
+          214.05010986328125
+        ]
+      }
+    }
+  },
+  {
+    "id": "metal_tool_chest",
+    "source": "https://polyhaven.com/a/metal_tool_chest",
+    "materials": {
+      "metal_tool_chest": "/Game/Art/PolyHaven/metal_tool_chest/M_PH_metal_tool_chest.M_PH_metal_tool_chest"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_tool_chest\\SM_metal_tool_chest_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -34.26942229270935,
+        -20.357662439346313,
+        0.0
+      ],
+      "max": [
+        34.26942229270935,
+        20.357662439346313,
+        65.1835560798645
+      ]
+    },
+    "dimensions_cm": [
+      68.5388445854187,
+      40.71532487869263,
+      65.1835560798645
+    ],
+    "pivot_cm": [
+      0.0,
+      20.357662439346313,
+      33.91592502593994
+    ],
+    "motion": 1,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest.SM_metal_tool_chest",
+      "body": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest_body.SM_metal_tool_chest_body",
+      "moving": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest_moving.SM_metal_tool_chest_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -34.2694206237793,
+          -20.357662200927734,
+          0.0
+        ],
+        "max": [
+          34.2694206237793,
+          20.357662200927734,
+          65.18355560302734
+        ]
+      },
+      "body": {
+        "min": [
+          -34.2694206237793,
+          -14.031124114990234,
+          0.0
+        ],
+        "max": [
+          34.2694206237793,
+          20.357662200927734,
+          41.216392517089844
+        ]
+      },
+      "moving": {
+        "min": [
+          -33.2122917175293,
+          -20.357662200927734,
+          33.915924072265625
+        ],
+        "max": [
+          33.212303161621094,
+          -4.958249092102051,
+          65.18355560302734
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -20.357662439346313,
+      33.91592502593994
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "metal_toolbox",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "materials": {
+      "metal_toolbox": "/Game/Art/PolyHaven/metal_toolbox/M_PH_metal_toolbox.M_PH_metal_toolbox"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_toolbox\\SM_metal_toolbox_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -20.00049501657486,
+        -13.526654243469238,
+        0.0
+      ],
+      "max": [
+        20.00049501657486,
+        13.526654243469238,
+        30.47237992286682
+      ]
+    },
+    "dimensions_cm": [
+      40.00099003314972,
+      27.053308486938477,
+      30.47237992286682
+    ],
+    "pivot_cm": [
+      0.0,
+      11.625342071056366,
+      11.706594377756119
+    ],
+    "motion": 1,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox.SM_metal_toolbox",
+      "body": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox_body.SM_metal_toolbox_body",
+      "moving": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox_moving.SM_metal_toolbox_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -20.00049591064453,
+          -13.526654243469238,
+          0.0
+        ],
+        "max": [
+          20.00049591064453,
+          13.526654243469238,
+          30.472379684448242
+        ]
+      },
+      "body": {
+        "min": [
+          -19.9995174407959,
+          -13.526654243469238,
+          0.0
+        ],
+        "max": [
+          20.00049591064453,
+          13.526654243469238,
+          30.472379684448242
+        ]
+      },
+      "moving": {
+        "min": [
+          -20.00049591064453,
+          -11.62534236907959,
+          11.706594467163086
+        ],
+        "max": [
+          19.999570846557617,
+          3.3100719451904297,
+          30.41002655029297
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -11.625342071056366,
+      11.706594377756119
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "Barrel_01",
+    "source": "https://polyhaven.com/a/Barrel_01",
+    "materials": {
+      "Barrel_01": "/Game/Art/PolyHaven/Barrel_01/M_PH_Barrel_01.M_PH_Barrel_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_01\\SM_Barrel_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -28.151756525039673,
+        -28.15176248550415,
+        0.0
+      ],
+      "max": [
+        28.151756525039673,
+        28.15176248550415,
+        87.99999952316284
+      ]
+    },
+    "dimensions_cm": [
+      56.303513050079346,
+      56.3035249710083,
+      87.99999952316284
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/Barrel_01/SM_Barrel_01.SM_Barrel_01"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -28.151756286621094,
+          -28.151762008666992,
+          0.0
+        ],
+        "max": [
+          28.151756286621094,
+          28.151762008666992,
+          88.0
+        ]
+      }
+    }
+  },
+  {
+    "id": "Barrel_02",
+    "source": "https://polyhaven.com/a/Barrel_02",
+    "materials": {
+      "Barrel_02": "/Game/Art/PolyHaven/Barrel_02/M_PH_Barrel_02.M_PH_Barrel_02"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\Barrel_02\\SM_Barrel_02.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -24.40877854824066,
+        -24.230822920799255,
+        0.0
+      ],
+      "max": [
+        24.40877854824066,
+        24.230822920799255,
+        87.99999952316284
+      ]
+    },
+    "dimensions_cm": [
+      48.81755709648132,
+      48.46164584159851,
+      87.99999952316284
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/Barrel_02/SM_Barrel_02.SM_Barrel_02"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -24.40877914428711,
+          -24.230823516845703,
+          0.0
+        ],
+        "max": [
+          24.40877914428711,
+          24.230823516845703,
+          88.0
+        ]
+      }
+    }
+  },
+  {
+    "id": "propane_tank",
+    "source": "https://polyhaven.com/a/propane_tank",
+    "materials": {
+      "propane_tank": "/Game/Art/PolyHaven/propane_tank/M_PH_propane_tank.M_PH_propane_tank"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\propane_tank\\SM_propane_tank.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -16.86808466911316,
+        -16.86808466911316,
+        0.0
+      ],
+      "max": [
+        16.86808466911316,
+        16.86808466911316,
+        55.37950396537781
+      ]
+    },
+    "dimensions_cm": [
+      33.73616933822632,
+      33.73616933822632,
+      55.37950396537781
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/propane_tank/SM_propane_tank.SM_propane_tank"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -16.868083953857422,
+          -16.868083953857422,
+          0.0
+        ],
+        "max": [
+          16.868083953857422,
+          16.868083953857422,
+          55.3795051574707
+        ]
+      }
+    }
+  },
+  {
+    "id": "industrial_wall_lamp",
+    "source": "https://polyhaven.com/a/industrial_wall_lamp",
+    "materials": {
+      "industrial_wall_lamp_glass": "/Game/Art/PolyHaven/industrial_wall_lamp/M_PH_industrial_wall_lamp_glass.M_PH_industrial_wall_lamp_glass",
+      "industrial_wall_lamp": "/Game/Art/PolyHaven/industrial_wall_lamp/M_PH_industrial_wall_lamp.M_PH_industrial_wall_lamp"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\industrial_wall_lamp\\SM_industrial_wall_lamp.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -13.673040270805359,
+        -7.01892226934433,
+        0.0
+      ],
+      "max": [
+        13.673040270805359,
+        7.01892226934433,
+        42.990660667419434
+      ]
+    },
+    "dimensions_cm": [
+      27.346080541610718,
+      14.03784453868866,
+      42.990660667419434
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/industrial_wall_lamp/SM_industrial_wall_lamp.SM_industrial_wall_lamp"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -13.673040390014648,
+          -7.018922328948975,
+          0.0
+        ],
+        "max": [
+          13.673040390014648,
+          7.018922328948975,
+          42.99066162109375
+        ]
+      }
+    }
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+    "materials": {
+      "hanging_industrial_lamp": "/Game/Art/PolyHaven/hanging_industrial_lamp/M_PH_hanging_industrial_lamp.M_PH_hanging_industrial_lamp",
+      "hanging_industrial_lamp_glass": "/Game/Art/PolyHaven/hanging_industrial_lamp/M_PH_hanging_industrial_lamp_glass.M_PH_hanging_industrial_lamp_glass"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\hanging_industrial_lamp\\SM_hanging_industrial_lamp.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -27.48032510280609,
+        -27.480322122573853,
+        0.0
+      ],
+      "max": [
+        27.48032510280609,
+        27.480322122573853,
+        135.5350136756897
+      ]
+    },
+    "dimensions_cm": [
+      54.96065020561218,
+      54.960644245147705,
+      135.5350136756897
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/hanging_industrial_lamp/SM_hanging_industrial_lamp.SM_hanging_industrial_lamp"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -27.48032569885254,
+          -27.480321884155273,
+          0.0
+        ],
+        "max": [
+          27.48032569885254,
+          27.480321884155273,
+          135.53501892089844
+        ]
+      }
+    }
+  },
+  {
+    "id": "portable_generator",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "materials": {
+      "portable_generator_glass": "/Game/Art/PolyHaven/portable_generator/M_PH_portable_generator_glass.M_PH_portable_generator_glass",
+      "portable_generator": "/Game/Art/PolyHaven/portable_generator/M_PH_portable_generator.M_PH_portable_generator"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\portable_generator\\SM_portable_generator.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -40.917038917541504,
+        -28.200000524520874,
+        0.0
+      ],
+      "max": [
+        40.917038917541504,
+        28.200000524520874,
+        57.69232511520386
+      ]
+    },
+    "dimensions_cm": [
+      81.83407783508301,
+      56.40000104904175,
+      57.69232511520386
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/portable_generator/SM_portable_generator.SM_portable_generator"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -40.91703796386719,
+          -28.200000762939453,
+          0.0
+        ],
+        "max": [
+          40.91703796386719,
+          28.200000762939453,
+          57.692325592041016
+        ]
+      }
+    }
+  },
+  {
+    "id": "adjustable_wrench",
+    "source": "https://polyhaven.com/a/adjustable_wrench",
+    "materials": {
+      "adjustable_wrench": "/Game/Art/PolyHaven/adjustable_wrench/M_PH_adjustable_wrench.M_PH_adjustable_wrench"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\adjustable_wrench\\SM_adjustable_wrench.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -3.4172091633081436,
+        -1.5295172110199928,
+        0.0
+      ],
+      "max": [
+        3.4172095358371735,
+        1.5295172110199928,
+        25.41303038597107
+      ]
+    },
+    "dimensions_cm": [
+      6.834419071674347,
+      3.0590344220399857,
+      25.41303038597107
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/adjustable_wrench/SM_adjustable_wrench.SM_adjustable_wrench"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -3.4172091484069824,
+          -1.5295171737670898,
+          0.0
+        ],
+        "max": [
+          3.4172096252441406,
+          1.5295171737670898,
+          25.41303062438965
+        ]
+      }
+    }
+  },
+  {
+    "id": "pipe_wrench",
+    "source": "https://polyhaven.com/a/pipe_wrench",
+    "materials": {
+      "pipe_wrench": "/Game/Art/PolyHaven/pipe_wrench/M_PH_pipe_wrench.M_PH_pipe_wrench"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\pipe_wrench\\SM_pipe_wrench.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.198968410491943,
+        -1.7172444611787796,
+        0.0
+      ],
+      "max": [
+        4.198968410491943,
+        1.7172444611787796,
+        40.466517210006714
+      ]
+    },
+    "dimensions_cm": [
+      8.397936820983887,
+      3.434488922357559,
+      40.466517210006714
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/pipe_wrench/SM_pipe_wrench.SM_pipe_wrench"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -4.198968410491943,
+          -1.7172445058822632,
+          0.0
+        ],
+        "max": [
+          4.198968410491943,
+          1.7172445058822632,
+          40.46651840209961
+        ]
+      }
+    }
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "materials": {
+      "book_encyclopedia_set_01_cover": "/Game/Art/PolyHaven/book_encyclopedia_set_01/M_PH_book_encyclopedia_set_01_cover.M_PH_book_encyclopedia_set_01_cover",
+      "book_encyclopedia_set_01_paper": "/Game/Art/PolyHaven/book_encyclopedia_set_01/M_PH_book_encyclopedia_set_01_paper.M_PH_book_encyclopedia_set_01_paper"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\book_encyclopedia_set_01\\SM_book_encyclopedia_set_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -1.9344430416822433,
+        -8.153115957975388,
+        0.0
+      ],
+      "max": [
+        1.9344430416822433,
+        8.153115957975388,
+        23.741817474365234
+      ]
+    },
+    "dimensions_cm": [
+      3.8688860833644867,
+      16.306231915950775,
+      23.741817474365234
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/book_encyclopedia_set_01/SM_book_encyclopedia_set_01.SM_book_encyclopedia_set_01"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -1.9344429969787598,
+          -8.153116226196289,
+          0.0
+        ],
+        "max": [
+          1.9344429969787598,
+          8.153116226196289,
+          23.741817474365234
+        ]
+      }
+    }
+  },
+  {
+    "id": "bleach_bottle",
+    "source": "https://polyhaven.com/a/bleach_bottle",
+    "materials": {
+      "bleach_bottle": "/Game/Art/PolyHaven/bleach_bottle/M_PH_bleach_bottle.M_PH_bleach_bottle"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\bleach_bottle\\SM_bleach_bottle.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.419559612870216,
+        -3.060544654726982,
+        0.0
+      ],
+      "max": [
+        4.419554024934769,
+        3.060544654726982,
+        29.373949766159058
+      ]
+    },
+    "dimensions_cm": [
+      8.839114010334015,
+      6.121089309453964,
+      29.373949766159058
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/bleach_bottle/SM_bleach_bottle.SM_bleach_bottle"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -4.419559478759766,
+          -3.060544729232788,
+          0.0
+        ],
+        "max": [
+          4.419554233551025,
+          3.060544729232788,
+          29.37394905090332
+        ]
+      }
+    }
+  },
+  {
+    "id": "multi_cleaner_bottle",
+    "source": "https://polyhaven.com/a/multi_cleaner_bottle",
+    "materials": {
+      "multi_cleaner_bottle": "/Game/Art/PolyHaven/multi_cleaner_bottle/M_PH_multi_cleaner_bottle.M_PH_multi_cleaner_bottle"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\multi_cleaner_bottle\\SM_multi_cleaner_bottle.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -4.423609375953674,
+        -4.487574100494385,
+        0.0
+      ],
+      "max": [
+        4.423609375953674,
+        4.487574100494385,
+        22.856293618679047
+      ]
+    },
+    "dimensions_cm": [
+      8.847218751907349,
+      8.97514820098877,
+      22.856293618679047
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/multi_cleaner_bottle/SM_multi_cleaner_bottle.SM_multi_cleaner_bottle"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -4.423609256744385,
+          -4.487574100494385,
+          0.0
+        ],
+        "max": [
+          4.423609256744385,
+          4.487574100494385,
+          22.856292724609375
+        ]
+      }
+    }
+  },
+  {
+    "id": "old_bed_frame",
+    "source": "https://polyhaven.com/a/old_bed_frame",
+    "materials": {
+      "old_bed_frame": "/Game/Art/PolyHaven/old_bed_frame/M_PH_old_bed_frame.M_PH_old_bed_frame"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\old_bed_frame\\SM_old_bed_frame.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -45.23289203643799,
+        -100.08630752563477,
+        0.0
+      ],
+      "max": [
+        45.23289203643799,
+        100.08630752563477,
+        120.14838457107544
+      ]
+    },
+    "dimensions_cm": [
+      90.46578407287598,
+      200.17261505126953,
+      120.14838457107544
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/old_bed_frame/SM_old_bed_frame.SM_old_bed_frame"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -45.23289108276367,
+          -100.0863037109375,
+          0.0
+        ],
+        "max": [
+          45.23289108276367,
+          100.0863037109375,
+          120.14838409423828
+        ]
+      }
+    }
+  },
+  {
+    "id": "tool_cart",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "materials": {
+      "tool_cart": "/Game/Art/PolyHaven/tool_cart/M_PH_tool_cart.M_PH_tool_cart"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\tool_cart\\SM_tool_cart.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -63.67126703262329,
+        -37.68153190612793,
+        0.0
+      ],
+      "max": [
+        63.67126703262329,
+        37.68153190612793,
+        96.4644730091095
+      ]
+    },
+    "dimensions_cm": [
+      127.34253406524658,
+      75.36306381225586,
+      96.4644730091095
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/tool_cart/SM_tool_cart.SM_tool_cart"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -63.671268463134766,
+          -37.68153381347656,
+          0.0
+        ],
+        "max": [
+          63.671268463134766,
+          37.68153381347656,
+          96.46446990966797
+        ]
+      }
+    }
+  },
+  {
+    "id": "plastic_crate_01",
+    "source": "https://polyhaven.com/a/plastic_crate_01",
+    "materials": {
+      "plastic_crate_01": "/Game/Art/PolyHaven/plastic_crate_01/M_PH_plastic_crate_01.M_PH_plastic_crate_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\plastic_crate_01\\SM_plastic_crate_01.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -14.900031685829163,
+        -20.400206744670868,
+        0.0
+      ],
+      "max": [
+        14.900031685829163,
+        20.400206744670868,
+        26.416942477226257
+      ]
+    },
+    "dimensions_cm": [
+      29.800063371658325,
+      40.800413489341736,
+      26.416942477226257
+    ],
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/plastic_crate_01/SM_plastic_crate_01.SM_plastic_crate_01"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -14.900032043457031,
+          -20.40020751953125,
+          0.0
+        ],
+        "max": [
+          14.900032043457031,
+          20.40020751953125,
+          26.416942596435547
+        ]
+      }
+    }
+  },
+  {
+    "id": "wooden_crate_02",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "materials": {
+      "wooden_crate_02": "/Game/Art/PolyHaven/wooden_crate_02/M_PH_wooden_crate_02.M_PH_wooden_crate_02"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\wooden_crate_02\\SM_wooden_crate_02_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -58.31629037857056,
+        -26.455050706863403,
+        0.0
+      ],
+      "max": [
+        58.31629037857056,
+        26.455050706863403,
+        46.39545381069183
+      ]
+    },
+    "dimensions_cm": [
+      116.63258075714111,
+      52.91010141372681,
+      46.39545381069183
+    ],
+    "pivot_cm": [
+      0.0,
+      23.9130437374115,
+      39.66958224773407
+    ],
+    "motion": 1,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/wooden_crate_02/SM_wooden_crate_02.SM_wooden_crate_02",
+      "body": "/Game/Art/PolyHaven/wooden_crate_02/SM_wooden_crate_02_body.SM_wooden_crate_02_body",
+      "moving": "/Game/Art/PolyHaven/wooden_crate_02/SM_wooden_crate_02_moving.SM_wooden_crate_02_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -58.31629180908203,
+          -26.45505142211914,
+          0.0
+        ],
+        "max": [
+          58.31629180908203,
+          26.45505142211914,
+          46.39545440673828
+        ]
+      },
+      "body": {
+        "min": [
+          -58.31629180908203,
+          -26.45505142211914,
+          0.0
+        ],
+        "max": [
+          58.31629180908203,
+          26.45505142211914,
+          44.52810287475586
+        ]
+      },
+      "moving": {
+        "min": [
+          -51.9996452331543,
+          -23.913043975830078,
+          39.66958236694336
+        ],
+        "max": [
+          51.999664306640625,
+          23.94970703125,
+          46.39545440673828
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -23.9130437374115,
+      39.66958224773407
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": -100
+  },
+  {
+    "id": "metal_office_desk",
+    "source": "https://polyhaven.com/a/metal_office_desk",
+    "materials": {
+      "metal_office_desk": "/Game/Art/PolyHaven/metal_office_desk/M_PH_metal_office_desk.M_PH_metal_office_desk"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\metal_office_desk\\SM_metal_office_desk_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -100.00002384185791,
+        -47.360676527023315,
+        0.0
+      ],
+      "max": [
+        100.00002384185791,
+        47.360676527023315,
+        78.75000238418579
+      ]
+    },
+    "dimensions_cm": [
+      200.00004768371582,
+      94.72135305404663,
+      78.75000238418579
+    ],
+    "pivot_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "motion": 2,
+    "angle": -100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk.SM_metal_office_desk",
+      "body": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+      "moving": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -100.0000228881836,
+          -47.36067581176758,
+          0.0
+        ],
+        "max": [
+          100.0000228881836,
+          47.36067581176758,
+          78.75
+        ]
+      },
+      "body": {
+        "min": [
+          -100.0000228881836,
+          -47.36067581176758,
+          0.0
+        ],
+        "max": [
+          100.0000228881836,
+          44.347572326660156,
+          78.75
+        ]
+      },
+      "moving": {
+        "min": [
+          -92.3453369140625,
+          -30.96358871459961,
+          22.18244743347168
+        ],
+        "max": [
+          92.45999908447266,
+          47.36067581176758,
+          71.2259521484375
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "source_front_axis": "Y+",
+    "base_yaw": 0,
+    "ue_angle": 0
+  },
+  {
+    "id": "power_box_01",
+    "source": "https://polyhaven.com/a/power_box_01",
+    "materials": {
+      "power_box_01": "/Game/Art/PolyHaven/power_box_01/M_PH_power_box_01.M_PH_power_box_01"
+    },
+    "files": {
+      "full": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01.fbx",
+      "body": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01_body.fbx",
+      "moving": "C:\\Users\\vk285\\Documents\\New folder\\FreeAsset_Upgrade_Source\\Exports\\power_box_01\\SM_power_box_01_moving.fbx"
+    },
+    "bounds_cm": {
+      "min": [
+        -18.874603509902954,
+        -20.9228515625,
+        0.0
+      ],
+      "max": [
+        18.874603509902954,
+        20.9228515625,
+        50.3142774105072
+      ]
+    },
+    "dimensions_cm": [
+      37.74920701980591,
+      41.845703125,
+      50.3142774105072
+    ],
+    "pivot_cm": [
+      -18.874603509902954,
+      -20.9228515625,
+      0.6109848618507385
+    ],
+    "motion": 0,
+    "angle": 100,
+    "meshes": {
+      "full": "/Game/Art/PolyHaven/power_box_01/SM_power_box_01.SM_power_box_01",
+      "body": "/Game/Art/PolyHaven/power_box_01/SM_power_box_01_body.SM_power_box_01_body",
+      "moving": "/Game/Art/PolyHaven/power_box_01/SM_power_box_01_moving.SM_power_box_01_moving"
+    },
+    "ue_bounds": {
+      "full": {
+        "min": [
+          -18.874603271484375,
+          -20.9228515625,
+          0.0
+        ],
+        "max": [
+          18.874603271484375,
+          20.9228515625,
+          50.31427764892578
+        ]
+      },
+      "body": {
+        "min": [
+          -15.676047325134277,
+          -20.9228515625,
+          0.0
+        ],
+        "max": [
+          18.874603271484375,
+          -11.472208976745605,
+          50.31427764892578
+        ]
+      },
+      "moving": {
+        "min": [
+          -18.874603271484375,
+          -12.167989730834961,
+          0.6109848618507385
+        ],
+        "max": [
+          -14.649822235107422,
+          20.9228515625,
+          49.317264556884766
+        ]
+      }
+    },
+    "ue_pivot_cm": [
+      -18.874603509902954,
+      20.9228515625,
+      0.6109848618507385
+    ],
+    "source_front_axis": "X-",
+    "base_yaw": -90,
+    "ue_angle": -100
+  }
+]

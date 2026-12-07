@@ -1,0 +1,145 @@
+{
+  "created": [],
+  "socket_details": [],
+  "input_before": [
+    {
+      "action": "/Game/Input/Actions/IA_Jump.IA_Jump",
+      "key": "<Struct 'Key' (0x00000182B6ED1EE8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Jump.IA_Jump",
+      "key": "<Struct 'Key' (0x00000182B6EDEF68) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6EDE5A8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED3808) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6EDDF48) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED0508) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED8368) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED8AE8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED05C8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED0448) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED7708) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Look.IA_Look",
+      "key": "<Struct 'Key' (0x00000182B6ED7E28) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Sprint.IA_Sprint",
+      "key": "<Struct 'Key' (0x00000182B6ED1888) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Crouch.IA_Crouch",
+      "key": "<Struct 'Key' (0x00000182B6ED36E8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Interact.IA_Interact",
+      "key": "<Struct 'Key' (0x00000182B6ED0A48) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_FirePistol.IA_FirePistol",
+      "key": "<Struct 'Key' (0x00000182B6ED3748) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_ReloadPistol.IA_ReloadPistol",
+      "key": "<Struct 'Key' (0x00000182B6ED04A8) {}>"
+    }
+  ],
+  "input_after": [
+    {
+      "action": "/Game/Input/Actions/IA_Jump.IA_Jump",
+      "key": "<Struct 'Key' (0x00000182B6ED1EE8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Jump.IA_Jump",
+      "key": "<Struct 'Key' (0x00000182B6EDEF68) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6EDE5A8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED3808) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6EDDF48) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED0508) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED8368) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED8AE8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED05C8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED0448) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Move.IA_Move",
+      "key": "<Struct 'Key' (0x00000182B6ED7708) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Look.IA_Look",
+      "key": "<Struct 'Key' (0x00000182B6ED7E28) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Sprint.IA_Sprint",
+      "key": "<Struct 'Key' (0x00000182B6ED1888) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Crouch.IA_Crouch",
+      "key": "<Struct 'Key' (0x00000182B6ED36E8) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_Interact.IA_Interact",
+      "key": "<Struct 'Key' (0x00000182B6ED0A48) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_FirePistol.IA_FirePistol",
+      "key": "<Struct 'Key' (0x00000182B6ED3748) {}>"
+    },
+    {
+      "action": "/Game/Input/Actions/IA_ReloadPistol.IA_ReloadPistol",
+      "key": "<Struct 'Key' (0x00000182B6ED04A8) {}>"
+    }
+  ],
+  "socket_methods": []
+}

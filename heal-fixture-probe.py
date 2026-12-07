@@ -1,0 +1,3 @@
+import unreal,json
+R='C:/Users/vk285/Documents/New folder/';w=unreal.EditorLevelLibrary.get_pie_worlds(False)[0];p=unreal.GameplayStatics.get_player_character(w,0);p.set_editor_property('Health',40.0)
+inv=p.get_component_by_class(unreal.load_class(None,'/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C'));x=unreal.get_default_object(unreal.load_class(None,'/Game/Blueprints/Items/BP_Medkit.BP_Medkit_C')).get_editor_property('ItemData');inv.set_editor_property('InventoryItems',[x]);json.dump({'health':p.get_editor_property('Health'),'qty':inv.call_method('GetItemQuantity',args=('Medkit',))},open(R+'heal-fixture-probe.json','w'))

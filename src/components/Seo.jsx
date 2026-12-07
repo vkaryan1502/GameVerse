@@ -1,0 +1,2 @@
+import {useEffect} from 'react';
+export default function Seo({title,description}){useEffect(()=>{document.title=title?title+' | GameVerse':'GameVerse — Play. Escape. Win.';for(const [selector,content] of [['meta[name="description"]',description],['meta[property="og:title"]',document.title],['meta[property="og:description"]',description]]){if(content)document.querySelector(selector)?.setAttribute('content',content)}},[title,description]);return null}

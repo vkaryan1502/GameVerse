@@ -1,0 +1,365 @@
+{
+  "tests": [
+    {
+      "name": "Fresh player can act",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "One standard ammo box gives five",
+      "passed": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "name": "Second ammo box reaches capacity10",
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "Full capacity preserves all five in world",
+      "passed": true,
+      "actual": [
+        10,
+        true,
+        5
+      ],
+      "expected": [
+        10,
+        true,
+        5
+      ]
+    },
+    {
+      "name": "Partial ammo pickup keeps remainder3",
+      "passed": true,
+      "actual": [
+        10,
+        true,
+        3
+      ],
+      "expected": [
+        10,
+        true,
+        3
+      ]
+    },
+    {
+      "name": "Repeated full pickup does not duplicate",
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "Ammo drop transactional quantity4",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        6
+      ],
+      "expected": [
+        true,
+        1,
+        6
+      ]
+    },
+    {
+      "name": "Dropped ammo keeps quantity4",
+      "passed": true,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "name": "Ammo recollection restores10",
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "Battery drop creates one live actor",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        0
+      ],
+      "expected": [
+        true,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Battery visible with no lifespan",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        0.0
+      ],
+      "expected": [
+        true,
+        true,
+        0.0
+      ]
+    },
+    {
+      "name": "Battery recollect restores exact unit",
+      "passed": true,
+      "actual": [
+        1,
+        false
+      ],
+      "expected": [
+        1,
+        false
+      ]
+    },
+    {
+      "name": "Medkit drop creates one live actor",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        0
+      ],
+      "expected": [
+        true,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Medkit visible with no lifespan",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        0.0
+      ],
+      "expected": [
+        true,
+        true,
+        0.0
+      ]
+    },
+    {
+      "name": "Medkit recollect restores exact unit",
+      "passed": true,
+      "actual": [
+        1,
+        false
+      ],
+      "expected": [
+        1,
+        false
+      ]
+    },
+    {
+      "name": "Blue pickup ownership",
+      "passed": true,
+      "actual": [
+        "Blue"
+      ],
+      "expected": [
+        "Blue"
+      ]
+    },
+    {
+      "name": "Blue door unlocks with card",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Blue drop removes ownership",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        []
+      ],
+      "expected": [
+        true,
+        1,
+        []
+      ]
+    },
+    {
+      "name": "Blue locked door rejects missing card",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Blue dropped type",
+      "passed": true,
+      "actual": "Blue",
+      "expected": "Blue"
+    },
+    {
+      "name": "Blue recollect restores correct ownership",
+      "passed": true,
+      "actual": [
+        "Blue"
+      ],
+      "expected": [
+        "Blue"
+      ]
+    },
+    {
+      "name": "Blue door unlocks after recollection",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Green pickup ownership",
+      "passed": true,
+      "actual": [
+        "Green"
+      ],
+      "expected": [
+        "Green"
+      ]
+    },
+    {
+      "name": "Green door unlocks with card",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Green drop removes ownership",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        []
+      ],
+      "expected": [
+        true,
+        1,
+        []
+      ]
+    },
+    {
+      "name": "Green locked door rejects missing card",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Green dropped type",
+      "passed": true,
+      "actual": "Green",
+      "expected": "Green"
+    },
+    {
+      "name": "Green recollect restores correct ownership",
+      "passed": true,
+      "actual": [
+        "Green"
+      ],
+      "expected": [
+        "Green"
+      ]
+    },
+    {
+      "name": "Green door unlocks after recollection",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Red pickup ownership",
+      "passed": true,
+      "actual": [
+        "Red"
+      ],
+      "expected": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Red door unlocks with card",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Red drop removes ownership",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        []
+      ],
+      "expected": [
+        true,
+        1,
+        []
+      ]
+    },
+    {
+      "name": "Red locked door rejects missing card",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Red dropped type",
+      "passed": true,
+      "actual": "Red",
+      "expected": "Red"
+    },
+    {
+      "name": "Red recollect restores correct ownership",
+      "passed": true,
+      "actual": [
+        "Red"
+      ],
+      "expected": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Red door unlocks after recollection",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Invalid requested quantity preserves item",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    }
+  ],
+  "runtime": {
+    "player": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0",
+    "origin": "<Struct 'Vector' (0x000001EC67BE9050) {x: 1188.841675, y: 1924.013317, z: 111.500207}>"
+  },
+  "Battery placement": {
+    "location": "<Struct 'Vector' (0x000001EB63D7FD50) {x: 1048.841675, y: 1924.013317, z: 21.500100}>",
+    "meshBounds": "(<Struct 'Vector' (0x000001EB63D7FD50) {x: -47.918003, y: 91.253601, z: -241.216232}>, <Struct 'Vector' (0x000001EC77DB6860) {x: 47.918003, y: 187.089600, z: 258.881989}>)",
+    "scale": "<Struct 'Vector' (0x000001EC14C983B0) {x: 0.035993, y: 0.035993, z: 0.035993}>"
+  },
+  "Medkit placement": {
+    "location": "<Struct 'Vector' (0x000001EC77DB7DF0) {x: 1048.841675, y: 1924.013317, z: 21.500100}>",
+    "meshBounds": "(<Struct 'Vector' (0x000001EC77DB7DF0) {x: -6.129769, y: -5.086440, z: -4.702765}>, <Struct 'Vector' (0x000001EB3F060D30) {x: 5.066914, y: 5.222456, z: 8.732027}>)",
+    "scale": "<Struct 'Vector' (0x000001EC14C93DB0) {x: 1.488672, y: 1.488672, z: 1.488672}>"
+  },
+  "pending": "geometry and timed death checks",
+  "passed": 37,
+  "total": 37
+}

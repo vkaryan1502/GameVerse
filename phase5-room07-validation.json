@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {
+      "target": "west_dry_route",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "south_dry_route",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "north_access_deck",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "west_walkway",
+      "valid": true,
+      "partial": false,
+      "waypoints": 5
+    },
+    {
+      "target": "east_walkway",
+      "valid": true,
+      "partial": false,
+      "waypoints": 6
+    },
+    {
+      "target": "south_access_deck",
+      "valid": true,
+      "partial": false,
+      "waypoints": 6
+    },
+    {
+      "target": "north_exit",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 176,
+  "saved": true
+}

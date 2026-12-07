@@ -1,0 +1,19 @@
+{
+  "animation_function_tests": [
+    {
+      "actor": "R04_Z13_Toolbox_Interactive",
+      "opened_to_target": false,
+      "closed_to_zero": true
+    },
+    {
+      "actor": "R04_Z13_Storage_R04_Door",
+      "opened_to_target": false,
+      "closed_to_zero": true
+    }
+  ],
+  "central_100cm_aisle_blockers": [],
+  "keycard_bottom_z": 332.3,
+  "bench_top_z": 332,
+  "saved": true,
+  "new_material": "/Game/Maps/Underground_City_Geometry/M_R04_Toolbox_RedPaint"
+}

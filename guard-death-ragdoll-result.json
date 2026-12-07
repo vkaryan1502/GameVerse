@@ -1,0 +1,12 @@
+{
+  "function": [
+    "|FinishGuardDeathFall",
+    "|GetGuardIsDead",
+    "Math|Boolean|NOTBoolean",
+    "Utilities|FlowControl|Branch",
+    "|GetMesh",
+    "Collision|SetCollisionProfileName",
+    "Physics|SetSimulatePhysics"
+  ],
+  "saved": true
+}

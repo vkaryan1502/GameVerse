@@ -1,0 +1,29 @@
+{
+  "map": "/Game/Maps/LVL_Facility.LVL_Facility",
+  "placed": [
+    {
+      "label": "WeaponSystem_Pistol_Pickup",
+      "position": [
+        1323.916775226593,
+        1924.0133171054893,
+        28.135422380065922
+      ],
+      "item_data": "<Struct 'ST_InventoryItem' (0x0000018361307090) {}>"
+    },
+    {
+      "label": "WeaponSystem_Ammo_Pickup",
+      "position": [
+        1328.8416748046875,
+        2009.0133171054893,
+        19.800100000000004
+      ],
+      "item_data": "<Struct 'ST_InventoryItem' (0x000001836130C490) {}>"
+    }
+  ],
+  "existing_guard_count": 1,
+  "ranged_guard": {
+    "path": "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_7",
+    "label": "BP_Guard7"
+  },
+  "saved": true
+}

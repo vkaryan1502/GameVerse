@@ -1,0 +1,16 @@
+{
+  "/Game/Blueprints/AI/AI_Character/BP_Guard.Default__BP_Guard_C": {
+    "UsePistol": "True",
+    "GuardHealth": "100.0",
+    "GuardMaxHealth": "100.0",
+    "GuardIsDead": "False",
+    "RangedAttackRange": "1600.0"
+  },
+  "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_7": {
+    "UsePistol": "True",
+    "GuardHealth": "100.0",
+    "GuardMaxHealth": "0.0",
+    "GuardIsDead": "False",
+    "RangedAttackRange": "0.0"
+  }
+}

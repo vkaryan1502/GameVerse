@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    [
+      "K2Node_FunctionEntry_0",
+      "|Interact"
+    ],
+    [
+      "K2Node_VariableGet_0",
+      "|GetFollowCamera"
+    ],
+    [
+      "K2Node_CallFunction_0",
+      "Transformation|GetWorldLocation"
+    ],
+    [
+      "K2Node_CallFunction_1",
+      "Transformation|GetForwardVector"
+    ],
+    [
+      "K2Node_PromotableOperator_0",
+      "Math|Vector|vector*vector"
+    ],
+    [
+      "K2Node_VariableGet_3",
+      "|GetInteractionDistance"
+    ],
+    [
+      "K2Node_VariableSet_1",
+      "|SetStart"
+    ],
+    [
+      "K2Node_PromotableOperator_1",
+      "Math|Vector|vector+vector"
+    ],
+    [
+      "K2Node_VariableSet_2",
+      "|SetEnd"
+    ],
+    [
+      "K2Node_CallFunction_2",
+      "Collision|LineTraceByChannel"
+    ],
+    [
+      "K2Node_CallFunction_3",
+      "Collision|BreakHitResult"
+    ],
+    [
+      "K2Node_CallFunction_4",
+      "Utilities|DoesObjectImplementInterface"
+    ],
+    [
+      "K2Node_IfThenElse_0",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_Message_0",
+      "|Interact"
+    ],
+    [
+      "K2Node_Self_0",
+      "Variables|Self-Reference"
+    ],
+    [
+      "K2Node_CallFunction_5",
+      "Development|PrintString"
+    ],
+    [
+      "K2Node_CallFunction_6",
+      "Development|PrintString"
+    ],
+    [
+      "K2Node_IfThenElse_1",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_IfThenElse_2",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_VariableGet_4",
+      "|GetIsInventoryOpen"
+    ],
+    [
+      "K2Node_CallFunction_14",
+      "|CanPerformGameplay"
+    ],
+    [
+      "K2Node_IfThenElse_3",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_CallFunction_23",
+      "|TryInteractNearbyItem"
+    ],
+    [
+      "K2Node_IfThenElse_4",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_CallFunction_27",
+      "|InteractNearbyDoor"
+    ],
+    [
+      "K2Node_CallFunction_28",
+      "|InteractNearbyDoor"
+    ],
+    [
+      "K2Node_Knot_0",
+      "|RerouteNode"
+    ],
+    [
+      "K2Node_VariableGet_6",
+      "|GetIsReadingNote"
+    ],
+    [
+      "K2Node_IfThenElse_5",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_FunctionResult_0",
+      "|ReturnNode"
+    ]
+  ],
+  "types": {
+    "SphereTraceByChannel": [
+      "Collision|SphereTraceByChannel",
+      "Collision|MultiSphereTraceByChannel"
+    ],
+    "DotProduct": [
+      "Utilities|Casting|CastToMaterialExpressionDotProduct",
+      "Utilities|Casting|CastToMaterialExpressionDotProductClass",
+      "Transformation|GetHorizontalDotProductTo",
+      "Transformation|GetDotProductTo",
+      "Math|Vector|DotProduct",
+      "Math|Vector2D|DotProduct(2D)",
+      "Math|Vector4|DotProductXYZ(Vector4)",
+      "Math|Vector4|DotProduct(Vector4)"
+    ],
+    "GetActorForwardVector": [
+      "Transformation|GetActorForwardVector"
+    ],
+    "GetDistanceTo": [
+      "Transformation|GetDistanceTo",
+      "Utilities|Struct|BreakGetDistancetoBox",
+      "Utilities|Struct|MakeGetDistancetoBox",
+      "Utilities|Struct|SetmembersinGetDistancetoBox"
+    ],
+    "MontageIsPlaying": [
+      "Animation|Montage|MontageIsPlaying",
+      "Animation|Montage|DynamicMontageIsPlayingFrom"
+    ],
+    "PlaySlotAnimationAsDynamicMontage": [
+      "Animation|Montage|PlaySlotAnimationasDynamicMontagewithBlendSettings",
+      "Animation|Montage|PlaySlotAnimationasDynamicMontagewithBlendArgs",
+      "Animation|Montage|PlaySlotAnimationasDynamicMontage"
+    ]
+  },
+  "assets": {
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage": {
+      "skeleton": "<Object '/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin' (0x00000197390FAE00) Class 'Skeleton'>",
+      "duration": 1.0
+    },
+    "/Game/Animations/Animations/Interactions/Takedowns/M_relaxed_takedown_stand_B_A_": {
+      "skeleton": "None",
+      "duration": 6.233333110809326
+    }
+  }
+}

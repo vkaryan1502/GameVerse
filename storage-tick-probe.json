@@ -1,0 +1,7 @@
+{
+  "tick": "<Struct 'ActorTickFunction' (0x000001FCB1761538) {}>",
+  "tick_enabled": true,
+  "goal": 1.0,
+  "alpha_before": 0.0,
+  "alpha_after_manual_tick": 0.5
+}

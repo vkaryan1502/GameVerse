@@ -1,0 +1,70 @@
+{
+  "AM_M_relaxed_takedown_stand_B_V": {
+    "skeleton": "None",
+    "duration": 3.299999952316284,
+    "slots": "[{slot_name: \"DefaultSlot\", anim_track: {anim_segments: ((CachedPlayLength=3.533333,AnimEndTime=3.300000))}}]",
+    "tracks": 0,
+    "first": []
+  },
+  "AM_M_relaxed_takedown_stand_B_A": {
+    "skeleton": "None",
+    "duration": 5.733333110809326,
+    "slots": "[{slot_name: \"DefaultSlot\", anim_track: {anim_segments: ((CachedPlayLength=3.533333,AnimEndTime=5.733333))}}]",
+    "tracks": 0,
+    "first": []
+  },
+  "fire": [
+    [
+      "K2Node_FunctionEntry_0",
+      "|FireEquippedPistol"
+    ],
+    [
+      "K2Node_CallFunction_15",
+      "|CanPerformGameplay"
+    ],
+    [
+      "K2Node_CallFunction_16",
+      "Math|Boolean|NOTBoolean"
+    ],
+    [
+      "K2Node_VariableGet_15",
+      "|GetIsInventoryOpen"
+    ],
+    [
+      "K2Node_CommutativeAssociativeBinaryOperator_5",
+      "Math|Boolean|ORBoolean"
+    ],
+    [
+      "K2Node_IfThenElse_5",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_VariableGet_16",
+      "|GetEquippedPistol"
+    ],
+    [
+      "K2Node_MacroInstance_5",
+      "Utilities|IsValid"
+    ],
+    [
+      "K2Node_VariableGet_17",
+      "|GetEquippedPistol"
+    ],
+    [
+      "K2Node_CallFunction_17",
+      "|FireFromPlayer"
+    ],
+    [
+      "K2Node_VariableGet_0",
+      "|GetIsReadingNote"
+    ],
+    [
+      "K2Node_IfThenElse_0",
+      "Utilities|FlowControl|Branch"
+    ],
+    [
+      "K2Node_FunctionResult_0",
+      "|ReturnNode"
+    ]
+  ]
+}

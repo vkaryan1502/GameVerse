@@ -1,0 +1,3 @@
+import unreal,json
+r={'classes':[n for n in dir(unreal) if 'GeometryScript' in n and 'UV' in n],'size':unreal.GeometryScript_UVs.get_mesh_uv_size_info.__doc__,'primitive':unreal.GeometryScriptPrimitiveOptions.__doc__,'rectangle':unreal.GeometryScript_Primitives.append_rectangle_xy.__doc__,'uvpos':unreal.GeometryScript_UVs.get_mesh_uv_element_position.__doc__}
+s=unreal.get_editor_subsystem(unreal.EditorActorSubsystem);a=next(a for a in s.get_all_level_actors() if a.get_actor_label()=='R17_NW_Isolation_Door');r['door_components']=[{'name':c.get_name(),'mesh':str(c.static_mesh)} for c in a.get_components_by_class(unreal.StaticMeshComponent)];open('C:/Users/vk285/Documents/New folder/reference-uv-docs.json','w').write(json.dumps(r,indent=2))

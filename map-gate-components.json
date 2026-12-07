@@ -1,0 +1,179 @@
+[
+  {
+    "name": "DefaultSceneRoot",
+    "rel": [
+      1110.0,
+      7470.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rot": "<Struct 'Rotator' (0x0000023113BFBE98) {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7470.0,
+      0.0
+    ]
+  },
+  {
+    "name": "BillboardComponent_2",
+    "rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "rot": "<Struct 'Rotator' (0x00000231BAFFEF98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7470.0,
+      0.0
+    ]
+  },
+  {
+    "name": "DoorFrame",
+    "rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      3.5555555555555554,
+      1.6
+    ],
+    "rot": "<Struct 'Rotator' (0x000002320EE9C998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7470.0,
+      0.0
+    ],
+    "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+    "localbox": "<Struct 'Box' (0x00000231CB10B4C0) {min: {x: -6.000000, y: -51.000000, z: -0.005000}, max: {x: 6.000000, y: 51.000000, z: 206.000000}, is_valid: True}>"
+  },
+  {
+    "name": "InteractionBox",
+    "rel": [
+      0.0,
+      0.0,
+      160.0
+    ],
+    "scale": [
+      2.9785985282887815,
+      2.2151353052718004,
+      3.163622775133506
+    ],
+    "rot": "<Struct 'Rotator' (0x00000231BAFFE898) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7470.0,
+      160.0
+    ]
+  },
+  {
+    "name": "DoorPivot",
+    "rel": [
+      -2.842170943040401e-14,
+      160.00000000000003,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rot": "<Struct 'Rotator' (0x0000023113BF7398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      950.0,
+      7470.0,
+      0.0
+    ]
+  },
+  {
+    "name": "DoorMesh",
+    "rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.7777777777777777,
+      1.1428571428571428
+    ],
+    "rot": "<Struct 'Rotator' (0x000002320EE9D398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      950.0,
+      7470.0,
+      0.0
+    ],
+    "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Industrial_Exit_Grille_Door.SM_SM_Industrial_Exit_Grille_Door",
+    "localbox": "<Struct 'Box' (0x00000231CB109EC0) {min: {x: -11.000000, y: -180.000000, z: -0.005000}, max: {x: 28.500000, y: 0.005000, z: 280.000000}, is_valid: True}>"
+  },
+  {
+    "name": " DoorIndicatorMesh",
+    "rel": [
+      -24.000000000000004,
+      -3.552713678800501e-15,
+      355.0
+    ],
+    "scale": [
+      0.12,
+      0.5,
+      0.12
+    ],
+    "rot": "<Struct 'Rotator' (0x000002320EE9DD98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7446.0,
+      355.0
+    ],
+    "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+    "localbox": "<Struct 'Box' (0x00000231CB10C3C0) {min: {x: -50.000000, y: -50.000000, z: -50.000000}, max: {x: 50.000000, y: 50.000000, z: 50.000000}, is_valid: True}>"
+  },
+  {
+    "name": " DoorIndicatorLight",
+    "rel": [
+      -24.000000000000004,
+      -3.552713678800501e-15,
+      355.0
+    ],
+    "scale": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "rot": "<Struct 'Rotator' (0x0000023222951A98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7446.0,
+      355.0
+    ]
+  },
+  {
+    "name": "BillboardComponent_3",
+    "rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "rot": "<Struct 'Rotator' (0x00000231BAFFA998) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "world": [
+      1110.0,
+      7446.0,
+      355.0
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+import unreal,json,pathlib
+from editor_toolset.toolsets.blueprint import BlueprintTools as BT
+w=unreal.EditorLevelLibrary.get_pie_worlds(False)[0];p=unreal.GameplayStatics.get_player_character(w,0);ds=unreal.GameplayStatics.get_all_actors_of_class(w,unreal.load_class(None,'/Game/Blueprints/Doors/BP_Door.BP_Door_C'));r={'player':str(p.get_actor_location()),'overlap':[a.get_path_name() for a in p.get_overlapping_actors()], 'doors':[]}
+for d in ds:r['doors'].append({'path':d.get_path_name(),'location':str(d.get_actor_location()),'open':d.get_editor_property('bIsOpen'),'locked':d.get_editor_property('bIsLocked'),'distance':p.get_distance_to(d),'interactionbox':str(d.get_editor_property('InteractionBox').get_world_location()),'extent':str(d.get_editor_property('InteractionBox').get_scaled_box_extent())})
+r['nearby']=str(p.get_editor_property('NearbyPromptDoor'));p.call_method('InteractNearbyDoor',args=());r['nearby_after']=str(p.get_editor_property('NearbyPromptDoor'));pathlib.Path('C:/Users/vk285/Documents/New folder/door-runtime-probe.json').write_text(json.dumps(r,indent=2))

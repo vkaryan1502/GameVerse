@@ -1,0 +1,20 @@
+{
+  "/Game/UI/WBP_NoteReader.WBP_NoteReader:BindReaderUI": {
+    "code": "(fn BindReaderUI ())\n",
+    "self_types": [],
+    "delegates": []
+  },
+  "/Game/UI/WBP_NoteJournalEntry.WBP_NoteJournalEntry:InitializeEntry": {
+    "code": "(fn InitializeEntry (Note Reader)\n  (Variables|Default|SetNoteReference Note)\n  (Variables|Default|SetReaderReference Reader)\n  (bind _asbutton (Utilities|Casting|CastToButton (Widget|Panel|GetChildAt (Variables|WBP_NoteJournalEntry|GetCanvasPanel_52))))\n  (Variables|Default|SetEntryButton _asbutton)\n  (bind _astext (Utilities|Casting|CastToTextBlock (Widget|Panel|GetChildAt _asbutton)))\n  (Variables|Default|SetEntryText _astext)\n  (Widget|SetText(Text) _astext (Class|BPInteractableNote|GetNoteTitle Note)))\n",
+    "self_types": [],
+    "delegates": []
+  },
+  "/Game/Blueprints/Characters/BP_Player.BP_Player:PresentNoteReader": {
+    "code": "(fn PresentNoteReader ()\n  (CallFunction|EnsureNoteReader)\n  (Class|WBPNoteReader|InitializeReader (Variables|Default|GetNoteReader) self)\n  (UserInterface|Viewport|AddToViewport (Variables|Default|GetNoteReader) 100)\n  (CallFunction|StopSprint)\n  (Components|Movement|StopMovementImmediately (Variables|Character|GetCharacterMovement))\n  (Input|SetIgnoreMoveInput (Game|GetPlayerController 0) true)\n  (Input|SetIgnoreLookInput (Game|GetPlayerController 0) true)\n  (|SetbShowMouseCursor true (Game|GetPlayerController 0))\n  (Input|SetInputModeUIOnly (Game|GetPlayerController 0) (Variables|Default|GetNoteReader) \"DoNotLock\" true)\n  (Widget|SetKeyboardFocus (Variables|Default|GetNoteReader))\n  (CallFunction|HideInteractionWidget))\n",
+    "self_types": [
+      "Variables|Self-Reference"
+    ],
+    "delegates": []
+  },
+  "bound": false
+}

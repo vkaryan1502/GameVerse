@@ -1,0 +1,30 @@
+[
+  {
+    "label": "R06_Ref_East_Console_South_Worktop_Interactive",
+    "name": "DoorFrame",
+    "visible": true,
+    "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "label": "R06_Ref_East_Console_South_Worktop_Interactive",
+    "name": "DoorMesh",
+    "visible": true,
+    "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "label": "R01_Electrical_Panel_0_Interactive",
+    "name": "DoorFrame",
+    "visible": true,
+    "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "label": "R01_Electrical_Panel_0_Interactive",
+    "name": "DoorMesh",
+    "visible": true,
+    "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  }
+]

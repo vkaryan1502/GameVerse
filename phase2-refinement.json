@@ -1,0 +1,26 @@
+{
+  "M_Facility_Floor_WorldScale": {
+    "expressions": 6,
+    "errors": []
+  },
+  "M_Facility_Wall_WorldScale": {
+    "expressions": 5,
+    "errors": []
+  },
+  "doors": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "locked": false,
+      "pivot": [
+        "<Struct 'Rotator' (0x000001C5B1CB2898) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+      ]
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "locked": false,
+      "pivot": [
+        "<Struct 'Rotator' (0x000001C4EB357F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+      ]
+    }
+  ]
+}

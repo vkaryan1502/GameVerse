@@ -1,0 +1,147 @@
+{
+  "player": [
+    1188.8416748046875,
+    1924.0133171054893,
+    111.50020681152091
+  ],
+  "player_overlaps": [],
+  "BP_Medkit_C_0": {
+    "location": [
+      1048.8416748046875,
+      1924.013317105491,
+      21.5001
+    ],
+    "data": {
+      "ItemData": {
+        "itemId": "Medkit",
+        "displayName": "Medkit",
+        "itemType": "Medkit",
+        "quantity": 1,
+        "canStack": true,
+        "icon": "None",
+        "consumable": true,
+        "useValue": 25,
+        "description": "Restores health. Preserved when health is full."
+      }
+    },
+    "sphere": {
+      "sphereRadius": 32,
+      "relativeScale3D": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "relativeLocation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "bodyInstance": {
+        "positionSolverIterationCount": 8,
+        "velocitySolverIterationCount": 2,
+        "projectionSolverIterationCount": 1,
+        "objectType": "ECC_WorldDynamic",
+        "collisionEnabled": "QueryOnly",
+        "sleepFamily": "Normal",
+        "dOFMode": "Default",
+        "bUseCCD": false,
+        "bUseMACD": false,
+        "bAllowPartialIslandSleep": true,
+        "bIgnoreAnalyticCollisions": false,
+        "bNotifyRigidBodyCollision": false,
+        "bSmoothEdgeCollisions": false,
+        "bLockTranslation": true,
+        "bLockRotation": true,
+        "bLockXTranslation": false,
+        "bLockYTranslation": false,
+        "bLockZTranslation": false,
+        "bLockXRotation": false,
+        "bLockYRotation": false,
+        "bLockZRotation": false,
+        "bOverrideMaxAngularVelocity": false,
+        "bOverrideMaxDepenetrationVelocity": false,
+        "bOverrideWalkableSlopeOnInstance": false,
+        "bOverrideIterationCounts": false,
+        "bInterpolateWhenSubStepping": true,
+        "bInertiaConditioning": true,
+        "bOneWayInteraction": false,
+        "bOverrideSolverAsyncDeltaTime": false,
+        "solverAsyncDeltaTime": 0.01666666753590107,
+        "collisionProfileName": "Custom",
+        "collisionResponses": {
+          "responseArray": [
+            {
+              "channel": "WorldStatic",
+              "response": "ECR_Ignore"
+            },
+            {
+              "channel": "WorldDynamic",
+              "response": "ECR_Ignore"
+            },
+            {
+              "channel": "Pawn",
+              "response": "ECR_Ignore"
+            },
+            {
+              "channel": "Camera",
+              "response": "ECR_Ignore"
+            },
+            {
+              "channel": "PhysicsBody",
+              "response": "ECR_Overlap"
+            },
+            {
+              "channel": "Vehicle",
+              "response": "ECR_Overlap"
+            },
+            {
+              "channel": "Destructible",
+              "response": "ECR_Overlap"
+            }
+          ]
+        },
+        "maxDepenetrationVelocity": 0,
+        "massInKgOverride": 100,
+        "linearDamping": 0.009999999776482582,
+        "angularDamping": 0,
+        "customDOFPlaneNormal": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "cOMNudge": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "massScale": 1,
+        "gravityGroupIndex": 0,
+        "inertiaTensorScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "walkableSlopeOverride": {
+          "walkableSlopeBehavior": "WalkableSlope_Default",
+          "walkableSlopeAngle": 0
+        },
+        "physMaterialOverride": "None",
+        "maxAngularVelocity": 3600,
+        "customSleepThresholdMultiplier": 1,
+        "stabilizationThresholdMultiplier": 1,
+        "physicsBlendWeight": 0,
+        "bSimulatePhysics": false,
+        "bOverrideMass": false,
+        "bEnableGravity": true,
+        "bUpdateKinematicFromSimulation": false,
+        "bGyroscopicTorqueEnabled": false,
+        "bAutoWeld": true,
+        "bStartAwake": true,
+        "bGenerateWakeEvents": false,
+        "bUpdateMassWhenScaleChanges": true
+      },
+      "bGenerateOverlapEvents": true
+    },
+    "overlap": []
+  }
+}

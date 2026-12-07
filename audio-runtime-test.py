@@ -1,0 +1,20 @@
+import unreal,json,traceback
+R='C:/Users/vk285/Documents/New folder/';out={'tests':[]}
+def test(n,v):out['tests'].append({'name':n,'passed':bool(v)})
+try:
+ world=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world();p=unreal.GameplayStatics.get_player_character(world,0)
+ cls=unreal.load_class(None,'/Game/Blueprints/Components/BPC_GameplayAudio.BPC_GameplayAudio_C');audio=p.get_component_by_class(cls)
+ test('Player has one audio component',len(p.get_components_by_class(cls))==1)
+ test('Player healing SoundWave assigned',audio.get_editor_property('HealSound') is not None)
+ old=audio.get_editor_property('LastFootstepAt');p.character_movement.stop_movement_immediately();p.call_method('FootstepContact');test('Stationary contact rejected',audio.get_editor_property('LastFootstepAt')==old)
+ health=p.get_editor_property('Health');p.call_method('ApplyHealthDamage',args=(10.0,));test('Existing damage reduces health once',abs(p.get_editor_property('Health')-(health-10))<0.001)
+ p.call_method('Heal',args=(10.0,));test('Existing heal restores health',abs(p.get_editor_property('Health')-health)<0.001)
+ p.call_method('Heal',args=(-10.0,));test('Negative healing rejected',abs(p.get_editor_property('Health')-health)<0.001)
+ storage=unreal.GameplayStatics.get_all_actors_of_class(world,unreal.load_class(None,'/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C'))
+ test('All 100 storage actors inherit audio',len(storage)==100 and all(len(s.get_components_by_class(cls))==1 for s in storage))
+ s=storage[0];before=s.get_editor_property('bIsOpen');s.call_method('ToggleStorage');test('Storage still toggles open',s.get_editor_property('bIsOpen')!=before);s.call_method('ToggleStorage');test('Storage still closes',s.get_editor_property('bIsOpen')==before)
+ p.call_method('ApplyHealthDamage',args=(1000.0,));test('Lethal damage enters existing death',p.get_editor_property('IsDead') and p.get_editor_property('Health')==0)
+ death=p.get_editor_property('DeathStartedAt');p.call_method('ApplyHealthDamage',args=(10.0,));test('Damage cannot restart death',p.get_editor_property('DeathStartedAt')==death)
+ old=audio.get_editor_property('LastFootstepAt');p.call_method('FootstepContact');test('Dead player contact rejected',audio.get_editor_property('LastFootstepAt')==old)
+except Exception:out['error']=traceback.format_exc()
+open(R+'audio-runtime-test-result.json','w').write(json.dumps(out,indent=2))

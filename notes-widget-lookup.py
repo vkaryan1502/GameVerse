@@ -1,0 +1,3 @@
+import unreal,json,pathlib
+from editor_toolset.toolsets.blueprint import BlueprintTools as BT
+p='/Game/UI/WBP_NoteReader.WBP_NoteReader';g=unreal.load_object(None,p+':UpdatePrompt');r={q:BT.find_node_types(g,q,[]) for q in ['WidgetFromName','GetChildAt','FindWidget','CanvasPanel_52','EqualEqual_KeyKey','Equal(Key','SetInputModeUIOnly','SetIsFocusable']};r['unrealwidgettypes']=[x for x in dir(unreal) if 'Widget' in x and ('Library' in x or 'Editor' in x)];r['widgetmethods']=[x for x in dir(unreal.UserWidget) if 'widget' in x or 'name' in x];pathlib.Path('C:/Users/vk285/Documents/New folder/notes-widget-lookup.json').write_text(json.dumps(r,indent=2,default=str))

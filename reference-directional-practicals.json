@@ -1,0 +1,561 @@
+{
+  "converted": [
+    {
+      "label": "Light_Upper_Main_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_0",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_0"
+    },
+    {
+      "label": "Light_Sleeping_Cell_NW_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_1",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_1"
+    },
+    {
+      "label": "Light_Sleeping_Cell_SW_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_2",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_2"
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_3",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_3"
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_4",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_4"
+    },
+    {
+      "label": "Light_Sleeping_Crosspassage_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_5",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_5"
+    },
+    {
+      "label": "Light_Upper_Main_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_6",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_6"
+    },
+    {
+      "label": "Light_Upper_Main_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_7",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_7"
+    },
+    {
+      "label": "Light_Upper_Main_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_8",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_8"
+    },
+    {
+      "label": "Light_Upper_Main_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_9",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_9"
+    },
+    {
+      "label": "Light_Upper_Main_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_10",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_10"
+    },
+    {
+      "label": "Light_Upper_Main_07",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_11",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_11"
+    },
+    {
+      "label": "Light_Upper_Main_08",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_12",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_12"
+    },
+    {
+      "label": "Light_Upper_Main_09",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_13",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_13"
+    },
+    {
+      "label": "Light_Upper_Main_10",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_14",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_14"
+    },
+    {
+      "label": "Light_Upper_Main_11",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_15",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_15"
+    },
+    {
+      "label": "Light_Upper_Main_12",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_16",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_16"
+    },
+    {
+      "label": "Light_Lower_Right_South_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_17",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_17"
+    },
+    {
+      "label": "Light_Lower_Right_South_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_18",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_18"
+    },
+    {
+      "label": "Light_Lower_Right_South_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_19",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_19"
+    },
+    {
+      "label": "Light_Lower_Right_South_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_20",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_20"
+    },
+    {
+      "label": "Light_East_Hall_Down_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_21",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_21"
+    },
+    {
+      "label": "Light_East_Hall_Down_Link_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_22",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_22"
+    },
+    {
+      "label": "Light_Hall_East_South_Wing_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_23",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_23"
+    },
+    {
+      "label": "Light_Sleeping_Cell_NE_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_24",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_24"
+    },
+    {
+      "label": "Light_Sleeping_Cell_SE_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_25",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_25"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_26",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_26"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_27",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_27"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_28",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_28"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_29",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_29"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_30",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_30"
+    },
+    {
+      "label": "Light_Lower_Central_Chamber_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_31",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_31"
+    },
+    {
+      "label": "Light_Right_Upper_Nook_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_32",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_32"
+    },
+    {
+      "label": "Light_Right_Upper_Nook_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_33",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_33"
+    },
+    {
+      "label": "Light_Left_Middle_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_34",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_34"
+    },
+    {
+      "label": "Light_Left_Middle_Link_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_35",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_35"
+    },
+    {
+      "label": "Light_Sleeping_Main_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_36",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_36"
+    },
+    {
+      "label": "Light_Sleeping_Main_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_37",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_37"
+    },
+    {
+      "label": "Light_Sleeping_Main_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_38",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_38"
+    },
+    {
+      "label": "Light_Sleeping_Main_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_39",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_39"
+    },
+    {
+      "label": "Light_Sleeping_Main_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_40",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_40"
+    },
+    {
+      "label": "Light_Sleeping_Main_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_41",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_41"
+    },
+    {
+      "label": "Light_Middle_Lower_Across_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_42",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_42"
+    },
+    {
+      "label": "Light_Middle_Lower_Across_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_43",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_43"
+    },
+    {
+      "label": "Light_Hall_North_East_Recess_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_44",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_44"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_45",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_45"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_46",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_46"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_47",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_47"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_48",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_48"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_49",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_49"
+    },
+    {
+      "label": "Light_Left_Middle_Chamber_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_50",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_50"
+    },
+    {
+      "label": "Light_Hall_West_North_Wing_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_51",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_51"
+    },
+    {
+      "label": "Light_Central_Hall_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_52",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_52"
+    },
+    {
+      "label": "Light_Central_Hall_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_53",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_53"
+    },
+    {
+      "label": "Light_Central_Hall_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_54",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_54"
+    },
+    {
+      "label": "Light_Central_Hall_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_55",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_55"
+    },
+    {
+      "label": "Light_Central_Hall_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_56",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_56"
+    },
+    {
+      "label": "Light_Central_Hall_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_57",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_57"
+    },
+    {
+      "label": "Light_Central_Hall_07",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_58",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_58"
+    },
+    {
+      "label": "Light_Central_Hall_08",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_59",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_59"
+    },
+    {
+      "label": "Light_Central_Hall_09",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_60",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_60"
+    },
+    {
+      "label": "Light_Lower_Right_Spine_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_61",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_61"
+    },
+    {
+      "label": "Light_Lower_Right_Spine_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_62",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_62"
+    },
+    {
+      "label": "Light_Lower_Right_Spine_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_63",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_63"
+    },
+    {
+      "label": "Light_Lower_Right_North_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_64",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_64"
+    },
+    {
+      "label": "Light_Lower_Right_North_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_65",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_65"
+    },
+    {
+      "label": "Light_Lower_Right_North_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_66",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_66"
+    },
+    {
+      "label": "Light_Lower_West_Chamber_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_67",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_67"
+    },
+    {
+      "label": "Light_Lower_West_Chamber_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_68",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_68"
+    },
+    {
+      "label": "Light_Lower_West_Chamber_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_69",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_69"
+    },
+    {
+      "label": "Light_Lower_West_Chamber_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_70",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_70"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_71",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_71"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_72",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_72"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_73",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_73"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_74",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_74"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_75",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_75"
+    },
+    {
+      "label": "Light_Upper_Right_Annex_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_76",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_76"
+    },
+    {
+      "label": "Light_Hall_West_South_Wing_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_77",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_77"
+    },
+    {
+      "label": "Light_Hall_North_West_Recess_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_78",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_78"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_79",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_79"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_80",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_80"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_81",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_81"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_82",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_82"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_05",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_83",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_83"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_06",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_84",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_84"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_07",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_85",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_85"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_08",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_86",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_86"
+    },
+    {
+      "label": "Light_Right_Main_Chamber_09",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_87",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_87"
+    },
+    {
+      "label": "Light_Hall_East_North_Wing_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_88",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_88"
+    },
+    {
+      "label": "Light_Sleeping_East_Vestibule_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_89",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_89"
+    },
+    {
+      "label": "Light_Lower_Central_West_Spine_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_90",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_90"
+    },
+    {
+      "label": "Light_Lower_Right_South_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_91",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_91"
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_92",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_92"
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_93",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_93"
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_94",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_94"
+    },
+    {
+      "label": "Light_Right_Upper_Chamber_04",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_95",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_95"
+    },
+    {
+      "label": "Light_Right_Main_South_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_96",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_96"
+    },
+    {
+      "label": "Light_Right_Main_South_Link_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_97",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_97"
+    },
+    {
+      "label": "Light_Right_Main_South_Link_03",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_98",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_98"
+    },
+    {
+      "label": "Light_Left_Middle_South_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_99",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_99"
+    },
+    {
+      "label": "Light_Left_Middle_South_Link_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_100",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_100"
+    },
+    {
+      "label": "Light_Upper_Annex_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_101",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_101"
+    },
+    {
+      "label": "Light_Sleeping_Entry_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_102",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_102"
+    },
+    {
+      "label": "Light_East_Hall_Across_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_103",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_103"
+    },
+    {
+      "label": "Light_East_Hall_Across_Link_02",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_104",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_104"
+    },
+    {
+      "label": "Light_Sleeping_South_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_105",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_105"
+    },
+    {
+      "label": "Light_Right_Upper_Nook_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_106",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_106"
+    },
+    {
+      "label": "Light_Main_Stair_Plan_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_107",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_107"
+    },
+    {
+      "label": "Light_Lower_West_East_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_108",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_108"
+    },
+    {
+      "label": "Light_Entrance_Steps_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_109",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_109"
+    },
+    {
+      "label": "Light_Right_Upper_Link_01",
+      "old_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_110",
+      "new_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.SpotLight_110"
+    }
+  ],
+  "normal_defaults": {},
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\vk285\\Documents\\New folder\\reference-directional-practicals.py\", line 16, in <module>\n    p=e.get_editor_property('preview_value');r['normal_defaults'][str(e.get_editor_property('input_name'))]=[p.x,p.y,p.z,p.w]\n                                                                                                             ^^^\nAttributeError: 'Vector4f' object has no attribute 'x'\n"
+}

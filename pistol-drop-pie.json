@@ -1,0 +1,15 @@
+{
+  "picked_up": true,
+  "ammo_before": 7,
+  "reference_cleared": true,
+  "detached": true,
+  "simulating": true,
+  "collected": false,
+  "ammo_after": 7,
+  "drop_distance": 105.94810050208545,
+  "landed_z": 26.91087580560489,
+  "repicked": true,
+  "physics_stopped": true,
+  "ammo_repick": 7,
+  "holstered_drop": true
+}

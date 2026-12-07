@@ -1,0 +1,32 @@
+{
+  "types": "[\"Camera|SetFieldOfView\", \"Class|CameraComponent|SetFieldOfView\", \"Class|SceneCaptureComponent2D|SetFieldofView\"]",
+  "getters": [
+    "Variables|Camera|GetFollowCamera"
+  ],
+  "StartPistolAim": [
+    "|StartPistolAim",
+    "|CanPerformGameplay",
+    "Math|Boolean|NOTBoolean",
+    "|GetIsInventoryOpen",
+    "Math|Boolean|ORBoolean",
+    "Utilities|FlowControl|Branch",
+    "|GetEquippedPistol",
+    "Utilities|IsValid",
+    "|GetIsEquipped",
+    "Math|Boolean|NOTBoolean",
+    "Utilities|FlowControl|Branch",
+    "|SetIsPistolAiming",
+    "|GetFollowCamera",
+    "Camera|SetFieldOfView"
+  ],
+  "StopPistolAim": [
+    "|StopPistolAim",
+    "|GetIsPistolAiming",
+    "Math|Boolean|NOTBoolean",
+    "Utilities|FlowControl|Branch",
+    "|SetIsPistolAiming",
+    "|GetFollowCamera",
+    "Camera|SetFieldOfView"
+  ],
+  "saved": true
+}

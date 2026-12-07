@@ -1,0 +1,56 @@
+{
+  "saved": true,
+  "reused_parts": 34,
+  "new_parts": 198,
+  "floor_checks": [
+    {
+      "point": [
+        850,
+        -6000
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1450,
+        -6000
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1140,
+        -5700
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1140,
+        -5200
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        850,
+        -4500
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        1450,
+        -4500
+      ],
+      "floor_support": true
+    },
+    {
+      "point": [
+        570,
+        -5160
+      ],
+      "floor_support": true
+    }
+  ]
+}

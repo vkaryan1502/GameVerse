@@ -1,0 +1,7187 @@
+{
+  "plans": [
+    {
+      "key": "R02_Chemical_Cabinet_0_Body",
+      "sources": [
+        "R02_Chemical_Cabinet_0_Body",
+        "R02_Chemical_Cabinet_0_Doors",
+        "R02_Chemical_Cabinet_0_Seam",
+        "R02_Chemical_Cabinet_0_Handle_-45.0",
+        "R02_Chemical_Cabinet_0_Handle_45.0"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        650.0,
+        -6370.0,
+        900.0
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Cabinet 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Chemical_Cabinet_1_Body",
+      "sources": [
+        "R02_Chemical_Cabinet_1_Body",
+        "R02_Chemical_Cabinet_1_Doors",
+        "R02_Chemical_Cabinet_1_Seam",
+        "R02_Chemical_Cabinet_1_Handle_-45.0",
+        "R02_Chemical_Cabinet_1_Handle_45.0"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        1620.0,
+        -6370.0,
+        900.0
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Cabinet 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Supply_Cabinet_Body",
+      "sources": [
+        "R03_Supply_Cabinet_Body",
+        "R03_Supply_Cabinet_Doors",
+        "R03_Supply_Cabinet_Seam",
+        "R03_Supply_Cabinet_Handle_-57.0",
+        "R03_Supply_Cabinet_Handle_57.0",
+        "R03_Ref_Rivet_15_-1_-1",
+        "R03_Ref_Rivet_15_-1_1",
+        "R03_Ref_Rivet_15_1_-1",
+        "R03_Ref_Rivet_15_1_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        190.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -740.0,
+        -760.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Supply Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Server_Rack_A_Body",
+      "sources": [
+        "R06_Server_Rack_A_Body",
+        "R06_Server_Rack_A_Doors",
+        "R06_Server_Rack_A_Seam",
+        "R06_Server_Rack_A_Handle_-54.0",
+        "R06_Server_Rack_A_Handle_54.0",
+        "R06_Server_Vent_0_0",
+        "R06_Server_Vent_0_1",
+        "R06_Server_Vent_0_2",
+        "R06_Server_Vent_0_3",
+        "R06_Server_Vent_0_4",
+        "R06_Server_Vent_0_5",
+        "R06_Server_Vent_0_6",
+        "R06_Server_Status_0_0",
+        "R06_Server_Status_0_1",
+        "R06_Server_Status_0_2",
+        "R06_Server_Status_0_3",
+        "R06_Server_Status_0_4",
+        "R06_Server_Status_0_5",
+        "R06_Server_Status_0_6"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -1635.0,
+        752.7,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Server Rack A",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Server_Rack_B_Body",
+      "sources": [
+        "R06_Server_Rack_B_Body",
+        "R06_Server_Rack_B_Doors",
+        "R06_Server_Rack_B_Seam",
+        "R06_Server_Rack_B_Handle_-54.0",
+        "R06_Server_Rack_B_Handle_54.0",
+        "R06_Server_Vent_1_0",
+        "R06_Server_Vent_1_1",
+        "R06_Server_Vent_1_2",
+        "R06_Server_Vent_1_3",
+        "R06_Server_Vent_1_4",
+        "R06_Server_Vent_1_5",
+        "R06_Server_Vent_1_6",
+        "R06_Server_Status_1_0",
+        "R06_Server_Status_1_1",
+        "R06_Server_Status_1_2",
+        "R06_Server_Status_1_3",
+        "R06_Server_Status_1_4",
+        "R06_Server_Status_1_5",
+        "R06_Server_Status_1_6"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -1424.7,
+        2160.0,
+        360.0
+      ],
+      "yaw": 89.99999999999999,
+      "label": "Server Rack B",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Specimen_Refrigerator_Body",
+      "sources": [
+        "R08_Specimen_Refrigerator_Body",
+        "R08_Specimen_Refrigerator_Doors",
+        "R08_Specimen_Refrigerator_Seam",
+        "R08_Specimen_Refrigerator_Handle_-57.0",
+        "R08_Specimen_Refrigerator_Handle_57.0",
+        "R08_Fridge_Status",
+        "R08_Cold_Label"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        190.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -680.0,
+        752.7,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Specimen Refrigerator",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Chemical_Cabinet_Body",
+      "sources": [
+        "R08_Chemical_Cabinet_Body",
+        "R08_Chemical_Cabinet_Doors",
+        "R08_Chemical_Cabinet_Seam",
+        "R08_Chemical_Cabinet_Handle_-54.0",
+        "R08_Chemical_Cabinet_Handle_54.0",
+        "R08_Chemical_Label",
+        "R08_Ref_Rivet_17_-1_-1",
+        "R08_Ref_Rivet_17_-1_1",
+        "R08_Ref_Rivet_17_1_-1",
+        "R08_Ref_Rivet_17_1_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -1160.0,
+        752.7,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Filing_Cabinet_A_Body",
+      "sources": [
+        "R09_Filing_Cabinet_A_Body",
+        "R09_Filing_Cabinet_A_Doors",
+        "R09_Filing_Cabinet_A_Seam",
+        "R09_Filing_Cabinet_A_Handle_-48.0",
+        "R09_Filing_Cabinet_A_Handle_48.0",
+        "R09_File_Drawer_3080_45",
+        "R09_File_Drawer_3080_95",
+        "R09_File_Drawer_3080_145",
+        "R09_File_Drawer_3080_195"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        160.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        3080.0,
+        4082.7,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Filing Cabinet A",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Filing_Cabinet_B_Body",
+      "sources": [
+        "R09_Filing_Cabinet_B_Body",
+        "R09_Filing_Cabinet_B_Doors",
+        "R09_Filing_Cabinet_B_Seam",
+        "R09_Filing_Cabinet_B_Handle_-48.0",
+        "R09_Filing_Cabinet_B_Handle_48.0",
+        "R09_File_Drawer_3260_45",
+        "R09_File_Drawer_3260_95",
+        "R09_File_Drawer_3260_145",
+        "R09_File_Drawer_3260_195"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        160.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        3260.0,
+        4082.7,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Filing Cabinet B",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Staff_Locker_0_Body",
+      "sources": [
+        "R10_Staff_Locker_0_Body",
+        "R10_Staff_Locker_0_Doors",
+        "R10_Staff_Locker_0_Seam",
+        "R10_Staff_Locker_0_Handle_-45.0",
+        "R10_Staff_Locker_0_Handle_45.0",
+        "R10_Locker_ID_0"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -2980.0,
+        3100.0,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Staff Locker 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Staff_Locker_1_Body",
+      "sources": [
+        "R10_Staff_Locker_1_Body",
+        "R10_Staff_Locker_1_Doors",
+        "R10_Staff_Locker_1_Seam",
+        "R10_Staff_Locker_1_Handle_-45.0",
+        "R10_Staff_Locker_1_Handle_45.0",
+        "R10_Locker_ID_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -2770.0,
+        3100.0,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Staff Locker 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Staff_Locker_2_Body",
+      "sources": [
+        "R10_Staff_Locker_2_Body",
+        "R10_Staff_Locker_2_Doors",
+        "R10_Staff_Locker_2_Seam",
+        "R10_Staff_Locker_2_Handle_-45.0",
+        "R10_Staff_Locker_2_Handle_45.0",
+        "R10_Locker_ID_2"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -2560.0,
+        3100.0,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Staff Locker 2",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_East_Locker_Body",
+      "sources": [
+        "R10_East_Locker_Body",
+        "R10_East_Locker_Doors",
+        "R10_East_Locker_Seam",
+        "R10_East_Locker_Handle_-39.0",
+        "R10_East_Locker_Handle_39.0",
+        "R10_Ref_Rivet_18_-1_-1",
+        "R10_Ref_Rivet_18_-1_1",
+        "R10_Ref_Rivet_18_1_-1",
+        "R10_Ref_Rivet_18_1_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        130.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -1630.0,
+        4710.0,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "East Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Sterile_Storage_A_Body",
+      "sources": [
+        "R12_Sterile_Storage_A_Body",
+        "R12_Sterile_Storage_A_Doors",
+        "R12_Sterile_Storage_A_Seam",
+        "R12_Sterile_Storage_A_Handle_-45.0",
+        "R12_Sterile_Storage_A_Handle_45.0",
+        "R12_Cabinet_Label_0"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -2710.0,
+        6120.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Sterile Storage A",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Sterile_Storage_B_Body",
+      "sources": [
+        "R12_Sterile_Storage_B_Body",
+        "R12_Sterile_Storage_B_Doors",
+        "R12_Sterile_Storage_B_Seam",
+        "R12_Sterile_Storage_B_Handle_-45.0",
+        "R12_Sterile_Storage_B_Handle_45.0",
+        "R12_Cabinet_Label_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        -2460.0,
+        6120.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Sterile Storage B",
+      "angle_limit": null
+    },
+    {
+      "key": "R13_Electrical_Cabinet_Body",
+      "sources": [
+        "R13_Electrical_Cabinet_Body",
+        "R13_Electrical_Cabinet_Doors",
+        "R13_Electrical_Cabinet_Seam",
+        "R13_Electrical_Cabinet_Handle_-48.0",
+        "R13_Electrical_Cabinet_Handle_48.0",
+        "R13_Ref_Rivet_22_-1_-1",
+        "R13_Ref_Rivet_22_-1_1",
+        "R13_Ref_Rivet_22_1_-1",
+        "R13_Ref_Rivet_22_1_1"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        160.0,
+        65.0,
+        220.00000000000003
+      ],
+      "position": [
+        600.0,
+        4670.0,
+        -1.4210854715202004e-14
+      ],
+      "yaw": 0.0,
+      "label": "Electrical Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Storage_0",
+      "sources": [
+        "R01_Storage_0",
+        "R01_Storage_Door_0",
+        "R01_Storage_Handle_0",
+        "R01_Storage_ID_0",
+        "R01_Storage_Vent_0_0",
+        "R01_Storage_Vent_0_1",
+        "R01_Storage_Vent_0_2",
+        "R01_Storage_Vent_0_3"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        90.0,
+        210.0
+      ],
+      "position": [
+        -2520.0,
+        -6920.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Archive Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Storage_1",
+      "sources": [
+        "R01_Storage_1",
+        "R01_Storage_Door_1",
+        "R01_Storage_Handle_1",
+        "R01_Storage_ID_1",
+        "R01_Storage_Vent_1_0",
+        "R01_Storage_Vent_1_1",
+        "R01_Storage_Vent_1_2",
+        "R01_Storage_Vent_1_3"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        90.0,
+        210.0
+      ],
+      "position": [
+        -2100.0,
+        -6920.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Archive Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Storage_2",
+      "sources": [
+        "R01_Storage_2",
+        "R01_Storage_Door_2",
+        "R01_Storage_Handle_2",
+        "R01_Storage_ID_2",
+        "R01_Storage_Vent_2_0",
+        "R01_Storage_Vent_2_1",
+        "R01_Storage_Vent_2_2",
+        "R01_Storage_Vent_2_3"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        90.0,
+        210.0
+      ],
+      "position": [
+        -980.0,
+        -6920.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Archive Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Storage_3",
+      "sources": [
+        "R01_Storage_3",
+        "R01_Storage_Door_3",
+        "R01_Storage_Handle_3",
+        "R01_Storage_ID_3",
+        "R01_Storage_Vent_3_0",
+        "R01_Storage_Vent_3_1",
+        "R01_Storage_Vent_3_2",
+        "R01_Storage_Vent_3_3"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        150.0,
+        90.0,
+        210.0
+      ],
+      "position": [
+        -560.0,
+        -6920.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Archive Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_Service_West_A_Body",
+      "sources": [
+        "R01_Ref_Service_West_A_Body",
+        "R01_Ref_Service_West_A_Front_Panel",
+        "R01_Ref_Service_West_A_Telemetry",
+        "R01_Ref_Service_West_A_Vent_0",
+        "R01_Ref_Service_West_A_Vent_1",
+        "R01_Ref_Service_West_A_Vent_2",
+        "R01_Ref_Service_West_A_Vent_3",
+        "R01_Ref_Service_West_A_Vent_4",
+        "R01_Ref_Service_West_A_Gauge_Case_0",
+        "R01_Ref_Service_West_A_Gauge_Face_0",
+        "R01_Ref_Service_West_A_Gauge_Needle_0",
+        "R01_Ref_Service_West_A_Overhead_Feed_0",
+        "R01_Ref_Service_West_A_Gauge_Case_1",
+        "R01_Ref_Service_West_A_Gauge_Face_1",
+        "R01_Ref_Service_West_A_Gauge_Needle_1",
+        "R01_Ref_Service_West_A_Overhead_Feed_1",
+        "R01_Ref_Service_West_A_ID",
+        "R01_Ref_Service_West_A_Work_Light",
+        "R01_Ref_Service_West_A_Floor_Plinth"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        220.0,
+        120.0,
+        240.0
+      ],
+      "position": [
+        -2759.8,
+        -5580.0,
+        720.0
+      ],
+      "yaw": -90,
+      "label": "Service Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_Service_West_B_Body",
+      "sources": [
+        "R01_Ref_Service_West_B_Body",
+        "R01_Ref_Service_West_B_Front_Panel",
+        "R01_Ref_Service_West_B_Telemetry",
+        "R01_Ref_Service_West_B_Vent_0",
+        "R01_Ref_Service_West_B_Vent_1",
+        "R01_Ref_Service_West_B_Vent_2",
+        "R01_Ref_Service_West_B_Vent_3",
+        "R01_Ref_Service_West_B_Vent_4",
+        "R01_Ref_Service_West_B_Gauge_Case_0",
+        "R01_Ref_Service_West_B_Gauge_Face_0",
+        "R01_Ref_Service_West_B_Gauge_Needle_0",
+        "R01_Ref_Service_West_B_Overhead_Feed_0",
+        "R01_Ref_Service_West_B_Gauge_Case_1",
+        "R01_Ref_Service_West_B_Gauge_Face_1",
+        "R01_Ref_Service_West_B_Gauge_Needle_1",
+        "R01_Ref_Service_West_B_Overhead_Feed_1",
+        "R01_Ref_Service_West_B_ID",
+        "R01_Ref_Service_West_B_Work_Light",
+        "R01_Ref_Service_West_B_Floor_Plinth"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        220.0,
+        120.0,
+        240.0
+      ],
+      "position": [
+        -2759.8,
+        -5310.0,
+        720.0
+      ],
+      "yaw": -90,
+      "label": "Service Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_Service_West_C_Body",
+      "sources": [
+        "R01_Ref_Service_West_C_Body",
+        "R01_Ref_Service_West_C_Front_Panel",
+        "R01_Ref_Service_West_C_Telemetry",
+        "R01_Ref_Service_West_C_Vent_0",
+        "R01_Ref_Service_West_C_Vent_1",
+        "R01_Ref_Service_West_C_Vent_2",
+        "R01_Ref_Service_West_C_Vent_3",
+        "R01_Ref_Service_West_C_Vent_4",
+        "R01_Ref_Service_West_C_Gauge_Case_0",
+        "R01_Ref_Service_West_C_Gauge_Face_0",
+        "R01_Ref_Service_West_C_Gauge_Needle_0",
+        "R01_Ref_Service_West_C_Overhead_Feed_0",
+        "R01_Ref_Service_West_C_Gauge_Case_1",
+        "R01_Ref_Service_West_C_Gauge_Face_1",
+        "R01_Ref_Service_West_C_Gauge_Needle_1",
+        "R01_Ref_Service_West_C_Overhead_Feed_1",
+        "R01_Ref_Service_West_C_ID",
+        "R01_Ref_Service_West_C_Work_Light",
+        "R01_Ref_Service_West_C_Floor_Plinth"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        220.0,
+        120.0,
+        240.0
+      ],
+      "position": [
+        -2759.8,
+        -5040.0,
+        720.0
+      ],
+      "yaw": -90,
+      "label": "Service Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_Service_East_A_Body",
+      "sources": [
+        "R01_Ref_Service_East_A_Body",
+        "R01_Ref_Service_East_A_Front_Panel",
+        "R01_Ref_Service_East_A_Telemetry",
+        "R01_Ref_Service_East_A_Vent_0",
+        "R01_Ref_Service_East_A_Vent_1",
+        "R01_Ref_Service_East_A_Vent_2",
+        "R01_Ref_Service_East_A_Vent_3",
+        "R01_Ref_Service_East_A_Vent_4",
+        "R01_Ref_Service_East_A_Gauge_Case_0",
+        "R01_Ref_Service_East_A_Gauge_Face_0",
+        "R01_Ref_Service_East_A_Gauge_Needle_0",
+        "R01_Ref_Service_East_A_Overhead_Feed_0",
+        "R01_Ref_Service_East_A_Gauge_Case_1",
+        "R01_Ref_Service_East_A_Gauge_Face_1",
+        "R01_Ref_Service_East_A_Gauge_Needle_1",
+        "R01_Ref_Service_East_A_Overhead_Feed_1",
+        "R01_Ref_Service_East_A_ID",
+        "R01_Ref_Service_East_A_Work_Light",
+        "R01_Ref_Service_East_A_Floor_Plinth"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        120.0,
+        240.0
+      ],
+      "position": [
+        -300.2,
+        -5940.0,
+        720.0
+      ],
+      "yaw": 90,
+      "label": "Service Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_Service_East_B_Body",
+      "sources": [
+        "R01_Ref_Service_East_B_Body",
+        "R01_Ref_Service_East_B_Front_Panel",
+        "R01_Ref_Service_East_B_Telemetry",
+        "R01_Ref_Service_East_B_Vent_0",
+        "R01_Ref_Service_East_B_Vent_1",
+        "R01_Ref_Service_East_B_Vent_2",
+        "R01_Ref_Service_East_B_Vent_3",
+        "R01_Ref_Service_East_B_Vent_4",
+        "R01_Ref_Service_East_B_Gauge_Case_0",
+        "R01_Ref_Service_East_B_Gauge_Face_0",
+        "R01_Ref_Service_East_B_Gauge_Needle_0",
+        "R01_Ref_Service_East_B_Overhead_Feed_0",
+        "R01_Ref_Service_East_B_Gauge_Case_1",
+        "R01_Ref_Service_East_B_Gauge_Face_1",
+        "R01_Ref_Service_East_B_Gauge_Needle_1",
+        "R01_Ref_Service_East_B_Overhead_Feed_1",
+        "R01_Ref_Service_East_B_ID",
+        "R01_Ref_Service_East_B_Work_Light",
+        "R01_Ref_Service_East_B_Floor_Plinth"
+      ],
+      "model": "utility_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        120.0,
+        240.0
+      ],
+      "position": [
+        -300.2,
+        -4630.0,
+        720.0
+      ],
+      "yaw": 90,
+      "label": "Service Cabinet",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_Equipment_Case_0",
+      "sources": [
+        "R01_West_Equipment_Case_0",
+        "R01_West_Case_Trim_0"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -2500.0,
+        -6750.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_Equipment_Case_1",
+      "sources": [
+        "R01_West_Equipment_Case_1",
+        "R01_West_Case_Trim_1"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -2500.0,
+        -6660.0,
+        720.0
+      ],
+      "yaw": 8.000000000000004,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_Equipment_Case_2",
+      "sources": [
+        "R01_West_Equipment_Case_2",
+        "R01_West_Case_Trim_2"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -2500.0,
+        -6570.0,
+        720.0
+      ],
+      "yaw": 16.000000000000007,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_Equipment_Case_0",
+      "sources": [
+        "R01_East_Equipment_Case_0",
+        "R01_East_Case_Trim_0"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -560.0,
+        -6750.0,
+        720.0
+      ],
+      "yaw": 0.0,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_Equipment_Case_1",
+      "sources": [
+        "R01_East_Equipment_Case_1",
+        "R01_East_Case_Trim_1"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -560.0,
+        -6660.0,
+        720.0
+      ],
+      "yaw": 8.000000000000004,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_Equipment_Case_2",
+      "sources": [
+        "R01_East_Equipment_Case_2",
+        "R01_East_Case_Trim_2"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        65.0,
+        65.0,
+        50.0
+      ],
+      "position": [
+        -560.0,
+        -6570.0,
+        720.0
+      ],
+      "yaw": 16.000000000000007,
+      "label": "Equipment Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Abandoned_Transport_Case",
+      "sources": [
+        "R03_Abandoned_Transport_Case"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        95.0,
+        90.0,
+        70.0
+      ],
+      "position": [
+        -2600.0,
+        -2000.0,
+        360.0
+      ],
+      "yaw": 14.000000000000004,
+      "label": "Transport Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Supply_Box_0_0_-1",
+      "sources": [
+        "R04_Supply_Box_0_0_-1",
+        "R04_Packing_Tape_0_0_-1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1507.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_0_0_0",
+      "sources": [
+        "R04_Supply_Box_0_0_0",
+        "R04_Packing_Tape_0_0_0"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1600.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_0_0_1",
+      "sources": [
+        "R04_Supply_Box_0_0_1",
+        "R04_Packing_Tape_0_0_1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1693.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_0_2_-1",
+      "sources": [
+        "R04_Supply_Box_0_2_-1",
+        "R04_Packing_Tape_0_2_-1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1507.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_0_2_0",
+      "sources": [
+        "R04_Supply_Box_0_2_0",
+        "R04_Packing_Tape_0_2_0"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1600.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_0_2_1",
+      "sources": [
+        "R04_Supply_Box_0_2_1",
+        "R04_Packing_Tape_0_2_1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        1693.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_0_-1",
+      "sources": [
+        "R04_Supply_Box_1_0_-1",
+        "R04_Packing_Tape_1_0_-1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2077.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_0_0",
+      "sources": [
+        "R04_Supply_Box_1_0_0",
+        "R04_Packing_Tape_1_0_0"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2170.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_0_1",
+      "sources": [
+        "R04_Supply_Box_1_0_1",
+        "R04_Packing_Tape_1_0_1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2263.0,
+        -3510.0,
+        557.3937412424101
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_2_-1",
+      "sources": [
+        "R04_Supply_Box_1_2_-1",
+        "R04_Packing_Tape_1_2_-1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2077.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_2_0",
+      "sources": [
+        "R04_Supply_Box_1_2_0",
+        "R04_Packing_Tape_1_2_0"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2170.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Supply_Box_1_2_1",
+      "sources": [
+        "R04_Supply_Box_1_2_1",
+        "R04_Packing_Tape_1_2_1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        70.0,
+        53.0,
+        48.0
+      ],
+      "position": [
+        2263.0,
+        -3510.0,
+        689.7431106959365
+      ],
+      "yaw": 0.0,
+      "label": "Supply Box",
+      "angle_limit": 15
+    },
+    {
+      "key": "R04_Medical_Crate",
+      "sources": [
+        "R04_Medical_Crate",
+        "R04_Medical_Marking",
+        "R04_Medical_Marking_Vertical"
+      ],
+      "model": "medical_box",
+      "kind": "storage",
+      "dimensions": [
+        70,
+        45,
+        14
+      ],
+      "position": [
+        2200.0,
+        -3390.0,
+        540.0
+      ],
+      "yaw": 0.0,
+      "label": "Medical Supply Crate",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Toolbox",
+      "sources": [
+        "R04_Toolbox",
+        "R04_Toolbox_Lid"
+      ],
+      "model": "metal_tool_chest",
+      "kind": "storage",
+      "dimensions": [
+        90.0,
+        110.00000000000001,
+        60.0
+      ],
+      "position": [
+        2370.0,
+        -3220.0,
+        540.0
+      ],
+      "yaw": 0.0,
+      "label": "Toolbox",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Damaged_Packing_Case",
+      "sources": [
+        "R04_Damaged_Packing_Case",
+        "R04_Broken_Case_Flap"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        75.0,
+        65.0,
+        40.0
+      ],
+      "position": [
+        1730.0,
+        -3420.0,
+        540.0
+      ],
+      "yaw": 12.000000000000004,
+      "label": "Packing Crate",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Transport_Crate_0",
+      "sources": [
+        "R05_Transport_Crate_0",
+        "R05_Crate_Vent_0_-40",
+        "R05_Crate_Vent_0_0",
+        "R05_Crate_Vent_0_40",
+        "R05_Crate_Handle_0"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        120.0,
+        130.0,
+        96.0
+      ],
+      "position": [
+        1380.0,
+        -1600.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Transport Crate",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Transport_Crate_1",
+      "sources": [
+        "R05_Transport_Crate_1",
+        "R05_Crate_Vent_1_-40",
+        "R05_Crate_Vent_1_0",
+        "R05_Crate_Vent_1_40",
+        "R05_Crate_Handle_1"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        120.0,
+        130.0,
+        96.0
+      ],
+      "position": [
+        2770.0,
+        -1600.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Transport Crate",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Evacuation_Case",
+      "sources": [
+        "R08_Evacuation_Case",
+        "R08_Evacuation_Case_Lid"
+      ],
+      "model": "old_military_crate",
+      "kind": "storage",
+      "dimensions": [
+        90.0,
+        70.0,
+        44.0
+      ],
+      "position": [
+        -570.0,
+        2060.0,
+        360.0
+      ],
+      "yaw": 14.000000000000004,
+      "label": "Evacuation Case",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Instrument_Case_0_-1",
+      "sources": [
+        "R08_Instrument_Case_0_-1",
+        "R08_Instrument_Case_Label_0_-1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1005.0,
+        533.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_0_0",
+      "sources": [
+        "R08_Instrument_Case_0_0",
+        "R08_Instrument_Case_Label_0_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1080.0,
+        533.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_0_1",
+      "sources": [
+        "R08_Instrument_Case_0_1",
+        "R08_Instrument_Case_Label_0_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1155.0,
+        533.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_1_-1",
+      "sources": [
+        "R08_Instrument_Case_1_-1",
+        "R08_Instrument_Case_Label_1_-1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1005.0,
+        598.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_1_0",
+      "sources": [
+        "R08_Instrument_Case_1_0",
+        "R08_Instrument_Case_Label_1_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1080.0,
+        598.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_1_1",
+      "sources": [
+        "R08_Instrument_Case_1_1",
+        "R08_Instrument_Case_Label_1_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1155.0,
+        598.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_2_-1",
+      "sources": [
+        "R08_Instrument_Case_2_-1",
+        "R08_Instrument_Case_Label_2_-1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1005.0,
+        663.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_2_0",
+      "sources": [
+        "R08_Instrument_Case_2_0",
+        "R08_Instrument_Case_Label_2_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1080.0,
+        663.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R08_Instrument_Case_2_1",
+      "sources": [
+        "R08_Instrument_Case_2_1",
+        "R08_Instrument_Case_Label_2_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        60,
+        34,
+        36
+      ],
+      "position": [
+        -1340.0,
+        1155.0,
+        663.0
+      ],
+      "yaw": -90,
+      "label": "Instrument Case",
+      "angle_limit": 25
+    },
+    {
+      "key": "R09_Archive_Box",
+      "sources": [
+        "R09_Archive_Box"
+      ],
+      "model": "wooden_crate_02",
+      "kind": "storage",
+      "dimensions": [
+        80.0,
+        70.0,
+        64.0
+      ],
+      "position": [
+        4000.0,
+        4920.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Archive Crate",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_1_Personal_Locker",
+      "sources": [
+        "R10_Bunk_1_Personal_Locker",
+        "R10_Bunk_1_Locker_Handle"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        60.0,
+        46.0
+      ],
+      "position": [
+        -3000.0,
+        3565.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Personal Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_2_Personal_Locker",
+      "sources": [
+        "R10_Bunk_2_Personal_Locker",
+        "R10_Bunk_2_Locker_Handle"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        60.0,
+        46.0
+      ],
+      "position": [
+        -3000.0,
+        4265.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Personal Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_3_Personal_Locker",
+      "sources": [
+        "R10_Bunk_3_Personal_Locker",
+        "R10_Bunk_3_Locker_Handle"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        60.0,
+        46.0
+      ],
+      "position": [
+        -3000.0,
+        4965.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Personal Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_4_Personal_Locker",
+      "sources": [
+        "R10_Bunk_4_Personal_Locker",
+        "R10_Bunk_4_Locker_Handle"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        60.0,
+        46.0
+      ],
+      "position": [
+        -1680.0,
+        3765.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Personal Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_5_Personal_Locker",
+      "sources": [
+        "R10_Bunk_5_Personal_Locker",
+        "R10_Bunk_5_Locker_Handle"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        60.0,
+        46.0
+      ],
+      "position": [
+        -1680.0,
+        4465.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Personal Locker",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Emergency_Supply_Crate",
+      "sources": [
+        "R10_Emergency_Supply_Crate",
+        "R10_Supply_Cross_Horizontal",
+        "R10_Supply_Cross_Vertical"
+      ],
+      "model": "medical_box",
+      "kind": "storage",
+      "dimensions": [
+        90,
+        60,
+        20
+      ],
+      "position": [
+        -2610.0,
+        5100.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Emergency Supplies",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Parts_Bin_0_0",
+      "sources": [
+        "R14_Parts_Bin_0_0",
+        "R14_Bin_Label_0_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6415.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_0_1",
+      "sources": [
+        "R14_Parts_Bin_0_1",
+        "R14_Bin_Label_0_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6470.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_0_2",
+      "sources": [
+        "R14_Parts_Bin_0_2",
+        "R14_Bin_Label_0_2"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6525.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_1_0",
+      "sources": [
+        "R14_Parts_Bin_1_0",
+        "R14_Bin_Label_1_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6415.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_1_1",
+      "sources": [
+        "R14_Parts_Bin_1_1",
+        "R14_Bin_Label_1_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6470.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_1_2",
+      "sources": [
+        "R14_Parts_Bin_1_2",
+        "R14_Bin_Label_1_2"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6525.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_2_0",
+      "sources": [
+        "R14_Parts_Bin_2_0",
+        "R14_Bin_Label_2_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6415.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_2_1",
+      "sources": [
+        "R14_Parts_Bin_2_1",
+        "R14_Bin_Label_2_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6470.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_2_2",
+      "sources": [
+        "R14_Parts_Bin_2_2",
+        "R14_Bin_Label_2_2"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6525.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_3_0",
+      "sources": [
+        "R14_Parts_Bin_3_0",
+        "R14_Bin_Label_3_0"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6415.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_3_1",
+      "sources": [
+        "R14_Parts_Bin_3_1",
+        "R14_Bin_Label_3_1"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6470.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R14_Parts_Bin_3_2",
+      "sources": [
+        "R14_Parts_Bin_3_2",
+        "R14_Bin_Label_3_2"
+      ],
+      "model": "metal_toolbox",
+      "kind": "storage",
+      "dimensions": [
+        45.0,
+        42.0,
+        38.0
+      ],
+      "position": [
+        1055.0,
+        6525.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Parts Box",
+      "angle_limit": 30
+    },
+    {
+      "key": "R01_West_1_Worktop",
+      "sources": [
+        "R01_West_1_Worktop",
+        "R01_West_1_Pedestal_-92",
+        "R01_West_1_Drawer_-92_747",
+        "R01_West_1_Drawer_-92_777",
+        "R01_West_1_Drawer_-92_797",
+        "R01_West_1_Pedestal_92",
+        "R01_West_1_Drawer_92_747",
+        "R01_West_1_Drawer_92_777",
+        "R01_West_1_Drawer_92_797",
+        "R01_Ref_Rivet_0_-1_-1",
+        "R01_Ref_Rivet_0_1_-1"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        260.0,
+        100.0,
+        96.0
+      ],
+      "position": [
+        -2745.8,
+        -6400.0,
+        720.0
+      ],
+      "yaw": -90,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_2_Worktop",
+      "sources": [
+        "R01_West_2_Worktop",
+        "R01_West_2_Pedestal_-92",
+        "R01_West_2_Drawer_-92_747",
+        "R01_West_2_Drawer_-92_777",
+        "R01_West_2_Drawer_-92_797",
+        "R01_West_2_Pedestal_92",
+        "R01_West_2_Drawer_92_747",
+        "R01_West_2_Drawer_92_777",
+        "R01_West_2_Drawer_92_797",
+        "R01_Ref_Rivet_1_-1_-1",
+        "R01_Ref_Rivet_1_1_-1"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        260.0,
+        100.0,
+        96.0
+      ],
+      "position": [
+        -2745.8,
+        -4120.0,
+        720.0
+      ],
+      "yaw": -90,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_1_Worktop",
+      "sources": [
+        "R01_East_1_Worktop",
+        "R01_East_1_Pedestal_-92",
+        "R01_East_1_Drawer_-92_747",
+        "R01_East_1_Drawer_-92_777",
+        "R01_East_1_Drawer_-92_797",
+        "R01_East_1_Pedestal_92",
+        "R01_East_1_Drawer_92_747",
+        "R01_East_1_Drawer_92_777",
+        "R01_East_1_Drawer_92_797",
+        "R01_Ref_Rivet_2_-1_-1",
+        "R01_Ref_Rivet_2_1_-1"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        260.0,
+        100.0,
+        96.0
+      ],
+      "position": [
+        -314.2,
+        -6400.0,
+        720.0
+      ],
+      "yaw": 90,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_2_Worktop",
+      "sources": [
+        "R01_East_2_Worktop",
+        "R01_East_2_Pedestal_-92",
+        "R01_East_2_Drawer_-92_747",
+        "R01_East_2_Drawer_-92_777",
+        "R01_East_2_Drawer_-92_797",
+        "R01_East_2_Pedestal_92",
+        "R01_East_2_Drawer_92_747",
+        "R01_East_2_Drawer_92_777",
+        "R01_East_2_Drawer_92_797",
+        "R01_Ref_Rivet_3_-1_-1",
+        "R01_Ref_Rivet_3_1_-1"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        260.0,
+        100.0,
+        96.0
+      ],
+      "position": [
+        -314.2,
+        -4120.0,
+        720.0
+      ],
+      "yaw": 90,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Research_Console_Worktop",
+      "sources": [
+        "R02_Research_Console_Worktop",
+        "R02_Research_Console_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        1510.0,
+        -5220.0,
+        900.0
+      ],
+      "yaw": 89.99999999999999,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Monitoring_Station_Worktop",
+      "sources": [
+        "R03_Monitoring_Station_Worktop",
+        "R03_Monitoring_Station_Base",
+        "R03_Ref_Rivet_12_-1_-1",
+        "R03_Ref_Rivet_12_-1_1",
+        "R03_Ref_Rivet_12_1_-1",
+        "R03_Ref_Rivet_12_1_1",
+        "R03_Ref_Rivet_13_-1_-1",
+        "R03_Ref_Rivet_13_-1_1",
+        "R03_Ref_Rivet_13_1_-1",
+        "R03_Ref_Rivet_13_1_1",
+        "R03_Ref_Rivet_14_-1_-1",
+        "R03_Ref_Rivet_14_-1_1",
+        "R03_Ref_Rivet_14_1_-1",
+        "R03_Ref_Rivet_14_1_1"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        -2400.0,
+        -720.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Control_Desk_0_Worktop",
+      "sources": [
+        "R06_Control_Desk_0_Worktop",
+        "R06_Control_Desk_0_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        -2390.0,
+        1090.0,
+        360.0
+      ],
+      "yaw": -90.00000000000001,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Control_Desk_1_Worktop",
+      "sources": [
+        "R06_Control_Desk_1_Worktop",
+        "R06_Control_Desk_1_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        -2390.0,
+        1970.0,
+        360.0
+      ],
+      "yaw": -90.00000000000001,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Pump_Control_Worktop",
+      "sources": [
+        "R07_Pump_Control_Worktop",
+        "R07_Pump_Control_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        2800.0,
+        1790.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Lab_Bench_Top",
+      "sources": [
+        "R08_Lab_Bench_Top",
+        "R08_Lab_Bench_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        380.0,
+        94.0
+      ],
+      "position": [
+        -390.0,
+        1160.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Research_Computer_Worktop",
+      "sources": [
+        "R08_Research_Computer_Worktop",
+        "R08_Research_Computer_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        -390.0,
+        1900.0,
+        360.0
+      ],
+      "yaw": 89.99999999999999,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Instrument_Bench_Top",
+      "sources": [
+        "R08_Instrument_Bench_Top",
+        "R08_Instrument_Bench_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        300.0,
+        94.0
+      ],
+      "position": [
+        -1220.0,
+        1900.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Primary_Desk_Worktop",
+      "sources": [
+        "R09_Primary_Desk_Worktop",
+        "R09_Primary_Desk_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        3540.0,
+        4260.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Records_Desk_Worktop",
+      "sources": [
+        "R09_Records_Desk_Worktop",
+        "R09_Records_Desk_Base"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        185.0,
+        85.0,
+        94.0
+      ],
+      "position": [
+        3900.0,
+        4810.0,
+        0.0
+      ],
+      "yaw": 180.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Repair_Bench_Top",
+      "sources": [
+        "R14_Repair_Bench_Top",
+        "R14_Repair_Bench_Pedestal_-102.00000000000001",
+        "R14_Repair_Bench_Drawer_-102.00000000000001_25",
+        "R14_Repair_Bench_Drawer_-102.00000000000001_50",
+        "R14_Repair_Bench_Drawer_-102.00000000000001_72",
+        "R14_Repair_Bench_Pedestal_102.00000000000001",
+        "R14_Repair_Bench_Drawer_102.00000000000001_25",
+        "R14_Repair_Bench_Drawer_102.00000000000001_50",
+        "R14_Repair_Bench_Drawer_102.00000000000001_72"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        300.0,
+        80.0,
+        88.0
+      ],
+      "position": [
+        50.0,
+        6420.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Assembly_Bench_Top",
+      "sources": [
+        "R14_Assembly_Bench_Top",
+        "R14_Assembly_Bench_Pedestal_-156.4",
+        "R14_Assembly_Bench_Drawer_-156.4_25",
+        "R14_Assembly_Bench_Drawer_-156.4_50",
+        "R14_Assembly_Bench_Drawer_-156.4_72",
+        "R14_Assembly_Bench_Pedestal_156.4",
+        "R14_Assembly_Bench_Drawer_156.4_25",
+        "R14_Assembly_Bench_Drawer_156.4_50",
+        "R14_Assembly_Bench_Drawer_156.4_72"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        459.99999999999994,
+        100.0,
+        88.0
+      ],
+      "position": [
+        500.0,
+        7070.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Ref_Island_Worktop",
+      "sources": [
+        "R08_Ref_Island_Worktop"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        220.00000000000003,
+        260.0,
+        10.0
+      ],
+      "position": [
+        -850.0,
+        1450.0,
+        447.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Ref_East_Console_Worktop",
+      "sources": [
+        "R06_Ref_East_Console_Worktop",
+        "R06_Ref_East_Console_Pedestal_1280",
+        "R06_Ref_East_Console_Pedestal_1720"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        105.0,
+        320.0,
+        97.0
+      ],
+      "position": [
+        -1450.0,
+        1140.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Ref_East_Console_South_Worktop",
+      "sources": [
+        "R06_Ref_East_Console_South_Worktop"
+      ],
+      "model": "metal_office_desk",
+      "kind": "storage",
+      "dimensions": [
+        105.0,
+        320.0,
+        10.0
+      ],
+      "position": [
+        -1450.0,
+        1870.0,
+        447.0
+      ],
+      "yaw": 0.0,
+      "label": "Workstation Drawers",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_1_Chair",
+      "sources": [
+        "R01_West_1_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907154,
+        109.58330307006827
+      ],
+      "position": [
+        -2594.977268123627,
+        -6445.0,
+        720.0000072479248
+      ],
+      "yaw": 90.0,
+      "label": "West 1 Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_West_2_Chair",
+      "sources": [
+        "R01_West_2_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907154,
+        109.58330307006827
+      ],
+      "position": [
+        -2594.977268123627,
+        -4165.0,
+        720.0000072479248
+      ],
+      "yaw": 90.0,
+      "label": "West 2 Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_1_Chair",
+      "sources": [
+        "R01_East_1_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907154,
+        109.58330307006827
+      ],
+      "position": [
+        -465.02273187637326,
+        -6445.0,
+        720.0000072479248
+      ],
+      "yaw": -90.0,
+      "label": "East 1 Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_East_2_Chair",
+      "sources": [
+        "R01_East_2_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907154,
+        109.58330307006827
+      ],
+      "position": [
+        -465.02273187637326,
+        -4165.0,
+        720.0000072479248
+      ],
+      "yaw": -90.0,
+      "label": "East 2 Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_1_-1",
+      "sources": [
+        "R04_Chemical_Drum_0_1_-1",
+        "R04_Drum_Cap_0_1_-1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1510.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 1 -1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_1_0",
+      "sources": [
+        "R04_Chemical_Drum_0_1_0",
+        "R04_Drum_Cap_0_1_0"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1600.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 1 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_1_1",
+      "sources": [
+        "R04_Chemical_Drum_0_1_1",
+        "R04_Drum_Cap_0_1_1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1690.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 1 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_3_-1",
+      "sources": [
+        "R04_Chemical_Drum_0_3_-1",
+        "R04_Drum_Cap_0_3_-1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1510.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 3 -1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_3_0",
+      "sources": [
+        "R04_Chemical_Drum_0_3_0",
+        "R04_Drum_Cap_0_3_0"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1600.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 3 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_0_3_1",
+      "sources": [
+        "R04_Chemical_Drum_0_3_1",
+        "R04_Drum_Cap_0_3_1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        1690.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0 3 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_1_-1",
+      "sources": [
+        "R04_Chemical_Drum_1_1_-1",
+        "R04_Drum_Cap_1_1_-1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2080.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 1 -1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_1_0",
+      "sources": [
+        "R04_Chemical_Drum_1_1_0",
+        "R04_Drum_Cap_1_1_0"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2170.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 1 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_1_1",
+      "sources": [
+        "R04_Chemical_Drum_1_1_1",
+        "R04_Drum_Cap_1_1_1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2260.0,
+        -3510.0,
+        624.5684259691733
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 1 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_3_-1",
+      "sources": [
+        "R04_Chemical_Drum_1_3_-1",
+        "R04_Drum_Cap_1_3_-1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2080.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 3 -1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_3_0",
+      "sources": [
+        "R04_Chemical_Drum_1_3_0",
+        "R04_Drum_Cap_1_3_0"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2170.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 3 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Chemical_Drum_1_3_1",
+      "sources": [
+        "R04_Chemical_Drum_1_3_1",
+        "R04_Drum_Cap_1_3_1"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        44.0,
+        44.0,
+        55.00000000000001
+      ],
+      "position": [
+        2260.0,
+        -3510.0,
+        756.9177954226997
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1 3 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Floor_Barrel_0",
+      "sources": [
+        "R04_Floor_Barrel_0",
+        "R04_Barrel_Rim_0"
+      ],
+      "model": "Barrel_01",
+      "kind": "static",
+      "dimensions": [
+        68.0,
+        68.0,
+        100.0
+      ],
+      "position": [
+        1450.0,
+        -3370.0,
+        540.0
+      ],
+      "yaw": 0.0,
+      "label": "Floor Barrel 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Floor_Barrel_1",
+      "sources": [
+        "R04_Floor_Barrel_1",
+        "R04_Barrel_Rim_1"
+      ],
+      "model": "Barrel_01",
+      "kind": "static",
+      "dimensions": [
+        68.0,
+        68.0,
+        100.0
+      ],
+      "position": [
+        1450.0,
+        -3220.0,
+        540.0
+      ],
+      "yaw": 0.0,
+      "label": "Floor Barrel 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Cleaning_Water_Drum",
+      "sources": [
+        "R05_Cleaning_Water_Drum"
+      ],
+      "model": "Barrel_02",
+      "kind": "static",
+      "dimensions": [
+        55.00000000000001,
+        55.00000000000001,
+        100.0
+      ],
+      "position": [
+        1150.0,
+        -2220.0,
+        360.0
+      ],
+      "yaw": 0.0,
+      "label": "Cleaning Water Drum",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Operator_Chair_0",
+      "sources": [
+        "R06_Operator_Chair_0"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        109.0437819570709,
+        109.19066938011565,
+        109.58330307006838
+      ],
+      "position": [
+        -2281.982078393611,
+        1022.535653230443,
+        360.00000724792477
+      ],
+      "yaw": 50.0000000000004,
+      "label": "Operator Chair 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Operator_Chair_1",
+      "sources": [
+        "R06_Operator_Chair_1"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913095,
+        76.8564002990729,
+        109.5833030700685
+      ],
+      "position": [
+        -2284.5029097557067,
+        1994.7134284973145,
+        360.0000072479247
+      ],
+      "yaw": -269.99999999999955,
+      "label": "Operator Chair 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Storage_Tank_0",
+      "sources": [
+        "R07_Storage_Tank_0",
+        "R07_Tank_Collar_0",
+        "R07_Tank_Status_0"
+      ],
+      "model": "propane_tank",
+      "kind": "static",
+      "dimensions": [
+        160.0,
+        160.0,
+        229.99999999999997
+      ],
+      "position": [
+        2810.0,
+        820.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Storage Tank 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Storage_Tank_1",
+      "sources": [
+        "R07_Storage_Tank_1",
+        "R07_Tank_Collar_1",
+        "R07_Tank_Status_1"
+      ],
+      "model": "propane_tank",
+      "kind": "static",
+      "dimensions": [
+        160.0,
+        160.0,
+        229.99999999999997
+      ],
+      "position": [
+        2810.0,
+        1270.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Storage Tank 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Chemical_Drum_0",
+      "sources": [
+        "R07_Chemical_Drum_0",
+        "R07_Chemical_Cap_0"
+      ],
+      "model": "Barrel_01",
+      "kind": "static",
+      "dimensions": [
+        70.0,
+        70.0,
+        100.0
+      ],
+      "position": [
+        2740.0,
+        -40.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 0",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Chemical_Drum_1",
+      "sources": [
+        "R07_Chemical_Drum_1",
+        "R07_Chemical_Cap_1"
+      ],
+      "model": "Barrel_01",
+      "kind": "static",
+      "dimensions": [
+        70.0,
+        70.0,
+        100.0
+      ],
+      "position": [
+        2890.0,
+        -40.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Chemical Drum 1",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Research_Chair",
+      "sources": [
+        "R08_Research_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907245,
+        109.58330307006838
+      ],
+      "position": [
+        -589.1772681236267,
+        1900.0,
+        360.00000724792477
+      ],
+      "yaw": 90.0,
+      "label": "Research Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Primary_Desk_Chair",
+      "sources": [
+        "R09_Primary_Desk_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907245,
+        109.58330307006835
+      ],
+      "position": [
+        3540.0,
+        4440.822731876373,
+        7.2479248061085855e-06
+      ],
+      "yaw": -180.0,
+      "label": "Primary Desk Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Records_Desk_Chair",
+      "sources": [
+        "R09_Records_Desk_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907245,
+        109.58330307006835
+      ],
+      "position": [
+        3900.0,
+        4629.177268123627,
+        7.2479248061085855e-06
+      ],
+      "yaw": -1.4210854715202004e-14,
+      "label": "Records Desk Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Bound_Record_0_0",
+      "sources": [
+        "R09_Bound_Record_0_0"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4305.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 0",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_1",
+      "sources": [
+        "R09_Bound_Record_0_1"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4331.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 1",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_2",
+      "sources": [
+        "R09_Bound_Record_0_2"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4357.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 2",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_3",
+      "sources": [
+        "R09_Bound_Record_0_3"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4383.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 3",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_4",
+      "sources": [
+        "R09_Bound_Record_0_4"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4409.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 4",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_5",
+      "sources": [
+        "R09_Bound_Record_0_5"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4435.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 5",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_6",
+      "sources": [
+        "R09_Bound_Record_0_6"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4461.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 6",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_7",
+      "sources": [
+        "R09_Bound_Record_0_7"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4487.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 7",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_8",
+      "sources": [
+        "R09_Bound_Record_0_8"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4513.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 8",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_0_9",
+      "sources": [
+        "R09_Bound_Record_0_9"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4539.0,
+        17.39374124241009
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 0 9",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_0",
+      "sources": [
+        "R09_Bound_Record_1_0"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4305.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 0",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_1",
+      "sources": [
+        "R09_Bound_Record_1_1"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4331.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 1",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_2",
+      "sources": [
+        "R09_Bound_Record_1_2"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4357.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 2",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_3",
+      "sources": [
+        "R09_Bound_Record_1_3"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4383.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 3",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_4",
+      "sources": [
+        "R09_Bound_Record_1_4"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4409.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 4",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_5",
+      "sources": [
+        "R09_Bound_Record_1_5"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4435.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 5",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_6",
+      "sources": [
+        "R09_Bound_Record_1_6"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4461.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 6",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_7",
+      "sources": [
+        "R09_Bound_Record_1_7"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4487.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 7",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_8",
+      "sources": [
+        "R09_Bound_Record_1_8"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4513.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 8",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_1_9",
+      "sources": [
+        "R09_Bound_Record_1_9"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4539.0,
+        83.56842596917329
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 1 9",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_0",
+      "sources": [
+        "R09_Bound_Record_2_0"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4305.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 0",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_1",
+      "sources": [
+        "R09_Bound_Record_2_1"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4331.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 1",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_2",
+      "sources": [
+        "R09_Bound_Record_2_2"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4357.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 2",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_3",
+      "sources": [
+        "R09_Bound_Record_2_3"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4383.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 3",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_4",
+      "sources": [
+        "R09_Bound_Record_2_4"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4409.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 4",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_5",
+      "sources": [
+        "R09_Bound_Record_2_5"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4435.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 5",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_6",
+      "sources": [
+        "R09_Bound_Record_2_6"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4461.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 6",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_7",
+      "sources": [
+        "R09_Bound_Record_2_7"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4487.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 7",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_8",
+      "sources": [
+        "R09_Bound_Record_2_8"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4513.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 8",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_2_9",
+      "sources": [
+        "R09_Bound_Record_2_9"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4539.0,
+        149.74311069593648
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 2 9",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_0",
+      "sources": [
+        "R09_Bound_Record_3_0"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4305.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 0",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_1",
+      "sources": [
+        "R09_Bound_Record_3_1"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4331.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 1",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_2",
+      "sources": [
+        "R09_Bound_Record_3_2"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4357.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 2",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_3",
+      "sources": [
+        "R09_Bound_Record_3_3"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4383.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 3",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_4",
+      "sources": [
+        "R09_Bound_Record_3_4"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4409.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 4",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_5",
+      "sources": [
+        "R09_Bound_Record_3_5"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4435.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 5",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_6",
+      "sources": [
+        "R09_Bound_Record_3_6"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4461.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 6",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_7",
+      "sources": [
+        "R09_Bound_Record_3_7"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4487.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 7",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_8",
+      "sources": [
+        "R09_Bound_Record_3_8"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4513.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 8",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R09_Bound_Record_3_9",
+      "sources": [
+        "R09_Bound_Record_3_9"
+      ],
+      "model": "book_encyclopedia_set_01",
+      "kind": "static",
+      "dimensions": [
+        45.0,
+        18.0,
+        44.0
+      ],
+      "position": [
+        4100.0,
+        4539.0,
+        215.91779542269967
+      ],
+      "yaw": 0.0,
+      "label": "Bound Record 3 9",
+      "angle_limit": null,
+      "book_rotate": true
+    },
+    {
+      "key": "R10_Desk_Chair",
+      "sources": [
+        "R10_Desk_Chair"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.0481185913086,
+        76.85640029907245,
+        109.58330307006835
+      ],
+      "position": [
+        -2850.0,
+        4929.177268123627,
+        7.2479248061085855e-06
+      ],
+      "yaw": -1.4210854715202004e-14,
+      "label": "Desk Chair",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Thermos",
+      "sources": [
+        "R10_Thermos"
+      ],
+      "model": "bleach_bottle",
+      "kind": "static",
+      "dimensions": [
+        10.0,
+        10.0,
+        27.0
+      ],
+      "position": [
+        -2790.0,
+        5110.0,
+        83.0
+      ],
+      "yaw": 0.0,
+      "label": "Thermos",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Abandoned_Tool_0",
+      "sources": [
+        "R12_Abandoned_Tool_0"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        4.0,
+        4.0,
+        28.000000000000004
+      ],
+      "position": [
+        -2255.0,
+        7070.0,
+        282.0
+      ],
+      "yaw": 0.0,
+      "label": "Abandoned Tool 0",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R12_Abandoned_Tool_1",
+      "sources": [
+        "R12_Abandoned_Tool_1"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        4.0,
+        4.0,
+        28.000000000000004
+      ],
+      "position": [
+        -2235.0,
+        7070.0,
+        282.0
+      ],
+      "yaw": 17.000000000000007,
+      "label": "Abandoned Tool 1",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R12_Abandoned_Tool_2",
+      "sources": [
+        "R12_Abandoned_Tool_2"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        4.0,
+        4.0,
+        28.000000000000004
+      ],
+      "position": [
+        -2215.0,
+        7070.0,
+        282.0
+      ],
+      "yaw": 33.999999999999986,
+      "label": "Abandoned Tool 2",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R12_Abandoned_Tool_3",
+      "sources": [
+        "R12_Abandoned_Tool_3"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        4.0,
+        4.0,
+        28.000000000000004
+      ],
+      "position": [
+        -2195.0,
+        7070.0,
+        282.0
+      ],
+      "yaw": 51.0,
+      "label": "Abandoned Tool 3",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R12_Abandoned_Tool_4",
+      "sources": [
+        "R12_Abandoned_Tool_4"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        4.0,
+        4.0,
+        28.000000000000004
+      ],
+      "position": [
+        -2175.0,
+        7070.0,
+        282.0
+      ],
+      "yaw": 68.0,
+      "label": "Abandoned Tool 4",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R13_Generator_Plinth",
+      "sources": [
+        "R13_Generator_Plinth",
+        "R13_Generator_Engine",
+        "R13_Generator_Endcap",
+        "R13_Generator_Housing",
+        "R13_Engine_Mount_4720",
+        "R13_Engine_Mount_4840",
+        "R13_Cooling_Vent_0",
+        "R13_Cooling_Vent_1",
+        "R13_Cooling_Vent_2",
+        "R13_Ref_Rivet_21_-1_-1",
+        "R13_Ref_Rivet_21_-1_1",
+        "R13_Ref_Rivet_21_1_-1",
+        "R13_Ref_Rivet_21_1_1"
+      ],
+      "model": "portable_generator",
+      "kind": "static",
+      "dimensions": [
+        220.0,
+        260.0,
+        170.0
+      ],
+      "position": [
+        910.0,
+        4780.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "label": "Generator Plinth",
+      "angle_limit": null
+    },
+    {
+      "key": "R13_Tool_Handle_0",
+      "sources": [
+        "R13_Tool_Handle_0",
+        "R13_Tool_Head_0"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        5.0,
+        6.0,
+        60.0
+      ],
+      "position": [
+        1048.0,
+        5100.0,
+        160.0
+      ],
+      "yaw": 0.0,
+      "label": "Tool Handle 0",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R13_Tool_Handle_1",
+      "sources": [
+        "R13_Tool_Handle_1",
+        "R13_Tool_Head_1"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        5.0,
+        6.0,
+        60.0
+      ],
+      "position": [
+        1048.0,
+        5140.0,
+        160.0
+      ],
+      "yaw": 0.0,
+      "label": "Tool Handle 1",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R13_Tool_Handle_2",
+      "sources": [
+        "R13_Tool_Handle_2",
+        "R13_Tool_Head_2"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        5.0,
+        6.0,
+        60.0
+      ],
+      "position": [
+        1048.0,
+        5180.0,
+        160.0
+      ],
+      "yaw": 0.0,
+      "label": "Tool Handle 2",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R13_Tool_Handle_3",
+      "sources": [
+        "R13_Tool_Handle_3",
+        "R13_Tool_Head_3"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        5.0,
+        6.0,
+        60.0
+      ],
+      "position": [
+        1048.0,
+        5220.0,
+        160.0
+      ],
+      "yaw": 0.0,
+      "label": "Tool Handle 3",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_0",
+      "sources": [
+        "R14_Rack_Handle_0",
+        "R14_Rack_Ring_0"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        -65.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 0",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_1",
+      "sources": [
+        "R14_Rack_Handle_1",
+        "R14_Rack_Ring_1"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        -20.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 1",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_2",
+      "sources": [
+        "R14_Rack_Handle_2",
+        "R14_Rack_Ring_2"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        25.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 2",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_3",
+      "sources": [
+        "R14_Rack_Handle_3",
+        "R14_Rack_Ring_3"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        70.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 3",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_4",
+      "sources": [
+        "R14_Rack_Handle_4",
+        "R14_Rack_Ring_4"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        115.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 4",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Rack_Handle_5",
+      "sources": [
+        "R14_Rack_Handle_5",
+        "R14_Rack_Ring_5"
+      ],
+      "model": "pipe_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        66.0
+      ],
+      "position": [
+        160.0,
+        6332.0,
+        157.0
+      ],
+      "yaw": 0.0,
+      "label": "Rack Handle 5",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Hammer_Handle_0",
+      "sources": [
+        "R14_Hammer_Handle_0",
+        "R14_Hammer_Head_0"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        64.0
+      ],
+      "position": [
+        340.0,
+        7161.0,
+        154.0
+      ],
+      "yaw": 0.0,
+      "label": "Hammer Handle 0",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Hammer_Handle_1",
+      "sources": [
+        "R14_Hammer_Handle_1",
+        "R14_Hammer_Head_1"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        64.0
+      ],
+      "position": [
+        420.0,
+        7161.0,
+        154.0
+      ],
+      "yaw": 0.0,
+      "label": "Hammer Handle 1",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Hammer_Handle_2",
+      "sources": [
+        "R14_Hammer_Handle_2",
+        "R14_Hammer_Head_2"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        64.0
+      ],
+      "position": [
+        500.0,
+        7161.0,
+        154.0
+      ],
+      "yaw": 0.0,
+      "label": "Hammer Handle 2",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Hammer_Handle_3",
+      "sources": [
+        "R14_Hammer_Handle_3",
+        "R14_Hammer_Head_3"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        64.0
+      ],
+      "position": [
+        580.0,
+        7161.0,
+        154.0
+      ],
+      "yaw": 0.0,
+      "label": "Hammer Handle 3",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R14_Hammer_Handle_4",
+      "sources": [
+        "R14_Hammer_Handle_4",
+        "R14_Hammer_Head_4"
+      ],
+      "model": "adjustable_wrench",
+      "kind": "static",
+      "dimensions": [
+        8.0,
+        5.0,
+        64.0
+      ],
+      "position": [
+        660.0,
+        7161.0,
+        154.0
+      ],
+      "yaw": 0.0,
+      "label": "Hammer Handle 4",
+      "angle_limit": null,
+      "align_long_axis": true
+    },
+    {
+      "key": "R06_Ref_East_Operator_Chair_1340",
+      "sources": [
+        "R06_Ref_East_Operator_Chair_1340"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        78.04811859130905,
+        76.8564002990729,
+        109.58330307006838
+      ],
+      "position": [
+        -1535.964091205597,
+        1140.608055114746,
+        360.00000724792477
+      ],
+      "yaw": -89.9999999999996,
+      "label": "Ref East Operator Chair 1340",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Ref_East_Operator_Chair_1660",
+      "sources": [
+        "R06_Ref_East_Operator_Chair_1660"
+      ],
+      "model": "SchoolChair_01",
+      "kind": "static",
+      "dimensions": [
+        109.04378195707068,
+        109.1906693801152,
+        109.58330307006838
+      ],
+      "position": [
+        -1509.508255163518,
+        1904.139983061061,
+        360.00000724792477
+      ],
+      "yaw": -129.99999999999937,
+      "label": "Ref East Operator Chair 1660",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_0_-2300",
+      "sources": [
+        "R01_Luminaire_Housing_0_-2300",
+        "R01_Luminaire_Diffuser_0_-2300"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2300.0,
+        -6600.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_0_-760",
+      "sources": [
+        "R01_Luminaire_Housing_0_-760",
+        "R01_Luminaire_Diffuser_0_-760"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -760.0,
+        -6600.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_1_-2300",
+      "sources": [
+        "R01_Luminaire_Housing_1_-2300",
+        "R01_Luminaire_Diffuser_1_-2300"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2300.0,
+        -5900.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_1_-760",
+      "sources": [
+        "R01_Luminaire_Housing_1_-760",
+        "R01_Luminaire_Diffuser_1_-760"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -760.0,
+        -5900.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_2_-2300",
+      "sources": [
+        "R01_Luminaire_Housing_2_-2300",
+        "R01_Luminaire_Diffuser_2_-2300"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2300.0,
+        -4500.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_2_-760",
+      "sources": [
+        "R01_Luminaire_Housing_2_-760",
+        "R01_Luminaire_Diffuser_2_-760"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -760.0,
+        -4500.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_3_-2300",
+      "sources": [
+        "R01_Luminaire_Housing_3_-2300",
+        "R01_Luminaire_Diffuser_3_-2300"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2300.0,
+        -3800.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Luminaire_Housing_3_-760",
+      "sources": [
+        "R01_Luminaire_Housing_3_-760",
+        "R01_Luminaire_Diffuser_3_-760"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -760.0,
+        -3800.0,
+        1059.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Light_0_Housing",
+      "sources": [
+        "R02_Light_0_Housing",
+        "R02_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1140.0,
+        -6100.0,
+        1279.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Light_1_Housing",
+      "sources": [
+        "R02_Light_1_Housing",
+        "R02_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1140.0,
+        -5250.0,
+        1279.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Light_2_Housing",
+      "sources": [
+        "R02_Light_2_Housing",
+        "R02_Light_2_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1140.0,
+        -4400.0,
+        1279.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Lab_Light_0_Housing",
+      "sources": [
+        "R03_Lab_Light_0_Housing",
+        "R03_Lab_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1530.0,
+        -2450.0,
+        749.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Lab_Light_1_Housing",
+      "sources": [
+        "R03_Lab_Light_1_Housing",
+        "R03_Lab_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1530.0,
+        -1800.0,
+        749.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Lab_Light_2_Housing",
+      "sources": [
+        "R03_Lab_Light_2_Housing",
+        "R03_Lab_Light_2_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1530.0,
+        -1050.0,
+        749.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Warm_Ceiling_Housing",
+      "sources": [
+        "R04_Warm_Ceiling_Housing",
+        "R04_Warm_Ceiling_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1920.0,
+        -3310.0,
+        914.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Holding_Light_0_Housing",
+      "sources": [
+        "R05_Holding_Light_0_Housing",
+        "R05_Holding_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        2080.0,
+        -2070.0,
+        744.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Holding_Light_1_Housing",
+      "sources": [
+        "R05_Holding_Light_1_Housing",
+        "R05_Holding_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        2080.0,
+        -1320.0,
+        744.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Dim_Overhead_0_Housing",
+      "sources": [
+        "R06_Dim_Overhead_0_Housing",
+        "R06_Dim_Overhead_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1960.0,
+        900.0,
+        749.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Dim_Overhead_1_Housing",
+      "sources": [
+        "R06_Dim_Overhead_1_Housing",
+        "R06_Dim_Overhead_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1960.0,
+        2110.0,
+        749.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Utility_Light_0_Housing",
+      "sources": [
+        "R07_Utility_Light_0_Housing",
+        "R07_Utility_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        760.0,
+        500.0,
+        569.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Utility_Light_1_Housing",
+      "sources": [
+        "R07_Utility_Light_1_Housing",
+        "R07_Utility_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        2800.0,
+        1650.0,
+        569.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Lab_Light_0_Housing",
+      "sources": [
+        "R08_Lab_Light_0_Housing",
+        "R08_Lab_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -850.0,
+        1060.0,
+        744.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Lab_Light_1_Housing",
+      "sources": [
+        "R08_Lab_Light_1_Housing",
+        "R08_Lab_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -850.0,
+        1930.0,
+        744.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Office_Ceiling_Housing",
+      "sources": [
+        "R09_Office_Ceiling_Housing",
+        "R09_Office_Ceiling_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        3540.0,
+        4540.0,
+        384.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Practical_Light_0_Housing",
+      "sources": [
+        "R10_Practical_Light_0_Housing",
+        "R10_Practical_Light_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2240.0,
+        3450.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Practical_Light_1_Housing",
+      "sources": [
+        "R10_Practical_Light_1_Housing",
+        "R10_Practical_Light_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2240.0,
+        4200.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Practical_Light_2_Housing",
+      "sources": [
+        "R10_Practical_Light_2_Housing",
+        "R10_Practical_Light_2_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2240.0,
+        4900.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R11_Cold_Practical_0_Housing",
+      "sources": [
+        "R11_Cold_Practical_0_Housing",
+        "R11_Cold_Practical_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        3560.0,
+        5660.0,
+        379.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R11_Cold_Practical_1_Housing",
+      "sources": [
+        "R11_Cold_Practical_1_Housing",
+        "R11_Cold_Practical_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        3560.0,
+        6350.0,
+        379.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Surgical_Light_Housing",
+      "sources": [
+        "R12_Surgical_Light_Housing",
+        "R12_Surgical_Light_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2320.0,
+        6500.0,
+        450.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Clinical_Overhead_0_Housing",
+      "sources": [
+        "R12_Clinical_Overhead_0_Housing",
+        "R12_Clinical_Overhead_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -2500.0,
+        6830.0,
+        564.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Clinical_Overhead_1_Housing",
+      "sources": [
+        "R12_Clinical_Overhead_1_Housing",
+        "R12_Clinical_Overhead_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -1500.0,
+        6830.0,
+        564.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R13_Warm_Industrial_Housing",
+      "sources": [
+        "R13_Warm_Industrial_Housing",
+        "R13_Warm_Industrial_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        730.0,
+        4870.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Workshop_Ceiling_Housing",
+      "sources": [
+        "R14_Workshop_Ceiling_Housing",
+        "R14_Workshop_Ceiling_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        580.0,
+        6650.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_A_Wall_Light_0",
+      "sources": [
+        "R15_A_Wall_Light_0",
+        "R15_A_Diffuser_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -2149.8,
+        -520.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_A_Wall_Light_1",
+      "sources": [
+        "R15_A_Wall_Light_1",
+        "R15_A_Diffuser_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -2149.8,
+        -170.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_A_Wall_Light_2",
+      "sources": [
+        "R15_A_Wall_Light_2",
+        "R15_A_Diffuser_2"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -2149.8,
+        180.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_A_Wall_Light_3",
+      "sources": [
+        "R15_A_Wall_Light_3",
+        "R15_A_Diffuser_3"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -2149.8,
+        530.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_B_Wall_Light_0",
+      "sources": [
+        "R15_B_Wall_Light_0",
+        "R15_B_Diffuser_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -1339.8,
+        -520.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_B_Wall_Light_1",
+      "sources": [
+        "R15_B_Wall_Light_1",
+        "R15_B_Diffuser_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -1339.8,
+        -170.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_B_Wall_Light_2",
+      "sources": [
+        "R15_B_Wall_Light_2",
+        "R15_B_Diffuser_2"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -1339.8,
+        180.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_B_Wall_Light_3",
+      "sources": [
+        "R15_B_Wall_Light_3",
+        "R15_B_Diffuser_3"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -1339.8,
+        530.0,
+        587.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_0",
+      "sources": [
+        "R15_C_Wall_Light_0",
+        "R15_C_Diffuser_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -535.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_1",
+      "sources": [
+        "R15_C_Wall_Light_1",
+        "R15_C_Diffuser_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        -185.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_2",
+      "sources": [
+        "R15_C_Wall_Light_2",
+        "R15_C_Diffuser_2"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        165.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_3",
+      "sources": [
+        "R15_C_Wall_Light_3",
+        "R15_C_Diffuser_3"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        515.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_4",
+      "sources": [
+        "R15_C_Wall_Light_4",
+        "R15_C_Diffuser_4"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        865.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_C_Wall_Light_5",
+      "sources": [
+        "R15_C_Wall_Light_5",
+        "R15_C_Diffuser_5"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        984.0,
+        3010.2,
+        227.5
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_D_Wall_Light_0",
+      "sources": [
+        "R15_D_Wall_Light_0",
+        "R15_D_Diffuser_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        1015.2,
+        2900.0,
+        227.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_D_Wall_Light_1",
+      "sources": [
+        "R15_D_Wall_Light_1",
+        "R15_D_Diffuser_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        1015.2,
+        2979.0,
+        227.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_D_Wall_Light_2",
+      "sources": [
+        "R15_D_Wall_Light_2",
+        "R15_D_Diffuser_2"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        1015.2,
+        3831.0,
+        227.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_D_Wall_Light_3",
+      "sources": [
+        "R15_D_Wall_Light_3",
+        "R15_D_Diffuser_3"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        38.0,
+        20.0,
+        65.0
+      ],
+      "position": [
+        1015.2,
+        3950.0,
+        227.5
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_NW_Interior_Light_Housing",
+      "sources": [
+        "R17_NW_Interior_Light_Housing",
+        "R17_NW_Interior_Light_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -660.0,
+        4440.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_NE_Interior_Light_Housing",
+      "sources": [
+        "R17_NE_Interior_Light_Housing",
+        "R17_NE_Interior_Light_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        0.0,
+        4440.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_SW_Interior_Light_Housing",
+      "sources": [
+        "R17_SW_Interior_Light_Housing",
+        "R17_SW_Interior_Light_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        -660.0,
+        5770.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_SE_Interior_Light_Housing",
+      "sources": [
+        "R17_SE_Interior_Light_Housing",
+        "R17_SE_Interior_Light_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        0.0,
+        5770.0,
+        374.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R18_Transit_Ceiling_0_Housing",
+      "sources": [
+        "R18_Transit_Ceiling_0_Housing",
+        "R18_Transit_Ceiling_0_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1785.0,
+        6540.0,
+        379.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R18_Transit_Ceiling_1_Housing",
+      "sources": [
+        "R18_Transit_Ceiling_1_Housing",
+        "R18_Transit_Ceiling_1_Diffuser"
+      ],
+      "model": "hanging_industrial_lamp",
+      "kind": "static",
+      "dimensions": [
+        65,
+        65,
+        60
+      ],
+      "position": [
+        1785.0,
+        7070.0,
+        379.0
+      ],
+      "yaw": 0.0,
+      "label": "Industrial Ceiling Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R01_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -2808.75,
+        -6195.0,
+        967.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R01_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        -251.25,
+        -4425.0,
+        967.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R02_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        491.25,
+        -5895.0,
+        1147.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R02_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R02_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        1788.75,
+        -4725.0,
+        1147.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R03_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -2142.4,
+        -2808.75,
+        607.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R03_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R03_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -522.4,
+        -671.25,
+        607.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R04_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        1650.0,
+        -3588.75,
+        787.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R04_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        2342.6,
+        -3011.25,
+        787.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R05_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        1497.4,
+        -2268.75,
+        607.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R05_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R05_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        2702.6,
+        -971.25,
+        607.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R06_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -2508.75,
+        1110.0,
+        607.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R06_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R06_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -1403.25,
+        1890.0,
+        607.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R07_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        1080.0,
+        -228.75,
+        427.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R07_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R07_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        2400.0,
+        2028.75,
+        427.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R08_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -1356.75,
+        1110.0,
+        607.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R08_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R08_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        -251.25,
+        1890.0,
+        607.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R09_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        3225.0,
+        4061.25,
+        247.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R09_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        3855.0,
+        4998.75,
+        247.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R10_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -3168.75,
+        3570.0,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R10_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -1511.25,
+        4710.0,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R11_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R11_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        2921.25,
+        5397.4,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R11_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R11_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        4158.75,
+        6315.0,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R12_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -2402.6,
+        6011.25,
+        427.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R12_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -1425.0,
+        7248.75,
+        427.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R13_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R13_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        491.25,
+        4800.0,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R13_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R13_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        1068.75,
+        5160.0,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R14_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.19999999999999,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        139.5,
+        6311.25,
+        247.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R14_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        778.5,
+        7176.75,
+        247.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R15_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -2148.75,
+        -315.0,
+        607.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R15_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -1811.25,
+        375.0,
+        607.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_1_Caged_Sconce_0",
+      "sources": [
+        "R15_Ref_1_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -1338.75,
+        -333.75,
+        607.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_1_Caged_Sconce_1",
+      "sources": [
+        "R15_Ref_1_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.19999999999999,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        -551.25,
+        -182.60000000000002,
+        607.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_2_Caged_Sconce_0",
+      "sources": [
+        "R15_Ref_2_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.19999999999999,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -161.25,
+        3011.25,
+        247.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_2_Caged_Sconce_1",
+      "sources": [
+        "R15_Ref_2_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        866.25,
+        3798.75,
+        247.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_3_Caged_Sconce_0",
+      "sources": [
+        "R15_Ref_3_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        1016.25,
+        2982.4,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R15_Ref_3_Caged_Sconce_1",
+      "sources": [
+        "R15_Ref_3_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        1803.75,
+        3772.5,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R16_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R16_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        1391.25,
+        4432.5,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R16_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R16_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        2178.75,
+        5397.4,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R16_Ref_1_Caged_Sconce_0",
+      "sources": [
+        "R16_Ref_1_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000023,
+        45.5
+      ],
+      "position": [
+        491.25,
+        5580.0,
+        247.25
+      ],
+      "yaw": -90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R16_Ref_1_Caged_Sconce_1",
+      "sources": [
+        "R16_Ref_1_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.09999999999991,
+        45.5
+      ],
+      "position": [
+        828.75,
+        6060.0,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R17_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        -857.6,
+        4931.25,
+        247.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R17_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R17_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000045,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        435.0,
+        5328.75,
+        247.25
+      ],
+      "yaw": 180,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R18_Ref_0_Caged_Sconce_0",
+      "sources": [
+        "R18_Ref_0_Caged_Sconce_0"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.199999999999818,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        1362.4,
+        6311.25,
+        247.25
+      ],
+      "yaw": 0,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R18_Ref_0_Caged_Sconce_1",
+      "sources": [
+        "R18_Ref_0_Caged_Sconce_1"
+      ],
+      "model": "industrial_wall_lamp",
+      "kind": "static",
+      "dimensions": [
+        31.200000000000728,
+        22.100000000000364,
+        45.5
+      ],
+      "position": [
+        2388.75,
+        7428.0,
+        247.25
+      ],
+      "yaw": 90,
+      "label": "Industrial Wall Lamp",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Shelf_Post_0_-160_-28",
+      "sources": [
+        "R04_Shelf_Post_0_-160_-28",
+        "R04_Shelf_Post_0_-160_28",
+        "R04_Shelf_Post_0_160_-28",
+        "R04_Shelf_Post_0_160_28",
+        "R04_Shelf_Deck_0_0",
+        "R04_Shelf_Deck_0_1",
+        "R04_Shelf_Deck_0_2",
+        "R04_Shelf_Deck_0_3"
+      ],
+      "model": "steel_frame_shelves_01",
+      "kind": "static",
+      "dimensions": [
+        345,
+        70,
+        280
+      ],
+      "position": [
+        1600,
+        -3510,
+        540
+      ],
+      "yaw": 0,
+      "label": "R04_Shelf_0",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Shelf_Post_1_-160_-28",
+      "sources": [
+        "R04_Shelf_Post_1_-160_-28",
+        "R04_Shelf_Post_1_-160_28",
+        "R04_Shelf_Post_1_160_-28",
+        "R04_Shelf_Post_1_160_28",
+        "R04_Shelf_Deck_1_0",
+        "R04_Shelf_Deck_1_1",
+        "R04_Shelf_Deck_1_2",
+        "R04_Shelf_Deck_1_3"
+      ],
+      "model": "steel_frame_shelves_01",
+      "kind": "static",
+      "dimensions": [
+        345,
+        70,
+        280
+      ],
+      "position": [
+        2170,
+        -3510,
+        540
+      ],
+      "yaw": 0,
+      "label": "R04_Shelf_1",
+      "angle_limit": null
+    },
+    {
+      "key": "R14_Shelf_Post_1030_6390",
+      "sources": [
+        "R14_Shelf_Post_1030_6390",
+        "R14_Shelf_Post_1080_6390",
+        "R14_Shelf_Post_1030_6550",
+        "R14_Shelf_Post_1080_6550",
+        "R14_Parts_Shelf_0",
+        "R14_Parts_Shelf_1",
+        "R14_Parts_Shelf_2",
+        "R14_Parts_Shelf_3"
+      ],
+      "model": "steel_frame_shelves_01",
+      "kind": "static",
+      "dimensions": [
+        180,
+        60,
+        280
+      ],
+      "position": [
+        1055,
+        6470,
+        0
+      ],
+      "yaw": 90,
+      "label": "R14_Parts_Shelves",
+      "angle_limit": null
+    },
+    {
+      "key": "R09_Bookcase_Upright_4070_4280",
+      "sources": [
+        "R09_Bookcase_Upright_4070_4280",
+        "R09_Bookcase_Upright_4130_4280",
+        "R09_Bookcase_Upright_4070_4580",
+        "R09_Bookcase_Upright_4130_4580",
+        "R09_Bookcase_Shelf_0",
+        "R09_Bookcase_Shelf_1",
+        "R09_Bookcase_Shelf_2",
+        "R09_Bookcase_Shelf_3"
+      ],
+      "model": "steel_frame_shelves_01",
+      "kind": "static",
+      "dimensions": [
+        320,
+        70,
+        280
+      ],
+      "position": [
+        4100,
+        4430,
+        0
+      ],
+      "yaw": 90,
+      "label": "R09_Records_Shelves",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_1_Frame_0",
+      "sources": [
+        "R10_Bunk_1_Frame_0"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        3400.0,
+        0
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_1_Frame_1",
+      "sources": [
+        "R10_Bunk_1_Frame_1"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        3400.0,
+        120
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_2_Frame_0",
+      "sources": [
+        "R10_Bunk_2_Frame_0"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        4100.0,
+        0
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_2_Frame_1",
+      "sources": [
+        "R10_Bunk_2_Frame_1"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        4100.0,
+        120
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_3_Frame_0",
+      "sources": [
+        "R10_Bunk_3_Frame_0"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        4800.0,
+        0
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_3_Frame_1",
+      "sources": [
+        "R10_Bunk_3_Frame_1"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -3000.0,
+        4800.0,
+        120
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_4_Frame_0",
+      "sources": [
+        "R10_Bunk_4_Frame_0"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -1680.0,
+        3600.0,
+        0
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_4_Frame_1",
+      "sources": [
+        "R10_Bunk_4_Frame_1"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -1680.0,
+        3600.0,
+        120
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_5_Frame_0",
+      "sources": [
+        "R10_Bunk_5_Frame_0"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -1680.0,
+        4300.0,
+        0
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R10_Bunk_5_Frame_1",
+      "sources": [
+        "R10_Bunk_5_Frame_1"
+      ],
+      "model": "old_bed_frame",
+      "kind": "static",
+      "dimensions": [
+        110,
+        216,
+        119.66158536585365
+      ],
+      "position": [
+        -1680.0,
+        4300.0,
+        120
+      ],
+      "yaw": 0,
+      "label": "Steel Bunk Frame",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Cart_Wheel_0_-45_-30",
+      "sources": [
+        "R12_Cart_Wheel_0_-45_-30",
+        "R12_Cart_Post_0_-45_-30",
+        "R12_Cart_Wheel_0_-45_30",
+        "R12_Cart_Post_0_-45_30",
+        "R12_Cart_Wheel_0_45_-30",
+        "R12_Cart_Post_0_45_-30",
+        "R12_Cart_Wheel_0_45_30",
+        "R12_Cart_Post_0_45_30",
+        "R12_Cart_Shelf_0_30",
+        "R12_Cart_Shelf_0_85"
+      ],
+      "model": "tool_cart",
+      "kind": "static",
+      "dimensions": [
+        120.0,
+        90.0,
+        100
+      ],
+      "position": [
+        -1660.0,
+        6200.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Medical Service Cart",
+      "angle_limit": null,
+      "surface_align_cm": 87.5,
+      "source_surface_cm": 89.7
+    },
+    {
+      "key": "R12_Cart_Wheel_1_-45_-30",
+      "sources": [
+        "R12_Cart_Wheel_1_-45_-30",
+        "R12_Cart_Post_1_-45_-30",
+        "R12_Cart_Wheel_1_-45_30",
+        "R12_Cart_Post_1_-45_30",
+        "R12_Cart_Wheel_1_45_-30",
+        "R12_Cart_Post_1_45_-30",
+        "R12_Cart_Wheel_1_45_30",
+        "R12_Cart_Post_1_45_30",
+        "R12_Cart_Shelf_1_30",
+        "R12_Cart_Shelf_1_85"
+      ],
+      "model": "tool_cart",
+      "kind": "static",
+      "dimensions": [
+        120.0,
+        90.0,
+        100
+      ],
+      "position": [
+        -1420.0,
+        7050.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Medical Service Cart",
+      "angle_limit": null,
+      "surface_align_cm": 87.5,
+      "source_surface_cm": 89.7
+    },
+    {
+      "key": "R01_Electrical_Panel_0",
+      "sources": [
+        "R01_Electrical_Panel_0",
+        "R01_Electrical_Inset_0",
+        "R01_Electrical_Text_0"
+      ],
+      "model": "power_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        28.0,
+        160.0
+      ],
+      "position": [
+        -2300.0,
+        -7052.0,
+        950.0
+      ],
+      "yaw": 0,
+      "label": "Electrical Panel",
+      "angle_limit": null
+    },
+    {
+      "key": "R01_Electrical_Panel_1",
+      "sources": [
+        "R01_Electrical_Panel_1",
+        "R01_Electrical_Inset_1",
+        "R01_Electrical_Text_1"
+      ],
+      "model": "power_box_01",
+      "kind": "storage",
+      "dimensions": [
+        180.0,
+        28.0,
+        160.0
+      ],
+      "position": [
+        -800.0,
+        -7052.0,
+        950.0
+      ],
+      "yaw": 0,
+      "label": "Electrical Panel",
+      "angle_limit": null
+    },
+    {
+      "key": "R04_Electrical_Panel",
+      "sources": [
+        "R04_Electrical_Panel",
+        "R04_Electrical_Warning"
+      ],
+      "model": "power_box_01",
+      "kind": "storage",
+      "dimensions": [
+        100.0,
+        22.0,
+        140.0
+      ],
+      "position": [
+        2438.0,
+        -3450.0,
+        670.0
+      ],
+      "yaw": 90,
+      "label": "Electrical Panel",
+      "angle_limit": null
+    },
+    {
+      "key": "R12_Medical_Waste_Bin",
+      "sources": [
+        "R12_Medical_Waste_Bin"
+      ],
+      "model": "plastic_crate_01",
+      "kind": "static",
+      "dimensions": [
+        55.00000000000001,
+        55.00000000000001,
+        80.0
+      ],
+      "position": [
+        -2660.0,
+        7100.0,
+        180.0
+      ],
+      "yaw": 0.0,
+      "label": "Medical Waste Container",
+      "angle_limit": null
+    }
+  ],
+  "source_count": 849,
+  "counts": {
+    "storage": 100,
+    "static": 212
+  },
+  "models": {
+    "utility_box_01": 25,
+    "old_military_crate": 8,
+    "wooden_crate_02": 16,
+    "medical_box": 11,
+    "metal_tool_chest": 1,
+    "metal_toolbox": 17,
+    "metal_office_desk": 19,
+    "SchoolChair_01": 12,
+    "Barrel_02": 13,
+    "Barrel_01": 4,
+    "propane_tank": 2,
+    "book_encyclopedia_set_01": 40,
+    "bleach_bottle": 1,
+    "adjustable_wrench": 14,
+    "portable_generator": 1,
+    "pipe_wrench": 6,
+    "hanging_industrial_lamp": 40,
+    "industrial_wall_lamp": 62,
+    "steel_frame_shelves_01": 4,
+    "old_bed_frame": 10,
+    "tool_cart": 2,
+    "power_box_01": 3,
+    "plastic_crate_01": 1
+  }
+}

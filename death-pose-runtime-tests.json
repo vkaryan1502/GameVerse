@@ -1,0 +1,254 @@
+{
+  "tests": [
+    {
+      "name": "Alive inventory opens",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Normal damage subtracts20",
+      "passed": true,
+      "actual": 80,
+      "expected": 80
+    },
+    {
+      "name": "Exact zero latches death and closes inventory",
+      "passed": true,
+      "actual": [
+        {
+          "Health": 0,
+          "IsDead": true,
+          "IsInventoryOpen": false
+        }
+      ],
+      "expected": [
+        {
+          "Health": 0,
+          "IsDead": true,
+          "IsInventoryOpen": false
+        }
+      ]
+    },
+    {
+      "name": "Movement disabled while capsule collision remains",
+      "passed": true,
+      "actual": [
+        "<MovementMode.MOVE_NONE: 0>",
+        "<CollisionEnabled.QUERY_AND_PHYSICS: 3>"
+      ],
+      "expected": [
+        "<MovementMode.MOVE_NONE: 0>",
+        "<CollisionEnabled.QUERY_AND_PHYSICS: 3>"
+      ]
+    },
+    {
+      "name": "Move and look input locked",
+      "passed": true,
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Death animation running before final pause",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Dead use and drop rejected",
+      "passed": true,
+      "actual": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Direct actions cannot restore health or gameplay",
+      "passed": true,
+      "actual": {
+        "Health": 0,
+        "IsSprinting": false,
+        "IsCrouched": false,
+        "IsInventoryOpen": false,
+        "IsFlashlightOn": false
+      },
+      "expected": {
+        "Health": 0,
+        "IsSprinting": false,
+        "IsCrouched": false,
+        "IsInventoryOpen": false,
+        "IsFlashlightOn": false
+      }
+    },
+    {
+      "name": "Dead pickup is retained and inventory unchanged",
+      "passed": true,
+      "actual": [
+        true,
+        [
+          {
+            "itemId": "Battery",
+            "displayName": "Battery",
+            "itemType": "Battery",
+            "quantity": 1,
+            "canStack": true,
+            "icon": "None",
+            "consumable": true,
+            "useValue": 50,
+            "description": "Restores flashlight power. Preserved when the flashlight is full."
+          }
+        ]
+      ],
+      "expected": [
+        true,
+        [
+          {
+            "itemId": "Battery",
+            "displayName": "Battery",
+            "itemType": "Battery",
+            "quantity": 1,
+            "canStack": true,
+            "icon": "None",
+            "consumable": true,
+            "useValue": 50,
+            "description": "Restores flashlight power. Preserved when the flashlight is full."
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Repeated death damage preserves original start",
+      "passed": true,
+      "actual": [
+        3.648852601647377,
+        0
+      ],
+      "expected": [
+        3.648852601647377,
+        0
+      ]
+    },
+    {
+      "name": "Death pose changes after animation starts",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Death reaches nonloop final pose",
+      "passed": true,
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Pelvis falls toward ground",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Dead pose remains stable",
+      "passed": true,
+      "actual": [
+        [
+          1391.58,
+          1914.11,
+          34.47
+        ],
+        [
+          1455.43,
+          1932.79,
+          31.34
+        ]
+      ],
+      "expected": [
+        [
+          1391.58,
+          1914.11,
+          34.47
+        ],
+        [
+          1455.43,
+          1932.79,
+          31.34
+        ]
+      ]
+    },
+    {
+      "name": "Capsule remains stationary",
+      "passed": true,
+      "actual": [
+        1188.84,
+        1924.01,
+        111.5
+      ],
+      "expected": [
+        1188.84,
+        1924.01,
+        111.5
+      ]
+    },
+    {
+      "name": "Stamina no longer updates",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Defeat ends authoritative session",
+      "passed": true,
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    }
+  ],
+  "standing_pelvis": [
+    1189.71,
+    1925.38,
+    115.94
+  ],
+  "capsule_before": [
+    1188.84,
+    1924.01,
+    111.5
+  ],
+  "pending": [],
+  "passed": 17,
+  "total": 17,
+  "mid_pelvis": [
+    1257.93,
+    1913.3,
+    110.73
+  ],
+  "final_pelvis": [
+    1391.58,
+    1914.11,
+    34.47
+  ],
+  "final_head": [
+    1455.43,
+    1932.79,
+    31.34
+  ]
+}

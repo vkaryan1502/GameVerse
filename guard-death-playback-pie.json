@@ -1,0 +1,151 @@
+{
+  "samples": [
+    {
+      "t": 0.23,
+      "pelvis": 104.61,
+      "head": 147.38,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 0.23271501064300537,
+      "playing": true
+    },
+    {
+      "t": 0.47,
+      "pelvis": 105.45,
+      "head": 113.28,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 0.4651920199394226,
+      "playing": true
+    },
+    {
+      "t": 0.7,
+      "pelvis": 101.98,
+      "head": 101.35,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 0.6961445212364197,
+      "playing": true
+    },
+    {
+      "t": 0.92,
+      "pelvis": 106.62,
+      "head": 92.23,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 0.9204404354095459,
+      "playing": true
+    },
+    {
+      "t": 1.15,
+      "pelvis": 105.41,
+      "head": 107.85,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 1.37,
+      "pelvis": 78.73,
+      "head": 101.86,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 1.61,
+      "pelvis": 32.61,
+      "head": 71.36,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 1.85,
+      "pelvis": 33.19,
+      "head": 78.83,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 2.08,
+      "pelvis": 34.37,
+      "head": 58.5,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 2.31,
+      "pelvis": 34.79,
+      "head": 30.85,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 2.54,
+      "pelvis": 35.22,
+      "head": 28.43,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 2.76,
+      "pelvis": 35.13,
+      "head": 29.21,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 3.01,
+      "pelvis": 35.16,
+      "head": 28.82,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 3.23,
+      "pelvis": 35.15,
+      "head": 28.81,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 3.46,
+      "pelvis": 35.15,
+      "head": 28.81,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 3.7,
+      "pelvis": 35.19,
+      "head": 28.76,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 3.92,
+      "pelvis": 35.19,
+      "head": 28.75,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    },
+    {
+      "t": 4.14,
+      "pelvis": 35.18,
+      "head": 28.76,
+      "mode": "<AnimationMode.ANIMATION_SINGLE_NODE: 1>",
+      "pos": 1.100000023841858,
+      "playing": false
+    }
+  ],
+  "standing": 113.37435820147705,
+  "dead": true,
+  "grounded": true
+}

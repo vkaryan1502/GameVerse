@@ -1,0 +1,54 @@
+{
+  "integrated": [
+    "IA_FirePistol Started once per press",
+    "IA_ReloadPistol Started once per press"
+  ],
+  "errors": [],
+  "/Game/Blueprints/Components/BPC_Inventory": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol": "<BlueprintStatus.BS_UP_TO_DATE_WITH_WARNINGS: 5>",
+  "/Game/Blueprints/Characters/BP_Player.BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Weapons/BP_GuardPistol.BP_GuardPistol": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol_defaults": {
+    "Damage": 25,
+    "FireDelay": 0.3,
+    "MaximumRange": 6000,
+    "MagazineCapacity": 12,
+    "CurrentMagazineAmmo": 0,
+    "ReloadDuration": 1.1,
+    "AttachmentSocket": "WeaponSocket",
+    "AttachmentLocation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "AttachmentRotation": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "MuzzleOffset": {
+      "x": 15,
+      "y": 0,
+      "z": 3
+    },
+    "InfiniteAmmo": false
+  },
+  "/Game/Blueprints/Weapons/BP_GuardPistol.BP_GuardPistol_defaults": {
+    "Damage": 12,
+    "FireDelay": 0.9,
+    "MaximumRange": 1800,
+    "MagazineCapacity": 12,
+    "CurrentMagazineAmmo": 12,
+    "InfiniteAmmo": true
+  },
+  "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard_defaults": {
+    "GuardHealth": 100,
+    "GuardMaxHealth": 100,
+    "GuardIsDead": false,
+    "UsePistol": false,
+    "RangedAttackRange": 1600
+  },
+  "saved": true
+}

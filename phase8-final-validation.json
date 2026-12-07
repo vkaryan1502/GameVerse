@@ -1,0 +1,49 @@
+{
+  "missing_original": [],
+  "original_transform_changes": [],
+  "original_count": 4426,
+  "total_actors": 4569,
+  "room_counts": {
+    "17": 73,
+    "18": 70
+  },
+  "new_mesh_bounds_errors": [],
+  "runtime_navigation_all_complete": true,
+  "runtime_navigation_floor_count": 31,
+  "player_tests_passed": 10,
+  "integrated_observation_doors_passed": 4,
+  "saved_door_states": [
+    {
+      "door": "R17_NW_Isolation_Door",
+      "locked": false,
+      "open": false,
+      "pivot_yaw": 0.0
+    },
+    {
+      "door": "R17_NE_Isolation_Door",
+      "locked": false,
+      "open": false,
+      "pivot_yaw": 0.0
+    },
+    {
+      "door": "R17_SW_Isolation_Door",
+      "locked": false,
+      "open": false,
+      "pivot_yaw": 0.0
+    },
+    {
+      "door": "R17_SE_Isolation_Door",
+      "locked": false,
+      "open": false,
+      "pivot_yaw": 0.0
+    },
+    {
+      "door": "R18_Lower_Exit_Gate",
+      "locked": false,
+      "open": false,
+      "pivot_yaw": 0.0
+    }
+  ],
+  "saved": true,
+  "dirty_maps": []
+}

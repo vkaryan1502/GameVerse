@@ -1,0 +1,76 @@
+import json
+P='/Game/Blueprints/AI/BP_Guard.BP_Guard:'
+g={}
+g[P+'BeginGuardInspection']='''(fn BeginGuardInspection ()
+ (if (not (Variables|Default|GetIsInspecting))
+  (Variables|Default|SetIsInspecting true)
+  (Variables|Default|SetInspectionStartedAt (Utilities|Time|GetGameTimeinSeconds))
+  (Variables|Default|SetInspectionBaseYaw (.yaw (Transformation|GetActorRotation)))))'''
+g[P+'RefreshGuardInspection']='''(fn RefreshGuardInspection ()
+ (if (and (Variables|Default|GetCanSeePlayer) (Variables|Default|GetPlayerDetected)) (Variables|Default|SetIsInspecting false) (return))
+ (if (Variables|Default|GetIsSearching) (return))
+ (if (> (Math|Vector|VectorLengthXY (Transformation|GetVelocity)) 5.0) (Variables|Default|SetIsInspecting false) (return))
+ (if (Variables|Default|GetCanHearNoise)
+  (if (<= (Math|Vector|Distance(Vector) (Transformation|GetActorLocation) (Variables|Default|GetNoiseLocation)) 190.0)
+   (CallFunction|BeginGuardInspection)
+   (else (Variables|Default|SetIsInspecting false)))
+  (return))
+ (if (Variables|Default|GetHasLastKnownLocation)
+  (if (<= (Math|Vector|Distance(Vector) (Transformation|GetActorLocation) (Variables|Default|GetLastKnownLoacation)) 190.0)
+   (CallFunction|BeginGuardInspection)
+   (else (Variables|Default|SetIsInspecting false)))
+  (return))
+ (bind point (Utilities|Casting|CastToActor :Object (AI|Components|Blackboard|GetValueAsObject :self (AI|GetBlackboard :Target self) :KeyName (Utilities|Name|MakeLiteralName "CurrentPatrolPoint")))
+  (:then
+   (if (<= (Transformation|GetDistanceTo :self self :OtherActor point) 200.0)
+    (CallFunction|BeginGuardInspection)
+    (else (Variables|Default|SetIsInspecting false))))
+  (:CastFailed (Variables|Default|SetIsInspecting false))))'''
+g[P+'UpdateInspectionLook']='''(fn UpdateInspectionLook ()
+ (bind controller (Utilities|Casting|CastToAIController :Object (Pawn|GetController))
+  (:then
+   (bind duration (Math|Float|Clamp(Float) :Value (Variables|Default|GetInspectionDuration) :Min 0.5 :Max 6.0))
+   (bind phase (/ (* (- (Utilities|Time|GetGameTimeinSeconds) (Variables|Default|GetInspectionStartedAt)) 360.0) duration))
+   (bind yaw (+ (Variables|Default|GetInspectionBaseYaw) (* (Math|Trig|Sin(Degrees) phase) (Variables|Default|GetInspectionSweepAngle))))
+   (bind direction (Math|Vector|GetForwardVector (Math|Rotator|MakeRotator :Yaw yaw)))
+   (AI|SetFocalPoint :self controller :FP (+ (+ (Transformation|GetActorLocation) (* direction 400.0)) (Math|Vector|MakeVector :Z 60.0))))
+  (:CastFailed)))'''
+g[P+'UpdateCombatFocus']='''(fn UpdateCombatFocus ()
+ (bind controller (Utilities|Casting|CastToAIController :Object (Pawn|GetController))
+  (:then
+   (Class|CharacterMovementComponent|SetUseSeparateBrakingFriction :self (Variables|Character|GetCharacterMovement) :bUseSeparateBrakingFriction true)
+   (if (and (Variables|Default|GetCanSeePlayer) (and (Variables|Default|GetPlayerDetected) (or (Variables|Default|GetIsInAttackRange) (Variables|Default|GetIsAttacking))))
+    (AI|SetFocus :self controller :NewFocus (Variables|Default|GetDetectedActor))
+    (Class|CharacterMovementComponent|SetRotationRate :self (Variables|Character|GetCharacterMovement) :RotationRate (Math|Rotator|MakeRotator :Yaw 540.0))
+    (Class|CharacterMovementComponent|SetOrientRotationtoMovement :self (Variables|Character|GetCharacterMovement) :bOrientRotationToMovement false)
+    (Class|CharacterMovementComponent|SetUseControllerDesiredRotation :self (Variables|Character|GetCharacterMovement) :bUseControllerDesiredRotation true)
+    (elif (Variables|Default|GetIsInspecting)
+     (Class|CharacterMovementComponent|SetRotationRate :self (Variables|Character|GetCharacterMovement) :RotationRate (Math|Rotator|MakeRotator :Yaw 300.0))
+     (Class|CharacterMovementComponent|SetOrientRotationtoMovement :self (Variables|Character|GetCharacterMovement) :bOrientRotationToMovement false)
+     (Class|CharacterMovementComponent|SetUseControllerDesiredRotation :self (Variables|Character|GetCharacterMovement) :bUseControllerDesiredRotation true)
+     (CallFunction|UpdateInspectionLook)
+     (else
+      (AI|ClearFocus :self controller)
+      (Class|CharacterMovementComponent|SetRotationRate :self (Variables|Character|GetCharacterMovement) :RotationRate (Math|Rotator|MakeRotator :Yaw 540.0))
+      (Class|CharacterMovementComponent|SetOrientRotationtoMovement :self (Variables|Character|GetCharacterMovement) :bOrientRotationToMovement true)
+      (Class|CharacterMovementComponent|SetUseControllerDesiredRotation :self (Variables|Character|GetCharacterMovement) :bUseControllerDesiredRotation false)))))
+  (:CastFailed)))'''
+g[P+'ApplyInspectionPresentation']='''(fn ApplyInspectionPresentation ()
+ (if (not (and (Variables|Default|GetCanSeePlayer) (Variables|Default|GetPlayerDetected)))
+  (if (Variables|Default|GetIsSearching)
+   (Class|CharacterMovementComponent|SetMaxWalkSpeed :self (Variables|Character|GetCharacterMovement) :MaxWalkSpeed (Variables|Default|GetSearchSpeed)))
+  (if (and (Variables|Default|GetIsInspecting) (not (Variables|Default|GetIsAttacking))) (Variables|Default|SetAIState "Inspect"))))'''
+g[P+'BuildSearchPoints']='''(fn BuildSearchPoints ()
+ (Utilities|Array|Clear (Variables|Default|GetSearchPoints))
+ (Variables|Default|SetCurrentSearchIndex 0)
+ (Variables|Default|SetIsSearching true)
+ (Variables|Default|SetIsInspecting false)
+ (for attempt (range (* (Variables|Default|GetSearchPointCount) 3))
+  (if (< (Utilities|Array|Length (Variables|Default|GetSearchPoints)) (Variables|Default|GetSearchPointCount))
+   (bind (point reachable) (AI|Navigation|GetRandomReachablePointinRadius :Origin (Variables|Default|GetLastKnownLoacation) :Radius (Variables|Default|GetSearchRadius)))
+   (if reachable
+    (Variables|Default|SetCandidatePointValid (>= (Math|Vector|Distance(Vector) point (Variables|Default|GetLastKnownLoacation)) (Variables|Default|GetSearchMinPointSpacing)))
+    (for existing (Variables|Default|GetSearchPoints)
+     (if (< (Math|Vector|Distance(Vector) point existing) (Variables|Default|GetSearchMinPointSpacing)) (Variables|Default|SetCandidatePointValid false)))
+    (if (Variables|Default|GetCandidatePointValid) (Utilities|Array|AddUnique :TargetArray (Variables|Default|GetSearchPoints) :NewItem point))))))'''
+json.dump(g,open('re4-guard-helper-graphs.json','w'),indent=2)

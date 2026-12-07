@@ -1,0 +1,29 @@
+{
+  "tests": [
+    {
+      "name": "marker_follows_player",
+      "passed": true,
+      "actual": [
+        402.3299865722656,
+        942.0999755859375
+      ],
+      "expected": [
+        402.33000000000004,
+        942.1
+      ]
+    },
+    {
+      "name": "second_toggle_closes",
+      "passed": true
+    },
+    {
+      "name": "repeat_toggle_stable",
+      "passed": true
+    },
+    {
+      "name": "one_map_overlay",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

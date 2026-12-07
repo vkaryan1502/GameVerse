@@ -1,0 +1,8345 @@
+{
+  "map": "/Game/Maps/Underground_city_lvl.Underground_city_lvl",
+  "actors": [
+    {
+      "name": "StaticMeshActor_6",
+      "label": "Stair_Upper_Annex_Link_01",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -180.0,
+        -5160.0,
+        345.0
+      ],
+      "min": [
+        -240.0,
+        -5565.0,
+        -60.0
+      ],
+      "max": [
+        -120.0,
+        -4755.0,
+        750.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_16",
+      "label": "Stair_Upper_Annex_Link_02",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -60.0,
+        -5160.0,
+        360.0
+      ],
+      "min": [
+        -120.0,
+        -5565.0,
+        -60.0
+      ],
+      "max": [
+        0.0,
+        -4755.0,
+        780.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_24",
+      "label": "Floor_Upper_Main",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5310.0,
+        330.0
+      ],
+      "min": [
+        -2820.0,
+        -7080.0,
+        -60.0
+      ],
+      "max": [
+        -240.0,
+        -3540.0,
+        720.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_39",
+      "label": "Wall_Elevated_Main_Chamber_017_A_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2835.0,
+        -5752.5,
+        970.0
+      ],
+      "min": [
+        -2850.0,
+        -6195.0,
+        720.0
+      ],
+      "max": [
+        -2820.0,
+        -5310.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_81",
+      "label": "Stair_Main_Stair_Plan_Link_01",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -3510.0,
+        330.0
+      ],
+      "min": [
+        -1935.0,
+        -3540.0,
+        -60.0
+      ],
+      "max": [
+        -1125.0,
+        -3480.0,
+        720.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_102",
+      "label": "Wall_Elevated_Main_Chamber_019_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -903.75,
+        -3525.0,
+        970.0
+      ],
+      "min": [
+        -1125.0,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -682.5,
+        -3510.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_149",
+      "label": "Wall_Elevated_Main_Chamber_017_A_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2835.0,
+        -6637.5,
+        970.0
+      ],
+      "min": [
+        -2850.0,
+        -7080.0,
+        720.0
+      ],
+      "max": [
+        -2820.0,
+        -6195.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_216",
+      "label": "Wall_Elevated_Corridors_117",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1110.0,
+        -3510.0,
+        970.0
+      ],
+      "min": [
+        -1125.0,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -1095.0,
+        -3480.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_258",
+      "label": "Wall_Elevated_Main_Chamber_173_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -225.0,
+        -4451.25,
+        970.0
+      ],
+      "min": [
+        -240.0,
+        -4755.0,
+        720.0
+      ],
+      "max": [
+        -210.0,
+        -4147.5,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_272",
+      "label": "Wall_Elevated_Main_Chamber_019_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -461.25,
+        -3525.0,
+        970.0
+      ],
+      "min": [
+        -682.5,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -240.0,
+        -3510.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_313",
+      "label": "Wall_Elevated_Corridors_180",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -180.0,
+        -5580.0,
+        1000.0
+      ],
+      "min": [
+        -240.0,
+        -5595.0,
+        750.0
+      ],
+      "max": [
+        -120.0,
+        -5565.0,
+        1250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_329",
+      "label": "Wall_Elevated_Main_Chamber_017_B_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2835.0,
+        -4867.5,
+        970.0
+      ],
+      "min": [
+        -2850.0,
+        -5310.0,
+        720.0
+      ],
+      "max": [
+        -2820.0,
+        -4425.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_350",
+      "label": "Wall_Elevated_Corridors_063",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1950.0,
+        -3510.0,
+        970.0
+      ],
+      "min": [
+        -1965.0,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -1935.0,
+        -3480.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_365",
+      "label": "Wall_Elevated_Main_Chamber_173_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -225.0,
+        -3843.75,
+        970.0
+      ],
+      "min": [
+        -240.0,
+        -4147.5,
+        720.0
+      ],
+      "max": [
+        -210.0,
+        -3540.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_381",
+      "label": "Wall_Elevated_Main_Chamber_172_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -225.0,
+        -5943.75,
+        970.0
+      ],
+      "min": [
+        -240.0,
+        -6322.5,
+        720.0
+      ],
+      "max": [
+        -210.0,
+        -5565.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_388",
+      "label": "Wall_Elevated_Corridors_195",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -60.0,
+        -5580.0,
+        1030.0
+      ],
+      "min": [
+        -120.0,
+        -5595.0,
+        780.0
+      ],
+      "max": [
+        0.0,
+        -5565.0,
+        1280.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_389",
+      "label": "Wall_Elevated_Corridors_196",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -60.0,
+        -4740.0,
+        1030.0
+      ],
+      "min": [
+        -120.0,
+        -4755.0,
+        780.0
+      ],
+      "max": [
+        0.0,
+        -4725.0,
+        1280.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_404",
+      "label": "Wall_Elevated_Main_Chamber_018_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2156.25,
+        -3525.0,
+        970.0
+      ],
+      "min": [
+        -2377.5,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -1935.0,
+        -3510.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_407",
+      "label": "Wall_Elevated_Corridors_181",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -180.0,
+        -4740.0,
+        1000.0
+      ],
+      "min": [
+        -240.0,
+        -4755.0,
+        750.0
+      ],
+      "max": [
+        -120.0,
+        -4725.0,
+        1250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_451",
+      "label": "Wall_Elevated_Main_Chamber_018_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2598.75,
+        -3525.0,
+        970.0
+      ],
+      "min": [
+        -2820.0,
+        -3540.0,
+        720.0
+      ],
+      "max": [
+        -2377.5,
+        -3510.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_455",
+      "label": "Wall_Elevated_Main_Chamber_017_B_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2835.0,
+        -3982.5,
+        970.0
+      ],
+      "min": [
+        -2850.0,
+        -4425.0,
+        720.0
+      ],
+      "max": [
+        -2820.0,
+        -3540.0,
+        1220.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_483",
+      "label": "Ceiling_002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -180.0,
+        -5160.0,
+        1270.0
+      ],
+      "min": [
+        -240.0,
+        -5565.0,
+        1250.0
+      ],
+      "max": [
+        -120.0,
+        -4755.0,
+        1290.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_484",
+      "label": "Ceiling_003",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -60.0,
+        -5160.0,
+        1300.0
+      ],
+      "min": [
+        -120.0,
+        -5565.0,
+        1280.0
+      ],
+      "max": [
+        0.0,
+        -4755.0,
+        1320.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_490",
+      "label": "Ceiling_009",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5310.0,
+        1240.0
+      ],
+      "min": [
+        -2820.0,
+        -7080.0,
+        1220.0
+      ],
+      "max": [
+        -240.0,
+        -3540.0,
+        1260.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_491",
+      "label": "Ceiling_010",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -3510.0,
+        1240.0
+      ],
+      "min": [
+        -1935.0,
+        -3540.0,
+        1220.0
+      ],
+      "max": [
+        -1125.0,
+        -3480.0,
+        1260.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1346",
+      "label": "R01_Research_Dais",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5200.0,
+        720.0
+      ],
+      "min": [
+        -2330.0,
+        -6000.0,
+        720.0
+      ],
+      "max": [
+        -730.0,
+        -4400.0,
+        726.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1348",
+      "label": "R01_Dais_Grate_-12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1832.4,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1834.5,
+        -5402.608588169406,
+        728.0
+      ],
+      "max": [
+        -1830.3000000000002,
+        -4997.391411830594,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1352",
+      "label": "R01_Dais_Grate_-11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1807.2,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1809.3,
+        -5435.915578120649,
+        728.0
+      ],
+      "max": [
+        -1805.1000000000001,
+        -4964.084421879351,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1353",
+      "label": "R01_Dais_Grate_-10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1782.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1784.1,
+        -5462.663282550112,
+        728.0
+      ],
+      "max": [
+        -1779.9,
+        -4937.336717449888,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1354",
+      "label": "R01_Dais_Grate_-9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1756.8,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1758.8999999999999,
+        -5484.706445308146,
+        728.0
+      ],
+      "max": [
+        -1754.7,
+        -4915.293554691854,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1404",
+      "label": "R01_Dais_Grate_-8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1731.6,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1733.6999999999998,
+        -5503.073324461259,
+        728.0
+      ],
+      "max": [
+        -1729.5,
+        -4896.926675538741,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1405",
+      "label": "R01_Dais_Grate_-7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1706.4,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1708.5,
+        -5518.400753767952,
+        728.0
+      ],
+      "max": [
+        -1704.3000000000002,
+        -4881.599246232048,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1406",
+      "label": "R01_Dais_Grate_-6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1681.2,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1683.3,
+        -5531.111099179716,
+        728.0
+      ],
+      "max": [
+        -1679.1000000000001,
+        -4868.888900820284,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1407",
+      "label": "R01_Dais_Grate_-5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1656.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1658.1,
+        -5541.496705694213,
+        728.0
+      ],
+      "max": [
+        -1653.9,
+        -4858.503294305787,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1408",
+      "label": "R01_Dais_Grate_-4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1630.8,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1632.8999999999999,
+        -5549.764720919649,
+        728.0
+      ],
+      "max": [
+        -1628.7,
+        -4850.235279080351,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1409",
+      "label": "R01_Dais_Grate_-3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1605.6,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1607.6999999999998,
+        -5556.062691109304,
+        728.0
+      ],
+      "max": [
+        -1603.5,
+        -4843.937308890696,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1410",
+      "label": "R01_Dais_Grate_-2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1580.4,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1582.5,
+        -5560.493883443256,
+        728.0
+      ],
+      "max": [
+        -1578.3000000000002,
+        -4839.506116556744,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1411",
+      "label": "R01_Dais_Grate_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1555.2,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1557.3,
+        -5563.12664457459,
+        728.0
+      ],
+      "max": [
+        -1553.1000000000001,
+        -4836.87335542541,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1412",
+      "label": "R01_Dais_Grate_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1532.1,
+        -5564.0,
+        728.0
+      ],
+      "max": [
+        -1527.9,
+        -4836.0,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1413",
+      "label": "R01_Dais_Grate_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1504.8,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1506.8999999999999,
+        -5563.12664457459,
+        728.0
+      ],
+      "max": [
+        -1502.7,
+        -4836.87335542541,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1414",
+      "label": "R01_Dais_Grate_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1479.6,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1481.6999999999998,
+        -5560.493883443256,
+        728.0
+      ],
+      "max": [
+        -1477.5,
+        -4839.506116556744,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1415",
+      "label": "R01_Dais_Grate_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1454.4,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1456.5,
+        -5556.062691109304,
+        728.0
+      ],
+      "max": [
+        -1452.3000000000002,
+        -4843.937308890696,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1416",
+      "label": "R01_Dais_Grate_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1429.2,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1431.3,
+        -5549.764720919649,
+        728.0
+      ],
+      "max": [
+        -1427.1000000000001,
+        -4850.235279080351,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1417",
+      "label": "R01_Dais_Grate_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1404.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1406.1,
+        -5541.496705694213,
+        728.0
+      ],
+      "max": [
+        -1401.9,
+        -4858.503294305787,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1418",
+      "label": "R01_Dais_Grate_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1378.8,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1380.8999999999999,
+        -5531.111099179716,
+        728.0
+      ],
+      "max": [
+        -1376.7,
+        -4868.888900820284,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1419",
+      "label": "R01_Dais_Grate_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1353.6,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1355.6999999999998,
+        -5518.400753767952,
+        728.0
+      ],
+      "max": [
+        -1351.5,
+        -4881.599246232048,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1420",
+      "label": "R01_Dais_Grate_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1328.4,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1330.5,
+        -5503.073324461259,
+        728.0
+      ],
+      "max": [
+        -1326.3000000000002,
+        -4896.926675538741,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1421",
+      "label": "R01_Dais_Grate_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1303.2,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1305.3,
+        -5484.706445308146,
+        728.0
+      ],
+      "max": [
+        -1301.1000000000001,
+        -4915.293554691854,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1422",
+      "label": "R01_Dais_Grate_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1278.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1280.1,
+        -5462.663282550112,
+        728.0
+      ],
+      "max": [
+        -1275.9,
+        -4937.336717449888,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1423",
+      "label": "R01_Dais_Grate_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1252.8,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1254.8999999999999,
+        -5435.915578120649,
+        728.0
+      ],
+      "max": [
+        -1250.7,
+        -4964.084421879351,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1424",
+      "label": "R01_Dais_Grate_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1227.6,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1229.6999999999998,
+        -5402.608588169406,
+        728.0
+      ],
+      "max": [
+        -1225.5,
+        -4997.391411830594,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1429",
+      "label": "R01_Dais_Warning_Block_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -910.0,
+        -5200.0,
+        722.0
+      ],
+      "min": [
+        -960.0,
+        -5215.0,
+        720.5
+      ],
+      "max": [
+        -860.0,
+        -5185.0,
+        723.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1430",
+      "label": "R01_Dais_Warning_Block_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -4580.0,
+        722.0
+      ],
+      "min": [
+        -1545.0,
+        -4630.0,
+        720.5
+      ],
+      "max": [
+        -1515.0,
+        -4530.0,
+        723.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1431",
+      "label": "R01_Dais_Warning_Block_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2150.0,
+        -5200.0,
+        722.0
+      ],
+      "min": [
+        -2200.0,
+        -5215.0,
+        720.5
+      ],
+      "max": [
+        -2100.0,
+        -5185.0,
+        723.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1432",
+      "label": "R01_Dais_Warning_Block_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0000000000002,
+        -5820.0,
+        722.0
+      ],
+      "min": [
+        -1545.0000000000002,
+        -5870.0,
+        720.5
+      ],
+      "max": [
+        -1515.0000000000002,
+        -5770.0,
+        723.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1443",
+      "label": "R01_West_1_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2714.918081195538,
+        -6443.061423125634,
+        814.4854098466726
+      ],
+      "min": [
+        -2723.891697634184,
+        -6486.019027636602,
+        815.9999999999999
+      ],
+      "max": [
+        -2709.821618505624,
+        -6401.019027636602,
+        866.6985570540795
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1449",
+      "label": "R01_West_1_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2684.4604766845705,
+        -6445.0,
+        819.0
+      ],
+      "min": [
+        -2699.4604766845705,
+        -6477.0,
+        817.5
+      ],
+      "max": [
+        -2669.4604766845705,
+        -6413.0,
+        820.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1450",
+      "label": "R01_West_1_Analyser",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2714.4604766845705,
+        -6334.0,
+        840.0
+      ],
+      "min": [
+        -2744.4604766845705,
+        -6368.0,
+        816.0
+      ],
+      "max": [
+        -2684.4604766845705,
+        -6300.0,
+        864.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1451",
+      "label": "R01_West_1_Analyser_Window",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2714.8,
+        -6334.0,
+        848.0
+      ],
+      "min": [
+        -2715.8,
+        -6356.5,
+        838.0
+      ],
+      "max": [
+        -2713.8,
+        -6311.5,
+        858.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1453",
+      "label": "R01_West_1_Display_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2811.8,
+        -6400.0,
+        930.0
+      ],
+      "min": [
+        -2819.8,
+        -6535.0,
+        805.0
+      ],
+      "max": [
+        -2803.8,
+        -6265.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1454",
+      "label": "R01_West_1_Display_Post_-132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -6532.0,
+        950.0
+      ],
+      "min": [
+        -2811.8,
+        -6536.0,
+        845.0
+      ],
+      "max": [
+        -2739.8,
+        -6528.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1455",
+      "label": "R01_West_1_Display_Post_132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -6268.0,
+        950.0
+      ],
+      "min": [
+        -2811.8,
+        -6272.0,
+        845.0
+      ],
+      "max": [
+        -2739.8,
+        -6264.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1456",
+      "label": "R01_West_1_Display_Rail_845",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -6400.0,
+        845.0
+      ],
+      "min": [
+        -2811.8,
+        -6535.0,
+        841.0
+      ],
+      "max": [
+        -2739.8,
+        -6265.0,
+        849.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1457",
+      "label": "R01_West_1_Display_Rail_1055",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -6400.0,
+        1055.0
+      ],
+      "min": [
+        -2811.8,
+        -6535.0,
+        1051.0
+      ],
+      "max": [
+        -2739.8,
+        -6265.0,
+        1059.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1458",
+      "label": "R01_West_1_Safety_Glass",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2738.8,
+        -6401.033618927002,
+        950.0
+      ],
+      "min": [
+        -2739.8,
+        -6527.033618927002,
+        850.0
+      ],
+      "max": [
+        -2737.8,
+        -6275.033618927002,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1459",
+      "label": "R01_West_1_Sample_Base_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6478.0,
+        849.0
+      ],
+      "min": [
+        -2796.8,
+        -6501.0,
+        849.0
+      ],
+      "max": [
+        -2750.8,
+        -6455.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1460",
+      "label": "R01_West_1_Sample_Vessel_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6478.0,
+        857.0
+      ],
+      "min": [
+        -2789.8,
+        -6494.0,
+        857.0
+      ],
+      "max": [
+        -2757.8,
+        -6462.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1461",
+      "label": "R01_West_1_Sample_Core_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6478.0,
+        860.0
+      ],
+      "min": [
+        -2779.8,
+        -6484.0,
+        860.0
+      ],
+      "max": [
+        -2767.8,
+        -6472.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1462",
+      "label": "R01_West_1_Sample_Cap_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6478.0,
+        967.0
+      ],
+      "min": [
+        -2791.3,
+        -6495.5,
+        967.0
+      ],
+      "max": [
+        -2756.3,
+        -6460.5,
+        973.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1463",
+      "label": "R01_West_1_Sample_Base_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6322.0,
+        849.0
+      ],
+      "min": [
+        -2796.8,
+        -6345.0,
+        849.0
+      ],
+      "max": [
+        -2750.8,
+        -6299.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1464",
+      "label": "R01_West_1_Sample_Vessel_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6322.0,
+        857.0
+      ],
+      "min": [
+        -2789.8,
+        -6338.0,
+        857.0
+      ],
+      "max": [
+        -2757.8,
+        -6306.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1465",
+      "label": "R01_West_1_Sample_Core_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6322.0,
+        860.0
+      ],
+      "min": [
+        -2779.8,
+        -6328.0,
+        860.0
+      ],
+      "max": [
+        -2767.8,
+        -6316.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1466",
+      "label": "R01_West_1_Sample_Cap_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -6322.0,
+        967.0
+      ],
+      "min": [
+        -2791.3,
+        -6339.5,
+        967.0
+      ],
+      "max": [
+        -2756.3,
+        -6304.5,
+        973.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_0",
+      "label": "R01_West_1_Station_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -2728.8,
+        -6400.0,
+        1080.0
+      ],
+      "min": [
+        -2728.8,
+        -6457.076923370361,
+        1080.0
+      ],
+      "max": [
+        -2728.8,
+        -6342.923076629639,
+        1094.0000009536743
+      ]
+    },
+    {
+      "name": "PointLight_111",
+      "label": "R01_West_1_Task_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -2675.8,
+        -6400.0,
+        1050.0
+      ],
+      "min": [
+        -2675.8,
+        -6400.0,
+        1050.0
+      ],
+      "max": [
+        -2675.8,
+        -6400.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1467",
+      "label": "R01_West_1_Document_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -6370.0,
+        817.0
+      ],
+      "min": [
+        -2731.8,
+        -6378.0,
+        816.85
+      ],
+      "max": [
+        -2707.8,
+        -6362.0,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1468",
+      "label": "R01_West_1_Document_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -6352.0,
+        817.0
+      ],
+      "min": [
+        -2733.292049212174,
+        -6362.494373170408,
+        816.85
+      ],
+      "max": [
+        -2706.3079507878265,
+        -6341.505626829592,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1469",
+      "label": "R01_West_1_Document_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -6334.0,
+        817.0
+      ],
+      "min": [
+        -2734.092497729903,
+        -6346.450806131862,
+        816.85
+      ],
+      "max": [
+        -2705.5075022700976,
+        -6321.549193868138,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1480",
+      "label": "R01_West_2_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2716.8190821721005,
+        -4163.061423125634,
+        814.4854098466726
+      ],
+      "min": [
+        -2725.7926986107464,
+        -4206.019027636602,
+        815.9999999999999
+      ],
+      "max": [
+        -2711.7226194821865,
+        -4121.019027636602,
+        866.6985570540795
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1486",
+      "label": "R01_West_2_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2678.200543212891,
+        -4165.0,
+        819.0
+      ],
+      "min": [
+        -2693.200543212891,
+        -4197.0,
+        817.5
+      ],
+      "max": [
+        -2663.200543212891,
+        -4133.0,
+        820.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1487",
+      "label": "R01_West_2_Analyser",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2697.926880645752,
+        -4054.0,
+        840.0
+      ],
+      "min": [
+        -2727.926880645752,
+        -4088.0,
+        816.0
+      ],
+      "max": [
+        -2667.926880645752,
+        -4020.0,
+        864.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1488",
+      "label": "R01_West_2_Analyser_Window",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2714.8,
+        -4054.0,
+        848.0
+      ],
+      "min": [
+        -2715.8,
+        -4076.5,
+        838.0
+      ],
+      "max": [
+        -2713.8,
+        -4031.5,
+        858.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1490",
+      "label": "R01_West_2_Display_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2811.8,
+        -4120.0,
+        930.0
+      ],
+      "min": [
+        -2819.8,
+        -4255.0,
+        805.0
+      ],
+      "max": [
+        -2803.8,
+        -3985.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1491",
+      "label": "R01_West_2_Display_Post_-132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -4252.0,
+        950.0
+      ],
+      "min": [
+        -2811.8,
+        -4256.0,
+        845.0
+      ],
+      "max": [
+        -2739.8,
+        -4248.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1492",
+      "label": "R01_West_2_Display_Post_132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -3988.0,
+        950.0
+      ],
+      "min": [
+        -2811.8,
+        -3992.0,
+        845.0
+      ],
+      "max": [
+        -2739.8,
+        -3984.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1493",
+      "label": "R01_West_2_Display_Rail_845",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -4120.0,
+        845.0
+      ],
+      "min": [
+        -2811.8,
+        -4255.0,
+        841.0
+      ],
+      "max": [
+        -2739.8,
+        -3985.0,
+        849.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1494",
+      "label": "R01_West_2_Display_Rail_1055",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2775.8,
+        -4120.0,
+        1055.0
+      ],
+      "min": [
+        -2811.8,
+        -4255.0,
+        1051.0
+      ],
+      "max": [
+        -2739.8,
+        -3985.0,
+        1059.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1495",
+      "label": "R01_West_2_Safety_Glass",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2738.8,
+        -4120.0,
+        950.0
+      ],
+      "min": [
+        -2739.8,
+        -4246.0,
+        850.0
+      ],
+      "max": [
+        -2737.8,
+        -3994.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1496",
+      "label": "R01_West_2_Sample_Base_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4198.0,
+        849.0
+      ],
+      "min": [
+        -2796.8,
+        -4221.0,
+        849.0
+      ],
+      "max": [
+        -2750.8,
+        -4175.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1497",
+      "label": "R01_West_2_Sample_Vessel_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4198.0,
+        857.0
+      ],
+      "min": [
+        -2789.8,
+        -4214.0,
+        857.0
+      ],
+      "max": [
+        -2757.8,
+        -4182.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1498",
+      "label": "R01_West_2_Sample_Core_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4198.0,
+        860.0
+      ],
+      "min": [
+        -2779.8,
+        -4204.0,
+        860.0
+      ],
+      "max": [
+        -2767.8,
+        -4192.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1499",
+      "label": "R01_West_2_Sample_Cap_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4198.0,
+        967.0
+      ],
+      "min": [
+        -2791.3,
+        -4215.5,
+        967.0
+      ],
+      "max": [
+        -2756.3,
+        -4180.5,
+        973.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1500",
+      "label": "R01_West_2_Sample_Base_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4042.0,
+        849.0
+      ],
+      "min": [
+        -2796.8,
+        -4065.0,
+        849.0
+      ],
+      "max": [
+        -2750.8,
+        -4019.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1501",
+      "label": "R01_West_2_Sample_Vessel_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4042.0,
+        857.0
+      ],
+      "min": [
+        -2789.8,
+        -4058.0,
+        857.0
+      ],
+      "max": [
+        -2757.8,
+        -4026.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1502",
+      "label": "R01_West_2_Sample_Core_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4042.0,
+        860.0
+      ],
+      "min": [
+        -2779.8,
+        -4048.0,
+        860.0
+      ],
+      "max": [
+        -2767.8,
+        -4036.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1503",
+      "label": "R01_West_2_Sample_Cap_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2773.8,
+        -4042.0,
+        967.0
+      ],
+      "min": [
+        -2791.3,
+        -4059.5,
+        967.0
+      ],
+      "max": [
+        -2756.3,
+        -4024.5,
+        973.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_1",
+      "label": "R01_West_2_Station_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -2728.8,
+        -4120.0,
+        1080.0
+      ],
+      "min": [
+        -2728.8,
+        -4177.076923370361,
+        1080.0
+      ],
+      "max": [
+        -2728.8,
+        -4062.9230766296387,
+        1094.0000009536743
+      ]
+    },
+    {
+      "name": "PointLight_112",
+      "label": "R01_West_2_Task_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -2675.8,
+        -4120.0,
+        1050.0
+      ],
+      "min": [
+        -2675.8,
+        -4120.0,
+        1050.0
+      ],
+      "max": [
+        -2675.8,
+        -4120.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1504",
+      "label": "R01_West_2_Document_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -4090.0,
+        817.0
+      ],
+      "min": [
+        -2731.8,
+        -4098.0,
+        816.85
+      ],
+      "max": [
+        -2707.8,
+        -4082.0,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1505",
+      "label": "R01_West_2_Document_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -4072.0,
+        817.0
+      ],
+      "min": [
+        -2733.292049212174,
+        -4082.4943731704084,
+        816.85
+      ],
+      "max": [
+        -2706.3079507878265,
+        -4061.5056268295916,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1506",
+      "label": "R01_West_2_Document_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2719.8,
+        -4054.0,
+        817.0
+      ],
+      "min": [
+        -2734.092497729903,
+        -4066.4508061318625,
+        816.85
+      ],
+      "max": [
+        -2705.5075022700976,
+        -4041.5491938681375,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1516",
+      "label": "R01_East_1_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -314.2,
+        -6445.0,
+        836.0
+      ],
+      "min": [
+        -322.2,
+        -6454.0,
+        816.0
+      ],
+      "max": [
+        -306.2,
+        -6436.0,
+        856.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1517",
+      "label": "R01_East_1_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -352.07018288832444,
+        -6446.938576874366,
+        814.4854098466726
+      ],
+      "min": [
+        -357.1666455782378,
+        -6488.980972363398,
+        816.0
+      ],
+      "max": [
+        -343.09656644967873,
+        -6403.980972363398,
+        866.6985570540794
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1523",
+      "label": "R01_East_1_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -382.527787399292,
+        -6445.0,
+        819.0
+      ],
+      "min": [
+        -397.527787399292,
+        -6477.0,
+        817.5
+      ],
+      "max": [
+        -367.527787399292,
+        -6413.0,
+        820.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1524",
+      "label": "R01_East_1_Analyser",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -343.143208694458,
+        -6334.0,
+        840.0
+      ],
+      "min": [
+        -373.143208694458,
+        -6368.0,
+        816.0
+      ],
+      "max": [
+        -313.143208694458,
+        -6300.0,
+        864.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1525",
+      "label": "R01_East_1_Analyser_Window",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -345.2,
+        -6334.0,
+        848.0
+      ],
+      "min": [
+        -346.2,
+        -6356.5,
+        838.0
+      ],
+      "max": [
+        -344.2,
+        -6311.5,
+        858.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1527",
+      "label": "R01_East_1_Display_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -248.2,
+        -6400.0,
+        930.0
+      ],
+      "min": [
+        -256.2,
+        -6535.0,
+        805.0
+      ],
+      "max": [
+        -240.2,
+        -6265.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1528",
+      "label": "R01_East_1_Display_Post_-132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -6532.0,
+        950.0
+      ],
+      "min": [
+        -320.2,
+        -6536.0,
+        845.0
+      ],
+      "max": [
+        -248.2,
+        -6528.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1529",
+      "label": "R01_East_1_Display_Post_132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -6259.150142669678,
+        950.0
+      ],
+      "min": [
+        -320.2,
+        -6263.150142669678,
+        845.0
+      ],
+      "max": [
+        -248.2,
+        -6255.150142669678,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1530",
+      "label": "R01_East_1_Display_Rail_845",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -6400.0,
+        845.0
+      ],
+      "min": [
+        -320.2,
+        -6535.0,
+        841.0
+      ],
+      "max": [
+        -248.2,
+        -6265.0,
+        849.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1531",
+      "label": "R01_East_1_Display_Rail_1055",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -6400.0,
+        1055.0
+      ],
+      "min": [
+        -320.2,
+        -6535.0,
+        1051.0
+      ],
+      "max": [
+        -248.2,
+        -6265.0,
+        1059.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1532",
+      "label": "R01_East_1_Safety_Glass",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -321.2,
+        -6400.0,
+        950.0
+      ],
+      "min": [
+        -322.2,
+        -6526.0,
+        850.0
+      ],
+      "max": [
+        -320.2,
+        -6274.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1533",
+      "label": "R01_East_1_Sample_Base_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6478.0,
+        849.0
+      ],
+      "min": [
+        -309.2,
+        -6501.0,
+        849.0
+      ],
+      "max": [
+        -263.2,
+        -6455.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1534",
+      "label": "R01_East_1_Sample_Vessel_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6478.0,
+        857.0
+      ],
+      "min": [
+        -302.2,
+        -6494.0,
+        857.0
+      ],
+      "max": [
+        -270.2,
+        -6462.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1535",
+      "label": "R01_East_1_Sample_Core_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6478.0,
+        860.0
+      ],
+      "min": [
+        -292.2,
+        -6484.0,
+        860.0
+      ],
+      "max": [
+        -280.2,
+        -6472.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1536",
+      "label": "R01_East_1_Sample_Cap_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6478.0,
+        967.0
+      ],
+      "min": [
+        -303.7,
+        -6495.5,
+        967.0
+      ],
+      "max": [
+        -268.7,
+        -6460.5,
+        973.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1537",
+      "label": "R01_East_1_Sample_Base_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6322.0,
+        849.0
+      ],
+      "min": [
+        -309.2,
+        -6345.0,
+        849.0
+      ],
+      "max": [
+        -263.2,
+        -6299.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1538",
+      "label": "R01_East_1_Sample_Vessel_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6322.0,
+        857.0
+      ],
+      "min": [
+        -302.2,
+        -6338.0,
+        857.0
+      ],
+      "max": [
+        -270.2,
+        -6306.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1539",
+      "label": "R01_East_1_Sample_Core_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6322.0,
+        860.0
+      ],
+      "min": [
+        -292.2,
+        -6328.0,
+        860.0
+      ],
+      "max": [
+        -280.2,
+        -6316.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1540",
+      "label": "R01_East_1_Sample_Cap_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -6322.0,
+        967.0
+      ],
+      "min": [
+        -303.7,
+        -6339.5,
+        967.0
+      ],
+      "max": [
+        -268.7,
+        -6304.5,
+        973.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_2",
+      "label": "R01_East_1_Station_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -331.2,
+        -6400.0,
+        1080.0
+      ],
+      "min": [
+        -331.2,
+        -6455.461536407471,
+        1080.0
+      ],
+      "max": [
+        -331.2,
+        -6344.538463592529,
+        1094.0000009536743
+      ]
+    },
+    {
+      "name": "PointLight_113",
+      "label": "R01_East_1_Task_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -384.2,
+        -6400.0,
+        1050.0
+      ],
+      "min": [
+        -384.2,
+        -6400.0,
+        1050.0
+      ],
+      "max": [
+        -384.2,
+        -6400.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1541",
+      "label": "R01_East_1_Document_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -340.2,
+        -6370.0,
+        817.0
+      ],
+      "min": [
+        -352.2,
+        -6378.0,
+        816.85
+      ],
+      "max": [
+        -328.2,
+        -6362.0,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1542",
+      "label": "R01_East_1_Document_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -340.2,
+        -6352.0,
+        817.0
+      ],
+      "min": [
+        -353.69204921217374,
+        -6362.494373170408,
+        816.85
+      ],
+      "max": [
+        -326.70795078782623,
+        -6341.505626829592,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1543",
+      "label": "R01_East_1_Document_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -340.2,
+        -6334.0,
+        817.0
+      ],
+      "min": [
+        -354.4924977299026,
+        -6346.450806131862,
+        816.85
+      ],
+      "max": [
+        -325.9075022700974,
+        -6321.549193868138,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1553",
+      "label": "R01_East_2_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -314.2,
+        -4165.0,
+        836.0
+      ],
+      "min": [
+        -322.2,
+        -4174.0,
+        816.0
+      ],
+      "max": [
+        -306.2,
+        -4156.0,
+        856.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1554",
+      "label": "R01_East_2_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -363.5625487254216,
+        -4166.938576874366,
+        814.4854098466726
+      ],
+      "min": [
+        -368.659011415335,
+        -4208.980972363398,
+        816.0
+      ],
+      "max": [
+        -354.5889322867759,
+        -4123.980972363398,
+        866.6985570540794
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1560",
+      "label": "R01_East_2_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -406.1195713996887,
+        -4165.0,
+        819.0
+      ],
+      "min": [
+        -421.1195713996887,
+        -4197.0,
+        817.5
+      ],
+      "max": [
+        -391.1195713996887,
+        -4133.0,
+        820.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1561",
+      "label": "R01_East_2_Analyser",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -378.03663177490233,
+        -4054.0,
+        840.0
+      ],
+      "min": [
+        -408.03663177490233,
+        -4088.0,
+        816.0
+      ],
+      "max": [
+        -348.03663177490233,
+        -4020.0,
+        864.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1562",
+      "label": "R01_East_2_Analyser_Window",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -345.2,
+        -4054.0,
+        848.0
+      ],
+      "min": [
+        -346.2,
+        -4076.5,
+        838.0
+      ],
+      "max": [
+        -344.2,
+        -4031.5,
+        858.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1564",
+      "label": "R01_East_2_Display_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -248.2,
+        -4120.0,
+        930.0
+      ],
+      "min": [
+        -256.2,
+        -4255.0,
+        805.0
+      ],
+      "max": [
+        -240.2,
+        -3985.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1565",
+      "label": "R01_East_2_Display_Post_-132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -4252.0,
+        950.0
+      ],
+      "min": [
+        -320.2,
+        -4256.0,
+        845.0
+      ],
+      "max": [
+        -248.2,
+        -4248.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1566",
+      "label": "R01_East_2_Display_Post_132",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -3988.0,
+        950.0
+      ],
+      "min": [
+        -320.2,
+        -3992.0,
+        845.0
+      ],
+      "max": [
+        -248.2,
+        -3984.0,
+        1055.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1567",
+      "label": "R01_East_2_Display_Rail_845",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -4120.0,
+        845.0
+      ],
+      "min": [
+        -320.2,
+        -4255.0,
+        841.0
+      ],
+      "max": [
+        -248.2,
+        -3985.0,
+        849.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1568",
+      "label": "R01_East_2_Display_Rail_1055",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -284.2,
+        -4120.0,
+        1055.0
+      ],
+      "min": [
+        -320.2,
+        -4255.0,
+        1051.0
+      ],
+      "max": [
+        -248.2,
+        -3985.0,
+        1059.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1569",
+      "label": "R01_East_2_Safety_Glass",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -321.9067527770996,
+        -4121.360179901123,
+        950.0
+      ],
+      "min": [
+        -322.9067527770996,
+        -4247.360179901123,
+        850.0
+      ],
+      "max": [
+        -320.9067527770996,
+        -3995.360179901123,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1570",
+      "label": "R01_East_2_Sample_Base_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4198.0,
+        849.0
+      ],
+      "min": [
+        -309.2,
+        -4221.0,
+        849.0
+      ],
+      "max": [
+        -263.2,
+        -4175.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1571",
+      "label": "R01_East_2_Sample_Vessel_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4198.0,
+        857.0
+      ],
+      "min": [
+        -302.2,
+        -4214.0,
+        857.0
+      ],
+      "max": [
+        -270.2,
+        -4182.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1572",
+      "label": "R01_East_2_Sample_Core_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4198.0,
+        860.0
+      ],
+      "min": [
+        -292.2,
+        -4204.0,
+        860.0
+      ],
+      "max": [
+        -280.2,
+        -4192.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1573",
+      "label": "R01_East_2_Sample_Cap_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4198.0,
+        967.0
+      ],
+      "min": [
+        -303.7,
+        -4215.5,
+        967.0
+      ],
+      "max": [
+        -268.7,
+        -4180.5,
+        973.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1574",
+      "label": "R01_East_2_Sample_Base_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4042.0,
+        849.0
+      ],
+      "min": [
+        -309.2,
+        -4065.0,
+        849.0
+      ],
+      "max": [
+        -263.2,
+        -4019.0,
+        857.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1575",
+      "label": "R01_East_2_Sample_Vessel_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4042.0,
+        857.0
+      ],
+      "min": [
+        -302.2,
+        -4058.0,
+        857.0
+      ],
+      "max": [
+        -270.2,
+        -4026.0,
+        967.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1576",
+      "label": "R01_East_2_Sample_Core_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4042.0,
+        860.0
+      ],
+      "min": [
+        -292.2,
+        -4048.0,
+        860.0
+      ],
+      "max": [
+        -280.2,
+        -4036.0,
+        950.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1577",
+      "label": "R01_East_2_Sample_Cap_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -286.2,
+        -4042.0,
+        967.0
+      ],
+      "min": [
+        -303.7,
+        -4059.5,
+        967.0
+      ],
+      "max": [
+        -268.7,
+        -4024.5,
+        973.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_3",
+      "label": "R01_East_2_Station_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -331.2,
+        -4120.0,
+        1080.0
+      ],
+      "min": [
+        -331.2,
+        -4175.461536407471,
+        1080.0
+      ],
+      "max": [
+        -331.2,
+        -4064.5384635925293,
+        1094.0000009536743
+      ]
+    },
+    {
+      "name": "PointLight_114",
+      "label": "R01_East_2_Task_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -384.2,
+        -4120.0,
+        1050.0
+      ],
+      "min": [
+        -384.2,
+        -4120.0,
+        1050.0
+      ],
+      "max": [
+        -384.2,
+        -4120.0,
+        1050.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1578",
+      "label": "R01_East_2_Document_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -363.37433166503905,
+        -4090.0,
+        817.0
+      ],
+      "min": [
+        -375.37433166503905,
+        -4098.0,
+        816.85
+      ],
+      "max": [
+        -351.37433166503905,
+        -4082.0,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1579",
+      "label": "R01_East_2_Document_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -363.37433166503905,
+        -4072.0,
+        817.0
+      ],
+      "min": [
+        -376.8663808772128,
+        -4082.4943731704084,
+        816.85
+      ],
+      "max": [
+        -349.8822824528653,
+        -4061.5056268295916,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1580",
+      "label": "R01_East_2_Document_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -363.37433166503905,
+        -4054.0,
+        817.0
+      ],
+      "min": [
+        -377.66682939494166,
+        -4066.4508061318625,
+        816.85
+      ],
+      "max": [
+        -349.08183393513644,
+        -4041.5491938681375,
+        817.15
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1613",
+      "label": "R01_Vent_Duct_-2400",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -5310.0,
+        1165.0
+      ],
+      "min": [
+        -2452.5,
+        -6960.0,
+        1122.5
+      ],
+      "max": [
+        -2347.5,
+        -3660.0,
+        1207.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1614",
+      "label": "R01_Duct_Band_-2400_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -6800.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -6805.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -6795.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1615",
+      "label": "R01_Duct_Band_-2400_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -6400.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -6405.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -6395.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1616",
+      "label": "R01_Duct_Band_-2400_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -6000.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -6005.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -5995.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1617",
+      "label": "R01_Duct_Band_-2400_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -5600.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -5605.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -5595.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1618",
+      "label": "R01_Duct_Band_-2400_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -5200.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -5205.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -5195.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1619",
+      "label": "R01_Duct_Band_-2400_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -4800.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -4805.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -4795.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1620",
+      "label": "R01_Duct_Band_-2400_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -4400.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -4405.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -4395.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1621",
+      "label": "R01_Duct_Band_-2400_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2400.0,
+        -4000.0,
+        1165.0
+      ],
+      "min": [
+        -2456.0,
+        -4005.0,
+        1119.0
+      ],
+      "max": [
+        -2344.0,
+        -3995.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1622",
+      "label": "R01_Pipe_-2400_-95",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2495.0,
+        -6950.0,
+        1125.0
+      ],
+      "min": [
+        -2504.0,
+        -6950.0,
+        1116.0
+      ],
+      "max": [
+        -2486.0,
+        -3750.0,
+        1134.000000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1623",
+      "label": "R01_Pipe_-2400_95",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2305.0,
+        -6950.0,
+        1125.0
+      ],
+      "min": [
+        -2314.0,
+        -6950.0,
+        1116.0
+      ],
+      "max": [
+        -2296.0,
+        -3750.0,
+        1134.000000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1624",
+      "label": "R01_Vent_Duct_-650",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -5310.0,
+        1165.0
+      ],
+      "min": [
+        -702.5,
+        -6960.0,
+        1122.5
+      ],
+      "max": [
+        -597.5,
+        -3660.0,
+        1207.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1625",
+      "label": "R01_Duct_Band_-650_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -6800.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -6805.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -6795.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1626",
+      "label": "R01_Duct_Band_-650_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -6400.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -6405.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -6395.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1627",
+      "label": "R01_Duct_Band_-650_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -6000.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -6005.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -5995.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1628",
+      "label": "R01_Duct_Band_-650_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -5600.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -5605.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -5595.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1629",
+      "label": "R01_Duct_Band_-650_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -5200.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -5205.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -5195.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1630",
+      "label": "R01_Duct_Band_-650_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -4800.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -4805.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -4795.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1631",
+      "label": "R01_Duct_Band_-650_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -4400.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -4405.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -4395.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1632",
+      "label": "R01_Duct_Band_-650_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -650.0,
+        -4000.0,
+        1165.0
+      ],
+      "min": [
+        -706.0,
+        -4005.0,
+        1119.0
+      ],
+      "max": [
+        -594.0,
+        -3995.0,
+        1211.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1633",
+      "label": "R01_Pipe_-650_-95",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -745.0,
+        -6950.0,
+        1125.0
+      ],
+      "min": [
+        -754.0,
+        -6950.0,
+        1116.0
+      ],
+      "max": [
+        -735.9999999999995,
+        -3750.0,
+        1134.000000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1634",
+      "label": "R01_Pipe_-650_95",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -555.0,
+        -6950.0,
+        1125.0
+      ],
+      "min": [
+        -564.0,
+        -6950.0,
+        1116.0
+      ],
+      "max": [
+        -545.9999999999995,
+        -3750.0,
+        1134.000000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1635",
+      "label": "R01_Ceiling_Beam_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -6600.0,
+        1190.0
+      ],
+      "min": [
+        -2790.0,
+        -6615.0,
+        1167.5
+      ],
+      "max": [
+        -270.0,
+        -6585.0,
+        1212.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1640",
+      "label": "R01_Ceiling_Beam_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5900.0,
+        1190.0
+      ],
+      "min": [
+        -2790.0,
+        -5915.0,
+        1167.5
+      ],
+      "max": [
+        -270.0,
+        -5885.0,
+        1212.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1645",
+      "label": "R01_Ceiling_Beam_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -4500.0,
+        1190.0
+      ],
+      "min": [
+        -2790.0,
+        -4515.0,
+        1167.5
+      ],
+      "max": [
+        -270.0,
+        -4485.0,
+        1212.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1650",
+      "label": "R01_Ceiling_Beam_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -3800.0,
+        1190.0
+      ],
+      "min": [
+        -2790.0,
+        -3815.0,
+        1167.5
+      ],
+      "max": [
+        -270.0,
+        -3785.0,
+        1212.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1655",
+      "label": "R01_Main_Corridor_Portal_Post_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1965.0,
+        -3545.0,
+        900.0
+      ],
+      "min": [
+        -1992.5,
+        -3577.5,
+        720.0
+      ],
+      "max": [
+        -1937.5,
+        -3512.5,
+        1080.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1656",
+      "label": "R01_Main_Corridor_Retracted_Door_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2100.0,
+        -3545.0,
+        895.0
+      ],
+      "min": [
+        -2200.0,
+        -3557.0,
+        720.0
+      ],
+      "max": [
+        -2000.0,
+        -3533.0,
+        1070.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1657",
+      "label": "R01_Main_Corridor_Portal_Post_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1095.0,
+        -3545.0,
+        900.0
+      ],
+      "min": [
+        -1122.5,
+        -3577.5,
+        720.0
+      ],
+      "max": [
+        -1067.5,
+        -3512.5,
+        1080.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1658",
+      "label": "R01_Main_Corridor_Retracted_Door_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -960.0,
+        -3545.0,
+        895.0
+      ],
+      "min": [
+        -1060.0,
+        -3557.0,
+        720.0
+      ],
+      "max": [
+        -860.0,
+        -3533.0,
+        1070.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1659",
+      "label": "R01_Main_Corridor_Portal_Lintel",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -3545.0,
+        1100.0
+      ],
+      "min": [
+        -1992.5,
+        -3577.5,
+        1070.0
+      ],
+      "max": [
+        -1067.5,
+        -3512.5,
+        1130.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_10",
+      "label": "R01_Main_Corridor_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -1530.0,
+        -3583.0,
+        1090.0
+      ],
+      "min": [
+        -1648.1538619995117,
+        -3583.0,
+        1090.0
+      ],
+      "max": [
+        -1411.8461380004883,
+        -3583.0,
+        1106.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1660",
+      "label": "R01_Main_Corridor_Emergency_Lens",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1150.0,
+        -3595.0,
+        1130.0
+      ],
+      "min": [
+        -1162.0,
+        -3607.0,
+        1130.0
+      ],
+      "max": [
+        -1138.0,
+        -3583.0,
+        1146.0
+      ]
+    },
+    {
+      "name": "PointLight_115",
+      "label": "R01_Main_Corridor_Emergency_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -1150.0,
+        -3595.0,
+        1130.0
+      ],
+      "min": [
+        -1150.0,
+        -3595.0,
+        1130.0
+      ],
+      "max": [
+        -1150.0,
+        -3595.0,
+        1130.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1661",
+      "label": "R01_Research_Annex_Portal_Post_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -250.0,
+        -5595.0,
+        900.0
+      ],
+      "min": [
+        -282.5,
+        -5622.5,
+        720.0
+      ],
+      "max": [
+        -217.5,
+        -5567.5,
+        1080.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1662",
+      "label": "R01_Research_Annex_Retracted_Door_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -250.0,
+        -5730.0,
+        895.0
+      ],
+      "min": [
+        -262.0,
+        -5830.0,
+        720.0
+      ],
+      "max": [
+        -238.0,
+        -5630.0,
+        1070.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1663",
+      "label": "R01_Research_Annex_Portal_Post_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -250.0,
+        -4725.0,
+        900.0
+      ],
+      "min": [
+        -282.5,
+        -4752.5,
+        720.0
+      ],
+      "max": [
+        -217.5,
+        -4697.5,
+        1080.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1664",
+      "label": "R01_Research_Annex_Retracted_Door_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -250.0,
+        -4590.0,
+        895.0
+      ],
+      "min": [
+        -262.0,
+        -4690.0,
+        720.0
+      ],
+      "max": [
+        -238.0,
+        -4490.0,
+        1070.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1665",
+      "label": "R01_Research_Annex_Portal_Lintel",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -250.0,
+        -5160.0,
+        1100.0
+      ],
+      "min": [
+        -282.5,
+        -5622.5,
+        1070.0
+      ],
+      "max": [
+        -217.5,
+        -4697.5,
+        1130.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_11",
+      "label": "R01_Research_Annex_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -288.0,
+        -5160.0,
+        1090.0
+      ],
+      "min": [
+        -288.0,
+        -5284.000015258789,
+        1090.0
+      ],
+      "max": [
+        -288.0,
+        -5035.999984741211,
+        1106.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1666",
+      "label": "R01_Research_Annex_Emergency_Lens",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -300.0,
+        -5540.0,
+        1130.0
+      ],
+      "min": [
+        -312.0,
+        -5552.0,
+        1130.0
+      ],
+      "max": [
+        -288.0,
+        -5528.0,
+        1146.0
+      ]
+    },
+    {
+      "name": "PointLight_116",
+      "label": "R01_Research_Annex_Emergency_Light",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -300.0,
+        -5540.0,
+        1130.0
+      ],
+      "min": [
+        -300.0,
+        -5540.0,
+        1130.0
+      ],
+      "max": [
+        -300.0,
+        -5540.0,
+        1130.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1667",
+      "label": "R01_Pillar_-2760_-6100",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2760.0,
+        -6100.0,
+        960.0
+      ],
+      "min": [
+        -2795.0,
+        -6145.0,
+        720.0
+      ],
+      "max": [
+        -2725.0,
+        -6055.0,
+        1200.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1668",
+      "label": "R01_Pillar_Foot_-2760_-6100",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2760.0,
+        -6100.0,
+        745.0
+      ],
+      "min": [
+        -2810.0,
+        -6160.0,
+        720.0
+      ],
+      "max": [
+        -2710.0,
+        -6040.0,
+        770.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1669",
+      "label": "R01_Pillar_-2760_-4450",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2760.0,
+        -4450.0,
+        960.0
+      ],
+      "min": [
+        -2795.0,
+        -4495.0,
+        720.0
+      ],
+      "max": [
+        -2725.0,
+        -4405.0,
+        1200.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1670",
+      "label": "R01_Pillar_Foot_-2760_-4450",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2760.0,
+        -4450.0,
+        745.0
+      ],
+      "min": [
+        -2810.0,
+        -4510.0,
+        720.0
+      ],
+      "max": [
+        -2710.0,
+        -4390.0,
+        770.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1671",
+      "label": "R01_Pillar_-300_-6100",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -300.0,
+        -6100.0,
+        960.0
+      ],
+      "min": [
+        -335.0,
+        -6145.0,
+        720.0
+      ],
+      "max": [
+        -265.0,
+        -6055.0,
+        1200.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1672",
+      "label": "R01_Pillar_Foot_-300_-6100",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -300.0,
+        -6100.0,
+        745.0
+      ],
+      "min": [
+        -350.0,
+        -6160.0,
+        720.0
+      ],
+      "max": [
+        -250.0,
+        -6040.0,
+        770.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1673",
+      "label": "R01_Pillar_-300_-4450",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -300.0,
+        -4450.0,
+        960.0
+      ],
+      "min": [
+        -335.0,
+        -4495.0,
+        720.0
+      ],
+      "max": [
+        -265.0,
+        -4405.0,
+        1200.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1674",
+      "label": "R01_Pillar_Foot_-300_-4450",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -300.0,
+        -4450.0,
+        745.0
+      ],
+      "min": [
+        -350.0,
+        -4510.0,
+        720.0
+      ],
+      "max": [
+        -250.0,
+        -4390.0,
+        770.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1675",
+      "label": "R01_West_Drain_Recess",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5600.0,
+        721.0
+      ],
+      "min": [
+        -2532.0,
+        -5810.0,
+        720.0
+      ],
+      "max": [
+        -2468.0,
+        -5390.0,
+        722.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1676",
+      "label": "R01_West_Drain_Bar_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5790.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5792.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5787.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1677",
+      "label": "R01_West_Drain_Bar_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5770.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5772.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5767.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1678",
+      "label": "R01_West_Drain_Bar_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5750.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5752.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5747.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1679",
+      "label": "R01_West_Drain_Bar_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5730.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5732.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5727.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1680",
+      "label": "R01_West_Drain_Bar_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5710.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5712.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5707.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1681",
+      "label": "R01_West_Drain_Bar_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5690.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5692.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5687.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1682",
+      "label": "R01_West_Drain_Bar_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5670.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5672.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5667.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1683",
+      "label": "R01_West_Drain_Bar_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5650.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5652.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5647.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1684",
+      "label": "R01_West_Drain_Bar_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5630.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5632.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5627.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1685",
+      "label": "R01_West_Drain_Bar_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5610.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5612.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5607.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1686",
+      "label": "R01_West_Drain_Bar_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5590.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5592.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5587.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1687",
+      "label": "R01_West_Drain_Bar_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5570.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5572.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5567.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1688",
+      "label": "R01_West_Drain_Bar_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5550.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5552.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5547.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1689",
+      "label": "R01_West_Drain_Bar_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5530.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5532.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5527.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1690",
+      "label": "R01_West_Drain_Bar_14",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5510.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5512.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5507.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1691",
+      "label": "R01_West_Drain_Bar_15",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5490.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5492.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5487.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1692",
+      "label": "R01_West_Drain_Bar_16",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5470.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5472.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5467.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1693",
+      "label": "R01_West_Drain_Bar_17",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5450.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5452.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5447.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1694",
+      "label": "R01_West_Drain_Bar_18",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5430.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5432.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5427.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1695",
+      "label": "R01_West_Drain_Bar_19",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2500.0,
+        -5410.0,
+        723.0
+      ],
+      "min": [
+        -2532.0,
+        -5412.5,
+        722.0
+      ],
+      "max": [
+        -2468.0,
+        -5407.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1702",
+      "label": "R01_East_Drain_Recess",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5600.0,
+        721.0
+      ],
+      "min": [
+        -592.0,
+        -5810.0,
+        720.0
+      ],
+      "max": [
+        -528.0,
+        -5390.0,
+        722.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1703",
+      "label": "R01_East_Drain_Bar_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5790.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5792.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5787.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1704",
+      "label": "R01_East_Drain_Bar_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5770.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5772.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5767.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1705",
+      "label": "R01_East_Drain_Bar_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5750.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5752.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5747.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1706",
+      "label": "R01_East_Drain_Bar_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5730.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5732.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5727.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1707",
+      "label": "R01_East_Drain_Bar_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5710.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5712.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5707.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1708",
+      "label": "R01_East_Drain_Bar_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5690.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5692.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5687.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1709",
+      "label": "R01_East_Drain_Bar_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5670.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5672.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5667.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1710",
+      "label": "R01_East_Drain_Bar_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5650.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5652.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5647.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1711",
+      "label": "R01_East_Drain_Bar_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5630.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5632.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5627.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1712",
+      "label": "R01_East_Drain_Bar_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5610.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5612.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5607.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1713",
+      "label": "R01_East_Drain_Bar_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5590.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5592.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5587.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1714",
+      "label": "R01_East_Drain_Bar_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5570.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5572.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5567.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1715",
+      "label": "R01_East_Drain_Bar_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5550.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5552.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5547.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1716",
+      "label": "R01_East_Drain_Bar_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5530.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5532.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5527.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1717",
+      "label": "R01_East_Drain_Bar_14",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5510.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5512.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5507.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1718",
+      "label": "R01_East_Drain_Bar_15",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5490.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5492.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5487.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1719",
+      "label": "R01_East_Drain_Bar_16",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5470.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5472.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5467.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1720",
+      "label": "R01_East_Drain_Bar_17",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5450.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5452.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5447.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1721",
+      "label": "R01_East_Drain_Bar_18",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5430.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5432.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5427.5,
+        724.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1722",
+      "label": "R01_East_Drain_Bar_19",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -560.0,
+        -5410.0,
+        723.0
+      ],
+      "min": [
+        -592.0,
+        -5412.5,
+        722.0
+      ],
+      "max": [
+        -528.0,
+        -5407.5,
+        724.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_12",
+      "label": "R01_North_Header",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -1530.0,
+        -7040.0,
+        1080.0
+      ],
+      "min": [
+        -1786.0000305175781,
+        -7040.0,
+        1080.0
+      ],
+      "max": [
+        -1273.9999694824219,
+        -7040.0,
+        1112.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_13",
+      "label": "R01_North_Subheader",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -1530.0,
+        -7039.0,
+        1020.0
+      ],
+      "min": [
+        -1686.0,
+        -7039.0,
+        1020.0
+      ],
+      "max": [
+        -1374.0,
+        -7039.0,
+        1036.0
+      ]
+    },
+    {
+      "name": "PointLight_117",
+      "label": "R01_Central_Array_Fill",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -1530.0,
+        -5200.0,
+        1080.0
+      ],
+      "min": [
+        -1530.0,
+        -5200.0,
+        1080.0
+      ],
+      "max": [
+        -1530.0,
+        -5200.0,
+        1080.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_15",
+      "label": "R01_West_Biohazard_Sign",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -2808.0,
+        -5900.0,
+        985.0
+      ],
+      "min": [
+        -2808.0,
+        -6023.230766296387,
+        985.0
+      ],
+      "max": [
+        -2808.0,
+        -5776.769233703613,
+        1021.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_16",
+      "label": "R01_East_Biohazard_Sign",
+      "class": "/Script/Engine.TextRenderActor",
+      "p": [
+        -252.0,
+        -5900.0,
+        985.0
+      ],
+      "min": [
+        -252.00000000000003,
+        -6023.230766296387,
+        985.0
+      ],
+      "max": [
+        -251.99999999999997,
+        -5776.769233703613,
+        1021.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1729",
+      "label": "R01_Dais_Edge_Segment_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -730.0,
+        -5200.0,
+        728.0
+      ],
+      "min": [
+        -742.0,
+        -5279.715302491103,
+        726.0
+      ],
+      "max": [
+        -718.0,
+        -5120.284697508897,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1730",
+      "label": "R01_Dais_Edge_Segment_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -745.3717756774156,
+        -5043.927742387097,
+        728.0
+      ],
+      "min": [
+        -772.6928830748568,
+        -5124.452421557456,
+        726.0
+      ],
+      "max": [
+        -718.0506682799744,
+        -4963.403063216739,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1731",
+      "label": "R01_Dais_Edge_Segment_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -790.8963739909706,
+        -4893.8532541079285,
+        728.0
+      ],
+      "min": [
+        -832.4886539504228,
+        -4972.092791695786,
+        726.0
+      ],
+      "max": [
+        -749.3040940315184,
+        -4815.613716520071,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1732",
+      "label": "R01_Dais_Edge_Segment_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -864.8243101579639,
+        -4755.543813584319,
+        728.0
+      ],
+      "min": [
+        -919.0893946858047,
+        -4828.491508037412,
+        726.0
+      ],
+      "max": [
+        -810.559225630123,
+        -4682.596119131225,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1733",
+      "label": "R01_Dais_Edge_Segment_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -964.314575050762,
+        -4634.314575050762,
+        728.0
+      ],
+      "min": [
+        -1029.1670873807966,
+        -4699.167087380796,
+        726.0
+      ],
+      "max": [
+        -899.4620627207273,
+        -4569.462062720728,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1734",
+      "label": "R01_Dais_Edge_Segment_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1085.5438135843183,
+        -4534.824310157964,
+        728.0
+      ],
+      "min": [
+        -1158.4915080374112,
+        -4589.089394685805,
+        726.0
+      ],
+      "max": [
+        -1012.5961191312254,
+        -4480.5592256301225,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1735",
+      "label": "R01_Dais_Edge_Segment_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1223.853254107928,
+        -4460.8963739909705,
+        728.0
+      ],
+      "min": [
+        -1302.0927916957853,
+        -4502.488653950422,
+        726.0
+      ],
+      "max": [
+        -1145.6137165200707,
+        -4419.304094031519,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1736",
+      "label": "R01_Dais_Edge_Segment_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1373.9277423870974,
+        -4415.371775677415,
+        728.0
+      ],
+      "min": [
+        -1454.4524215574559,
+        -4442.692883074856,
+        726.0
+      ],
+      "max": [
+        -1293.403063216739,
+        -4388.050668279974,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1737",
+      "label": "R01_Dais_Edge_Segment_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -4400.0,
+        728.0
+      ],
+      "min": [
+        -1609.7153024911033,
+        -4412.0,
+        726.0
+      ],
+      "max": [
+        -1450.2846975088967,
+        -4388.0,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1738",
+      "label": "R01_Dais_Edge_Segment_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1686.0722576129026,
+        -4415.371775677415,
+        728.0
+      ],
+      "min": [
+        -1766.596936783261,
+        -4442.692883074857,
+        726.0
+      ],
+      "max": [
+        -1605.5475784425441,
+        -4388.050668279973,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1739",
+      "label": "R01_Dais_Edge_Segment_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1836.146745892072,
+        -4460.8963739909705,
+        728.0
+      ],
+      "min": [
+        -1914.3862834799293,
+        -4502.488653950422,
+        726.0
+      ],
+      "max": [
+        -1757.9072083042147,
+        -4419.304094031519,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1740",
+      "label": "R01_Dais_Edge_Segment_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1974.4561864156815,
+        -4534.824310157964,
+        728.0
+      ],
+      "min": [
+        -2047.4038808687744,
+        -4589.089394685804,
+        726.0
+      ],
+      "max": [
+        -1901.5084919625886,
+        -4480.559225630123,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1741",
+      "label": "R01_Dais_Edge_Segment_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2095.685424949238,
+        -4634.314575050762,
+        728.0
+      ],
+      "min": [
+        -2160.5379372792727,
+        -4699.167087380796,
+        726.0
+      ],
+      "max": [
+        -2030.8329126192034,
+        -4569.462062720728,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1742",
+      "label": "R01_Dais_Edge_Segment_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2195.1756898420363,
+        -4755.543813584319,
+        728.0
+      ],
+      "min": [
+        -2249.440774369877,
+        -4828.491508037412,
+        726.0
+      ],
+      "max": [
+        -2140.9106053141954,
+        -4682.596119131225,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1743",
+      "label": "R01_Dais_Edge_Segment_14",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2269.103626009029,
+        -4893.853254107928,
+        728.0
+      ],
+      "min": [
+        -2310.6959059684814,
+        -4972.092791695785,
+        726.0
+      ],
+      "max": [
+        -2227.511346049577,
+        -4815.61371652007,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1744",
+      "label": "R01_Dais_Edge_Segment_15",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2314.6282243225846,
+        -5043.927742387097,
+        728.0
+      ],
+      "min": [
+        -2341.949331720026,
+        -5124.452421557456,
+        726.0
+      ],
+      "max": [
+        -2287.3071169251434,
+        -4963.403063216739,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1745",
+      "label": "R01_Dais_Edge_Segment_16",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2330.0,
+        -5200.0,
+        728.0
+      ],
+      "min": [
+        -2342.0,
+        -5279.715302491103,
+        726.0
+      ],
+      "max": [
+        -2318.0,
+        -5120.284697508897,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1746",
+      "label": "R01_Dais_Edge_Segment_17",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2314.6282243225846,
+        -5356.072257612903,
+        728.0
+      ],
+      "min": [
+        -2341.949331720026,
+        -5436.596936783261,
+        726.0
+      ],
+      "max": [
+        -2287.3071169251434,
+        -5275.547578442544,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1747",
+      "label": "R01_Dais_Edge_Segment_18",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2269.103626009029,
+        -5506.1467458920715,
+        728.0
+      ],
+      "min": [
+        -2310.6959059684814,
+        -5584.386283479929,
+        726.0
+      ],
+      "max": [
+        -2227.511346049577,
+        -5427.907208304214,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1748",
+      "label": "R01_Dais_Edge_Segment_19",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2195.1756898420367,
+        -5644.456186415681,
+        728.0
+      ],
+      "min": [
+        -2249.4407743698775,
+        -5717.403880868775,
+        726.0
+      ],
+      "max": [
+        -2140.910605314196,
+        -5571.508491962588,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1749",
+      "label": "R01_Dais_Edge_Segment_20",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2095.685424949238,
+        -5765.685424949238,
+        728.0
+      ],
+      "min": [
+        -2160.5379372792727,
+        -5830.537937279272,
+        726.0
+      ],
+      "max": [
+        -2030.8329126192034,
+        -5700.832912619204,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1750",
+      "label": "R01_Dais_Edge_Segment_21",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1974.4561864156817,
+        -5865.175689842036,
+        728.0
+      ],
+      "min": [
+        -2047.4038808687746,
+        -5919.440774369877,
+        726.0
+      ],
+      "max": [
+        -1901.5084919625888,
+        -5810.910605314196,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1751",
+      "label": "R01_Dais_Edge_Segment_22",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1836.1467458920722,
+        -5939.1036260090295,
+        728.0
+      ],
+      "min": [
+        -1914.3862834799295,
+        -5980.695905968481,
+        726.0
+      ],
+      "max": [
+        -1757.907208304215,
+        -5897.511346049578,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1752",
+      "label": "R01_Dais_Edge_Segment_23",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1686.0722576129028,
+        -5984.628224322585,
+        728.0
+      ],
+      "min": [
+        -1766.5969367832613,
+        -6011.949331720027,
+        726.0
+      ],
+      "max": [
+        -1605.5475784425444,
+        -5957.307116925143,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1753",
+      "label": "R01_Dais_Edge_Segment_24",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -6000.0,
+        728.0
+      ],
+      "min": [
+        -1609.7153024911033,
+        -6012.0,
+        726.0
+      ],
+      "max": [
+        -1450.2846975088967,
+        -5988.0,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1754",
+      "label": "R01_Dais_Edge_Segment_25",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1373.9277423870974,
+        -5984.628224322585,
+        728.0
+      ],
+      "min": [
+        -1454.4524215574559,
+        -6011.949331720026,
+        726.0
+      ],
+      "max": [
+        -1293.403063216739,
+        -5957.307116925144,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1755",
+      "label": "R01_Dais_Edge_Segment_26",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1223.853254107928,
+        -5939.1036260090295,
+        728.0
+      ],
+      "min": [
+        -1302.0927916957853,
+        -5980.695905968481,
+        726.0
+      ],
+      "max": [
+        -1145.6137165200707,
+        -5897.511346049578,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1756",
+      "label": "R01_Dais_Edge_Segment_27",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1085.5438135843185,
+        -5865.175689842036,
+        728.0
+      ],
+      "min": [
+        -1158.4915080374114,
+        -5919.440774369877,
+        726.0
+      ],
+      "max": [
+        -1012.5961191312256,
+        -5810.910605314196,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1757",
+      "label": "R01_Dais_Edge_Segment_28",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -964.3145750507623,
+        -5765.685424949238,
+        728.0
+      ],
+      "min": [
+        -1029.1670873807968,
+        -5830.537937279272,
+        726.0
+      ],
+      "max": [
+        -899.4620627207278,
+        -5700.832912619204,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1758",
+      "label": "R01_Dais_Edge_Segment_29",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -864.8243101579639,
+        -5644.456186415681,
+        728.0
+      ],
+      "min": [
+        -919.0893946858047,
+        -5717.403880868775,
+        726.0
+      ],
+      "max": [
+        -810.559225630123,
+        -5571.508491962588,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1759",
+      "label": "R01_Dais_Edge_Segment_30",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -790.8963739909708,
+        -5506.146745892072,
+        728.0
+      ],
+      "min": [
+        -832.488653950423,
+        -5584.38628347993,
+        726.0
+      ],
+      "max": [
+        -749.3040940315186,
+        -5427.907208304215,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1760",
+      "label": "R01_Dais_Edge_Segment_31",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -745.3717756774157,
+        -5356.072257612903,
+        728.0
+      ],
+      "min": [
+        -772.6928830748569,
+        -5436.596936783261,
+        726.0
+      ],
+      "max": [
+        -718.0506682799745,
+        -5275.547578442544,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4361",
+      "label": "R01_Ref_Central_Grille_-9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1773.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1774.5,
+        -5292.471617267138,
+        728.0
+      ],
+      "max": [
+        -1771.5,
+        -5107.528382732862,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4362",
+      "label": "R01_Ref_Central_Grille_-8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1746.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1747.5,
+        -5344.720420121004,
+        728.0
+      ],
+      "max": [
+        -1744.5,
+        -5055.279579878996,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4363",
+      "label": "R01_Ref_Central_Grille_-7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1719.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1720.5,
+        -5378.546912602823,
+        728.0
+      ],
+      "max": [
+        -1717.5,
+        -5021.453087397177,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4364",
+      "label": "R01_Ref_Central_Grille_-6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1692.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1693.5,
+        -5403.361746648676,
+        728.0
+      ],
+      "max": [
+        -1690.5,
+        -4996.638253351324,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4365",
+      "label": "R01_Ref_Central_Grille_-5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1665.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1666.5,
+        -5422.204860432889,
+        728.0
+      ],
+      "max": [
+        -1663.5,
+        -4977.795139567111,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4366",
+      "label": "R01_Ref_Central_Grille_-4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1638.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1639.5,
+        -5436.507927985512,
+        728.0
+      ],
+      "max": [
+        -1636.5,
+        -4963.492072014488,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4367",
+      "label": "R01_Ref_Central_Grille_-3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1611.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1612.5,
+        -5447.0607212812265,
+        728.0
+      ],
+      "max": [
+        -1609.5,
+        -4952.9392787187735,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4368",
+      "label": "R01_Ref_Central_Grille_-2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1584.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1585.5,
+        -5454.330493649503,
+        728.0
+      ],
+      "max": [
+        -1582.5,
+        -4945.669506350497,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4369",
+      "label": "R01_Ref_Central_Grille_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1557.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1558.5,
+        -5458.594276812152,
+        728.0
+      ],
+      "max": [
+        -1555.5,
+        -4941.405723187848,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4370",
+      "label": "R01_Ref_Central_Grille_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1531.5,
+        -5460.0,
+        728.0
+      ],
+      "max": [
+        -1528.5,
+        -4940.0,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4371",
+      "label": "R01_Ref_Central_Grille_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1503.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1504.5,
+        -5458.594276812152,
+        728.0
+      ],
+      "max": [
+        -1501.5,
+        -4941.405723187848,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4372",
+      "label": "R01_Ref_Central_Grille_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1476.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1477.5,
+        -5454.330493649503,
+        728.0
+      ],
+      "max": [
+        -1474.5,
+        -4945.669506350497,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4373",
+      "label": "R01_Ref_Central_Grille_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1449.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1450.5,
+        -5447.0607212812265,
+        728.0
+      ],
+      "max": [
+        -1447.5,
+        -4952.9392787187735,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4374",
+      "label": "R01_Ref_Central_Grille_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1422.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1423.5,
+        -5436.507927985512,
+        728.0
+      ],
+      "max": [
+        -1420.5,
+        -4963.492072014488,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4375",
+      "label": "R01_Ref_Central_Grille_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1395.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1396.5,
+        -5422.204860432889,
+        728.0
+      ],
+      "max": [
+        -1393.5,
+        -4977.795139567111,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4376",
+      "label": "R01_Ref_Central_Grille_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1368.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1369.5,
+        -5403.361746648676,
+        728.0
+      ],
+      "max": [
+        -1366.5,
+        -4996.638253351324,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4377",
+      "label": "R01_Ref_Central_Grille_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1341.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1342.5,
+        -5378.546912602823,
+        728.0
+      ],
+      "max": [
+        -1339.5,
+        -5021.453087397177,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4378",
+      "label": "R01_Ref_Central_Grille_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1314.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1315.5,
+        -5344.720420121004,
+        728.0
+      ],
+      "max": [
+        -1312.5,
+        -5055.279579878996,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4379",
+      "label": "R01_Ref_Central_Grille_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1287.0,
+        -5200.0,
+        729.0
+      ],
+      "min": [
+        -1288.5,
+        -5292.471617267138,
+        728.0
+      ],
+      "max": [
+        -1285.5,
+        -5107.528382732862,
+        730.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4380",
+      "label": "R01_Ref_Floor_Lamp_Housing_45",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -928.6056826008413,
+        -4598.605682600842,
+        731.0
+      ],
+      "min": [
+        -995.4272734229701,
+        -4665.427273422971,
+        720.0
+      ],
+      "max": [
+        -861.7840917787125,
+        -4531.7840917787125,
+        742.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4381",
+      "label": "R01_Ref_Floor_Lamp_Diffuser_45",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -928.6056826008413,
+        -4598.605682600842,
+        743.0
+      ],
+      "min": [
+        -981.6386911898323,
+        -4651.638691189833,
+        741.5
+      ],
+      "max": [
+        -875.5726740118503,
+        -4545.572674011851,
+        744.5
+      ]
+    },
+    {
+      "name": "PointLight_152",
+      "label": "R01_Ref_Floor_Lamp_45",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -928.6056826008413,
+        -4598.605682600842,
+        765.0
+      ],
+      "min": [
+        -928.6056826008413,
+        -4598.605682600842,
+        765.0
+      ],
+      "max": [
+        -928.6056826008413,
+        -4598.605682600842,
+        765.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4382",
+      "label": "R01_Ref_Floor_Lamp_Housing_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2131.394317399159,
+        -4598.605682600842,
+        731.0
+      ],
+      "min": [
+        -2198.2159082212875,
+        -4665.427273422971,
+        720.0
+      ],
+      "max": [
+        -2064.57272657703,
+        -4531.7840917787125,
+        742.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4383",
+      "label": "R01_Ref_Floor_Lamp_Diffuser_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2131.394317399159,
+        -4598.605682600842,
+        743.0
+      ],
+      "min": [
+        -2184.4273259881497,
+        -4651.638691189833,
+        741.5
+      ],
+      "max": [
+        -2078.361308810168,
+        -4545.572674011851,
+        744.5
+      ]
+    },
+    {
+      "name": "PointLight_153",
+      "label": "R01_Ref_Floor_Lamp_135",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -2131.394317399159,
+        -4598.605682600842,
+        765.0
+      ],
+      "min": [
+        -2131.394317399159,
+        -4598.605682600842,
+        765.0
+      ],
+      "max": [
+        -2131.394317399159,
+        -4598.605682600842,
+        765.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4384",
+      "label": "R01_Ref_Floor_Lamp_Housing_225",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2131.394317399159,
+        -5801.394317399158,
+        731.0
+      ],
+      "min": [
+        -2198.2159082212875,
+        -5868.2159082212875,
+        720.0
+      ],
+      "max": [
+        -2064.57272657703,
+        -5734.572726577029,
+        742.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4385",
+      "label": "R01_Ref_Floor_Lamp_Diffuser_225",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2131.394317399159,
+        -5801.394317399158,
+        743.0
+      ],
+      "min": [
+        -2184.4273259881497,
+        -5854.427325988149,
+        741.5
+      ],
+      "max": [
+        -2078.361308810168,
+        -5748.361308810167,
+        744.5
+      ]
+    },
+    {
+      "name": "PointLight_154",
+      "label": "R01_Ref_Floor_Lamp_225",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -2131.394317399159,
+        -5801.394317399158,
+        765.0
+      ],
+      "min": [
+        -2131.394317399159,
+        -5801.394317399158,
+        765.0
+      ],
+      "max": [
+        -2131.394317399159,
+        -5801.394317399158,
+        765.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4386",
+      "label": "R01_Ref_Floor_Lamp_Housing_315",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -928.6056826008413,
+        -5801.394317399158,
+        731.0
+      ],
+      "min": [
+        -995.4272734229701,
+        -5868.2159082212875,
+        720.0
+      ],
+      "max": [
+        -861.7840917787125,
+        -5734.572726577029,
+        742.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4387",
+      "label": "R01_Ref_Floor_Lamp_Diffuser_315",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -928.6056826008413,
+        -5801.394317399158,
+        743.0
+      ],
+      "min": [
+        -981.6386911898323,
+        -5854.427325988149,
+        741.5
+      ],
+      "max": [
+        -875.5726740118503,
+        -5748.361308810167,
+        744.5
+      ]
+    },
+    {
+      "name": "PointLight_155",
+      "label": "R01_Ref_Floor_Lamp_315",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -928.6056826008413,
+        -5801.394317399158,
+        765.0
+      ],
+      "min": [
+        -928.6056826008413,
+        -5801.394317399158,
+        765.0
+      ],
+      "max": [
+        -928.6056826008413,
+        -5801.394317399158,
+        765.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4443",
+      "label": "R01_Ref_0_Supply_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -7000.0,
+        1145.0
+      ],
+      "min": [
+        -2792.5,
+        -7000.0,
+        1138.5
+      ],
+      "max": [
+        -2779.5,
+        -3620.0,
+        1151.500000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4444",
+      "label": "R01_Ref_0_Flange_0_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -6932.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -6932.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -6928.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4445",
+      "label": "R01_Ref_0_Flange_0_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -6692.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -6692.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -6688.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4446",
+      "label": "R01_Ref_0_Flange_0_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -6452.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -6452.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -6448.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4447",
+      "label": "R01_Ref_0_Flange_0_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -6212.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -6212.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -6208.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4448",
+      "label": "R01_Ref_0_Flange_0_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -5972.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -5972.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -5968.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4449",
+      "label": "R01_Ref_0_Flange_0_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -5732.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -5732.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -5728.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4450",
+      "label": "R01_Ref_0_Flange_0_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -5492.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -5492.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -5488.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4451",
+      "label": "R01_Ref_0_Flange_0_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -5252.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -5252.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -5248.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4452",
+      "label": "R01_Ref_0_Flange_0_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -5012.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -5012.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -5008.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4453",
+      "label": "R01_Ref_0_Flange_0_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -4772.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -4772.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -4768.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4454",
+      "label": "R01_Ref_0_Flange_0_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -4532.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -4532.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -4528.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4455",
+      "label": "R01_Ref_0_Flange_0_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -4292.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -4292.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -4288.4,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4456",
+      "label": "R01_Ref_0_Flange_0_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -4052.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -4052.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -4048.3999999999996,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4457",
+      "label": "R01_Ref_0_Flange_0_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2786.0,
+        -3812.0,
+        1145.0
+      ],
+      "min": [
+        -2795.1,
+        -3812.0,
+        1135.9
+      ],
+      "max": [
+        -2776.9,
+        -3808.3999999999996,
+        1154.1
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4458",
+      "label": "R01_Ref_0_Supply_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -7000.0,
+        1159.0
+      ],
+      "min": [
+        -2765.5,
+        -7000.0,
+        1154.5
+      ],
+      "max": [
+        -2756.5,
+        -3620.0,
+        1163.500000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4459",
+      "label": "R01_Ref_0_Flange_1_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -6932.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -6932.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -6928.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4460",
+      "label": "R01_Ref_0_Flange_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -6692.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -6692.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -6688.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4461",
+      "label": "R01_Ref_0_Flange_1_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -6452.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -6452.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -6448.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4462",
+      "label": "R01_Ref_0_Flange_1_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -6212.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -6212.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -6208.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4463",
+      "label": "R01_Ref_0_Flange_1_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -5972.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -5972.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -5968.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4464",
+      "label": "R01_Ref_0_Flange_1_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -5732.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -5732.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -5728.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4465",
+      "label": "R01_Ref_0_Flange_1_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -5492.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -5492.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -5488.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4466",
+      "label": "R01_Ref_0_Flange_1_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -5252.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -5252.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -5248.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4467",
+      "label": "R01_Ref_0_Flange_1_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -5012.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -5012.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -5008.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4468",
+      "label": "R01_Ref_0_Flange_1_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -4772.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -4772.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -4768.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4469",
+      "label": "R01_Ref_0_Flange_1_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -4532.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -4532.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -4528.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4470",
+      "label": "R01_Ref_0_Flange_1_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -4292.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -4292.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -4288.4,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4471",
+      "label": "R01_Ref_0_Flange_1_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -4052.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -4052.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -4048.3999999999996,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4472",
+      "label": "R01_Ref_0_Flange_1_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2761.0,
+        -3812.0,
+        1159.0
+      ],
+      "min": [
+        -2767.3,
+        -3812.0,
+        1152.7
+      ],
+      "max": [
+        -2754.7,
+        -3808.3999999999996,
+        1165.3
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4473",
+      "label": "R01_Ref_0_Supply_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2736.0,
+        -7000.0,
+        1173.0
+      ],
+      "min": [
+        -2738.0,
+        -7000.0,
+        1171.0
+      ],
+      "max": [
+        -2734.0,
+        -3620.0,
+        1175.000000000001
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4474",
+      "label": "R01_Ref_0_Service_Clamp_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -6930.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -6934.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -6926.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4475",
+      "label": "R01_Ref_0_Service_Clamp_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -6690.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -6694.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -6686.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4476",
+      "label": "R01_Ref_0_Service_Clamp_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -6450.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -6454.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -6446.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4477",
+      "label": "R01_Ref_0_Service_Clamp_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -6210.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -6214.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -6206.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4478",
+      "label": "R01_Ref_0_Service_Clamp_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -5970.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -5974.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -5966.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4479",
+      "label": "R01_Ref_0_Service_Clamp_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -5730.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -5734.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -5726.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4480",
+      "label": "R01_Ref_0_Service_Clamp_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -5490.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -5494.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -5486.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4481",
+      "label": "R01_Ref_0_Service_Clamp_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -5250.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -5254.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -5246.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4482",
+      "label": "R01_Ref_0_Service_Clamp_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -5010.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -5014.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -5006.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4483",
+      "label": "R01_Ref_0_Service_Clamp_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -4770.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -4774.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -4766.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4484",
+      "label": "R01_Ref_0_Service_Clamp_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -4530.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -4534.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -4526.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4485",
+      "label": "R01_Ref_0_Service_Clamp_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -4290.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -4294.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -4286.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4486",
+      "label": "R01_Ref_0_Service_Clamp_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -4050.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -4054.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -4046.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4487",
+      "label": "R01_Ref_0_Service_Clamp_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2762.0,
+        -3810.0,
+        1179.0
+      ],
+      "min": [
+        -2809.5,
+        -3814.0,
+        1175.0
+      ],
+      "max": [
+        -2714.5,
+        -3806.0,
+        1183.0
+      ]
+    },
+    {
+      "name": "PointLight_156",
+      "label": "R01_Ref_0_Warm_Practical_0",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -2775.2,
+        -6195.0,
+        983.0
+      ],
+      "min": [
+        -2775.2,
+        -6195.0,
+        983.0
+      ],
+      "max": [
+        -2775.2,
+        -6195.0,
+        983.0
+      ]
+    },
+    {
+      "name": "PointLight_157",
+      "label": "R01_Ref_0_Warm_Practical_1",
+      "class": "/Script/Engine.PointLight",
+      "p": [
+        -284.8,
+        -4425.0,
+        983.0
+      ],
+      "min": [
+        -284.8,
+        -4425.0,
+        983.0
+      ],
+      "max": [
+        -284.8,
+        -4425.0,
+        983.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4490",
+      "label": "R01_Ref_0_Vent_Frame",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2813.8,
+        -5310.0,
+        1035.0
+      ],
+      "min": [
+        -2819.8,
+        -5365.0,
+        992.5
+      ],
+      "max": [
+        -2807.8,
+        -5255.0,
+        1077.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4491",
+      "label": "R01_Ref_0_Vent_Louvre_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1002.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1000.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1004.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4492",
+      "label": "R01_Ref_0_Vent_Louvre_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1013.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1011.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1015.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4493",
+      "label": "R01_Ref_0_Vent_Louvre_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1024.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1022.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1026.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4494",
+      "label": "R01_Ref_0_Vent_Louvre_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1035.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1033.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1037.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4495",
+      "label": "R01_Ref_0_Vent_Louvre_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1046.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1044.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1048.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4496",
+      "label": "R01_Ref_0_Vent_Louvre_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1057.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1055.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1059.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4497",
+      "label": "R01_Ref_0_Vent_Louvre_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2805.8,
+        -5310.0,
+        1068.0
+      ],
+      "min": [
+        -2808.3,
+        -5357.5,
+        1066.0
+      ],
+      "max": [
+        -2803.3,
+        -5262.5,
+        1070.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4498",
+      "label": "R01_Ref_0_Panel_Feed",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2815.8,
+        -5225.0,
+        840.0
+      ],
+      "min": [
+        -2817.8,
+        -5227.0,
+        840.0
+      ],
+      "max": [
+        -2813.8,
+        -5223.0,
+        1144.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5214",
+      "label": "R01_Ref_Rivet_0_-1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2736.6000000000004,
+        -6452.2,
+        852.0
+      ],
+      "min": [
+        -2738.1000000000004,
+        -6453.7,
+        850.5
+      ],
+      "max": [
+        -2735.1000000000004,
+        -6450.7,
+        853.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5216",
+      "label": "R01_Ref_Rivet_0_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2736.6000000000004,
+        -6437.8,
+        852.0
+      ],
+      "min": [
+        -2738.1000000000004,
+        -6439.3,
+        850.5
+      ],
+      "max": [
+        -2735.1000000000004,
+        -6436.3,
+        853.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5222",
+      "label": "R01_Ref_Rivet_2_-1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -323.4,
+        -6452.2,
+        852.0
+      ],
+      "min": [
+        -324.9,
+        -6453.7,
+        850.5
+      ],
+      "max": [
+        -321.9,
+        -6450.7,
+        853.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5224",
+      "label": "R01_Ref_Rivet_2_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -323.4,
+        -6437.8,
+        852.0
+      ],
+      "min": [
+        -324.9,
+        -6439.3,
+        850.5
+      ],
+      "max": [
+        -321.9,
+        -6436.3,
+        853.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5325",
+      "label": "R01_Ref_Inner_Recess",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1530.0,
+        -5200.0,
+        726.3
+      ],
+      "min": [
+        -1910.0,
+        -5580.0,
+        726.3
+      ],
+      "max": [
+        -1150.0,
+        -4820.0,
+        727.7
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5494",
+      "label": "R01_Ref_Tray_0_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -6900.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -7000.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -6800.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5495",
+      "label": "R01_Ref_Tray_Hanger_0_0_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -6900.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -6901.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -6898.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5496",
+      "label": "R01_Ref_Tray_Hanger_0_0_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -6900.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -6901.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -6898.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5497",
+      "label": "R01_Ref_Tray_0_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -6700.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -6800.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -6600.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5498",
+      "label": "R01_Ref_Tray_0_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -6500.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -6600.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -6400.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5499",
+      "label": "R01_Ref_Tray_0_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -6300.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -6400.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -6200.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5500",
+      "label": "R01_Ref_Tray_Hanger_0_3_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -6300.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -6301.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -6298.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5501",
+      "label": "R01_Ref_Tray_Hanger_0_3_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -6300.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -6301.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -6298.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5502",
+      "label": "R01_Ref_Tray_0_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -6100.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -6200.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -6000.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5503",
+      "label": "R01_Ref_Tray_0_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -5900.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -6000.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -5800.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5504",
+      "label": "R01_Ref_Tray_0_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -5700.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -5800.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -5600.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5505",
+      "label": "R01_Ref_Tray_Hanger_0_6_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -5700.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -5701.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -5698.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5506",
+      "label": "R01_Ref_Tray_Hanger_0_6_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -5700.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -5701.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -5698.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5507",
+      "label": "R01_Ref_Tray_0_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -5500.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -5600.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -5400.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5508",
+      "label": "R01_Ref_Tray_0_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -5300.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -5400.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -5200.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5509",
+      "label": "R01_Ref_Tray_0_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -5100.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -5200.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -5000.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5510",
+      "label": "R01_Ref_Tray_Hanger_0_9_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -5100.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -5101.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -5098.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5511",
+      "label": "R01_Ref_Tray_Hanger_0_9_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -5100.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -5101.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -5098.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5512",
+      "label": "R01_Ref_Tray_0_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -4900.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -5000.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -4800.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5513",
+      "label": "R01_Ref_Tray_0_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -4700.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -4800.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -4600.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5514",
+      "label": "R01_Ref_Tray_0_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -4500.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -4600.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -4400.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5515",
+      "label": "R01_Ref_Tray_Hanger_0_12_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -4500.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -4501.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -4498.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5516",
+      "label": "R01_Ref_Tray_Hanger_0_12_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -4500.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -4501.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -4498.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5517",
+      "label": "R01_Ref_Tray_0_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -4300.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -4400.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -4200.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5518",
+      "label": "R01_Ref_Tray_0_14",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -4100.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -4200.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -4000.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5519",
+      "label": "R01_Ref_Tray_0_15",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1194.6,
+        -3900.0,
+        1165.0
+      ],
+      "min": [
+        -1236.1,
+        -4000.0,
+        1158.0
+      ],
+      "max": [
+        -1153.1,
+        -3800.0,
+        1174.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5520",
+      "label": "R01_Ref_Tray_Hanger_0_15_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1228.6,
+        -3900.0,
+        1165.0
+      ],
+      "min": [
+        -1230.1,
+        -3901.5,
+        1165.0
+      ],
+      "max": [
+        -1227.1,
+        -3898.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5521",
+      "label": "R01_Ref_Tray_Hanger_0_15_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -1160.6,
+        -3900.0,
+        1165.0
+      ],
+      "min": [
+        -1162.1,
+        -3901.5,
+        1165.0
+      ],
+      "max": [
+        -1159.1,
+        -3898.5,
+        1223.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1446",
+      "label": "R01_West_1_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2594.977268123627,
+        -6445.0,
+        720.0000072479248
+      ],
+      "min": [
+        -2633.4054682731626,
+        -6484.024059295654,
+        720.0000072479248
+      ],
+      "max": [
+        -2556.549067974091,
+        -6405.975940704346,
+        829.5833103179931
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1447",
+      "label": "R01_West_2_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2594.977268123627,
+        -4165.0,
+        720.0000072479248
+      ],
+      "min": [
+        -2633.4054682731626,
+        -4204.024059295654,
+        720.0000072479248
+      ],
+      "max": [
+        -2556.549067974091,
+        -4125.975940704346,
+        829.5833103179931
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1448",
+      "label": "R01_East_1_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -465.02273187637326,
+        -6445.0,
+        720.0000072479248
+      ],
+      "min": [
+        -503.450932025909,
+        -6484.024059295654,
+        720.0000072479248
+      ],
+      "max": [
+        -426.5945317268375,
+        -6405.975940704346,
+        829.5833103179931
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1482",
+      "label": "R01_East_2_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -465.02273187637326,
+        -4165.0,
+        720.0000072479248
+      ],
+      "min": [
+        -503.450932025909,
+        -4204.024059295654,
+        720.0000072479248
+      ],
+      "max": [
+        -426.5945317268375,
+        -4125.975940704346,
+        829.5833103179931
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4327",
+      "label": "R01_Luminaire_Housing_0_-2300_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2300.0,
+        -6600.0,
+        1059.0
+      ],
+      "min": [
+        -2332.5,
+        -6632.5,
+        1059.0
+      ],
+      "max": [
+        -2267.5,
+        -6567.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4328",
+      "label": "R01_Luminaire_Housing_0_-760_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -760.0,
+        -6600.0,
+        1059.0
+      ],
+      "min": [
+        -792.5,
+        -6632.5,
+        1059.0
+      ],
+      "max": [
+        -727.5,
+        -6567.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4329",
+      "label": "R01_Luminaire_Housing_1_-2300_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2300.0,
+        -5900.0,
+        1059.0
+      ],
+      "min": [
+        -2332.5,
+        -5932.5,
+        1059.0
+      ],
+      "max": [
+        -2267.5,
+        -5867.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4330",
+      "label": "R01_Luminaire_Housing_1_-760_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -760.0,
+        -5900.0,
+        1059.0
+      ],
+      "min": [
+        -792.5,
+        -5932.5,
+        1059.0
+      ],
+      "max": [
+        -727.5,
+        -5867.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4331",
+      "label": "R01_Luminaire_Housing_2_-2300_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2300.0,
+        -4500.0,
+        1059.0
+      ],
+      "min": [
+        -2332.5,
+        -4532.5,
+        1059.0
+      ],
+      "max": [
+        -2267.5,
+        -4467.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4332",
+      "label": "R01_Luminaire_Housing_2_-760_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -760.0,
+        -4500.0,
+        1059.0
+      ],
+      "min": [
+        -792.5,
+        -4532.5,
+        1059.0
+      ],
+      "max": [
+        -727.5,
+        -4467.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4333",
+      "label": "R01_Luminaire_Housing_3_-2300_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2300.0,
+        -3800.0,
+        1059.0
+      ],
+      "min": [
+        -2332.5,
+        -3832.5,
+        1059.0
+      ],
+      "max": [
+        -2267.5,
+        -3767.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4334",
+      "label": "R01_Luminaire_Housing_3_-760_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -760.0,
+        -3800.0,
+        1059.0
+      ],
+      "min": [
+        -792.5,
+        -3832.5,
+        1059.0
+      ],
+      "max": [
+        -727.5,
+        -3767.5,
+        1119.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4412",
+      "label": "R01_Ref_0_Caged_Sconce_0_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -2808.75,
+        -6195.0,
+        967.25
+      ],
+      "min": [
+        -2819.8,
+        -6210.6,
+        967.25
+      ],
+      "max": [
+        -2797.7,
+        -6179.4,
+        1012.75
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4413",
+      "label": "R01_Ref_0_Caged_Sconce_1_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "p": [
+        -251.25,
+        -4425.0,
+        967.25
+      ],
+      "min": [
+        -262.3,
+        -4440.6,
+        967.25
+      ],
+      "max": [
+        -240.2,
+        -4409.4,
+        1012.75
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_25",
+      "label": "R01_West_Equipment_Case_0_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "p": [
+        -2500.0,
+        -6750.0,
+        720.0
+      ],
+      "min": [
+        -2597.5,
+        -6862.5,
+        685.0
+      ],
+      "max": [
+        -2402.5,
+        -6637.5,
+        967.240348815918
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_78",
+      "label": "R01_West_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "p": [
+        -2714.4604766845705,
+        -6400.0,
+        720.0
+      ],
+      "min": [
+        -2844.4604766845705,
+        -6595.0,
+        685.0
+      ],
+      "max": [
+        -2584.4604766845705,
+        -6205.0,
+        967.240348815918
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_79",
+      "label": "R01_West_2_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "p": [
+        -2697.926880645752,
+        -4120.0,
+        720.0
+      ],
+      "min": [
+        -2827.926880645752,
+        -4315.0,
+        685.0
+      ],
+      "max": [
+        -2567.926880645752,
+        -3925.0,
+        967.240348815918
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_80",
+      "label": "R01_East_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "p": [
+        -352.527787399292,
+        -6400.0,
+        720.0
+      ],
+      "min": [
+        -482.52778739929204,
+        -6595.0,
+        685.0
+      ],
+      "max": [
+        -222.52778739929192,
+        -6205.0,
+        967.240348815918
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_81",
+      "label": "R01_East_2_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "p": [
+        -379.7034942626953,
+        -4120.0,
+        720.0
+      ],
+      "min": [
+        -509.70349426269536,
+        -4315.0,
+        685.0
+      ],
+      "max": [
+        -249.70349426269524,
+        -3925.0,
+        967.240348815918
+      ]
+    }
+  ]
+}

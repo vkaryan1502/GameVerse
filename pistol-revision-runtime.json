@@ -1,0 +1,282 @@
+{
+  "phase": "pose",
+  "at": 865401.984,
+  "tests": [
+    {
+      "name": "Existing guard starts with pistol",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Guard pistol attached on BeginPlay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Guard pistol mesh is imported 9mm",
+      "actual": "/Game/SketchFab/9mm_pistol/StaticMeshes/9mm_pistol.9mm_pistol",
+      "expected": "/Game/SketchFab/9mm_pistol/StaticMeshes/9mm_pistol.9mm_pistol",
+      "passed": true
+    },
+    {
+      "name": "Ammo pickup mesh is imported 9mm box",
+      "actual": "/Game/SketchFab/9mm_ammo_box/StaticMeshes/9mm_ammo_box.9mm_ammo_box",
+      "expected": "/Game/SketchFab/9mm_ammo_box/StaticMeshes/9mm_ammo_box.9mm_ammo_box",
+      "passed": true
+    },
+    {
+      "name": "Imported player pistol pickup equips",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Guard detects through its normal timer",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Guard automatically damages player in range",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Guard upper-body pistol pose active",
+      "actual": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Guard firing montage observed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Automatic guard shots blocked by wall",
+      "actual": 64.0,
+      "expected": 64.0,
+      "passed": true
+    },
+    {
+      "name": "Guard does no damage out of firing range",
+      "actual": 64.0,
+      "expected": 64.0,
+      "passed": true
+    },
+    {
+      "name": "Player equipped pistol upper-body pose active",
+      "actual": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Player fire consumes one round",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "Player bullet damages guard once",
+      "actual": 75.0,
+      "expected": 75.0,
+      "passed": true
+    },
+    {
+      "name": "Player pistol firing montage starts",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "Player hand pose changes during recoil",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "history": [
+    {
+      "time": 0.02,
+      "health": 100.0,
+      "detection": 0.0,
+      "detected": false,
+      "visible": false,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 0.22,
+      "health": 100.0,
+      "detection": 11.602475494146347,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 0.44,
+      "health": 100.0,
+      "detection": 22.604889888316393,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 0.64,
+      "health": 100.0,
+      "detection": 34.473422449082136,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 0.86,
+      "health": 100.0,
+      "detection": 46.445283368229866,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 1.06,
+      "health": 100.0,
+      "detection": 59.23472501337528,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 1.28,
+      "health": 100.0,
+      "detection": 70.86441433057189,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 1.48,
+      "health": 100.0,
+      "detection": 82.55927884951234,
+      "detected": false,
+      "visible": true,
+      "nextshot": 0.0,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 1.69,
+      "health": 88.0,
+      "detection": 94.60403690114617,
+      "detected": true,
+      "visible": true,
+      "nextshot": 4.169825205206871,
+      "alpha": 1.0,
+      "montage": "<Object '/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage.MM_Pistol_Fire_Montage' (0x00000182DAD80700) Class 'AnimMontage'>"
+    },
+    {
+      "time": 1.91,
+      "health": 88.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 4.169825205206871,
+      "alpha": 1.0,
+      "montage": "<Object '/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage.MM_Pistol_Fire_Montage' (0x00000182DAD80700) Class 'AnimMontage'>"
+    },
+    {
+      "time": 2.11,
+      "health": 88.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 4.169825205206871,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 2.31,
+      "health": 88.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 4.169825205206871,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 2.53,
+      "health": 76.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 5.113367603719235,
+      "alpha": 1.0,
+      "montage": "<Object '/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage.MM_Pistol_Fire_Montage' (0x00000182DAD80700) Class 'AnimMontage'>"
+    },
+    {
+      "time": 2.73,
+      "health": 76.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 5.113367603719235,
+      "alpha": 1.0,
+      "montage": "<Object '/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage.MM_Pistol_Fire_Montage' (0x00000182DAD80700) Class 'AnimMontage'>"
+    },
+    {
+      "time": 2.94,
+      "health": 76.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 5.113367603719235,
+      "alpha": 1.0,
+      "montage": "<Object '/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage.MM_Pistol_Fire_Montage' (0x00000182DAD80700) Class 'AnimMontage'>"
+    },
+    {
+      "time": 3.14,
+      "health": 76.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 5.113367603719235,
+      "alpha": 1.0,
+      "montage": "None"
+    },
+    {
+      "time": 3.34,
+      "health": 76.0,
+      "detection": 100.0,
+      "detected": true,
+      "visible": true,
+      "nextshot": 5.113367603719235,
+      "alpha": 1.0,
+      "montage": "None"
+    }
+  ],
+  "health_start": 100.0,
+  "lastsample": 865397.14,
+  "health_wall": 64.0,
+  "health_range": 64.0,
+  "hand_before": "<Struct 'Transform' (0x0000018109F0C600) {rotation: {x: -0.046002, y: -0.054670, z: 0.689227, w: -0.721014}, translation: {x: -11.669948, y: 37.134286, z: 143.563516}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+  "hand_during": "<Struct 'Transform' (0x0000018109F0C600) {rotation: {x: -0.088612, y: -0.097742, z: 0.681302, w: -0.720015}, translation: {x: -12.848922, y: 37.246263, z: 143.949989}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+  "complete": true,
+  "passed": true
+}

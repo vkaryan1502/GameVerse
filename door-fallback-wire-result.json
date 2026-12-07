@@ -1,0 +1,7 @@
+{
+  "fallbacks": [
+    "Collision|LineTraceByChannel",
+    "Utilities|DoesObjectImplementInterface"
+  ],
+  "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

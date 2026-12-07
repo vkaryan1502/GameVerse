@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Facility_Door_Control_Lab",
+    "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame"
+  },
+  {
+    "label": "Facility_Door_Workshop_Exit",
+    "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame"
+  },
+  {
+    "label": "R15_A_Security_Door",
+    "frame": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame"
+  }
+]

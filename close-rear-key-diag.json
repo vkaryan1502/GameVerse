@@ -1,0 +1,12 @@
+{
+  "trace": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x00000198BAF39000) Class 'BP_Guard_C'>",
+  "guard": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1",
+  "yaw": 2.8523820635978085e-22,
+  "distance": 98.01746368408203,
+  "rear": 0.999666690826416,
+  "detected": false,
+  "note": false,
+  "can": true,
+  "direct_try": false,
+  "dead": false
+}

@@ -1,0 +1,5 @@
+{
+  "UpdateStamina": "Retained existing graph; protected invalid reference during world teardown",
+  "UpdateInventory": "Retained existing graph; protected invalid reference during world teardown",
+  "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

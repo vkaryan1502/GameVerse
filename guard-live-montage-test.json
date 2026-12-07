@@ -1,0 +1,107 @@
+{
+  "samples": [
+    {
+      "time": 0.04,
+      "health": 100.0,
+      "requested": false,
+      "consumed": false,
+      "attacking": true
+    },
+    {
+      "time": 0.161,
+      "health": 100.0,
+      "requested": false,
+      "consumed": false,
+      "attacking": true
+    },
+    {
+      "time": 0.274,
+      "health": 100.0,
+      "requested": false,
+      "consumed": false,
+      "attacking": true
+    },
+    {
+      "time": 0.382,
+      "health": 100.0,
+      "requested": false,
+      "consumed": false,
+      "attacking": true
+    },
+    {
+      "time": 0.5,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.621,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.734,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.867,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 0.968,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 1.094,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": true
+    },
+    {
+      "time": 1.218,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.334,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.448,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    },
+    {
+      "time": 1.576,
+      "health": 80.0,
+      "requested": true,
+      "consumed": true,
+      "attacking": false
+    }
+  ],
+  "mode": "live PIE animation notify; no manual hit request",
+  "started": true,
+  "montage_playing": true,
+  "passed": true,
+  "elapsed_game_seconds": 1.60686219856143
+}

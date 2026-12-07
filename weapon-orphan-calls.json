@@ -1,0 +1,50 @@
+[
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_36",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  },
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_54",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  },
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_72",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  },
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_90",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  },
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_108",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  },
+  {
+    "graph": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire",
+    "node": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_126",
+    "type": "|CanWeaponAct",
+    "outputs": [
+      "Allowed"
+    ]
+  }
+]

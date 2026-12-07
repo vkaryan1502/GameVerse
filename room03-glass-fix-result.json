@@ -1,0 +1,181 @@
+{
+  "removed_legacy_panels": [
+    "R03_Ref_West_Observation_Window_0",
+    "R03_Ref_West_Observation_Window_1",
+    "R03_Ref_West_Observation_Window_2",
+    "R03_Ref_East_Observation_Window_0",
+    "R03_Ref_East_Observation_Window_1",
+    "R03_Ref_East_Observation_Window_2"
+  ],
+  "aligned_panels": [
+    {
+      "label": "R03_Z13_A-04_Glass_Inspection_Face",
+      "origin": [
+        -2029.0,
+        -1130.0,
+        490.0
+      ],
+      "extent": [
+        1.0,
+        170.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_A-04_End_Glass",
+      "origin": [
+        -2250.0,
+        -1305.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_A-04_End_Glass",
+      "origin": [
+        -2250.0,
+        -955.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_A-03_Glass_Inspection_Face",
+      "origin": [
+        -1031.0,
+        -1130.0,
+        490.0
+      ],
+      "extent": [
+        1.0,
+        170.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_A-03_End_Glass",
+      "origin": [
+        -810.0,
+        -1305.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_A-03_End_Glass",
+      "origin": [
+        -810.0,
+        -955.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_P-02_Glass_Inspection_Face",
+      "origin": [
+        -2029.0,
+        -2350.0,
+        490.0
+      ],
+      "extent": [
+        1.0,
+        170.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_P-02_End_Glass",
+      "origin": [
+        -2250.0,
+        -2525.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_P-02_End_Glass",
+      "origin": [
+        -2250.0,
+        -2175.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_B-02_Glass_Inspection_Face",
+      "origin": [
+        -1031.0,
+        -2350.0,
+        490.0
+      ],
+      "extent": [
+        1.0,
+        170.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_B-02_End_Glass",
+      "origin": [
+        -810.0,
+        -2525.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    },
+    {
+      "label": "R03_Z13_B-02_End_Glass",
+      "origin": [
+        -810.0,
+        -2175.0,
+        490.0
+      ],
+      "extent": [
+        212.5,
+        1.0,
+        115.0
+      ],
+      "collision_enabled": true
+    }
+  ],
+  "saved": true
+}

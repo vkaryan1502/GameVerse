@@ -1,0 +1,649 @@
+{
+  "/Game/Animations/ABP_Player.ABP_Player:AnimGraph": [
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Root_0",
+      "class": "AnimGraphNode_Root",
+      "type": "Misc.|OutputPose",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Result",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_ControlRig_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_0",
+      "class": "AnimGraphNode_StateMachine",
+      "type": "Animation|StateMachines|Locomotion",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_SaveCachedPose_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_SaveCachedPose_0",
+      "class": "AnimGraphNode_SaveCachedPose",
+      "type": "Animation|CachedPoses|Savecachedpose'Locomotion'",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_1",
+      "class": "AnimGraphNode_StateMachine",
+      "type": "Animation|StateMachines|MainStates",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Slot_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Slot_0",
+      "class": "AnimGraphNode_Slot",
+      "type": "Animation|Montage|Slot'DefaultSlot'",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Source",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_1",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_ControlRig_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.K2Node_VariableGet_0",
+      "class": "K2Node_VariableGet",
+      "type": "|GetIsFalling",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "IsFalling",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.K2Node_CallFunction_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.K2Node_CallFunction_0",
+      "class": "K2Node_CallFunction",
+      "type": "Math|Boolean|NOTBoolean",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "A",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.K2Node_VariableGet_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "ReturnValue",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_ControlRig_0",
+              "index": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_ControlRig_0",
+      "class": "AnimGraphNode_ControlRig",
+      "type": "Misc.|ControlRig",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Source",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Slot_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Alpha",
+          "type": "Float (single-precision)",
+          "links": []
+        },
+        {
+          "name": "ShouldDoIKTrace",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.K2Node_CallFunction_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_Root_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_2",
+      "class": "AnimGraphNode_StateMachine",
+      "type": "Animation|StateMachines|Crouch",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_SaveCachedPose_1",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_SaveCachedPose_1",
+      "class": "AnimGraphNode_SaveCachedPose",
+      "type": "Animation|CachedPoses|Savecachedpose'Crouch'",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Player.ABP_Player:AnimGraph.AnimGraphNode_StateMachine_2",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph": [
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_Root_0",
+      "class": "AnimGraphNode_Root",
+      "type": "Misc.|OutputPose",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Result",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_Slot_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_StateMachine_0",
+      "class": "AnimGraphNode_StateMachine",
+      "type": "Animation|StateMachines|Locomotion",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_SaveCachedPose_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_SaveCachedPose_0",
+      "class": "AnimGraphNode_SaveCachedPose",
+      "type": "Animation|CachedPoses|Savecachedpose'Locomotion'",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_StateMachine_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_StateMachine_1",
+      "class": "AnimGraphNode_StateMachine",
+      "type": "Animation|StateMachines|MainStates",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_Slot_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_Slot_0",
+      "class": "AnimGraphNode_Slot",
+      "type": "Animation|Montage|Slot'DefaultSlot'",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Source",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_StateMachine_1",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Pose",
+          "type": "Pose Link Structure",
+          "links": [
+            {
+              "node": "/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph.AnimGraphNode_Root_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI": [
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_FunctionEntry_0",
+      "class": "K2Node_FunctionEntry",
+      "type": "|PumpStealthAI",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "then",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_IfThenElse_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_0",
+      "class": "K2Node_CallFunction",
+      "type": "Utilities|Time|GetGameTimeInSeconds",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "ReturnValue",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_PromotableOperator_0",
+              "index": 0
+            },
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableSet_0",
+              "index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableGet_0",
+      "class": "K2Node_VariableGet",
+      "type": "|GetLastAIUpdateTime",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "LastAIUpdateTime",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_PromotableOperator_0",
+              "index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_PromotableOperator_0",
+      "class": "K2Node_PromotableOperator",
+      "type": "Math|Float|float-float",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "A",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "B",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableGet_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "ReturnValue",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_1",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_1",
+      "class": "K2Node_CallFunction",
+      "type": "Math|Float|Clamp(Float)",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "Value",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_PromotableOperator_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Min",
+          "type": "Float (double-precision)",
+          "links": []
+        },
+        {
+          "name": "Max",
+          "type": "Float (double-precision)",
+          "links": []
+        },
+        {
+          "name": "ReturnValue",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_2",
+              "index": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableSet_0",
+      "class": "K2Node_VariableSet",
+      "type": "|SetLastAIUpdateTime",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "execute",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_IfThenElse_0",
+              "index": 1
+            }
+          ]
+        },
+        {
+          "name": "LastAIUpdateTime",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "then",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_2",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Output_Get",
+          "type": "Float (double-precision)",
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_2",
+      "class": "K2Node_CallFunction",
+      "type": "|UpdateStealthAI",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "execute",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableSet_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "type": "Self Object Reference",
+          "links": []
+        },
+        {
+          "name": "DeltaSeconds",
+          "type": "Float (double-precision)",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_CallFunction_1",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "then",
+          "type": "Exec",
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableGet_1",
+      "class": "K2Node_VariableGet",
+      "type": "|GetGuardIsDead",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "GuardIsDead",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_IfThenElse_0",
+              "index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_IfThenElse_0",
+      "class": "K2Node_IfThenElse",
+      "type": "Utilities|FlowControl|Branch",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "execute",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_FunctionEntry_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "Condition",
+          "type": "Boolean",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableGet_1",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "then",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_FunctionResult_0",
+              "index": 0
+            }
+          ]
+        },
+        {
+          "name": "else",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_VariableSet_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_FunctionResult_0",
+      "class": "K2Node_FunctionResult",
+      "type": "|ReturnNode",
+      "properties": "{}",
+      "pins": [
+        {
+          "name": "execute",
+          "type": "Exec",
+          "links": [
+            {
+              "node": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI.K2Node_IfThenElse_0",
+              "index": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/Game/SketchFab/9mm_pistol/StaticMeshes/9mm_pistol": {
+    "properties": "{}",
+    "bounds": "<Struct 'BoxSphereBounds' (0x0000018383B8C7C0) {origin: {x: -1.074352, y: -0.197101, z: 2.982933}, box_extent: {x: 120.042614, y: 16.699868, z: 78.959900}, sphere_radius: 137.951534}>"
+  },
+  "/Game/SketchFab/9mm_ammo_box/StaticMeshes/9mm_ammo_box": {
+    "properties": "{}",
+    "bounds": "<Struct 'BoxSphereBounds' (0x0000018383B8D280) {origin: {x: 0.000000, y: 0.000000, z: 0.000000}, box_extent: {x: 10.000000, y: 5.600001, z: 2.800001}, sphere_radius: 11.798305}>"
+  },
+  "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire": {
+    "properties": "{}"
+  },
+  "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage": {
+    "properties": "{}"
+  },
+  "/Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS": {
+    "properties": "{}"
+  }
+}

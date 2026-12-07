@@ -1,0 +1,43 @@
+{
+  "routes": [
+    {
+      "target": "main_service_spine",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "office_branch",
+      "valid": true,
+      "partial": false,
+      "waypoints": 4
+    },
+    {
+      "target": "washroom_branch",
+      "valid": true,
+      "partial": false,
+      "waypoints": 5
+    },
+    {
+      "target": "narrow_service_spine",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "utility_connection",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "workshop_connection",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "room_actors": 37,
+  "bounds_errors": [],
+  "saved": true
+}

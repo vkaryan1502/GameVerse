@@ -1,0 +1,300 @@
+{
+  "bDrawTileBounds": {
+    "type": "boolean",
+    "description": "Draw the tile boundaries"
+  },
+  "bDrawTileResolutions": {
+    "type": "boolean",
+    "description": "Draw the tile resolutions"
+  },
+  "bDrawTileLabels": {
+    "type": "boolean"
+  },
+  "bDrawTileBuildTimes": {
+    "type": "boolean"
+  },
+  "bDrawTileBuildTimesHeatMap": {
+    "type": "boolean"
+  },
+  "tileGenerationDebug": {
+    "title": "RecastNavMeshTileGenerationDebug",
+    "type": "object",
+    "properties": {
+      "bEnabled": {
+        "type": "boolean",
+        "description": "If set, the selected internal debug data will be kept during tile generation to be displayed with the navmesh."
+      },
+      "tileCoordinate": {
+        "title": "IntVector",
+        "description": "Selected tile coordinate, only this tile will have it's internal data kept.\nWhen MaxTileCoordinate is enabled, this defines the lower bound of a rectangle.\nTip: displaying the navmesh using 'Draw Tile Labels' show tile coordinates.",
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "z": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y",
+          "z"
+        ]
+      },
+      "maxTileCoordinate": {
+        "title": "IntVector",
+        "description": "Optional: Highest bound included tile to define a rectangle with TileCoordinate for which the internal data is kept.\nTip: displaying the navmesh using 'Draw Tile Labels' show tile coordinates.",
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "z": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y",
+          "z"
+        ]
+      },
+      "bGenerateDebugTileOnly": {
+        "type": "boolean",
+        "description": "If set, the generator will only generate the tile selected to debug (set in TileCoordinate)."
+      },
+      "bCollisionGeometry": {
+        "type": "boolean",
+        "description": "Display the collision used for the navmesh rasterization.\nNote: The visualization is affected by the DrawOffset of the RecastNavmesh owner"
+      },
+      "bDynamicAreas": {
+        "type": "boolean",
+        "description": "Display the nav area modifier shapes.\nNote: The visualization is affected by the DrawOffset of the RecastNavmesh owner"
+      },
+      "heightFieldRenderMode": {
+        "type": "string",
+        "title": "EHeightFieldRenderMode",
+        "enum": [
+          "Solid",
+          "Walkable"
+        ]
+      },
+      "bHeightfieldFromRasterization": {
+        "type": "boolean"
+      },
+      "bHeightfieldPostInclusionBoundsFiltering": {
+        "type": "boolean"
+      },
+      "bHeightfieldPostHeightFiltering": {
+        "type": "boolean"
+      },
+      "bHeightfieldBounds": {
+        "type": "boolean"
+      },
+      "bCompactHeightfield": {
+        "type": "boolean"
+      },
+      "bCompactHeightfieldEroded": {
+        "type": "boolean"
+      },
+      "bHeightFieldLayers": {
+        "type": "boolean"
+      },
+      "bCompactHeightfieldRegions": {
+        "type": "boolean"
+      },
+      "bCompactHeightfieldDistances": {
+        "type": "boolean"
+      },
+      "bTileCacheLayerAreas": {
+        "type": "boolean"
+      },
+      "bTileCacheLayerRegions": {
+        "type": "boolean"
+      },
+      "bSkipContourSimplification": {
+        "type": "boolean",
+        "description": "If set, the contour simplification step will be skipped. Beware that enabling this changes the way navmesh will generate when Tile Generation Debug is enabled."
+      },
+      "bTileCacheContours": {
+        "type": "boolean"
+      },
+      "bTileCachePolyMesh": {
+        "type": "boolean"
+      },
+      "bTileCacheDetailMesh": {
+        "type": "boolean"
+      },
+      "bUseMaxTileCoordinate": {
+        "type": "boolean"
+      },
+      "linkGenerationDebugFlags": {
+        "type": "integer"
+      },
+      "linkGenerationSelectedEdge": {
+        "type": "integer",
+        "description": "Using -1 as 'no edge selected'.",
+        "minimum": -1
+      },
+      "linkGenerationSelectedConfig": {
+        "type": "integer",
+        "description": "Using -1 as 'no config selected'.",
+        "minimum": -1
+      }
+    },
+    "required": [
+      "bEnabled",
+      "tileCoordinate",
+      "maxTileCoordinate",
+      "bGenerateDebugTileOnly",
+      "bCollisionGeometry",
+      "bDynamicAreas",
+      "heightFieldRenderMode",
+      "bHeightfieldFromRasterization",
+      "bHeightfieldPostInclusionBoundsFiltering",
+      "bHeightfieldPostHeightFiltering",
+      "bHeightfieldBounds",
+      "bCompactHeightfield",
+      "bCompactHeightfieldEroded",
+      "bHeightFieldLayers",
+      "bCompactHeightfieldRegions",
+      "bCompactHeightfieldDistances",
+      "bTileCacheLayerAreas",
+      "bTileCacheLayerRegions",
+      "bSkipContourSimplification",
+      "bTileCacheContours",
+      "bTileCachePolyMesh",
+      "bTileCacheDetailMesh",
+      "bUseMaxTileCoordinate",
+      "linkGenerationDebugFlags",
+      "linkGenerationSelectedEdge",
+      "linkGenerationSelectedConfig"
+    ]
+  },
+  "bFixedTilePoolSize": {
+    "type": "boolean",
+    "description": "if true, the NavMesh will allocate fixed size pool for tiles, should be enabled to support streaming"
+  },
+  "tilePoolSize": {
+    "type": "integer",
+    "description": "maximum number of tiles NavMesh can hold"
+  },
+  "tileSizeUU": {
+    "type": "number",
+    "description": "size of single tile, expressed in uu",
+    "minimum": 300
+  },
+  "averageLayersPerTile": {
+    "type": "number",
+    "description": "Expected average number of layers per tile.\nThis is a factor in the number of tiles the navmesh can hold when not using bFixedTilePoolSize.\nLog warnings are issued if this is too low.",
+    "minimum": 1
+  },
+  "navMeshResolutionParams": {
+    "type": "array",
+    "items": {
+      "title": "NavMeshResolutionParam",
+      "type": "object",
+      "properties": {
+        "cellSize": {
+          "type": "number",
+          "description": "Horizontal size of voxelization cell",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "cellHeight": {
+          "type": "number",
+          "description": "Vertical size of voxelization cell",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "agentMaxStepHeight": {
+          "type": "number",
+          "description": "Largest vertical step the agent can perform",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "cellSize",
+        "cellHeight",
+        "agentMaxStepHeight"
+      ]
+    },
+    "minItems": 3,
+    "maxItems": 3,
+    "description": "Resolution params\nIf using multiple resolutions, it's recommended to choose the highest resolution first and\nset it according to the highest desired precision and then the other resolutions."
+  },
+  "agentRadius": {
+    "type": "number",
+    "description": "Radius of smallest agent to traverse this navmesh",
+    "minimum": 0,
+    "maximum": 100000
+  },
+  "agentHeight": {
+    "type": "number",
+    "description": "Size of the tallest agent that will path with this navmesh.",
+    "minimum": 0,
+    "maximum": 100000
+  },
+  "agentMaxSlope": {
+    "type": "number",
+    "description": "The maximum slope (angle) that the agent can move on.",
+    "minimum": 0,
+    "maximum": 89
+  },
+  "maxSimultaneousTileGenerationJobsCount": {
+    "type": "integer",
+    "description": "Sets the limit for number of asynchronous tile generators running at one time, also used for some synchronous tasks",
+    "minimum": 0
+  },
+  "tileNumberHardLimit": {
+    "type": "integer",
+    "description": "Absolute hard limit to number of navmesh tiles. Be very, very careful while modifying it while\n    having big maps with navmesh. A single, empty tile takes 176 bytes and empty tiles are\n    allocated up front (subject to change, but that's where it's at now)\n    @note TileNumberHardLimit is always rounded up to the closest power of 2",
+    "minimum": 1
+  },
+  "expectedMaxLayersPerTile": {
+    "type": "integer",
+    "description": "Used when connecting segment links across layers to determine how much memory to allocate to hold skipped layers",
+    "minimum": 1
+  },
+  "polyRefTileBits": {
+    "type": "integer"
+  },
+  "bUseExtraTopCellWhenMarkingAreas": {
+    "type": "boolean",
+    "description": "Expand the top of the area nav modifier's bounds by one cell height when applying to the navmesh.\n              If unset, navmesh on top of surfaces might not be marked by marking bounds flush with top surfaces (since navmesh is generated slightly above collision, depending on cell height)."
+  },
+  "bFilterLowSpanFromTileCache": {
+    "type": "boolean",
+    "description": "if set, only low height spans with corresponding area modifier will be stored in tile cache (reduces memory, can't modify without full tile rebuild)"
+  },
+  "invokerTilePriorityBumpDistanceThresholdInTileUnits": {
+    "type": "integer",
+    "description": "If >= 1, when sorting pending tiles by priority, tiles near invokers (within the distance threshold) will have their priority increased."
+  },
+  "invokerTilePriorityBumpIncrease": {
+    "type": "integer",
+    "description": "Priority increase steps for tiles that are withing near distance."
+  },
+  "runtimeGeneration": {
+    "type": "string",
+    "title": "ERuntimeGenerationType",
+    "enum": [
+      "Static",
+      "DynamicModifiersOnly",
+      "Dynamic",
+      "LegacyGeneration"
+    ],
+    "description": "Navigation data runtime generation options"
+  },
+  "runtimeGrid": {
+    "type": "string",
+    "description": "Determine in which partition grid this actor will be placed in the partition (if the world is partitioned).\nIf None, the decision will be left to the partition."
+  }
+}

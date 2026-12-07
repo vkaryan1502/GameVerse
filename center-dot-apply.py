@@ -1,0 +1,25 @@
+import unreal as u,json,pathlib,shutil
+from editor_toolset.toolsets.blueprint import BlueprintTools as B
+R=pathlib.Path('C:/Users/vk285/Documents/New folder');P='/Game/UI/WBP_GameplayHUD';bp=u.load_asset(P)
+u.EditorAssetLibrary.save_loaded_asset(bp,False);shutil.copy2('C:/Users/vk285/Documents/Shadow_Escape/Content/UI/WBP_GameplayHUD.uasset',R/'WBP_GameplayHUD_before_center_dot.uasset')
+g=u.load_object(None,P+'.WBP_GameplayHUD:BuildCenterDot') or B.add_function_graph(bp,'BuildCenterDot')
+code='(fn BuildCenterDot ()\n'
+for name,size,c,z in [('outline',7,'0.015 0.015 0.015 0.95',40),('dot',4,'1.0 1.0 1.0 1.0',41)]:
+ code+='''(bind NAME (Game|ConstructObjectfromClass :Class "/Script/UMG.Border" :self self))
+ (Appearance|SetBrushColor :self NAME :InBrushColor (Utilities|Struct|MakeLinearColor COLOR))
+ (Widget|SetVisibility :self NAME :InVisibility "HitTestInvisible")
+ (bind NAMESlot (CanvasPanel|AddChildtoCanvas :self (Variables|WBP_GameplayHUD|GetCanvasPanel_2) :Content NAME))
+ (Layout|CanvasSlot|SetSize :self NAMESlot :InSize (Math|Vector2D|MakeVector2D SIZE SIZE))
+ (Layout|CanvasSlot|SetPosition :self NAMESlot :InPosition (Math|Vector2D|MakeVector2D 0.0 0.0))
+ (Layout|CanvasSlot|SetAnchors :self NAMESlot :InAnchors (Utilities|Struct|MakeAnchors (Math|Vector2D|MakeVector2D 0.5 0.5) (Math|Vector2D|MakeVector2D 0.5 0.5)))
+ (Layout|CanvasSlot|SetAlignment :self NAMESlot :InAlignment (Math|Vector2D|MakeVector2D 0.5 0.5))
+ (Layout|CanvasSlot|SetZOrder :self NAMESlot :InZOrder ZORDER)
+'''.replace('NAME',name).replace('SIZE',str(size)).replace('COLOR',c).replace('ZORDER',str(z))
+code+=')';B.write_graph_dsl(g,code);B.compile_blueprint(bp,True)
+def pin(n,d):return next(p for p in (B._get_node_info(n).input_pins if d=='in' else B._get_node_info(n).output_pins) if p.type_id=='Exec')
+build=u.load_object(None,P+'.WBP_GameplayHUD:BuildHUD');terminal=next(n for n in B.find_nodes(build) if B._get_node_info(n).type_id.endswith('|BuildFacilityMap'))
+call=B.create_node(build,'CallFunction|BuildCenterDot',u.IntPoint(B._get_node_info(terminal).position.x+300,B._get_node_info(terminal).position.y));ep=pin(terminal,'out');old=list(ep.connected_pins)
+for p in old:B.break_pins(ep.pin_id,p);B.connect_pins(pin(call,'out').pin_id,p)
+B.connect_pins(ep.pin_id,pin(call,'in').pin_id);B.compile_blueprint(bp,True)
+r={'status':str(bp.get_editor_property('status')),'saved':u.EditorAssetLibrary.save_loaded_asset(bp,False),'graph':str(B.read_graph_dsl(g))};(R/'center-dot-result.json').write_text(json.dumps(r,indent=2))
+u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_begin_play()

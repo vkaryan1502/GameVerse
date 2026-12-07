@@ -1,0 +1,6 @@
+import json
+def run():
+ out={}
+ out['CanWeaponAct']=execute_tool("editor_toolset.toolsets.blueprint.BlueprintTools.write_graph_dsl",'{"graph": {"refPath": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:CanWeaponAct"}, "code": "(fn CanWeaponAct ()\\n(if (or (not (Variables|Default|GetIsEquipped)) (Game|IsGamePaused)) (return false))\\n(if (Variables|Default|GetInfiniteAmmo) (return true))\\n(bind player (Utilities|Casting|CastToBP_Player (Variables|Default|GetWeaponOwner)) (:then (return (and (Class|BPPlayer|CanPerformGameplay :self player) (not (Class|BPPlayer|GetIsInventoryOpen :self player))))) (:CastFailed (return false))))"}')
+ out['GetReserveAmmo']=execute_tool("editor_toolset.toolsets.blueprint.BlueprintTools.write_graph_dsl",'{"graph": {"refPath": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:GetReserveAmmo"}, "code": "(fn GetReserveAmmo ()\\n(bind player (Utilities|Casting|CastToBP_Player (Variables|Default|GetWeaponOwner)) (:then\\n(bind inventory (Utilities|Casting|CastToBPC_Inventory (Actor|GetComponentByClass :self player :ComponentClass \\"/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C\\")) (:then (return (Class|BPCInventory|GetAmmunitionQuantity :self inventory))) (:CastFailed (return 0)))) (:CastFailed (return 0))))"}')
+ return out

@@ -1,0 +1,90 @@
+{
+  "tests": [
+    {
+      "name": "Alive player has no Game Over",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Lethal damage shows Game Over",
+      "passed": true,
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Game Over title",
+      "passed": true,
+      "actual": "GAME OVER",
+      "expected": "GAME OVER"
+    },
+    {
+      "name": "Overlay is visible and interactive",
+      "passed": true,
+      "actual": [
+        "<SlateVisibility.VISIBLE: 0>",
+        "<SlateVisibility.VISIBLE: 0>"
+      ],
+      "expected": [
+        "<SlateVisibility.VISIBLE: 0>",
+        "<SlateVisibility.VISIBLE: 0>"
+      ]
+    },
+    {
+      "name": "Mouse cursor enabled",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Retry button enabled",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Repeated death uses one overlay",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "Map remains closed",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Pawn movement stays disabled",
+      "passed": true,
+      "actual": "<MovementMode.MOVE_NONE: 0>",
+      "expected": "<MovementMode.MOVE_NONE: 0>"
+    }
+  ],
+  "hud": "/Engine/Transient.UnrealEdEngine_0:GameInstance_0.WBP_GameplayHUD_C_0",
+  "button": "/Engine/Transient.UnrealEdEngine_0:GameInstance_0.WBP_GameplayHUD_C_0.Button_0",
+  "passed": true,
+  "blueprint_status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "delegate_methods": [
+    "add_callable",
+    "add_callable_unique",
+    "add_function",
+    "add_function_unique",
+    "broadcast",
+    "cast",
+    "clear",
+    "contains_callable",
+    "contains_function",
+    "copy",
+    "is_bound",
+    "remove_callable",
+    "remove_function",
+    "remove_object"
+  ]
+}

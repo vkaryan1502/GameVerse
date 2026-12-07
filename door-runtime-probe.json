@@ -1,0 +1,46 @@
+{
+  "player": "<Struct 'Vector' (0x00000182C2318560) {x: -284.428504, y: 1050.312942, z: 111.650102}>",
+  "overlap": [
+    "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3"
+  ],
+  "doors": [
+    {
+      "path": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3",
+      "location": "<Struct 'Vector' (0x00000182C2318560) {x: -169.428504, y: 1050.312942, z: 19.500200}>",
+      "open": false,
+      "locked": false,
+      "distance": 147.3655548095703,
+      "interactionbox": "<Struct 'Vector' (0x00000182C2318560) {x: -169.428504, y: 1056.499877, z: 132.563311}>",
+      "extent": "<Struct 'Vector' (0x0000018367A90A60) {x: 95.315153, y: 70.884330, z: 101.235929}>"
+    },
+    {
+      "path": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_4",
+      "location": "<Struct 'Vector' (0x0000018367A90A60) {x: -166.610692, y: 240.153007, z: 19.500122}>",
+      "open": false,
+      "locked": true,
+      "distance": 823.851806640625,
+      "interactionbox": "<Struct 'Vector' (0x0000018367A90A60) {x: -166.610692, y: 246.339942, z: 132.563233}>",
+      "extent": "<Struct 'Vector' (0x0000018367A90A60) {x: 95.315153, y: 70.884330, z: 101.235929}>"
+    },
+    {
+      "path": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_1",
+      "location": "<Struct 'Vector' (0x0000018367A90A60) {x: -169.428504, y: 732.009063, z: 19.500200}>",
+      "open": false,
+      "locked": true,
+      "distance": 350.761962890625,
+      "interactionbox": "<Struct 'Vector' (0x0000018367A90A60) {x: -169.428504, y: 738.195998, z: 132.563312}>",
+      "extent": "<Struct 'Vector' (0x0000018367A90A60) {x: 95.315153, y: 70.884330, z: 101.235929}>"
+    },
+    {
+      "path": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_2",
+      "location": "<Struct 'Vector' (0x0000018367A90A60) {x: -166.610692, y: 469.087287, z: 19.500122}>",
+      "open": false,
+      "locked": true,
+      "distance": 600.1632690429688,
+      "interactionbox": "<Struct 'Vector' (0x0000018367A90A60) {x: -166.610692, y: 475.274223, z: 132.563234}>",
+      "extent": "<Struct 'Vector' (0x0000018367A90A60) {x: 95.315153, y: 70.884330, z: 101.235929}>"
+    }
+  ],
+  "nearby": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3' (0x000001839D227E00) Class 'BP_Door_C'>",
+  "nearby_after": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_ExitDoor_C_3' (0x000001839D227E00) Class 'BP_Door_C'>"
+}

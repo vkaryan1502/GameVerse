@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:/Users/vk285/Documents/New folder/render-biogen-master.py", line 71, in render
+    capture.set_editor_property('hidden_actors',roof if name.startswith('Facility') else [])
+Exception: SceneCaptureComponent2D: Property 'HiddenActors' for attribute 'hidden_actors' on 'SceneCaptureComponent2D' cannot be edited on templates

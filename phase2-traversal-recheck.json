@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "name": "Left_Middle_South_Link_forward",
+      "passed": true,
+      "distance": 44.573405696431564,
+      "feet_height": 362.1476302465651,
+      "target_height": 370.0,
+      "seconds": 3.577999999979511
+    },
+    {
+      "name": "Left_Middle_South_Link_reverse",
+      "passed": true,
+      "distance": 41.15556104595862,
+      "feet_height": 2.1499996185302734,
+      "target_height": 10.0,
+      "seconds": 3.577999999979511
+    },
+    {
+      "name": "Door_Control_Lab_forward",
+      "passed": true,
+      "distance": 43.95867019172306,
+      "feet_height": 362.1500015258789,
+      "target_height": 370.0,
+      "seconds": 1.6709999999729916
+    },
+    {
+      "name": "Door_Control_Lab_reverse",
+      "passed": true,
+      "distance": 39.54324933383123,
+      "feet_height": 362.1500015258789,
+      "target_height": 370.0,
+      "seconds": 1.7030000000377186
+    },
+    {
+      "name": "Door_Workshop_Exit_forward",
+      "passed": true,
+      "distance": 44.73288430909383,
+      "feet_height": 2.150003433227539,
+      "target_height": 10.0,
+      "seconds": 1.702999999979511
+    },
+    {
+      "name": "Door_Workshop_Exit_reverse",
+      "passed": true,
+      "distance": 39.71725856898911,
+      "feet_height": 2.150003433227539,
+      "target_height": 10.0,
+      "seconds": 1.702999999979511
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+{
+  "actors": [
+    {
+      "label": "R08_Wall_Storage_Shelf_0",
+      "position": [
+        -1340.0,
+        1080.0,
+        530.0
+      ],
+      "bounds": [
+        [
+          -1360.0,
+          950.0,
+          527.0
+        ],
+        [
+          -1320.0,
+          1210.0,
+          533.0
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 1,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R08_Wall_Storage_Shelf_1",
+      "position": [
+        -1340.0,
+        1080.0,
+        595.0
+      ],
+      "bounds": [
+        [
+          -1360.0,
+          950.0,
+          592.0
+        ],
+        [
+          -1320.0,
+          1210.0,
+          598.0
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 1,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R08_Wall_Storage_Shelf_2",
+      "position": [
+        -1340.0,
+        1080.0,
+        660.0
+      ],
+      "bounds": [
+        [
+          -1360.0,
+          950.0,
+          657.0
+        ],
+        [
+          -1320.0,
+          1210.0,
+          663.0
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 1,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_West_1_Chair_PH",
+      "position": [
+        -2594.977268123627,
+        -6445.0,
+        720.0000072479248
+      ],
+      "bounds": [
+        [
+          -2633.4054682731626,
+          -6484.024059295654,
+          720.0000072479248
+        ],
+        [
+          -2556.549067974091,
+          -6405.975940704346,
+          829.5833103179931
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_West_2_Chair_PH",
+      "position": [
+        -2594.977268123627,
+        -4165.0,
+        720.0000072479248
+      ],
+      "bounds": [
+        [
+          -2633.4054682731626,
+          -4204.024059295654,
+          720.0000072479248
+        ],
+        [
+          -2556.549067974091,
+          -4125.975940704346,
+          829.5833103179931
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_East_1_Chair_PH",
+      "position": [
+        -465.02273187637326,
+        -6445.0,
+        720.0000072479248
+      ],
+      "bounds": [
+        [
+          -503.450932025909,
+          -6484.024059295654,
+          720.0000072479248
+        ],
+        [
+          -426.5945317268375,
+          -6405.975940704346,
+          829.5833103179931
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_East_2_Chair_PH",
+      "position": [
+        -465.02273187637326,
+        -4165.0,
+        720.0000072479248
+      ],
+      "bounds": [
+        [
+          -503.450932025909,
+          -4204.024059295654,
+          720.0000072479248
+        ],
+        [
+          -426.5945317268375,
+          -4125.975940704346,
+          829.5833103179931
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R06_Operator_Chair_0_PH",
+      "position": [
+        -2281.982078393611,
+        1022.535653230443,
+        360.00000724792477
+      ],
+      "bounds": [
+        [
+          -2358.8505271308336,
+          945.6762569325383,
+          360.00000724792477
+        ],
+        [
+          -2205.1136296563886,
+          1099.3950495283477,
+          469.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R06_Operator_Chair_1_PH",
+      "position": [
+        -2284.5029097557067,
+        1994.7134284973145,
+        360.0000072479247
+      ],
+      "bounds": [
+        [
+          -2322.9311099052434,
+          1955.6893692016597,
+          360.0000072479247
+        ],
+        [
+          -2246.07470960617,
+          2033.7374877929692,
+          469.5833103179932
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R07_Storage_Tank_0_PH",
+      "position": [
+        2810.0,
+        820.0,
+        180.0
+      ],
+      "bounds": [
+        [
+          2730.0,
+          740.0,
+          180.0
+        ],
+        [
+          2890.0,
+          900.0,
+          410.0
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/propane_tank/SM_propane_tank.SM_propane_tank",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R07_Storage_Tank_1_PH",
+      "position": [
+        2810.0,
+        1270.0,
+        180.0
+      ],
+      "bounds": [
+        [
+          2730.0,
+          1190.0,
+          180.0
+        ],
+        [
+          2890.0,
+          1350.0,
+          410.0
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/propane_tank/SM_propane_tank.SM_propane_tank",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R08_Research_Chair_PH",
+      "position": [
+        -589.1772681236267,
+        1900.0,
+        360.00000724792477
+      ],
+      "bounds": [
+        [
+          -627.605468273163,
+          1860.9759407043457,
+          360.00000724792477
+        ],
+        [
+          -550.7490679740905,
+          1939.0240592956543,
+          469.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R09_Primary_Desk_Chair_PH",
+      "position": [
+        3540.0,
+        4440.822731876373,
+        7.2479248061085855e-06
+      ],
+      "bounds": [
+        [
+          3500.9759407043457,
+          4402.394531726837,
+          7.2479248061085855e-06
+        ],
+        [
+          3579.0240592956543,
+          4479.250932025909,
+          109.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R09_Records_Desk_Chair_PH",
+      "position": [
+        3900.0,
+        4629.177268123627,
+        7.2479248061085855e-06
+      ],
+      "bounds": [
+        [
+          3860.9759407043457,
+          4590.749067974091,
+          7.2479248061085855e-06
+        ],
+        [
+          3939.0240592956543,
+          4667.605468273163,
+          109.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R10_Desk_Chair_PH",
+      "position": [
+        -2850.0,
+        4929.177268123627,
+        7.2479248061085855e-06
+      ],
+      "bounds": [
+        [
+          -2889.0240592956543,
+          4890.749067974091,
+          7.2479248061085855e-06
+        ],
+        [
+          -2810.9759407043457,
+          4967.605468273163,
+          109.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1340_PH",
+      "position": [
+        -1535.964091205597,
+        1140.608055114746,
+        360.00000724792477
+      ],
+      "bounds": [
+        [
+          -1574.3922913551335,
+          1101.5839958190916,
+          360.00000724792477
+        ],
+        [
+          -1497.5358910560606,
+          1179.6321144104006,
+          469.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1660_PH",
+      "position": [
+        -1509.508255163518,
+        1904.139983061061,
+        360.00000724792477
+      ],
+      "bounds": [
+        [
+          -1586.3767039007403,
+          1827.2805867631566,
+          360.00000724792477
+        ],
+        [
+          -1432.6398064262958,
+          1980.9993793589654,
+          469.58331031799315
+        ]
+      ],
+      "collision": false,
+      "meshes": [
+        {
+          "name": "StaticMeshComponent0",
+          "asset": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R12_Sterile_Storage_A_Body_Interactive",
+      "position": [
+        -2710.0,
+        6120.0,
+        180.0
+      ],
+      "bounds": [
+        [
+          -2850.0,
+          5992.0,
+          145.0
+        ],
+        [
+          -2570.0,
+          6248.0,
+          547.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R12_Sterile_Storage_B_Body_Interactive",
+      "position": [
+        -2460.0,
+        6120.0,
+        180.0
+      ],
+      "bounds": [
+        [
+          -2600.0,
+          5992.0,
+          145.0
+        ],
+        [
+          -2320.0,
+          6248.0,
+          547.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_Storage_0_Interactive",
+      "position": [
+        -2520.0,
+        -6920.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -2660.0,
+          -7048.0,
+          685.0
+        ],
+        [
+          -2380.0,
+          -6792.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_Storage_1_Interactive",
+      "position": [
+        -2100.0,
+        -6920.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -2240.0,
+          -7048.0,
+          685.0
+        ],
+        [
+          -1960.0,
+          -6792.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_Storage_2_Interactive",
+      "position": [
+        -980.0,
+        -6920.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -1120.0,
+          -7048.0,
+          685.0
+        ],
+        [
+          -840.0,
+          -6792.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_Storage_3_Interactive",
+      "position": [
+        -560.0,
+        -6920.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -700.0,
+          -7048.0,
+          685.0
+        ],
+        [
+          -420.0,
+          -6792.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_West_Equipment_Case_0_Interactive",
+      "position": [
+        -2500.0,
+        -6750.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -2624.03165435791,
+          -6878.0,
+          685.0
+        ],
+        [
+          -2368.03165435791,
+          -6622.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_West_Equipment_Case_1_Interactive",
+      "position": [
+        -2500.0,
+        -6660.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -2624.0702740249085,
+          -6787.447713031309,
+          685.0
+        ],
+        [
+          -2368.0702740249085,
+          -6531.447713031309,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_West_Equipment_Case_2_Interactive",
+      "position": [
+        -2500.0,
+        -6570.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -2624.7322178833983,
+          -6705.0165829852185,
+          685.0
+        ],
+        [
+          -2368.185381338015,
+          -6434.9834170147815,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_East_Equipment_Case_0_Interactive",
+      "position": [
+        -560.0,
+        -6750.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -684.0316543579102,
+          -6878.0,
+          685.0
+        ],
+        [
+          -428.03165435791016,
+          -6622.0,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_East_Equipment_Case_1_Interactive",
+      "position": [
+        -560.0,
+        -6660.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -684.0702740249087,
+          -6787.447713031309,
+          685.0
+        ],
+        [
+          -428.0702740249087,
+          -6531.447713031309,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    },
+    {
+      "label": "R01_East_Equipment_Case_2_Interactive",
+      "position": [
+        -560.0,
+        -6570.0,
+        720.0
+      ],
+      "bounds": [
+        [
+          -684.7322178833986,
+          -6705.0165829852185,
+          685.0
+        ],
+        [
+          -428.1853813380153,
+          -6434.9834170147815,
+          1087.240348815918
+        ]
+      ],
+      "collision": true,
+      "meshes": [
+        {
+          "name": "DoorFrame",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_body.SM_old_military_crate_body",
+          "enabled": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "profile": "BlockAll",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": "DoorMesh",
+          "asset": "/Game/Art/PolyHaven/old_military_crate/SM_old_military_crate_moving.SM_old_military_crate_moving",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "asset": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "enabled": "<CollisionEnabled.NO_COLLISION: 0>",
+          "profile": "Custom",
+          "simple_shapes": 0,
+          "complexity": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+        }
+      ]
+    }
+  ],
+  "dirty_maps": [
+    "/Game/Maps/Underground_city_lvl"
+  ]
+}

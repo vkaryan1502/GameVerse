@@ -1,0 +1,193 @@
+{
+  "playerhealth": 100.0,
+  "guard": {
+    "UsePistol": "False",
+    "GuardIsDead": "True",
+    "GuardHealth": "0.0",
+    "CanSeePlayer": "False",
+    "bPlayerDetected": "False",
+    "IsSearching": "False",
+    "IsInspecting": "False",
+    "RangedAttackRange": "0.0",
+    "IsAttacking": "False"
+  },
+  "gun": {
+    "Damage": "25.0",
+    "CurrentMagazineAmmo": "9",
+    "InfiniteAmmo": "False"
+  },
+  "flow": {
+    "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire": [
+      {
+        "type": "|TryFire",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_CallFunction_144"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": []
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:TryFire.K2Node_DynamicCast_15"
+            ]
+          }
+        ]
+      }
+    ],
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:FireEquippedPistol": [
+      {
+        "type": "|FireEquippedPistol",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/Characters/BP_Player.BP_Player:FireEquippedPistol.K2Node_CallFunction_15"
+            ]
+          }
+        ]
+      }
+    ],
+    "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI": [
+      {
+        "type": "|UpdateStealthAI",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI.K2Node_CallFunction_48"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "|TickGuardAttack",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI.K2Node_CallFunction_23"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "|TickGuardAttack",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI.K2Node_CallFunction_47"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "|TickGuardAttack",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI.K2Node_CallFunction_72"
+            ]
+          }
+        ]
+      }
+    ],
+    "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack": [
+      {
+        "type": "|TickGuardAttack",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack.K2Node_IfThenElse_0"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Game|Damage|ApplyDamage",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack.K2Node_IfThenElse_11"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "|TryRangedAttack",
+        "exec": [
+          {
+            "pin": "then",
+            "targets": [
+              "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack.K2Node_FunctionResult_1"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

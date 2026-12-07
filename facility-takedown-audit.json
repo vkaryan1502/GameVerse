@@ -1,0 +1,84 @@
+{
+  "placed": [
+    {
+      "label": "BP_Guard9",
+      "class": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard_C",
+      "accepted": true,
+      "selected": false
+    },
+    {
+      "label": "BP_Guard8",
+      "class": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard_C",
+      "accepted": true,
+      "selected": false
+    },
+    {
+      "label": "BP_Guard7",
+      "class": "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard_C",
+      "accepted": true,
+      "selected": false
+    },
+    {
+      "label": "BP_Guard1",
+      "class": "/Game/Blueprints/AI/AI_Character/BP_Guard1.BP_Guard1_C",
+      "accepted": false,
+      "selected": false
+    }
+  ],
+  "samples": [
+    {
+      "time": 0.6559235118329525,
+      "guard": "BP_Guard9",
+      "dot": -1.0,
+      "distance": 97.0,
+      "detected": false,
+      "hint": false,
+      "target": "None"
+    },
+    {
+      "time": 0.8097670115530491,
+      "guard": "BP_Guard9",
+      "dot": -0.9457355737686157,
+      "distance": 97.02061462402344,
+      "detected": false,
+      "hint": false,
+      "target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x000001985BE37800) Class 'BP_Guard_C'>"
+    },
+    {
+      "time": 0.9426115117967129,
+      "guard": "BP_Guard9",
+      "dot": -0.7946812510490417,
+      "distance": 97.02061462402344,
+      "detected": false,
+      "hint": true,
+      "target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x000001985BE37800) Class 'BP_Guard_C'>"
+    },
+    {
+      "time": 1.0756826139986515,
+      "guard": "BP_Guard9",
+      "dot": -0.8032130599021912,
+      "distance": 97.02061462402344,
+      "detected": false,
+      "hint": true,
+      "target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x000001985BE37800) Class 'BP_Guard_C'>"
+    },
+    {
+      "time": 1.2084998115897179,
+      "guard": "BP_Guard9",
+      "dot": -0.870166003704071,
+      "distance": 97.02061462402344,
+      "detected": false,
+      "hint": true,
+      "target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x000001985BE37800) Class 'BP_Guard_C'>"
+    },
+    {
+      "time": 1.360378012061119,
+      "guard": "BP_Guard9",
+      "dot": -0.9551262855529785,
+      "distance": 97.02061462402344,
+      "detected": false,
+      "hint": true,
+      "target": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x000001985BE37800) Class 'BP_Guard_C'>"
+    }
+  ]
+}

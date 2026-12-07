@@ -1,0 +1,18 @@
+[
+  {
+    "label": "R05_Emergency_0",
+    "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_121"
+  },
+  {
+    "label": "R05_Emergency_Lens_0",
+    "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2856"
+  },
+  {
+    "label": "R05_Emergency_1",
+    "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.PointLight_122"
+  },
+  {
+    "label": "R05_Emergency_Lens_1",
+    "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2857"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "room_actors": 93,
+  "doors": [
+    {
+      "name": "R17_NW_Isolation_Door",
+      "locked": false,
+      "open": false
+    },
+    {
+      "name": "R17_NE_Isolation_Door",
+      "locked": false,
+      "open": false
+    },
+    {
+      "name": "R17_SW_Isolation_Door",
+      "locked": false,
+      "open": false
+    },
+    {
+      "name": "R17_SE_Isolation_Door",
+      "locked": false,
+      "open": false
+    }
+  ],
+  "crosspassage_complete": true,
+  "saved": true
+}

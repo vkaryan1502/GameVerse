@@ -1,0 +1,25 @@
+{
+  "saved": true,
+  "changed": 678,
+  "backup": "C:\\Users\\vk285\\Documents\\New folder\\Z13_Correction_Backup_20261101.umap",
+  "platform_center": [
+    0,
+    -60,
+    240
+  ],
+  "outer_diameter_cm": 938.4,
+  "containment_centers": [
+    [
+      -410,
+      -700
+    ],
+    [
+      410,
+      -700
+    ]
+  ],
+  "south_door_centers": [
+    -520,
+    520
+  ]
+}

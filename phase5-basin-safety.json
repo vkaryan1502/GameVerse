@@ -1,0 +1,6 @@
+{
+  "basin_floor_nav_projection": null,
+  "water_collision": false,
+  "nav_area": "<Object '/Script/NavigationSystem.NavArea_Null' (0x00007FF3E1224BF0) Class 'Class'>",
+  "water_material": "<Object '/Game/Maps/Underground_City_Geometry/MI_R07_Infected_Water.MI_R07_Infected_Water' (0x000001C6C3D2E000) Class 'MaterialInstanceConstant'>"
+}

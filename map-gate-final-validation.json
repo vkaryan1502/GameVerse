@@ -1,0 +1,115 @@
+{
+  "actors_before": 5938,
+  "actors_after": 5938,
+  "moved_wall_parts": 95,
+  "unexpected_actor_moves": [],
+  "wall_unit_contacts": [
+    {
+      "label": "R01_Ref_Service_West_A_Body",
+      "wall_gap_cm": 0.2
+    },
+    {
+      "label": "R01_Ref_Service_West_B_Body",
+      "wall_gap_cm": 0.2
+    },
+    {
+      "label": "R01_Ref_Service_West_C_Body",
+      "wall_gap_cm": 0.2
+    },
+    {
+      "label": "R01_Ref_Service_East_A_Body",
+      "wall_gap_cm": 0.2
+    },
+    {
+      "label": "R01_Ref_Service_East_B_Body",
+      "wall_gap_cm": 0.2
+    }
+  ],
+  "gate_mesh_scale": [
+    1.0,
+    1.7777777777777777,
+    1.1428571428571428
+  ],
+  "gate_leaf_width_cm": 320.0,
+  "gate_leaf_height_cm": 320.0,
+  "map_tests": {
+    "tests": [
+      {
+        "name": "marker_follows_player",
+        "passed": true,
+        "actual": [
+          402.3299865722656,
+          942.0999755859375
+        ],
+        "expected": [
+          402.33000000000004,
+          942.1
+        ]
+      },
+      {
+        "name": "second_toggle_closes",
+        "passed": true
+      },
+      {
+        "name": "repeat_toggle_stable",
+        "passed": true
+      },
+      {
+        "name": "one_map_overlay",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "M_binding": {
+    "M_event_count": 1,
+    "pressed_target": "|ToggleLevelMap",
+    "passed": true
+  },
+  "player_routes": {
+    "complete": true,
+    "results": [
+      {
+        "route": "01_hall",
+        "passed": true,
+        "nav_complete": true,
+        "distance_to_goal": 49.96041794069242,
+        "feet_z": 722.1499991416931,
+        "goal_z": 730.0,
+        "seconds": 5.219000000040978,
+        "waypoints": 2
+      },
+      {
+        "route": "18_exit_approach",
+        "passed": true,
+        "nav_complete": true,
+        "distance_to_goal": 49.15515262805367,
+        "feet_z": 2.1500015258789062,
+        "goal_z": 10.0,
+        "seconds": 4.125,
+        "waypoints": 3
+      },
+      {
+        "route": "18_gate_crossing",
+        "passed": true,
+        "nav_complete": true,
+        "distance_to_goal": 48.881203278878274,
+        "feet_z": 2.1500015258789062,
+        "goal_z": 10.0,
+        "seconds": 1.5940000000409782,
+        "waypoints": 2
+      },
+      {
+        "route": "18_exterior_stairs",
+        "passed": true,
+        "nav_complete": true,
+        "distance_to_goal": 49.14467670433078,
+        "feet_z": -27.84999990463257,
+        "goal_z": -50.0,
+        "seconds": 1.6559999999590218,
+        "waypoints": 2
+      }
+    ]
+  },
+  "navigation_complete": true
+}

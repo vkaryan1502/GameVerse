@@ -1,0 +1,368 @@
+{
+  "tests": [
+    {
+      "name": "BP_ExitDoor_C_4 forward reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_4 forward passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_4 reverse reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_4 reverse passes through doorway",
+      "passed": false,
+      "actual": false,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_1 forward reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_1 forward passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_1 reverse reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_1 reverse passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_2 forward reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_2 forward passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_2 reverse reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_2 reverse passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_3 forward reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_3 forward passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_3 reverse reaches other side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BP_ExitDoor_C_3 reverse passes through doorway",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "runs": [
+    {
+      "door": "BP_ExitDoor_C_4 forward",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          -386.610692,
+          240.1530066044922,
+          21.085455618504284
+        ],
+        [
+          53.389308,
+          240.1530066044922,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        28.931250511047438,
+        240.1530066044922,
+        109.500122
+      ],
+      "goal": [
+        53.389308,
+        240.1530066044922,
+        109.500122
+      ],
+      "distance": 24.46,
+      "crossing_offsets": [
+        0.0
+      ],
+      "seconds": 1.42
+    },
+    {
+      "door": "BP_ExitDoor_C_4 reverse",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          53.43937123163434,
+          240.1530066044922,
+          21.085455618504284
+        ],
+        [
+          -135.0,
+          155.0,
+          21.085455618504284
+        ],
+        [
+          -165.0,
+          150.0,
+          21.085455618504284
+        ],
+        [
+          -185.0,
+          150.0,
+          21.085455618504284
+        ],
+        [
+          -386.610692,
+          240.1530066044922,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        -371.5811818772537,
+        220.23901877053734,
+        109.500122
+      ],
+      "goal": [
+        -386.610692,
+        240.1530066044922,
+        109.500122
+      ],
+      "distance": 24.95,
+      "crossing_offsets": [
+        -94.33
+      ],
+      "seconds": 1.53
+    },
+    {
+      "door": "BP_ExitDoor_C_1 forward",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          -389.4574937679802,
+          732.0484839377685,
+          21.085455618504284
+        ],
+        [
+          50.57149586186824,
+          732.009062901689,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        25.811468782513366,
+        732.0112810871799,
+        109.5002004619115
+      ],
+      "goal": [
+        50.57149586186824,
+        732.009062901689,
+        109.5002004619115
+      ],
+      "distance": 24.76,
+      "crossing_offsets": [
+        0.02
+      ],
+      "seconds": 1.42
+    },
+    {
+      "door": "BP_ExitDoor_C_1 reverse",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          50.620851397963854,
+          732.0090584800568,
+          21.085455618504284
+        ],
+        [
+          -389.42850413813176,
+          732.009062901689,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        -365.4311194300475,
+        732.0090626605627,
+        109.5002004619115
+      ],
+      "goal": [
+        -389.42850413813176,
+        732.009062901689,
+        109.5002004619115
+      ],
+      "distance": 24.0,
+      "crossing_offsets": [
+        -0.0
+      ],
+      "seconds": 1.45
+    },
+    {
+      "door": "BP_ExitDoor_C_2 forward",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          -386.6596918907227,
+          469.087287115732,
+          21.085455618504284
+        ],
+        [
+          53.38930812811191,
+          469.08728711523963,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        29.438239957837908,
+        469.0872871152666,
+        109.50012227167986
+      ],
+      "goal": [
+        53.38930812811191,
+        469.08728711523963,
+        109.50012227167986
+      ],
+      "distance": 23.95,
+      "crossing_offsets": [
+        0.0
+      ],
+      "seconds": 1.44
+    },
+    {
+      "door": "BP_ExitDoor_C_2 reverse",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          53.43549473871802,
+          469.0872871152396,
+          21.085455618504284
+        ],
+        [
+          -386.6106918718881,
+          469.08728711523963,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        -361.73437430206695,
+        469.0872871152396,
+        109.50012227167986
+      ],
+      "goal": [
+        -386.6106918718881,
+        469.08728711523963,
+        109.50012227167986
+      ],
+      "distance": 24.88,
+      "crossing_offsets": [
+        -0.0
+      ],
+      "seconds": 1.42
+    },
+    {
+      "door": "BP_ExitDoor_C_3 forward",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          -389.5011388842681,
+          1050.3129417841797,
+          21.085455618504284
+        ],
+        [
+          50.571495999999996,
+          1050.3129417841797,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        25.716375461320638,
+        1050.3129417841797,
+        109.5002
+      ],
+      "goal": [
+        50.571495999999996,
+        1050.3129417841797,
+        109.5002
+      ],
+      "distance": 24.86,
+      "crossing_offsets": [
+        0.0
+      ],
+      "seconds": 1.42
+    },
+    {
+      "door": "BP_ExitDoor_C_3 reverse",
+      "request": "<PathFollowingRequestResult.REQUEST_SUCCESSFUL: 2>",
+      "path": [
+        [
+          50.62069927470121,
+          1050.3129417841797,
+          21.085455618504284
+        ],
+        [
+          -389.428504,
+          1050.3129417841797,
+          21.085455618504284
+        ]
+      ],
+      "final": [
+        -365.26945834203525,
+        1050.3129417841797,
+        109.5002
+      ],
+      "goal": [
+        -389.428504,
+        1050.3129417841797,
+        109.5002
+      ],
+      "distance": 24.16,
+      "crossing_offsets": [
+        0.0
+      ],
+      "seconds": 1.44
+    }
+  ],
+  "pending": [],
+  "passed": 15,
+  "total": 16
+}

@@ -1,0 +1,8 @@
+{
+  "/Game/Blueprints/Components/BPC_Inventory": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Weapons/BP_Pistol": "<BlueprintStatus.BS_UP_TO_DATE_WITH_WARNINGS: 5>",
+  "/Game/Blueprints/Weapons/BP_GuardPistol": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/Characters/BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/AI/AI_Character/BP_Guard": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/UI/WBP_GameplayHUD": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

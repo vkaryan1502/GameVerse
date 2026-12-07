@@ -1,0 +1,44 @@
+{
+  "/Game/UI/WBP_Interaction": {
+    "vars": "[\"NewVar\"]",
+    "graphs": [
+      "/Game/UI/WBP_Interaction.WBP_Interaction:UpdatePrompt",
+      "/Game/UI/WBP_Interaction.WBP_Interaction:EventGraph"
+    ]
+  },
+  "/Game/UI/WBP_Inventory": {
+    "vars": "[\"PlayerReference\", \"InventoryComponent\", \"SelectedItemIndex\", \"UIBuilt\", \"ItemGrid\", \"DetailName\", \"DetailDescription\", \"DetailQuantity\", \"StatusText\", \"VitalsText\", \"DetailIcon\", \"UseButton\", \"DropButton\", \"CloseButton\", \"SelectedItem\", \"UIInitialized\", \"DropDialogOpen\", \"DropQuantity\", \"PendingDropIndex\", \"PendingDropOwned\", \"PendingDropID\", \"DropDialog\", \"DropAmountText\", \"DropOwnedText\", \"DropNameText\", \"DropIcon\", \"DropDialogBuilt\", \"QuantityDropMinusButton\", \"QuantityDropPlusButton\", \"QuantityDropOneButton\", \"QuantityDropTwoButton\", \"QuantityDropFiveButton\", \"QuantityDropAllButton\", \"QuantityConfirmQuantityDropButton\", \"QuantityCancelQuantityDropButton\", \"DropIconGlyph\"]",
+    "graphs": [
+      "/Game/UI/WBP_Inventory.WBP_Inventory:RefreshInventory",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:BuildInventoryUI",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:InitializeInventory",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:SelectItem",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:UpdateDetails",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:UseSelectedItem",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropSelectedItem",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:CloseInventory",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:UpdateVitals",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:BuildDropDialog",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:CancelQuantityDrop",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:ConfirmQuantityDrop",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:UpdateDropQuantity",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropMinus",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropPlus",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropOne",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropTwo",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropFive",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:DropAll",
+      "/Game/UI/WBP_Inventory.WBP_Inventory:EventGraph"
+    ]
+  },
+  "add_function_override": "X.add_function_override(blueprint, function_name) -> EdGraph\r\nCreates a function-graph override of an inherited function. The graph's terminator\nnodes inherit the parent's signature and a CallParentFunction node is emitted.\n\nIf a function graph with this name already exists it is returned unchanged. Fails if\nthe function is already overridden as an event node (remove that node first).\r\n\r\nArgs:\r\n    blueprint (Blueprint): The blueprint to add the override to\r\n    function_name (Name): Name of an inherited overridable function.\r\n\r\nReturns:\r\n    EdGraph: The override function graph, or nullptr if the function cannot be overridden on this Blueprint.",
+  "set_create_delegate_function": "X.set_create_delegate_function(node, function_name) -> None\r\nSets the selected function on a Create Event node (the dropdown value).\nUse ListCompatibleFunctionsForDelegate to find valid function names.\r\n\r\nArgs:\r\n    node (K2Node_CreateDelegate): \r\n    function_name (Name):",
+  "add_event_override": "X.add_event_override(blueprint, event_name, position) -> K2Node_Event\r\nCreates an event-override node in the Blueprint's event graph for an inherited\nevent-shape function.\n\nIf an event node for this function already exists on the Blueprint it is returned\nunchanged. Fails (returns nullptr) when the function is not an event-shape\noverridable on this Blueprint, when no event graph exists, or when the Blueprint\nis invalid.\r\n\r\nArgs:\r\n    blueprint (Blueprint): The blueprint to add the event override to\r\n    event_name (Name): Name of an inherited overridable event-shape function.\r\n    position (IntPoint): Position for the new node in the event graph.\r\n\r\nReturns:\r\n    K2Node_Event: The event-override node, or nullptr if it could not be created.",
+  "widgettree_objects": [
+    "<Object '/Game/UI/WBP_Interaction.WBP_Interaction:WidgetTree' (0x000001D5C8167C60) Class 'WidgetTree'>",
+    "<Object '/Game/UI/WBP_Inventory.WBP_Inventory:WidgetTree' (0x000001D5C90AA640) Class 'WidgetTree'>"
+  ],
+  "save_assets": [
+    "/Game/Blueprints/BP_ShadowEscapeGameInstance"
+  ]
+}

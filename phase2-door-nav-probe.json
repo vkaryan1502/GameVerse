@@ -1,0 +1,83 @@
+{
+  "paths_api": {
+    "project_point_to_navigation": "X.project_point_to_navigation(world_context_object, point, nav_data, filter_class, query_extent=[0.000000, 0.000000, 0.000000]) -> Vector or None\r\nProject a point onto the NavigationData\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    point (Vector): \r\n    nav_data (NavigationData): \r\n    filter_class (type(Class)): \r\n    query_extent (Vector): \r\n\r\nReturns:\r\n    Vector or None: \r\n\r\n    projected_location (Vector):",
+    "find_path_to_location_synchronously": "X.find_path_to_location_synchronously(world_context_object, path_start, path_end, pathfinding_context=None, filter_class=None) -> NavigationPath\r\nFinds path instantly, in a FindPath Synchronously.\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    path_start (Vector): \r\n    path_end (Vector): \r\n    pathfinding_context (Actor): could be one of following: NavigationData (like Navmesh actor), Pawn or Controller. This parameter determines parameters of specific pathfinding query\r\n    filter_class (type(Class)): \r\n\r\nReturns:\r\n    NavigationPath:"
+  },
+  "resolution": [
+    {
+      "cell_size": 38.0,
+      "cell_height": 10.0,
+      "agent_max_step_height": 35.0
+    },
+    {
+      "cell_size": 19.0,
+      "cell_height": 10.0,
+      "agent_max_step_height": 35.0
+    },
+    {
+      "cell_size": 19.0,
+      "cell_height": 10.0,
+      "agent_max_step_height": 35.0
+    }
+  ],
+  "door_class": "<Object '/Game/Blueprints/Doors/BP_Door.BP_Door_C' (0x000001C5AE0D0E00) Class 'BlueprintGeneratedClass'>",
+  "door_path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_0",
+  "bounds": [
+    [
+      -1380.0,
+      1381.984172821045,
+      479.620174407959
+    ],
+    [
+      128.0,
+      129.98417282104492,
+      247.62017440795898
+    ]
+  ],
+  "door_components": [
+    {
+      "name": "DoorFrame",
+      "mesh": "<Object '/Game/StarterContent/Props/SM_DoorFrame.SM_DoorFrame' (0x000001C534E24000) Class 'StaticMesh'>",
+      "location": [
+        0.0,
+        2.4409637451171875,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "DoorMesh",
+      "mesh": "<Object '/Game/StarterContent/Props/SM_Door.SM_Door' (0x000001C5A49E9800) Class 'StaticMesh'>",
+      "location": [
+        0.0,
+        -3.288555145263672,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": " DoorIndicatorMesh",
+      "mesh": "<Object '/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere' (0x000001C53E693000) Class 'StaticMesh'>",
+      "location": [
+        0.0,
+        0.0,
+        239.24034881591797
+      ],
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    }
+  ],
+  "bIsLocked": "True",
+  "OpenAngle": "90.0"
+}

@@ -1,0 +1,10 @@
+{
+  "physics_asset": "<Object '/Game/Characters/Mannequins/Rigs/PA_Mannequin.PA_Mannequin' (0x000001EB0F85AA00) Class 'PhysicsAsset'>",
+  "simulate_physics": false,
+  "collision_profile": "Custom",
+  "functions": {
+    "set_simulate_physics": "x.set_simulate_physics(simulate) -> None\r\nWhen this component is a simple/single body, this will enable or disable simulation on that body. In addition,\nif this component is currently attached to something, beginning simulation will detach it. Note that stopping\nsimulation will not reattach the component - that would need to be done explicitly.\n\nFor more complex components (e.g. skeletal meshes), simulation will apply to the bodies contained by the\ncomponent (e.g. using a physics asset). Since these bodies will be free to move independently of the component,\nthe component will not be automatically detached. If detachment is required, then that can be done by\ncalling DetachFromComponent.\r\n\r\nArgs:\r\n    simulate (bool): New simulation state for the single body or multiple bodies",
+    "set_all_bodies_simulate_physics": "x.set_all_bodies_simulate_physics(new_simulate) -> None\r\nSet bSimulatePhysics to true for all bone bodies. Does not change the component bSimulatePhysics flag.\r\n\r\nArgs:\r\n    new_simulate (bool):",
+    "set_all_bodies_physics_blend_weight": "x.set_all_bodies_physics_blend_weight(physics_blend_weight, skip_custom_physics_type=False) -> None\r\nSet All Bodies Physics Blend Weight\r\n\r\nArgs:\r\n    physics_blend_weight (float): \r\n    skip_custom_physics_type (bool):"
+  }
+}

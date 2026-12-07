@@ -1,0 +1,13 @@
+(fn ShowGameOver ()
+ (if (Variables|Default|GetGameOverShown) (return))
+ (CallFunction|BuildGameOver)
+ (Variables|Default|SetGameOverShown true)
+ (Variables|Default|SetFacilityMapVisible false)
+ (for child (Widget|Panel|GetAllChildren (Variables|WBP_GameplayHUD|GetCanvasPanel_2)) (Widget|SetVisibility child "Collapsed"))
+ (Widget|SetVisibility (Variables|Default|GetGameOverRoot) "Visible")
+ (Widget|SetVisibility self "Visible")
+ (bind pc (Game|GetPlayerController 0))
+ (Class|PlayerController|SetShowMouseCursor :self pc :bShowMouseCursor true)
+ (Input|SetInputModeUIOnly pc (Variables|Default|GetGameOverRetryButton) "DoNotLock")
+ (Widget|SetKeyboardFocus (Variables|Default|GetGameOverRetryButton)))
+

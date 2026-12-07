@@ -1,0 +1,22 @@
+(fn QuickHeal ()
+ (if (not (CallFunction|CanPerformGameplay)) (return false))
+ (bind inventory (Utilities|Casting|CastToBPC_Inventory (Actor|GetComponentbyClass :self self :ComponentClass "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C")))
+ (Utilities|IsValid inventory
+  (:"Is Valid"
+   (if (>= (Variables|Default|GetHealth) (Variables|Default|GetMaxHealth))
+    (Class|BPCInventory|SetLastFailureReason :self inventory :LastFailureReason "Health is already full.")
+    (Class|BPCInventory|PublishFeedback inventory)
+    (return false))
+   (bind items (Class|BPCInventory|GetInventory inventory))
+   (for i (range (Utilities|Array|Length items))
+    (bind (id label category count stack icon consumable value description) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) items i)))
+    (if (and (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum "NewEnumerator2")) (and (> count 0) consumable))
+     (bind success (Class|BPCInventory|UseItem inventory i))
+     (if success (Class|BPCInventory|SetLastFailureReason :self inventory :LastFailureReason "Medkit used."))
+     (Class|BPCInventory|PublishFeedback inventory)
+     (return success)))
+   (Class|BPCInventory|SetLastFailureReason :self inventory :LastFailureReason "No medkits available.")
+   (Class|BPCInventory|PublishFeedback inventory)
+   (return false))
+  (:"Is Not Valid" (return false))))
+

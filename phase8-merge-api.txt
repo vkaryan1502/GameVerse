@@ -1,0 +1,13 @@
+X.merge_static_mesh_actors(actors_to_merge, merge_options) -> StaticMeshActor or None
+Merge Static Mesh Actors
+deprecated: The Editor Scripting Utilities Plugin is deprecated - Use the function in Static Mesh Editor Subsystem
+
+Args:
+    actors_to_merge (Array[StaticMeshActor]): 
+    merge_options (MergeStaticMeshActorsOptions): 
+
+Returns:
+    StaticMeshActor or None: 
+
+    out_merged_actor (StaticMeshActor):
+deprecated: 'EditorScriptingMergeStaticMeshActorsOptions' was renamed to 'MergeStaticMeshActorsOptions'.

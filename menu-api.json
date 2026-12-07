@@ -1,0 +1,11 @@
+{
+  "WidgetBlueprintFactory": [
+    "create_new",
+    "script_factory_create_file"
+  ],
+  "WidgetTree": [],
+  "WidgetBlueprint": [],
+  "WidgetBlueprintEditorLibrary": null,
+  "tree": "<Object '/Game/UI/WBP_MainMenu.WBP_MainMenu:WidgetTree' (0x00000237BB84F8C0) Class 'WidgetTree'>",
+  "tree_methods": []
+}

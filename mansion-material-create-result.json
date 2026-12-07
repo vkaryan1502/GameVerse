@@ -1,0 +1,41 @@
+{
+  "masters": [
+    "/Game/MansionEstate/Materials/Masters/M_Master_Limestone.M_Master_Limestone",
+    "/Game/MansionEstate/Materials/Masters/M_Master_InteriorPlaster.M_Master_InteriorPlaster",
+    "/Game/MansionEstate/Materials/Masters/M_Master_Travertine.M_Master_Travertine",
+    "/Game/MansionEstate/Materials/Masters/M_Master_Walnut.M_Master_Walnut",
+    "/Game/MansionEstate/Materials/Masters/M_Master_GraphiteMetal.M_Master_GraphiteMetal",
+    "/Game/MansionEstate/Materials/Masters/M_Master_BrushedBronze.M_Master_BrushedBronze",
+    "/Game/MansionEstate/Materials/Masters/M_Master_CharcoalStone.M_Master_CharcoalStone",
+    "/Game/MansionEstate/Materials/Masters/M_Master_OutdoorPaving.M_Master_OutdoorPaving",
+    "/Game/MansionEstate/Materials/Masters/M_Master_Garden.M_Master_Garden",
+    "/Game/MansionEstate/Materials/Masters/M_Master_Concrete.M_Master_Concrete",
+    "/Game/MansionEstate/Materials/Masters/M_Master_PoolBasin.M_Master_PoolBasin",
+    "/Game/MansionEstate/Materials/Masters/M_Master_Glass.M_Master_Glass",
+    "/Game/MansionEstate/Materials/Masters/M_Master_PoolWater.M_Master_PoolWater"
+  ],
+  "instances": [
+    "/Game/MansionEstate/Materials/Instances/MI_Exterior_Limestone.MI_Exterior_Limestone",
+    "/Game/MansionEstate/Materials/Instances/MI_Interior_CreamPlaster.MI_Interior_CreamPlaster",
+    "/Game/MansionEstate/Materials/Instances/MI_Travertine_Floors.MI_Travertine_Floors",
+    "/Game/MansionEstate/Materials/Instances/MI_Travertine_Stairs.MI_Travertine_Stairs",
+    "/Game/MansionEstate/Materials/Instances/MI_Travertine_Terrace.MI_Travertine_Terrace",
+    "/Game/MansionEstate/Materials/Instances/MI_Walnut_Doors.MI_Walnut_Doors",
+    "/Game/MansionEstate/Materials/Instances/MI_Graphite_FramesRailings.MI_Graphite_FramesRailings",
+    "/Game/MansionEstate/Materials/Instances/MI_Bronze_Accents.MI_Bronze_Accents",
+    "/Game/MansionEstate/Materials/Instances/MI_Charcoal_RoofFeature.MI_Charcoal_RoofFeature",
+    "/Game/MansionEstate/Materials/Instances/MI_Glass_Windows.MI_Glass_Windows",
+    "/Game/MansionEstate/Materials/Instances/MI_Paving_Driveway.MI_Paving_Driveway",
+    "/Game/MansionEstate/Materials/Instances/MI_Paving_Entrance.MI_Paving_Entrance",
+    "/Game/MansionEstate/Materials/Instances/MI_Garden_Green.MI_Garden_Green",
+    "/Game/MansionEstate/Materials/Instances/MI_Basement_Travertine.MI_Basement_Travertine",
+    "/Game/MansionEstate/Materials/Instances/MI_Basement_Charcoal.MI_Basement_Charcoal",
+    "/Game/MansionEstate/Materials/Instances/MI_Garage_Concrete.MI_Garage_Concrete",
+    "/Game/MansionEstate/Materials/Instances/MI_Garage_Charcoal.MI_Garage_Charcoal",
+    "/Game/MansionEstate/Materials/Instances/MI_Pool_Basin.MI_Pool_Basin",
+    "/Game/MansionEstate/Materials/Instances/MI_Pool_Water.MI_Pool_Water",
+    "/Game/MansionEstate/Materials/Instances/MI_Boundary_Limestone.MI_Boundary_Limestone",
+    "/Game/MansionEstate/Materials/Instances/MI_Neighbor_Neutral.MI_Neighbor_Neutral"
+  ],
+  "success": true
+}

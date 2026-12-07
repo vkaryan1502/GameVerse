@@ -1,0 +1,23 @@
+[
+  {
+    "bIsOpen": "False",
+    "bIsLocked": "False",
+    "StorageGoal": "0.0",
+    "StorageAlpha": "0.0",
+    "StorageAngle": "-100.0"
+  },
+  {
+    "bIsOpen": "True",
+    "bIsLocked": "False",
+    "StorageGoal": "1.0",
+    "StorageAlpha": "0.0",
+    "StorageAngle": "-100.0"
+  },
+  {
+    "bIsOpen": "False",
+    "bIsLocked": "False",
+    "StorageGoal": "0.0",
+    "StorageAlpha": "0.0",
+    "StorageAngle": "-100.0"
+  }
+]

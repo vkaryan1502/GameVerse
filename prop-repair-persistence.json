@@ -1,0 +1,1079 @@
+{
+  "chairs": [
+    {
+      "label": "R01_West_1_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R01_West_2_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R01_East_1_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R01_East_2_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R06_Operator_Chair_0_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R06_Operator_Chair_1_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R08_Research_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R09_Primary_Desk_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R09_Records_Desk_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R10_Desk_Chair_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1340_PH",
+      "blocking": true,
+      "triangle_collision": true
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1660_PH",
+      "blocking": true,
+      "triangle_collision": true
+    }
+  ],
+  "storage_panels": [
+    {
+      "label": "R06_Ref_East_Console_South_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Ref_East_Console_South_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Electrical_Panel_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Electrical_Panel_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Electrical_Panel_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Electrical_Panel_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Electrical_Panel_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Electrical_Panel_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R02_Chemical_Cabinet_0_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R02_Chemical_Cabinet_0_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R02_Chemical_Cabinet_1_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R02_Chemical_Cabinet_1_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R03_Supply_Cabinet_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R03_Supply_Cabinet_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R06_Server_Rack_A_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Server_Rack_A_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R06_Server_Rack_B_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Server_Rack_B_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Specimen_Refrigerator_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Specimen_Refrigerator_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Chemical_Cabinet_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Chemical_Cabinet_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R09_Filing_Cabinet_A_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R09_Filing_Cabinet_A_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R09_Filing_Cabinet_B_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R09_Filing_Cabinet_B_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_0_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_0_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_1_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_1_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_2_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Staff_Locker_2_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_East_Locker_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_East_Locker_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R12_Sterile_Storage_A_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R12_Sterile_Storage_A_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R12_Sterile_Storage_B_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R12_Sterile_Storage_B_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R13_Electrical_Cabinet_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R13_Electrical_Cabinet_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_3_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Storage_3_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_A_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_A_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_B_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_B_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_C_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_West_C_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_East_A_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_East_A_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_East_B_Body_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_Ref_Service_East_B_Body_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_Equipment_Case_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R03_Abandoned_Transport_Case_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R03_Abandoned_Transport_Case_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_0_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_0_2_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_0_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Supply_Box_1_2_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Medical_Crate_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Medical_Crate_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Toolbox_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Toolbox_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R04_Damaged_Packing_Case_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R04_Damaged_Packing_Case_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R05_Transport_Crate_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R05_Transport_Crate_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R05_Transport_Crate_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R05_Transport_Crate_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Evacuation_Case_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Evacuation_Case_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_0_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_1_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_-1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_-1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Case_2_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R09_Archive_Box_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R09_Archive_Box_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_1_Personal_Locker_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_1_Personal_Locker_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_2_Personal_Locker_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_2_Personal_Locker_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_3_Personal_Locker_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_3_Personal_Locker_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_4_Personal_Locker_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_4_Personal_Locker_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_5_Personal_Locker_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Bunk_5_Personal_Locker_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R10_Emergency_Supply_Crate_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R10_Emergency_Supply_Crate_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_0_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_1_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_2_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_0_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_0_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_1_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_1_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_2_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Parts_Bin_3_2_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_1_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_1_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_2_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_West_2_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_1_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_1_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_2_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R01_East_2_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R02_Research_Console_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R02_Research_Console_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R03_Monitoring_Station_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R03_Monitoring_Station_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R06_Control_Desk_0_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Control_Desk_0_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R06_Control_Desk_1_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Control_Desk_1_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R07_Pump_Control_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R07_Pump_Control_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Lab_Bench_Top_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Lab_Bench_Top_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Research_Computer_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Research_Computer_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Bench_Top_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Instrument_Bench_Top_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R09_Primary_Desk_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R09_Primary_Desk_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R09_Records_Desk_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R09_Records_Desk_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Repair_Bench_Top_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Repair_Bench_Top_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R14_Assembly_Bench_Top_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R14_Assembly_Bench_Top_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R08_Ref_Island_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R08_Ref_Island_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    },
+    {
+      "label": "R06_Ref_East_Console_Worktop_Interactive",
+      "name": "DoorFrame",
+      "blocking": true
+    },
+    {
+      "label": "R06_Ref_East_Console_Worktop_Interactive",
+      "name": "DoorMesh",
+      "blocking": true
+    }
+  ],
+  "carts": [
+    {
+      "label": "R12_Cart_Wheel_0_-45_-30_PH",
+      "bottom": 180.0,
+      "grounded": true
+    },
+    {
+      "label": "R12_Cart_Wheel_1_-45_-30_PH",
+      "bottom": 180.0,
+      "grounded": true
+    }
+  ],
+  "passed": true
+}

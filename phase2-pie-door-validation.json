@@ -1,0 +1,56 @@
+{
+  "doors": [
+    {
+      "name": "BP_Door_C_0",
+      "open": true,
+      "components": [
+        {
+          "name": "DoorPivot",
+          "rotation": "<Struct 'Rotator' (0x000001C686574098) {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "loc": [
+            0.0,
+            120.0,
+            0.0
+          ]
+        },
+        {
+          "name": "DoorMesh",
+          "rotation": "<Struct 'Rotator' (0x000001C717025198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "loc": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "path_valid": true,
+      "path_partial": false
+    },
+    {
+      "name": "BP_Door_C_1",
+      "open": true,
+      "components": [
+        {
+          "name": "DoorPivot",
+          "rotation": "<Struct 'Rotator' (0x000001C686572898) {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+          "loc": [
+            0.0,
+            120.0,
+            0.0
+          ]
+        },
+        {
+          "name": "DoorMesh",
+          "rotation": "<Struct 'Rotator' (0x000001C717023398) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+          "loc": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "path_valid": true,
+      "path_partial": false
+    }
+  ]
+}

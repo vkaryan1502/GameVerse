@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn ShowInventory ()\\n  (bind _returnvalue (Game|GetPlayerController 0))\\n  (bind _allowed (CallFunction|CanPerformGameplay))\\n  (if _allowed\\n    (Widget|SetVisibility (Variables|Default|GetInventoryWidget))\\n    (Class|WBPInventory|InitializeInventory (Variables|Default|GetInventoryWidget))\\n    (Variables|Default|SetIsInventoryOpen true)\\n    (|SetbShowMouseCursor true _returnvalue)\\n    (Input|SetIgnoreMoveInput _returnvalue true)\\n    (Input|SetIgnoreLookInput _returnvalue true)\\n    (Input|SetInputModeGameAndUI _returnvalue (Variables|Default|GetInventoryWidget) \\\"DoNotLock\\\" false)))\\n\"}"
+      }
+    ]
+  }
+}

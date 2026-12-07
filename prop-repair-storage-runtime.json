@@ -1,0 +1,74 @@
+{
+  "tests": [
+    {
+      "name": "All placed storage is present",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "All storage starts closed",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Opening uses animated intermediate states",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Every door lid and drawer reaches open",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Completed storage stops ticking",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Every storage closes again",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Player E trace opens R01_Storage_0_Interactive",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Player E trace opens R01_West_Equipment_Case_2_Interactive",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Player E trace opens R09_Primary_Desk_Worktop_Interactive",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "failures": [],
+  "player_E_trace_tests": [
+    {
+      "label": "R01_Storage_0_Interactive",
+      "opened": true
+    },
+    {
+      "label": "R01_West_Equipment_Case_2_Interactive",
+      "opened": true
+    },
+    {
+      "label": "R09_Primary_Desk_Worktop_Interactive",
+      "opened": true
+    }
+  ],
+  "passed": true
+}

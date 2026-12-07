@@ -1,0 +1,194 @@
+{
+  "total_actors": 1907,
+  "room01_actors": 386,
+  "room01_groups": {
+    "Central_Platform": 66,
+    "Equipment": 76,
+    "Furniture": 4,
+    "Containment_Displays": 56,
+    "Signage": 17,
+    "Lighting": 7,
+    "Documents": 12,
+    "Storage": 28,
+    "Services": 4,
+    "Overhead_Services": 22,
+    "Structure": 12,
+    "Lighting_Fixtures": 18,
+    "Security_Portals": 10,
+    "Drains": 42,
+    "Abandoned_Equipment": 12
+  },
+  "missing_original": [],
+  "original_transform_changes": [],
+  "navigation_building": false,
+  "routes": [
+    {
+      "floor": "Floor_Sleeping_Cell_NW",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SW",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Crosspassage",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Upper_Main",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_South",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_East_Hall_Down_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_East_South_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_NE",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SE",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Central_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Upper_Nook",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Left_Middle_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_Main",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Middle_Lower_Across",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_North_East_Recess",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Left_Middle_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_West_North_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Central_Hall",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_Spine",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_North_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_North",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_West_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Upper_Right_Annex",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_West_South_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_North_West_Recess",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Main_Chamber",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Hall_East_North_Wing",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Sleeping_East_Vestibule",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Central_West_Spine",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Lower_Right_South_Link",
+      "valid": true,
+      "partial": false
+    },
+    {
+      "floor": "Floor_Right_Upper_Chamber",
+      "valid": true,
+      "partial": false
+    }
+  ],
+  "material_compilation": {
+    "M_Lab_Equipment_Charcoal": [],
+    "M_Lab_Brushed_Alloy": [],
+    "M_Lab_Status_Cyan": [],
+    "M_Lab_Light_Diffuser": [],
+    "M_Lab_Emergency_Red": [],
+    "M_Lab_Safety_Yellow": [],
+    "M_Lab_Document_Paper": [],
+    "M_R01_Aged_Concrete": []
+  },
+  "new_mesh_bounds_errors": [],
+  "saved": true,
+  "dirty_maps": []
+}

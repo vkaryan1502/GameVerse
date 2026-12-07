@@ -1,0 +1,680 @@
+[
+  {
+    "description": "Lists member or local variables defined on a Blueprint.\n\n        Args:\n            blueprint: The Blueprint to list variables for.\n            graph: If provided, lists local variables in this function graph instead of\n                member variables.\n\n        Returns:\n            A list of variable names.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.list_variables",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "blueprint"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Returns the pin names and types for a node type.\n\n        Args:\n            graph: The graph context used to resolve the node type.\n            type_id: A node type_id as returned by find_node_types.\n\n        Returns:\n            NodeInfo with input_pins and output_pins listing each pin's name and type.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.get_node_type_pins",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "type_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "graph",
+        "type_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "title": "NodeInfo",
+          "type": "object",
+          "properties": {
+            "output_pins": {
+              "type": "array",
+              "items": {
+                "title": "PinInfo",
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  },
+                  "connected_pins": {
+                    "type": "array",
+                    "items": {
+                      "title": "PinID",
+                      "type": "object",
+                      "properties": {
+                        "direction": {
+                          "type": "string",
+                          "title": "EEdGraphPinDirection",
+                          "enum": [
+                            "EGPD_Input",
+                            "EGPD_Output"
+                          ]
+                        },
+                        "index_id": {
+                          "type": "integer"
+                        },
+                        "node": {
+                          "type": "object",
+                          "title": "/Script/Engine.EdGraphNode",
+                          "description": "Represents a reference to a UObject or UClass.",
+                          "properties": {
+                            "refPath": {
+                              "type": "string",
+                              "description": "The reference stored as a soft path string."
+                            }
+                          },
+                          "required": [
+                            "refPath"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "direction",
+                        "index_id",
+                        "node"
+                      ]
+                    }
+                  },
+                  "pin_id": {
+                    "title": "PinID",
+                    "type": "object",
+                    "properties": {
+                      "direction": {
+                        "type": "string",
+                        "title": "EEdGraphPinDirection",
+                        "enum": [
+                          "EGPD_Input",
+                          "EGPD_Output"
+                        ]
+                      },
+                      "index_id": {
+                        "type": "integer"
+                      },
+                      "node": {
+                        "type": "object",
+                        "title": "/Script/Engine.EdGraphNode",
+                        "description": "Represents a reference to a UObject or UClass.",
+                        "properties": {
+                          "refPath": {
+                            "type": "string",
+                            "description": "The reference stored as a soft path string."
+                          }
+                        },
+                        "required": [
+                          "refPath"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "direction",
+                      "index_id",
+                      "node"
+                    ]
+                  },
+                  "type_id": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "value",
+                  "connected_pins",
+                  "pin_id",
+                  "type_id",
+                  "name"
+                ]
+              }
+            },
+            "input_pins": {
+              "type": "array",
+              "items": {
+                "title": "PinInfo",
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  },
+                  "connected_pins": {
+                    "type": "array",
+                    "items": {
+                      "title": "PinID",
+                      "type": "object",
+                      "properties": {
+                        "direction": {
+                          "type": "string",
+                          "title": "EEdGraphPinDirection",
+                          "enum": [
+                            "EGPD_Input",
+                            "EGPD_Output"
+                          ]
+                        },
+                        "index_id": {
+                          "type": "integer"
+                        },
+                        "node": {
+                          "type": "object",
+                          "title": "/Script/Engine.EdGraphNode",
+                          "description": "Represents a reference to a UObject or UClass.",
+                          "properties": {
+                            "refPath": {
+                              "type": "string",
+                              "description": "The reference stored as a soft path string."
+                            }
+                          },
+                          "required": [
+                            "refPath"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "direction",
+                        "index_id",
+                        "node"
+                      ]
+                    }
+                  },
+                  "pin_id": {
+                    "title": "PinID",
+                    "type": "object",
+                    "properties": {
+                      "direction": {
+                        "type": "string",
+                        "title": "EEdGraphPinDirection",
+                        "enum": [
+                          "EGPD_Input",
+                          "EGPD_Output"
+                        ]
+                      },
+                      "index_id": {
+                        "type": "integer"
+                      },
+                      "node": {
+                        "type": "object",
+                        "title": "/Script/Engine.EdGraphNode",
+                        "description": "Represents a reference to a UObject or UClass.",
+                        "properties": {
+                          "refPath": {
+                            "type": "string",
+                            "description": "The reference stored as a soft path string."
+                          }
+                        },
+                        "required": [
+                          "refPath"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "direction",
+                      "index_id",
+                      "node"
+                    ]
+                  },
+                  "type_id": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "value",
+                  "connected_pins",
+                  "pin_id",
+                  "type_id",
+                  "name"
+                ]
+              }
+            },
+            "position": {
+              "title": "IntPoint",
+              "type": "object",
+              "properties": {
+                "x": {
+                  "type": "integer"
+                },
+                "y": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "x",
+                "y"
+              ]
+            },
+            "node": {
+              "type": "object",
+              "title": "/Script/Engine.EdGraphNode",
+              "description": "Represents a reference to a UObject or UClass.",
+              "properties": {
+                "refPath": {
+                  "type": "string",
+                  "description": "The reference stored as a soft path string."
+                }
+              },
+              "required": [
+                "refPath"
+              ]
+            },
+            "type_id": {
+              "type": "string",
+              "description": "type_id is in the format Category|Title"
+            }
+          },
+          "required": [
+            "output_pins",
+            "input_pins",
+            "position",
+            "node",
+            "type_id"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Retrieves detailed information for a list of Blueprint graph nodes.\n\n        Args:\n            nodes: The graph nodes to retrieve information from.\n\n        Returns:\n            Information about each node, including type, pins, connections, and position.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.get_node_infos",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "title": "/Script/Engine.EdGraphNode",
+            "properties": {
+              "refPath": {
+                "type": "string",
+                "description": "The reference stored as a soft path string."
+              }
+            },
+            "required": [
+              "refPath"
+            ]
+          }
+        }
+      },
+      "required": [
+        "nodes"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "title": "NodeInfo",
+            "type": "object",
+            "properties": {
+              "output_pins": {
+                "type": "array",
+                "items": {
+                  "title": "PinInfo",
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "string"
+                    },
+                    "connected_pins": {
+                      "type": "array",
+                      "items": {
+                        "title": "PinID",
+                        "type": "object",
+                        "properties": {
+                          "direction": {
+                            "type": "string",
+                            "title": "EEdGraphPinDirection",
+                            "enum": [
+                              "EGPD_Input",
+                              "EGPD_Output"
+                            ]
+                          },
+                          "index_id": {
+                            "type": "integer"
+                          },
+                          "node": {
+                            "type": "object",
+                            "title": "/Script/Engine.EdGraphNode",
+                            "description": "Represents a reference to a UObject or UClass.",
+                            "properties": {
+                              "refPath": {
+                                "type": "string",
+                                "description": "The reference stored as a soft path string."
+                              }
+                            },
+                            "required": [
+                              "refPath"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "direction",
+                          "index_id",
+                          "node"
+                        ]
+                      }
+                    },
+                    "pin_id": {
+                      "title": "PinID",
+                      "type": "object",
+                      "properties": {
+                        "direction": {
+                          "type": "string",
+                          "title": "EEdGraphPinDirection",
+                          "enum": [
+                            "EGPD_Input",
+                            "EGPD_Output"
+                          ]
+                        },
+                        "index_id": {
+                          "type": "integer"
+                        },
+                        "node": {
+                          "type": "object",
+                          "title": "/Script/Engine.EdGraphNode",
+                          "description": "Represents a reference to a UObject or UClass.",
+                          "properties": {
+                            "refPath": {
+                              "type": "string",
+                              "description": "The reference stored as a soft path string."
+                            }
+                          },
+                          "required": [
+                            "refPath"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "direction",
+                        "index_id",
+                        "node"
+                      ]
+                    },
+                    "type_id": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "connected_pins",
+                    "pin_id",
+                    "type_id",
+                    "name"
+                  ]
+                }
+              },
+              "input_pins": {
+                "type": "array",
+                "items": {
+                  "title": "PinInfo",
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "string"
+                    },
+                    "connected_pins": {
+                      "type": "array",
+                      "items": {
+                        "title": "PinID",
+                        "type": "object",
+                        "properties": {
+                          "direction": {
+                            "type": "string",
+                            "title": "EEdGraphPinDirection",
+                            "enum": [
+                              "EGPD_Input",
+                              "EGPD_Output"
+                            ]
+                          },
+                          "index_id": {
+                            "type": "integer"
+                          },
+                          "node": {
+                            "type": "object",
+                            "title": "/Script/Engine.EdGraphNode",
+                            "description": "Represents a reference to a UObject or UClass.",
+                            "properties": {
+                              "refPath": {
+                                "type": "string",
+                                "description": "The reference stored as a soft path string."
+                              }
+                            },
+                            "required": [
+                              "refPath"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "direction",
+                          "index_id",
+                          "node"
+                        ]
+                      }
+                    },
+                    "pin_id": {
+                      "title": "PinID",
+                      "type": "object",
+                      "properties": {
+                        "direction": {
+                          "type": "string",
+                          "title": "EEdGraphPinDirection",
+                          "enum": [
+                            "EGPD_Input",
+                            "EGPD_Output"
+                          ]
+                        },
+                        "index_id": {
+                          "type": "integer"
+                        },
+                        "node": {
+                          "type": "object",
+                          "title": "/Script/Engine.EdGraphNode",
+                          "description": "Represents a reference to a UObject or UClass.",
+                          "properties": {
+                            "refPath": {
+                              "type": "string",
+                              "description": "The reference stored as a soft path string."
+                            }
+                          },
+                          "required": [
+                            "refPath"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "direction",
+                        "index_id",
+                        "node"
+                      ]
+                    },
+                    "type_id": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "connected_pins",
+                    "pin_id",
+                    "type_id",
+                    "name"
+                  ]
+                }
+              },
+              "position": {
+                "title": "IntPoint",
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "integer"
+                  },
+                  "y": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "x",
+                  "y"
+                ]
+              },
+              "node": {
+                "type": "object",
+                "title": "/Script/Engine.EdGraphNode",
+                "description": "Represents a reference to a UObject or UClass.",
+                "properties": {
+                  "refPath": {
+                    "type": "string",
+                    "description": "The reference stored as a soft path string."
+                  }
+                },
+                "required": [
+                  "refPath"
+                ]
+              },
+              "type_id": {
+                "type": "string",
+                "description": "type_id is in the format Category|Title"
+              }
+            },
+            "required": [
+              "output_pins",
+              "input_pins",
+              "position",
+              "node",
+              "type_id"
+            ]
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Adds a function graph to the Blueprint.\n\n        If graph_name matches an inherited overridable function, the new graph is a\n        function-graph override of that function. Idempotent — if a graph with that\n        name already exists, that graph is returned.\n\n        Args:\n            blueprint: The Blueprint asset to add the function to.\n            graph_name: The name of the new function graph.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_function_graph",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "blueprint",
+        "graph_name"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  }
+]

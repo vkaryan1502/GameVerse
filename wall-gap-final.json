@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "label": "Wall_Elevated_Left_Chambers_041",
+      "persisted": true
+    },
+    {
+      "label": "Facility_Crown_Wall_Elevated_Left_Chambers_041",
+      "persisted": true
+    },
+    {
+      "label": "Facility_Plinth_Wall_Elevated_Left_Chambers_041",
+      "persisted": true
+    }
+  ],
+  "passed": true,
+  "saved_clean": true
+}

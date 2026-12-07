@@ -1,0 +1,15 @@
+{
+  "doors": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_0",
+      "locked": false
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Door_C_1",
+      "locked": false
+    }
+  ],
+  "supports": 48
+}

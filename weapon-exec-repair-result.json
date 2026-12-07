@@ -1,0 +1,32 @@
+[
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  },
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  },
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  },
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  },
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  },
+  {
+    "type": "|CanWeaponAct",
+    "target": "Utilities|FlowControl|Branch",
+    "old": 1
+  }
+]

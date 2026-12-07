@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "target": "operating_aisle",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "table_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "east_exit",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "south_workbench",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "dorm_return",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 100,
+  "saved": true
+}

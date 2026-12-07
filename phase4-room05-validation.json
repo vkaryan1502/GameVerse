@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "target": "holding_centre",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "south_exit",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "west_cages",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "storage_room",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "lower_lab_corridor",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 366,
+  "saved": true
+}

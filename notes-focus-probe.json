@@ -1,0 +1,7 @@
+{
+  "bIsFocusable": "True",
+  "IsFocusable": "UserWidget: Failed to find property 'IsFocusable' for attribute 'IsFocusable' on 'WBP_NoteReader_C'",
+  "bSupportsKeyboardFocus": "UserWidget: Failed to find property 'bSupportsKeyboardFocus' for attribute 'bSupportsKeyboardFocus' on 'WBP_NoteReader_C'",
+  "keygraph": "(fn OnPreviewKeyDown (MyGeometry InKeyEvent)\n  (if (Input|Key|Equal(Key) (Input|KeyEvent|GetKey InKeyEvent) \"(\")\n    (CallFunction|CloseReader)\n    (return (Widget|EventReply|Handled))\n    (else\n      (return (Widget|EventReply|Unhandled)))))\n",
+  "setters": "[\"Class|ToolMenu|GetToolBarIsFocusable\", \"Class|ToolMenu|SetToolBarIsFocusable\", \"Variables|Interaction|GetIsFocusable\", \"Variables|Interaction|SetIsFocusable\", \"UserInterface|SetWindowFocusable\", \"UserInterface|GetWindowFocusable\", \"Class|RadialSlider|GetIsFocusable\", \"Class|ListView|GetIsFocusable\", \"Class|Button|GetIsFocusable\", \"Class|CheckBox|GetIsFocusable\", \"Class|ComboBox(Object)|GetIsFocusable\", \"Class|ComboBox(Key)|GetIsFocusable\", \"Class|ComboBox(String)|GetIsFocusable\", \"Scroll|SetIsFocusable\", \"Scroll|GetIsFocusable\", \"Class|ScrollBox|GetIsFocusable\", \"Class|ScrollBox|SetIsFocusable\", \"Class|Slider|GetIsFocusable\", \"Interaction|IsOverFocusableWidget\", \"Class|Synth2DSlider|GetIsFocusable\", \"Class|SynthKnob|GetIsFocusable\"]"
+}

@@ -1,0 +1,10 @@
+{
+  "map": "/Game/Maps/LVL_LuxuryMansionEstate",
+  "facade_boxes": 112,
+  "clear_paths": {
+    "foyer": true,
+    "garage bay 1": true,
+    "garage bay 2": true,
+    "garage bay 3": true
+  }
+}

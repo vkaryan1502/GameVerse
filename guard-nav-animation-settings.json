@@ -1,0 +1,1 @@
+{"settings": "{\"maxAcceleration\":2048,\"bRequestedMoveUseAcceleration\":true,\"navMovementProperties\":{\"fixedPathBrakingDistance\":0,\"bUpdateNavAgentWithOwnersCollision\":true,\"bUseAccelerationForPaths\":false,\"bUseFixedBrakingDistanceForPaths\":false,\"bStopMovementAbortPaths\":true}}"}

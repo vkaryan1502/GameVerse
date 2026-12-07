@@ -1,0 +1,295 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "route": "01_hall",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.03540837011951,
+      "feet_z": 722.1500086784363,
+      "goal_z": 730.0,
+      "seconds": 5.217999999993481,
+      "waypoints": 2
+    },
+    {
+      "route": "02_research",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.31803369218051,
+      "feet_z": 902.1500015258789,
+      "goal_z": 910.0,
+      "seconds": 2.015999999945052,
+      "waypoints": 2
+    },
+    {
+      "route": "03_observation",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.127854590316815,
+      "feet_z": 362.1500015258789,
+      "goal_z": 370.0,
+      "seconds": 5.469000000040978,
+      "waypoints": 2
+    },
+    {
+      "route": "04_storage_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.61721321830373,
+      "feet_z": 541.9608976217478,
+      "goal_z": 550.0,
+      "seconds": 3.609000000054948,
+      "waypoints": 2
+    },
+    {
+      "route": "05_containment_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.23356213153162,
+      "feet_z": 182.14999771118164,
+      "goal_z": 190.0,
+      "seconds": 6.077999999979511,
+      "waypoints": 2
+    },
+    {
+      "route": "06_control",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.12258539447521,
+      "feet_z": 362.1500015258789,
+      "goal_z": 370.0,
+      "seconds": 3.469000000040978,
+      "waypoints": 2
+    },
+    {
+      "route": "06_lab_door",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.66316912320872,
+      "feet_z": 362.1500015258789,
+      "goal_z": 370.0,
+      "seconds": 2.187000000034459,
+      "waypoints": 2
+    },
+    {
+      "route": "07_basin_access",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.64738493899216,
+      "feet_z": 282.1105840636267,
+      "goal_z": 290.0,
+      "seconds": 1.125,
+      "waypoints": 2
+    },
+    {
+      "route": "07_deck_circuit",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.2336987602293,
+      "feet_z": 282.15000072015437,
+      "goal_z": 290.0,
+      "seconds": 8.766000000061467,
+      "waypoints": 4
+    },
+    {
+      "route": "08_laboratory",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.70027276913549,
+      "feet_z": 362.1500062587138,
+      "goal_z": 370.0,
+      "seconds": 4.734000000054948,
+      "waypoints": 4
+    },
+    {
+      "route": "08_south_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.84692482882193,
+      "feet_z": 2.150001049041748,
+      "goal_z": 10.0,
+      "seconds": 4.766000000061467,
+      "waypoints": 3
+    },
+    {
+      "route": "09_office",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.35390192374916,
+      "feet_z": 2.1500024795532227,
+      "goal_z": 10.0,
+      "seconds": 3.01500000001397,
+      "waypoints": 2
+    },
+    {
+      "route": "10_dormitory",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.58274086671554,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 4.89000000001397,
+      "waypoints": 2
+    },
+    {
+      "route": "11_washroom",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.60946434776421,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 3.780999999959022,
+      "waypoints": 3
+    },
+    {
+      "route": "11_shower",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.69261792506767,
+      "feet_z": 12.108089003171244,
+      "goal_z": 20.0,
+      "seconds": 2.343999999924563,
+      "waypoints": 3
+    },
+    {
+      "route": "12_surgery",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.77782263736651,
+      "feet_z": 182.1500015258789,
+      "goal_z": 190.0,
+      "seconds": 2.594000000040978,
+      "waypoints": 2
+    },
+    {
+      "route": "12_east_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.82058680612653,
+      "feet_z": 2.1500000953674316,
+      "goal_z": 10.0,
+      "seconds": 7.592999999993481,
+      "waypoints": 2
+    },
+    {
+      "route": "13_utility",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.662188440855,
+      "feet_z": 2.1500009939109077,
+      "goal_z": 10.0,
+      "seconds": 3.890999999945052,
+      "waypoints": 3
+    },
+    {
+      "route": "14_workshop",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.8205735248052,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.952999999979511,
+      "waypoints": 2
+    },
+    {
+      "route": "15_checkpoint",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.48540286115576,
+      "feet_z": 362.1500015258789,
+      "goal_z": 370.0,
+      "seconds": 2.75,
+      "waypoints": 2
+    },
+    {
+      "route": "16_service_spine",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.96800036939749,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 6.467999999993481,
+      "waypoints": 2
+    },
+    {
+      "route": "17_NW_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.738902250166575,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.7189999999245629,
+      "waypoints": 2
+    },
+    {
+      "route": "17_NE_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.93277489918364,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.7190000000409782,
+      "waypoints": 2
+    },
+    {
+      "route": "17_SW_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.67045827807033,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.6400000000139698,
+      "waypoints": 2
+    },
+    {
+      "route": "17_SE_cell",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.67166465381706,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.625,
+      "waypoints": 2
+    },
+    {
+      "route": "18_exit_approach",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.280033361945705,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 4.125,
+      "waypoints": 3
+    },
+    {
+      "route": "18_gate_crossing",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.714989227191836,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.5939999999245629,
+      "waypoints": 2
+    },
+    {
+      "route": "18_exterior_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.14468720844525,
+      "feet_z": -27.849996089935303,
+      "goal_z": -50.0,
+      "seconds": 1.6570000000065193,
+      "waypoints": 2
+    },
+    {
+      "route": "full_facility_exit",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.82608823184771,
+      "feet_z": -27.84999590431721,
+      "goal_z": -50.0,
+      "seconds": 51.14099999994505,
+      "waypoints": 12
+    }
+  ]
+}

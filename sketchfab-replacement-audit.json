@@ -1,0 +1,4247 @@
+{
+  "assets": {
+    "led_tv": {
+      "path": "/Game/SketchFab/led_tv/StaticMeshes/led_tv",
+      "origin": [
+        6.9986572265625,
+        -29.648822784423828,
+        410.85916805267334
+      ],
+      "extent": [
+        650.0,
+        107.59472274780273,
+        387.6948480606079
+      ]
+    },
+    "1b7eff20a86b4cc692bc4222ac1ac252": {
+      "path": "/Game/SketchFab/1b7eff20a86b4cc692bc4222ac1ac252/StaticMeshes/1b7eff20a86b4cc692bc4222ac1ac252",
+      "origin": [
+        255.00000762939453,
+        -3.071346741169691,
+        -69.05859184265137
+      ],
+      "extent": [
+        55.99999237060547,
+        3.1713509745895863,
+        33.0585880279541
+      ]
+    },
+    "computer_table": {
+      "path": "/Game/SketchFab/computer_table/StaticMeshes/computer_table",
+      "origin": [
+        0.5310020446777344,
+        0.0,
+        81.79129600524902
+      ],
+      "extent": [
+        47.339385986328125,
+        89.21971130371094,
+        50.77919960021973
+      ]
+    },
+    "electric_door_electric_door_key_14mb": {
+      "path": "/Game/SketchFab/electric_door_electric_door_key_14mb/StaticMeshes/electric_door_electric_door_key_14mb",
+      "origin": [
+        -1.4690628051757812,
+        0.0,
+        216.8657534122467
+      ],
+      "extent": [
+        8.079452514648438,
+        326.3106689453125,
+        219.95202612876892
+      ]
+    },
+    "game_model_of_almira": {
+      "path": "/Game/SketchFab/game_model_of_almira/StaticMeshes/game_model_of_almira",
+      "origin": [
+        0.0,
+        -1.9073486328125e-06,
+        0.0
+      ],
+      "extent": [
+        57.117698669433594,
+        60.44830131530762,
+        100.0
+      ]
+    }
+  },
+  "actors": [
+    {
+      "name": "StaticMeshActor_1349",
+      "label": "Facility_Partition_Workshop_Exit_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1110.0,
+        6555.0,
+        250.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1110.0,
+            6555.0,
+            250.0
+          ],
+          "extent": [
+            12.0,
+            254.99999999999997,
+            250.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5EC0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 6555.000000, z: 250.000000}, scale3d: {x: 0.240000, y: 5.100000, z: 5.000000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1350",
+      "label": "Facility_Partition_Workshop_Exit_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1110.0,
+        7125.0,
+        250.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1110.0,
+            7125.0,
+            250.0
+          ],
+          "extent": [
+            12.0,
+            75.0,
+            250.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5FE0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 7125.000000, z: 250.000000}, scale3d: {x: 0.240000, y: 1.500000, z: 5.000000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1351",
+      "label": "Facility_Partition_Workshop_Exit_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1110.0,
+        6930.0,
+        390.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1110.0,
+            6930.0,
+            390.0
+          ],
+          "extent": [
+            12.0,
+            120.0,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5E30) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 6930.000000, z: 390.000000}, scale3d: {x: 0.240000, y: 2.400000, z: 2.200000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1403",
+      "label": "Facility_Partition_Workshop_Exit_Return",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        7200.0,
+        250.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            465.0,
+            7200.0,
+            250.0
+          ],
+          "extent": [
+            645.0,
+            12.0,
+            250.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5BF0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 465.000000, y: 7200.000000, z: 250.000000}, scale3d: {x: 12.900000, y: 0.240000, z: 5.000000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1442",
+      "label": "R01_West_1_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2745.8,
+        -6445.0,
+        836.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2745.8,
+            -6445.0,
+            836.0
+          ],
+          "extent": [
+            8.0,
+            9.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5890) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2745.800000, y: -6445.000000, z: 836.000000}, scale3d: {x: 0.160000, y: 0.180000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1443",
+      "label": "R01_West_1_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2745.8,
+        -6445.0,
+        865.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2745.8,
+            -6445.0,
+            865.0
+          ],
+          "extent": [
+            7.000000000000001,
+            42.5,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A56E0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2745.800000, y: -6445.000000, z: 865.000000}, scale3d: {x: 0.140000, y: 0.850000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1479",
+      "label": "R01_West_2_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2745.8,
+        -4165.0,
+        836.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2745.8,
+            -4165.0,
+            836.0
+          ],
+          "extent": [
+            8.0,
+            9.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5920) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2745.800000, y: -4165.000000, z: 836.000000}, scale3d: {x: 0.160000, y: 0.180000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1480",
+      "label": "R01_West_2_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2745.8,
+        -4165.0,
+        865.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2745.8,
+            -4165.0,
+            865.0
+          ],
+          "extent": [
+            7.000000000000001,
+            42.5,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6190) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2745.800000, y: -4165.000000, z: 865.000000}, scale3d: {x: 0.140000, y: 0.850000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1516",
+      "label": "R01_East_1_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -314.2,
+        -6445.0,
+        836.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -314.2,
+            -6445.0,
+            836.0
+          ],
+          "extent": [
+            8.0,
+            9.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5F50) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -314.200000, y: -6445.000000, z: 836.000000}, scale3d: {x: 0.160000, y: 0.180000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1517",
+      "label": "R01_East_1_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -314.2,
+        -6445.0,
+        865.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -314.2,
+            -6445.0,
+            865.0
+          ],
+          "extent": [
+            7.000000000000001,
+            42.5,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5C80) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -314.200000, y: -6445.000000, z: 865.000000}, scale3d: {x: 0.140000, y: 0.850000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1553",
+      "label": "R01_East_2_Monitor_Stand",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -314.2,
+        -4165.0,
+        836.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -314.2,
+            -4165.0,
+            836.0
+          ],
+          "extent": [
+            8.0,
+            9.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5D10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -314.200000, y: -4165.000000, z: 836.000000}, scale3d: {x: 0.160000, y: 0.180000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1554",
+      "label": "R01_East_2_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -314.2,
+        -4165.0,
+        865.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -314.2,
+            -4165.0,
+            865.0
+          ],
+          "extent": [
+            7.000000000000001,
+            42.5,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5DA0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -314.200000, y: -4165.000000, z: 865.000000}, scale3d: {x: 0.140000, y: 0.850000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1806",
+      "label": "R02_Research_Console_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1522.0,
+        -5220.0,
+        1025.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            1522.0,
+            -5220.0,
+            1025.0
+          ],
+          "extent": [
+            7.000000000000011,
+            41.00000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A59B0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1522.000000, y: -5220.000000, z: 1025.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1807",
+      "label": "R02_Research_Console_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1513.0,
+        -5220.0,
+        1026.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1513.0,
+            -5220.0,
+            1026.0
+          ],
+          "extent": [
+            1.0000000000000082,
+            36.00000000000001,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5A40) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1513.000000, y: -5220.000000, z: 1026.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1909",
+      "label": "R03_West_Observation_1_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2510.0,
+        -2645.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2510.0,
+            -2645.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5AD0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2510.000000, y: -2645.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1910",
+      "label": "R03_West_Observation_1_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2330.0,
+        -2645.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2330.0,
+            -2645.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5770) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2330.000000, y: -2645.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1911",
+      "label": "R03_West_Observation_1_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2420.0,
+        -2645.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2420.0,
+            -2645.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A5800) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2420.000000, y: -2645.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1918",
+      "label": "R03_West_Monitor_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2220.0,
+        -2660.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2220.0,
+            -2660.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6220) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2220.000000, y: -2660.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1970",
+      "label": "R03_West_Observation_2_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2510.0,
+        -1925.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2510.0,
+            -1925.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A62B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2510.000000, y: -1925.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1971",
+      "label": "R03_West_Observation_2_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2330.0,
+        -1925.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2330.0,
+            -1925.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6340) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2330.000000, y: -1925.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1972",
+      "label": "R03_West_Observation_2_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2420.0,
+        -1925.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2420.0,
+            -1925.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A63D0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2420.000000, y: -1925.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1979",
+      "label": "R03_West_Monitor_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2220.0,
+        -1940.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2220.0,
+            -1940.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6460) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2220.000000, y: -1940.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2031",
+      "label": "R03_West_Observation_3_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2510.0,
+        -1205.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2510.0,
+            -1205.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A64F0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2510.000000, y: -1205.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2032",
+      "label": "R03_West_Observation_3_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2330.0,
+        -1205.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2330.0,
+            -1205.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6580) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2330.000000, y: -1205.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2033",
+      "label": "R03_West_Observation_3_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2420.0,
+        -1205.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2420.0,
+            -1205.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6610) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2420.000000, y: -1205.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2040",
+      "label": "R03_West_Monitor_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2220.0,
+        -1220.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2220.0,
+            -1220.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A66A0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2220.000000, y: -1220.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2172",
+      "label": "R03_East_Observation_1_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -730.0,
+        -2645.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -730.0,
+            -2645.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6730) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -730.000000, y: -2645.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2173",
+      "label": "R03_East_Observation_1_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -550.0,
+        -2645.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -550.0,
+            -2645.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A67C0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -550.000000, y: -2645.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2174",
+      "label": "R03_East_Observation_1_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -640.0,
+        -2645.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -640.0,
+            -2645.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6850) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -640.000000, y: -2645.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2181",
+      "label": "R03_East_Monitor_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -440.0,
+        -2660.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -440.0,
+            -2660.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A68E0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -440.000000, y: -2660.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2233",
+      "label": "R03_East_Observation_2_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -730.0,
+        -1925.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -730.0,
+            -1925.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6970) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -730.000000, y: -1925.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2234",
+      "label": "R03_East_Observation_2_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -550.0,
+        -1925.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -550.0,
+            -1925.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6A00) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -550.000000, y: -1925.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2235",
+      "label": "R03_East_Observation_2_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -640.0,
+        -1925.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -640.0,
+            -1925.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6A90) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -640.000000, y: -1925.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2242",
+      "label": "R03_East_Monitor_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -440.0,
+        -1940.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -440.0,
+            -1940.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6B20) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -440.000000, y: -1940.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2294",
+      "label": "R03_East_Observation_3_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -730.0,
+        -1205.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -730.0,
+            -1205.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6BB0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -730.000000, y: -1205.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2295",
+      "label": "R03_East_Observation_3_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -550.0,
+        -1205.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -550.0,
+            -1205.0,
+            475.0
+          ],
+          "extent": [
+            5.0,
+            4.0,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6C40) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -550.000000, y: -1205.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2296",
+      "label": "R03_East_Observation_3_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -640.0,
+        -1205.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -640.0,
+            -1205.0,
+            588.0
+          ],
+          "extent": [
+            95.0,
+            4.0,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6CD0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -640.000000, y: -1205.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2303",
+      "label": "R03_East_Monitor_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -440.0,
+        -1220.0,
+        520.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -440.0,
+            -1220.0,
+            520.0
+          ],
+          "extent": [
+            32.5,
+            8.0,
+            24.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6D60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -440.000000, y: -1220.000000, z: 520.000000}, scale3d: {x: 0.650000, y: 0.160000, z: 0.480000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2397",
+      "label": "R03_Monitoring_Station_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2400.0,
+        -732.0,
+        485.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2400.0,
+            -732.0,
+            485.0
+          ],
+          "extent": [
+            41.0,
+            7.000000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6DF0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -732.000000, z: 485.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2398",
+      "label": "R03_Monitoring_Station_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2400.0,
+        -723.0,
+        486.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2400.0,
+            -723.0,
+            486.0
+          ],
+          "extent": [
+            36.0,
+            1.0,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6E80) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -723.000000, z: 486.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2403",
+      "label": "R03_Monitoring_Station_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2400.0,
+        -695.0,
+        456.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2400.0,
+            -695.0,
+            456.0
+          ],
+          "extent": [
+            32.5,
+            12.5,
+            1.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6F10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -695.000000, z: 456.000000}, scale3d: {x: 0.650000, y: 0.250000, z: 0.030000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_120",
+      "label": "R03_Exit_Indicator",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        -2050.0,
+        -2680.0,
+        660.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_2556",
+      "label": "R05_West_Holding_1_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -2050.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -2050.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A6FA0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -2050.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2557",
+      "label": "R05_West_Holding_1_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -1870.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -1870.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7030) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -1870.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2558",
+      "label": "R05_West_Holding_1_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -1960.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -1960.0,
+            588.0
+          ],
+          "extent": [
+            4.000000000000022,
+            95.00000000000001,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A70C0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -1960.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2618",
+      "label": "R05_West_Holding_2_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -1330.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -1330.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7150) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -1330.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2619",
+      "label": "R05_West_Holding_2_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -1150.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -1150.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A71E0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -1150.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2620",
+      "label": "R05_West_Holding_2_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1645.0,
+        -1240.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1645.0,
+            -1240.0,
+            588.0
+          ],
+          "extent": [
+            4.000000000000022,
+            95.00000000000001,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7270) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1645.000000, y: -1240.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2676",
+      "label": "R05_East_Holding_1_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -1870.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -1870.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7300) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -1870.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2677",
+      "label": "R05_East_Holding_1_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -2050.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -2050.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7390) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -2050.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2678",
+      "label": "R05_East_Holding_1_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -1960.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -1960.0,
+            588.0
+          ],
+          "extent": [
+            4.000000000000022,
+            95.00000000000001,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7420) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -1960.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2741",
+      "label": "R05_East_Holding_2_Gate_Jamb_-90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -1150.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -1150.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A74B0) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -1150.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2742",
+      "label": "R05_East_Holding_2_Gate_Jamb_90",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -1330.0,
+        475.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -1330.0,
+            475.0
+          ],
+          "extent": [
+            4.000000000000002,
+            5.000000000000003,
+            112.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7540) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -1330.000000, z: 475.000000}, scale3d: {x: 0.100000, y: 0.080000, z: 2.250000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2743",
+      "label": "R05_East_Holding_2_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2495.0,
+        -1240.0,
+        588.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2495.0,
+            -1240.0,
+            588.0
+          ],
+          "extent": [
+            4.000000000000022,
+            95.00000000000001,
+            5.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A75D0) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: 2495.000000, y: -1240.000000, z: 588.000000}, scale3d: {x: 1.900000, y: 0.080000, z: 0.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2867",
+      "label": "R06_Control_Desk_0_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2402.0,
+        1090.0,
+        485.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2402.0,
+            1090.0,
+            485.0
+          ],
+          "extent": [
+            7.000000000000011,
+            41.00000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7660) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2402.000000, y: 1090.000000, z: 485.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2868",
+      "label": "R06_Control_Desk_0_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2393.0,
+        1090.0,
+        486.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2393.0,
+            1090.0,
+            486.0
+          ],
+          "extent": [
+            1.0000000000000082,
+            36.00000000000001,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A76F0) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2393.000000, y: 1090.000000, z: 486.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2873",
+      "label": "R06_Control_Desk_0_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2365.0,
+        1090.0,
+        456.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2365.0,
+            1090.0,
+            456.0
+          ],
+          "extent": [
+            12.50000000000001,
+            32.50000000000001,
+            1.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7780) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2365.000000, y: 1090.000000, z: 456.000000}, scale3d: {x: 0.650000, y: 0.250000, z: 0.030000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_123",
+      "label": "R06_Monitor_Fill_0",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        -2290.0,
+        1090.0,
+        550.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_2879",
+      "label": "R06_Control_Desk_1_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2402.0,
+        1970.0,
+        485.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2402.0,
+            1970.0,
+            485.0
+          ],
+          "extent": [
+            7.000000000000011,
+            41.00000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7810) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2402.000000, y: 1970.000000, z: 485.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2880",
+      "label": "R06_Control_Desk_1_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2393.0,
+        1970.0,
+        486.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2393.0,
+            1970.0,
+            486.0
+          ],
+          "extent": [
+            1.0000000000000082,
+            36.00000000000001,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A78A0) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2393.000000, y: 1970.000000, z: 486.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2885",
+      "label": "R06_Control_Desk_1_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2365.0,
+        1970.0,
+        456.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2365.0,
+            1970.0,
+            456.0
+          ],
+          "extent": [
+            12.50000000000001,
+            32.50000000000001,
+            1.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7930) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2365.000000, y: 1970.000000, z: 456.000000}, scale3d: {x: 0.650000, y: 0.250000, z: 0.030000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_124",
+      "label": "R06_Monitor_Fill_1",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        -2290.0,
+        1970.0,
+        550.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_3111",
+      "label": "R07_Pump_Control_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2800.0,
+        1778.0,
+        305.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            2800.0,
+            1778.0,
+            305.0
+          ],
+          "extent": [
+            41.0,
+            7.000000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A79C0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 2800.000000, y: 1778.000000, z: 305.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3112",
+      "label": "R07_Pump_Control_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2800.0,
+        1787.0,
+        306.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2800.0,
+            1787.0,
+            306.0
+          ],
+          "extent": [
+            36.0,
+            1.0,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7A50) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 2800.000000, y: 1787.000000, z: 306.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3164",
+      "label": "R08_Research_Computer_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -378.0,
+        1900.0,
+        485.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -378.0,
+            1900.0,
+            485.0
+          ],
+          "extent": [
+            7.000000000000011,
+            41.00000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7AE0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -378.000000, y: 1900.000000, z: 485.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3165",
+      "label": "R08_Research_Computer_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -387.0,
+        1900.0,
+        486.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -387.0,
+            1900.0,
+            486.0
+          ],
+          "extent": [
+            1.0000000000000082,
+            36.00000000000001,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7B70) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -387.000000, y: 1900.000000, z: 486.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3225",
+      "label": "R09_Primary_Desk_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3540.0,
+        4248.0,
+        125.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            3540.0,
+            4248.0,
+            125.0
+          ],
+          "extent": [
+            41.0,
+            7.000000000000001,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7C00) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4248.000000, z: 125.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3226",
+      "label": "R09_Primary_Desk_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3540.0,
+        4257.0,
+        126.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            3540.0,
+            4257.0,
+            126.0
+          ],
+          "extent": [
+            36.0,
+            1.0,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7C90) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4257.000000, z: 126.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3231",
+      "label": "R09_Primary_Desk_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3540.0,
+        4285.0,
+        96.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            3540.0,
+            4285.0,
+            96.0
+          ],
+          "extent": [
+            32.5,
+            12.5,
+            1.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7D20) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4285.000000, z: 96.000000}, scale3d: {x: 0.650000, y: 0.250000, z: 0.030000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3235",
+      "label": "R09_Records_Desk_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3900.0,
+        4822.0,
+        125.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            3900.0,
+            4822.0,
+            125.0
+          ],
+          "extent": [
+            40.99999999999998,
+            7.0000000000000036,
+            27.500000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7DB0) {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4822.000000, z: 125.000000}, scale3d: {x: 0.820000, y: 0.140000, z: 0.550000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3236",
+      "label": "R09_Records_Desk_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3900.0,
+        4813.0,
+        126.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            3900.0,
+            4813.0,
+            126.0
+          ],
+          "extent": [
+            35.99999999999998,
+            1.000000000000004,
+            21.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7E40) {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4813.000000, z: 126.000000}, scale3d: {x: 0.720000, y: 0.020000, z: 0.430000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3241",
+      "label": "R09_Records_Desk_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3900.0,
+        4785.0,
+        96.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            3900.0,
+            4785.0,
+            96.0
+          ],
+          "extent": [
+            32.499999999999986,
+            12.499999999999998,
+            1.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7ED0) {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4785.000000, z: 96.000000}, scale3d: {x: 0.650000, y: 0.250000, z: 0.030000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3318",
+      "label": "R09_Desk_Lamp_Base",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3610.0,
+        4270.0,
+        96.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/StarterContent/Shapes/Shape_Cylinder.Shape_Cylinder",
+          "origin": [
+            3610.0,
+            4270.0,
+            98.0
+          ],
+          "extent": [
+            12.0,
+            12.0,
+            2.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7ED0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3610.000000, y: 4270.000000, z: 96.000000}, scale3d: {x: 0.240000, y: 0.240000, z: 0.040000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3319",
+      "label": "R09_Desk_Lamp_Stem",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3610.0,
+        4270.0,
+        100.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/StarterContent/Shapes/Shape_Cylinder.Shape_Cylinder",
+          "origin": [
+            3610.0,
+            4270.0,
+            117.5
+          ],
+          "extent": [
+            1.5,
+            1.5,
+            17.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7ED0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3610.000000, y: 4270.000000, z: 100.000000}, scale3d: {x: 0.030000, y: 0.030000, z: 0.350000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3320",
+      "label": "R09_Desk_Lamp_Shade",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3610.0,
+        4270.0,
+        132.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/StarterContent/Shapes/Shape_Cylinder.Shape_Cylinder",
+          "origin": [
+            3610.0,
+            4270.0,
+            139.5
+          ],
+          "extent": [
+            12.0,
+            12.0,
+            7.5
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7ED0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3610.000000, y: 4270.000000, z: 132.000000}, scale3d: {x: 0.240000, y: 0.240000, z: 0.150000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3321",
+      "label": "R09_Desk_Lamp_Diffuser",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3610.0,
+        4270.0,
+        130.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/StarterContent/Shapes/Shape_Cylinder.Shape_Cylinder",
+          "origin": [
+            3610.0,
+            4270.0,
+            131.0
+          ],
+          "extent": [
+            9.5,
+            9.5,
+            1.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7ED0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3610.000000, y: 4270.000000, z: 130.000000}, scale3d: {x: 0.190000, y: 0.190000, z: 0.020000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_131",
+      "label": "R09_Warm_Desk_Light",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        3610.0,
+        4270.0,
+        145.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_3465",
+      "label": "R10_Writing_Desk",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2850.0,
+        5110.0,
+        78.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2850.0,
+            5110.0,
+            78.0
+          ],
+          "extent": [
+            85.0,
+            37.5,
+            4.0
+          ],
+          "transform": "<Struct 'Transform' (0x00000238367A7F60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2850.000000, y: 5110.000000, z: 78.000000}, scale3d: {x: 1.700000, y: 0.750000, z: 0.080000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3466",
+      "label": "R10_Desk_Leg_-65",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2915.0,
+        5110.0,
+        37.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2915.0,
+            5110.0,
+            37.0
+          ],
+          "extent": [
+            7.000000000000001,
+            30.0,
+            37.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C060) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2915.000000, y: 5110.000000, z: 37.000000}, scale3d: {x: 0.140000, y: 0.600000, z: 0.740000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3467",
+      "label": "R10_Desk_Leg_65",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2785.0,
+        5110.0,
+        37.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2785.0,
+            5110.0,
+            37.0
+          ],
+          "extent": [
+            7.000000000000001,
+            30.0,
+            37.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C0F0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2785.000000, y: 5110.000000, z: 37.000000}, scale3d: {x: 0.140000, y: 0.600000, z: 0.740000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_132",
+      "label": "R10_Staff_Desk_Lamp",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        -2850.0,
+        5110.0,
+        160.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_3644",
+      "label": "R12_Medical_Monitor_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1660.0,
+        6200.0,
+        292.7
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1660.0,
+            6200.0,
+            292.7
+          ],
+          "extent": [
+            37.5,
+            9.0,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C180) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1660.000000, y: 6200.000000, z: 292.700000}, scale3d: {x: 0.750000, y: 0.180000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3645",
+      "label": "R12_Medical_Monitor_Display_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1660.0,
+        6189.0,
+        292.7
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -1660.0,
+            6189.0,
+            292.7
+          ],
+          "extent": [
+            32.5,
+            1.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C210) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1660.000000, y: 6189.000000, z: 292.700000}, scale3d: {x: 0.650000, y: 0.020000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3664",
+      "label": "R12_Medical_Monitor_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1420.0,
+        7050.0,
+        292.7
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1420.0,
+            7050.0,
+            292.7
+          ],
+          "extent": [
+            37.5,
+            9.0,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C2A0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1420.000000, y: 7050.000000, z: 292.700000}, scale3d: {x: 0.750000, y: 0.180000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3665",
+      "label": "R12_Medical_Monitor_Display_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1420.0,
+        7039.0,
+        292.7
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -1420.0,
+            7039.0,
+            292.7
+          ],
+          "extent": [
+            32.5,
+            1.0,
+            20.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C330) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1420.000000, y: 7039.000000, z: 292.700000}, scale3d: {x: 0.650000, y: 0.020000, z: 0.400000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3674",
+      "label": "R12_Privacy_Screen_Post_6440",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6440.0,
+        285.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6440.0,
+            285.0
+          ],
+          "extent": [
+            4.0,
+            4.0,
+            105.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C3C0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6440.000000, z: 285.000000}, scale3d: {x: 0.080000, y: 0.080000, z: 2.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3675",
+      "label": "R12_Privacy_Screen_Foot_6440",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6440.0,
+        184.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6440.0,
+            184.0
+          ],
+          "extent": [
+            32.5,
+            7.000000000000001,
+            4.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C450) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6440.000000, z: 184.000000}, scale3d: {x: 0.650000, y: 0.140000, z: 0.080000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3676",
+      "label": "R12_Privacy_Screen_Post_6800",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6800.0,
+        285.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6800.0,
+            285.0
+          ],
+          "extent": [
+            4.0,
+            4.0,
+            105.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C4E0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6800.000000, z: 285.000000}, scale3d: {x: 0.080000, y: 0.080000, z: 2.100000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3677",
+      "label": "R12_Privacy_Screen_Foot_6800",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6800.0,
+        184.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6800.0,
+            184.0
+          ],
+          "extent": [
+            32.5,
+            7.000000000000001,
+            4.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C570) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6800.000000, z: 184.000000}, scale3d: {x: 0.650000, y: 0.140000, z: 0.080000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3678",
+      "label": "R12_Privacy_Screen_Fabric",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6620.0,
+        298.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6620.0,
+            298.0
+          ],
+          "extent": [
+            2.0,
+            175.0,
+            85.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C600) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6620.000000, z: 298.000000}, scale3d: {x: 0.040000, y: 3.500000, z: 1.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3679",
+      "label": "R12_Screen_Rail_6420",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6420.0,
+        382.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6420.0,
+            382.0
+          ],
+          "extent": [
+            3.0,
+            15.0,
+            3.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C690) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6420.000000, z: 382.000000}, scale3d: {x: 0.060000, y: 0.300000, z: 0.060000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3680",
+      "label": "R12_Screen_Rail_6800",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2700.0,
+        6800.0,
+        382.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -2700.0,
+            6800.0,
+            382.0
+          ],
+          "extent": [
+            3.0,
+            15.0,
+            3.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C720) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2700.000000, y: 6800.000000, z: 382.000000}, scale3d: {x: 0.060000, y: 0.300000, z: 0.060000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4181",
+      "label": "R17_NW_Monitor_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -525.0,
+        4930.0,
+        180.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -525.0,
+            4930.0,
+            180.0
+          ],
+          "extent": [
+            32.5,
+            10.0,
+            42.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C7B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -525.000000, y: 4930.000000, z: 180.000000}, scale3d: {x: 0.650000, y: 0.200000, z: 0.850000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4182",
+      "label": "R17_NW_Monitor_Display",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -525.0,
+        4942.0,
+        190.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -525.0,
+            4942.0,
+            190.0
+          ],
+          "extent": [
+            26.0,
+            1.0,
+            22.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C840) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -525.000000, y: 4942.000000, z: 190.000000}, scale3d: {x: 0.520000, y: 0.020000, z: 0.450000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4199",
+      "label": "R17_NE_Monitor_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        135.0,
+        4930.0,
+        180.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            135.0,
+            4930.0,
+            180.0
+          ],
+          "extent": [
+            32.5,
+            10.0,
+            42.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C8D0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 135.000000, y: 4930.000000, z: 180.000000}, scale3d: {x: 0.650000, y: 0.200000, z: 0.850000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4200",
+      "label": "R17_NE_Monitor_Display",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        135.0,
+        4942.0,
+        190.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            135.0,
+            4942.0,
+            190.0
+          ],
+          "extent": [
+            26.0,
+            1.0,
+            22.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C960) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 135.000000, y: 4942.000000, z: 190.000000}, scale3d: {x: 0.520000, y: 0.020000, z: 0.450000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4217",
+      "label": "R17_SW_Monitor_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -525.0,
+        5330.0,
+        180.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -525.0,
+            5330.0,
+            180.0
+          ],
+          "extent": [
+            32.5,
+            10.0,
+            42.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692C9F0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -525.000000, y: 5330.000000, z: 180.000000}, scale3d: {x: 0.650000, y: 0.200000, z: 0.850000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4218",
+      "label": "R17_SW_Monitor_Display",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -525.0,
+        5318.0,
+        190.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            -525.0,
+            5318.0,
+            190.0
+          ],
+          "extent": [
+            26.0,
+            1.0,
+            22.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CA80) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -525.000000, y: 5318.000000, z: 190.000000}, scale3d: {x: 0.520000, y: 0.020000, z: 0.450000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4235",
+      "label": "R17_SE_Monitor_Back",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        135.0,
+        5330.0,
+        180.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            135.0,
+            5330.0,
+            180.0
+          ],
+          "extent": [
+            32.5,
+            10.0,
+            42.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CB10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 135.000000, y: 5330.000000, z: 180.000000}, scale3d: {x: 0.650000, y: 0.200000, z: 0.850000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4236",
+      "label": "R17_SE_Monitor_Display",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        135.0,
+        5318.0,
+        190.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            135.0,
+            5318.0,
+            190.0
+          ],
+          "extent": [
+            26.0,
+            1.0,
+            22.5
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CBA0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 135.000000, y: 5318.000000, z: 190.000000}, scale3d: {x: 0.520000, y: 0.020000, z: 0.450000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4249",
+      "label": "R18_Gate_Reinforced_Wing_385",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        385.0,
+        7470.0,
+        250.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            385.0,
+            7470.0,
+            250.0
+          ],
+          "extent": [
+            565.0,
+            20.0,
+            250.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CC30) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 385.000000, y: 7470.000000, z: 250.000000}, scale3d: {x: 11.300000, y: 0.400000, z: 5.000000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4250",
+      "label": "R18_Gate_Reinforced_Wing_1835",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1835.0,
+        7470.0,
+        250.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1835.0,
+            7470.0,
+            250.0
+          ],
+          "extent": [
+            565.0,
+            20.0,
+            250.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CCC0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1835.000000, y: 7470.000000, z: 250.000000}, scale3d: {x: 11.300000, y: 0.400000, z: 5.000000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4251",
+      "label": "R18_Gate_Header",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1110.0,
+        7470.0,
+        410.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1110.0,
+            7470.0,
+            410.0
+          ],
+          "extent": [
+            160.0,
+            20.0,
+            90.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CD50) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 7470.000000, z: 410.000000}, scale3d: {x: 3.200000, y: 0.400000, z: 1.800000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4259",
+      "label": "R18_Gate_Light_Housing_675",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        675.0,
+        7352.0,
+        355.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            675.0,
+            7352.0,
+            355.0
+          ],
+          "extent": [
+            22.5,
+            9.0,
+            35.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CDE0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 675.000000, y: 7352.000000, z: 355.000000}, scale3d: {x: 0.450000, y: 0.180000, z: 0.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4260",
+      "label": "R18_Gate_Emergency_Lens_675",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        675.0,
+        7340.0,
+        355.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            675.0,
+            7340.0,
+            355.0
+          ],
+          "extent": [
+            16.0,
+            1.5,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CE70) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 675.000000, y: 7340.000000, z: 355.000000}, scale3d: {x: 0.320000, y: 0.030000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_150",
+      "label": "R18_Gate_Emergency_Fill_675",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        675.0,
+        7310.0,
+        335.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_4268",
+      "label": "R18_Gate_Light_Housing_1545",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1545.0,
+        7352.0,
+        355.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            1545.0,
+            7352.0,
+            355.0
+          ],
+          "extent": [
+            22.5,
+            9.0,
+            35.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CF00) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1545.000000, y: 7352.000000, z: 355.000000}, scale3d: {x: 0.450000, y: 0.180000, z: 0.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4269",
+      "label": "R18_Gate_Emergency_Lens_1545",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1545.0,
+        7340.0,
+        355.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            1545.0,
+            7340.0,
+            355.0
+          ],
+          "extent": [
+            16.0,
+            1.5,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692CF90) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1545.000000, y: 7340.000000, z: 355.000000}, scale3d: {x: 0.320000, y: 0.030000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "PointLight_151",
+      "label": "R18_Gate_Emergency_Fill_1545",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        1545.0,
+        7310.0,
+        335.0
+      ],
+      "components": []
+    },
+    {
+      "name": "TextRenderActor_102",
+      "label": "R18_Gate_Main_Sign",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1110.0,
+        7447.0,
+        435.0
+      ],
+      "components": []
+    },
+    {
+      "name": "TextRenderActor_103",
+      "label": "R18_Gate_Warning",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1110.0,
+        7446.0,
+        370.0
+      ],
+      "components": []
+    },
+    {
+      "name": "TextRenderActor_104",
+      "label": "R18_Gate_Reverse_Sign",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1110.0,
+        7495.0,
+        430.0
+      ],
+      "components": []
+    },
+    {
+      "name": "StaticMeshActor_4304",
+      "label": "R18_Access_Control_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        2346.0,
+        6580.0,
+        205.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Playable_Modeling_Box.SM_Playable_Modeling_Box",
+          "origin": [
+            2346.0,
+            6580.0,
+            205.0
+          ],
+          "extent": [
+            1.5,
+            55.00000000000001,
+            45.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D020) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 2346.000000, y: 6580.000000, z: 205.000000}, scale3d: {x: 0.030000, y: 1.100000, z: 0.900000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5379",
+      "label": "R06_Ref_East_Monitor_Stand_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1450.0,
+        1050.0,
+        481.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1450.0,
+            1050.0,
+            481.0
+          ],
+          "extent": [
+            6.0,
+            10.0,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D0B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1450.000000, y: 1050.000000, z: 481.000000}, scale3d: {x: 0.120000, y: 0.200000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5380",
+      "label": "R06_Ref_East_Monitor_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1440.0,
+        1050.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1440.0,
+            1050.0,
+            518.0
+          ],
+          "extent": [
+            6.0,
+            57.49999999999999,
+            35.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D140) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1440.000000, y: 1050.000000, z: 518.000000}, scale3d: {x: 0.120000, y: 1.150000, z: 0.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5381",
+      "label": "R06_Ref_East_Screen_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1447.0,
+        1050.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1447.0,
+            1050.0,
+            518.0
+          ],
+          "extent": [
+            0.5,
+            51.50000000000006,
+            29.000000000000096
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D1D0) {rotation: {x: -1.000000, y: -0.000000, z: 0.000000, w: 0.000000}, translation: {x: -1447.000000, y: 1050.000000, z: 518.000000}, scale3d: {x: 0.010000, y: 1.030000, z: 0.580000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5383",
+      "label": "R06_Ref_East_Monitor_Stand_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1450.0,
+        1230.0,
+        481.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1450.0,
+            1230.0,
+            481.0
+          ],
+          "extent": [
+            6.0,
+            10.0,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D260) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1450.000000, y: 1230.000000, z: 481.000000}, scale3d: {x: 0.120000, y: 0.200000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5384",
+      "label": "R06_Ref_East_Monitor_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1440.0,
+        1230.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1440.0,
+            1230.0,
+            518.0
+          ],
+          "extent": [
+            6.0,
+            57.49999999999999,
+            35.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D2F0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1440.000000, y: 1230.000000, z: 518.000000}, scale3d: {x: 0.120000, y: 1.150000, z: 0.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5385",
+      "label": "R06_Ref_East_Screen_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1447.0,
+        1230.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1447.0,
+            1230.0,
+            518.0
+          ],
+          "extent": [
+            0.5,
+            51.5,
+            28.999999999999996
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D380) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1447.000000, y: 1230.000000, z: 518.000000}, scale3d: {x: 0.010000, y: 1.030000, z: 0.580000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5387",
+      "label": "R06_Ref_East_Monitor_Stand_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1450.0,
+        1870.0,
+        481.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1450.0,
+            1870.0,
+            481.0
+          ],
+          "extent": [
+            6.0,
+            10.0,
+            25.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D410) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1450.000000, y: 1870.000000, z: 481.000000}, scale3d: {x: 0.120000, y: 0.200000, z: 0.500000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5388",
+      "label": "R06_Ref_East_Monitor_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1440.0,
+        1870.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1440.0,
+            1870.0,
+            518.0
+          ],
+          "extent": [
+            6.0,
+            57.49999999999999,
+            35.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D4A0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1440.000000, y: 1870.000000, z: 518.000000}, scale3d: {x: 0.120000, y: 1.150000, z: 0.700000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5389",
+      "label": "R06_Ref_East_Screen_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -1447.0,
+        1870.0,
+        518.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -1447.0,
+            1870.0,
+            518.0
+          ],
+          "extent": [
+            0.5,
+            51.5,
+            28.999999999999996
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D530) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1447.000000, y: 1870.000000, z: 518.000000}, scale3d: {x: 0.010000, y: 1.030000, z: 0.580000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5393",
+      "label": "R03_Ref_Desk_Right_Pedestal_StaticMeshActor_2395",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2340.0,
+        -720.0,
+        403.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2340.0,
+            -720.0,
+            403.0
+          ],
+          "extent": [
+            23.8,
+            35.0,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D5C0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2340.000000, y: -720.000000, z: 403.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5394",
+      "label": "R06_Ref_Desk_Right_Pedestal_StaticMeshActor_2865",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2390.0,
+        1030.0,
+        403.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2390.0,
+            1030.0,
+            403.0
+          ],
+          "extent": [
+            35.00000000000001,
+            23.800000000000015,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D650) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1030.000000, z: 403.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5395",
+      "label": "R06_Ref_Desk_Right_Pedestal_StaticMeshActor_2877",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2390.0,
+        1910.0,
+        403.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -2390.0,
+            1910.0,
+            403.0
+          ],
+          "extent": [
+            35.00000000000001,
+            23.800000000000015,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D6E0) {rotation: {x: -0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1910.000000, z: 403.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5396",
+      "label": "R08_Ref_Desk_Right_Pedestal_StaticMeshActor_3162",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -390.0,
+        1960.0,
+        403.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            -390.0,
+            1960.0,
+            403.0
+          ],
+          "extent": [
+            35.00000000000001,
+            23.800000000000015,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D770) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -390.000000, y: 1960.000000, z: 403.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5397",
+      "label": "R09_Ref_Desk_Right_Pedestal_StaticMeshActor_3223",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3600.0,
+        4260.0,
+        43.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            3600.0,
+            4260.0,
+            43.0
+          ],
+          "extent": [
+            23.8,
+            35.0,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D800) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3600.000000, y: 4260.000000, z: 43.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5398",
+      "label": "R09_Ref_Desk_Right_Pedestal_StaticMeshActor_3233",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3840.0,
+        4810.0,
+        43.0
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            3840.0,
+            4810.0,
+            43.0
+          ],
+          "extent": [
+            23.799999999999994,
+            34.99999999999998,
+            43.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3840.000000, y: 4810.000000, z: 43.000000}, scale3d: {x: 0.476000, y: 0.700000, z: 0.860000}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2872",
+      "label": "R09_Primary_Desk_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3540.0,
+        4440.822731876373,
+        7.2479248061085855e-06
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "origin": [
+            3540.0,
+            4440.822731876373,
+            54.79165878295898
+          ],
+          "extent": [
+            39.02405929565429,
+            38.42820014953622,
+            54.79165153503418
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: -0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3540.000000, y: 4440.822732, z: 0.000007}, scale3d: {x: 1.379299, y: 1.138184, z: 1.089259}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2881",
+      "label": "R09_Records_Desk_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        3900.0,
+        4629.177268123627,
+        7.2479248061085855e-06
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "origin": [
+            3900.0,
+            4629.177268123627,
+            54.79165878295898
+          ],
+          "extent": [
+            39.0240592956543,
+            38.428200149536224,
+            54.79165153503418
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3900.000000, y: 4629.177268, z: 0.000007}, scale3d: {x: 1.379299, y: 1.138184, z: 1.089259}}>"
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4210",
+      "label": "R10_Desk_Chair_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -2850.0,
+        4929.177268123627,
+        7.2479248061085855e-06
+      ],
+      "components": [
+        {
+          "name": "StaticMeshComponent0",
+          "mesh": "/Game/Art/PolyHaven/SchoolChair_01/SM_SchoolChair_01.SM_SchoolChair_01",
+          "origin": [
+            -2850.0,
+            4929.177268123627,
+            54.79165878295898
+          ],
+          "extent": [
+            39.0240592956543,
+            38.428200149536224,
+            54.79165153503418
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2850.000000, y: 4929.177268, z: 0.000007}, scale3d: {x: 1.379299, y: 1.138184, z: 1.089259}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_Door_C_7",
+      "label": "R18_Lower_Exit_Gate",
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "location": [
+        1110.0,
+        7470.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+          "origin": [
+            1110.0,
+            7470.0,
+            164.7960000000894
+          ],
+          "extent": [
+            181.33333333333337,
+            9.000000000000044,
+            164.80399999991062
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: 0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1110.000000, y: 7470.000000, z: 0.000000}, scale3d: {x: 1.500000, y: 3.555556, z: 1.600000}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Industrial_Exit_Grille_Door.SM_SM_Industrial_Exit_Grille_Door",
+          "origin": [
+            1109.9955555556548,
+            7478.75,
+            159.9971428572067
+          ],
+          "extent": [
+            160.00444444434513,
+            19.75000000000004,
+            160.00285714279326
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D890) {rotation: {x: 0.000000, y: 0.000000, z: 0.707107, w: 0.707107}, translation: {x: 950.000000, y: 7470.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.777778, z: 1.142857}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            1110.0,
+            7446.0,
+            355.0
+          ],
+          "extent": [
+            25.000000000000007,
+            6.000000000000006,
+            6.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D920) {rotation: {x: 0.000000, y: 0.000000, z: 0.707107, w: 0.707107}, translation: {x: 1110.000000, y: 7446.000000, z: 355.000000}, scale3d: {x: 0.120000, y: 0.500000, z: 0.120000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_Door_C_1",
+      "label": "Facility_Door_Workshop_Exit",
+      "class": "/Game/Blueprints/Doors/BP_Door.BP_Door_C",
+      "location": [
+        1110.0,
+        6930.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Security_Door_Frame.SM_SM_Facility_Security_Door_Frame",
+          "origin": [
+            1110.0,
+            6930.0,
+            144.19650000007823
+          ],
+          "extent": [
+            9.0,
+            136.0,
+            144.20349999992175
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D920) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 6930.000000, z: 0.000000}, scale3d: {x: 1.500000, y: 2.666667, z: 1.400000}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_SM_Facility_Solid_Security_Door.SM_SM_Facility_Solid_Security_Door",
+          "origin": [
+            1110.0,
+            6930.666666666667,
+            139.9965000000782
+          ],
+          "extent": [
+            13.979999542236328,
+            120.66666666666666,
+            140.00349999992176
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D920) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1110.000000, y: 7050.000000, z: 0.000000}, scale3d: {x: 1.500000, y: 2.666667, z: 1.400000}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Game/Maps/Underground_City_Geometry/SM_Equipment_Bevel_Box.SM_Equipment_Bevel_Box",
+          "origin": [
+            1134.0,
+            6930.0,
+            320.0
+          ],
+          "extent": [
+            6.0,
+            25.0,
+            6.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692D9B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1134.000000, y: 6930.000000, z: 320.000000}, scale3d: {x: 0.120000, y: 0.500000, z: 0.120000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_0",
+      "label": "R02_Chemical_Cabinet_0_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        650.0,
+        -6370.0,
+        900.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            650.0,
+            -6370.902776980596,
+            1010.0
+          ],
+          "extent": [
+            75.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DA40) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 650.000000, y: -6370.000000, z: 900.000000}, scale3d: {x: 2.884614, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            653.1442105685554,
+            -6341.412037887364,
+            1018.8039132968966
+          ],
+          "extent": [
+            69.49037372572661,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DAD0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 650.000000, y: -6370.000000, z: 900.000000}, scale3d: {x: 2.884614, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            650.0,
+            -6370.0,
+            1139.240348815918
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DAD0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 650.000000, y: -6370.000000, z: 1139.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_1",
+      "label": "R02_Chemical_Cabinet_1_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        1620.0,
+        -6370.0,
+        900.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            1620.0,
+            -6370.902776980596,
+            1010.0
+          ],
+          "extent": [
+            75.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DB60) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1620.000000, y: -6370.000000, z: 900.000000}, scale3d: {x: 2.884614, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            1623.1442105685555,
+            -6341.412037887364,
+            1018.8039132968966
+          ],
+          "extent": [
+            69.49037372572661,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DBF0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1620.000000, y: -6370.000000, z: 900.000000}, scale3d: {x: 2.884614, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            1620.0,
+            -6370.0,
+            1139.240348815918
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DBF0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 1620.000000, y: -6370.000000, z: 1139.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_15",
+      "label": "R13_Electrical_Cabinet_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        600.0,
+        4670.0,
+        -1.4210854715202004e-14
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            600.0,
+            4669.097223019404,
+            110.0
+          ],
+          "extent": [
+            80.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DC80) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 600.000000, y: 4670.000000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            603.3538246064592,
+            4698.587962112636,
+            118.80391329689657
+          ],
+          "extent": [
+            74.12306530744172,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DD10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 600.000000, y: 4670.000000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            600.0,
+            4670.0,
+            239.24034881591797
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DD10) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 600.000000, y: 4670.000000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_2",
+      "label": "R03_Supply_Cabinet_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        -582.6055603027344,
+        -508.1856460571289,
+        360.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            -581.7027833221381,
+            -508.18564605712896,
+            470.0
+          ],
+          "extent": [
+            31.597223019404453,
+            95.00000000000028,
+            110.00000000000006
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DDA0) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -582.605560, y: -508.185646, z: 360.000000}, scale3d: {x: 3.653845, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            -611.1935224153704,
+            -504.2029793369585,
+            478.80391329689655
+          ],
+          "extent": [
+            3.912037887364649,
+            88.0211400525871,
+            89.34839410562236
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DE30) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -582.605560, y: -508.185646, z: 360.000000}, scale3d: {x: 3.653845, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            -582.6055603027344,
+            -508.185646057129,
+            599.240348815918
+          ],
+          "extent": [
+            8.00000000000006,
+            8.000000000000064,
+            8.000000000000004
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DE30) {rotation: {x: 0.000000, y: -0.000000, z: 0.707107, w: 0.707107}, translation: {x: -582.605560, y: -508.185646, z: 599.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_6",
+      "label": "R08_Chemical_Cabinet_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        -1160.0,
+        752.7,
+        360.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            -1160.0,
+            751.7972230194038,
+            470.0
+          ],
+          "extent": [
+            90.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DEC0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1160.000000, y: 752.700000, z: 360.000000}, scale3d: {x: 3.461537, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            -1156.2269473177334,
+            781.287962112636,
+            478.80391329689655
+          ],
+          "extent": [
+            83.38844847087195,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DF50) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1160.000000, y: 752.700000, z: 360.000000}, scale3d: {x: 3.461537, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            -1160.0,
+            752.7,
+            599.240348815918
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DF50) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -1160.000000, y: 752.700000, z: 599.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_7",
+      "label": "R09_Filing_Cabinet_A_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        3080.0,
+        4082.7,
+        -1.4210854715202004e-14
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            3080.0,
+            4081.7972230194036,
+            110.0
+          ],
+          "extent": [
+            80.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692DFE0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3080.000000, y: 4082.700000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            3083.353824606459,
+            4111.287962112636,
+            118.80391329689657
+          ],
+          "extent": [
+            74.12306530744172,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E070) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3080.000000, y: 4082.700000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            3080.0,
+            4082.7,
+            239.24034881591797
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E070) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3080.000000, y: 4082.700000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_8",
+      "label": "R09_Filing_Cabinet_B_Body_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        3260.0,
+        4082.7,
+        -1.4210854715202004e-14
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_body.SM_utility_box_01_body",
+          "origin": [
+            3260.0,
+            4081.7972230194036,
+            110.0
+          ],
+          "extent": [
+            80.0,
+            31.597223019403742,
+            110.00000000000001
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E100) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3260.000000, y: 4082.700000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/utility_box_01/SM_utility_box_01_moving.SM_utility_box_01_moving",
+          "origin": [
+            3263.353824606459,
+            4111.287962112636,
+            118.80391329689657
+          ],
+          "extent": [
+            74.12306530744172,
+            3.9120378873639914,
+            89.34839410562233
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E190) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3260.000000, y: 4082.700000, z: -0.000000}, scale3d: {x: 3.076922, y: 1.504630, z: 1.963701}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            3260.0,
+            4082.7,
+            239.24034881591797
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E190) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3260.000000, y: 4082.700000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_83",
+      "label": "R03_Monitoring_Station_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        -2400.0,
+        -720.0,
+        360.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+          "origin": [
+            -2400.0,
+            -721.3519327577379,
+            407.0
+          ],
+          "extent": [
+            92.5,
+            41.14806724226212,
+            47.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E220) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -720.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving",
+          "origin": [
+            -2399.9469687583232,
+            -712.6428815712076,
+            415.74850514729815
+          ],
+          "extent": [
+            85.47244833623162,
+            35.14288157120757,
+            29.270409163217696
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E2B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -720.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            -2400.0,
+            -720.0,
+            599.240348815918
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E2B0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -2400.000000, y: -720.000000, z: 599.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_84",
+      "label": "R06_Control_Desk_0_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        -2390.0,
+        1090.0,
+        360.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+          "origin": [
+            -2391.351932757738,
+            1090.0,
+            407.0
+          ],
+          "extent": [
+            41.14806724226215,
+            92.50000000000004,
+            47.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E340) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1090.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving",
+          "origin": [
+            -2382.6428815712075,
+            1089.9469687583232,
+            415.74850514729815
+          ],
+          "extent": [
+            35.142881571207596,
+            85.47244833623165,
+            29.270409163217696
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E3D0) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1090.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            -2390.0,
+            1090.0,
+            599.240348815918
+          ],
+          "extent": [
+            8.000000000000005,
+            8.000000000000005,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E3D0) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1090.000000, z: 599.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_85",
+      "label": "R06_Control_Desk_1_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        -2390.0,
+        1970.0,
+        360.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+          "origin": [
+            -2391.351932757738,
+            1970.0,
+            407.0
+          ],
+          "extent": [
+            41.14806724226215,
+            92.50000000000004,
+            47.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E460) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1970.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving",
+          "origin": [
+            -2382.6428815712075,
+            1969.9469687583232,
+            415.74850514729815
+          ],
+          "extent": [
+            35.142881571207596,
+            85.47244833623165,
+            29.270409163217696
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E4F0) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1970.000000, z: 360.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            -2390.0,
+            1970.0,
+            599.240348815918
+          ],
+          "extent": [
+            8.000000000000005,
+            8.000000000000005,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E4F0) {rotation: {x: 0.000000, y: 0.000000, z: -0.707107, w: 0.707107}, translation: {x: -2390.000000, y: 1970.000000, z: 599.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_90",
+      "label": "R09_Primary_Desk_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        3540.0,
+        4260.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+          "origin": [
+            3540.0,
+            4258.648067242262,
+            47.0
+          ],
+          "extent": [
+            92.5,
+            41.14806724226212,
+            47.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E580) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4260.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving",
+          "origin": [
+            3540.0530312416768,
+            4267.357118428792,
+            55.748505147298175
+          ],
+          "extent": [
+            85.47244833623162,
+            35.14288157120757,
+            29.270409163217696
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E610) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4260.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            3540.0,
+            4260.0,
+            239.24034881591797
+          ],
+          "extent": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E610) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 3540.000000, y: 4260.000000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_91",
+      "label": "R09_Records_Desk_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        3900.0,
+        4810.0,
+        0.0
+      ],
+      "components": [
+        {
+          "name": "DoorFrame",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_body.SM_metal_office_desk_body",
+          "origin": [
+            3900.0,
+            4811.351932757738,
+            47.0
+          ],
+          "extent": [
+            92.49999999999996,
+            41.148067242262115,
+            47.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E6A0) {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4810.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": "DoorMesh",
+          "mesh": "/Game/Art/PolyHaven/metal_office_desk/SM_metal_office_desk_moving.SM_metal_office_desk_moving",
+          "origin": [
+            3899.9469687583232,
+            4802.642881571208,
+            55.748505147298175
+          ],
+          "extent": [
+            85.47244833623158,
+            35.14288157120755,
+            29.270409163217696
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E730) {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4810.000000, z: 0.000000}, scale3d: {x: 0.925000, y: 0.897369, z: 1.193651}}>"
+        },
+        {
+          "name": " DoorIndicatorMesh",
+          "mesh": "/Engine/EditorMeshes/ArcadeEditorSphere.ArcadeEditorSphere",
+          "origin": [
+            3900.0,
+            4810.0,
+            239.24034881591797
+          ],
+          "extent": [
+            7.999999999999998,
+            7.999999999999998,
+            8.0
+          ],
+          "transform": "<Struct 'Transform' (0x000002383692E730) {rotation: {x: 0.000000, y: 0.000000, z: 1.000000, w: 0.000000}, translation: {x: 3900.000000, y: 4810.000000, z: 239.240349}, scale3d: {x: 0.050000, y: 0.050000, z: 0.050000}}>"
+        }
+      ]
+    }
+  ],
+  "world": "/Game/Maps/Underground_city_lvl.Underground_city_lvl"
+}

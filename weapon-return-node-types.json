@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":[\"Utilities|Casting|CastToReturnResultsTerminal\",\"Utilities|Casting|CastToReturnResultsTerminalClass\",\"Utilities|Casting|CastToRigVMFunctionReturnNode\",\"Utilities|Casting|CastToRigVMFunctionReturnNodeClass\",\"Game|ReturntoMainMenuHost\",\"Class|PrimitiveComponent|GetReturnMaterialonMove\",\"Class|PrimitiveComponent|SetReturnMaterialonMove\",\"ListView|SetReturnFocustoSelection\",\"Class|ListView|GetReturnFocustoSelection\",\"Utilities|Enum|BytetoEnumEAppReturnType\",\"Utilities|Enum|BytetoEnumETextureAssetActionsBlueprintReturn\",\"Utilities|Enum|LiteralenumEAppReturnType\",\"Utilities|Enum|LiteralenumETextureAssetActionsBlueprintReturn\",\"Utilities|Enum|ForEachEAppReturnType\",\"Utilities|Enum|ForEachETextureAssetActionsBlueprintReturn\",\"Utilities|Enum|GetnumberofentriesinEAppReturnType\",\"Utilities|Enum|GetnumberofentriesinETextureAssetActionsBlueprintReturn\",\"Utilities|FlowControl|Switch|SwitchonEAppReturnType\",\"Utilities|FlowControl|Switch|SwitchonETextureAssetActionsBlueprintReturn\",\"|AddReturnNode...\",\"DynamicMesh|ReturnMesh\",\"DynamicMesh|ReturnAllMeshes\",\"Variables|Default|GetReturningtoPatrol\",\"Variables|Default|SetReturningtoPatrol\",\"AddComponent|Field|AddReturnResultsTerminal\"]}"
+      }
+    ]
+  }
+}

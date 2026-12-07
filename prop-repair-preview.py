@@ -1,0 +1,4 @@
+import unreal,json
+R='C:/Users/vk285/Documents/New folder/';s=unreal.get_editor_subsystem(unreal.EditorActorSubsystem);aa=s.get_all_level_actors();by={a.get_actor_label():a for a in aa};a=by['R09_Filing_Cabinet_A_Body_Interactive'];pivot=next(c for c in a.get_components_by_class(unreal.SceneComponent) if c.get_name()=='DoorPivot');pivot.set_relative_rotation(unreal.Rotator(yaw=a.get_editor_property('StorageAngle')),False,True)
+unreal.EditorLevelLibrary.editor_set_game_view(True)
+json.dump({'cabinet':a.get_actor_label(),'position':list(a.get_actor_location().to_tuple()),'angle':a.get_editor_property('StorageAngle'),'player_sweep_doc':unreal.Actor.set_actor_location.__doc__,'capsule_trace_doc':unreal.SystemLibrary.capsule_trace_single.__doc__},open(R+'prop-repair-preview.json','w'),indent=2)

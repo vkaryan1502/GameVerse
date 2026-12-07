@@ -1,0 +1,89 @@
+{
+  "functions": {
+    "WorldAlignedTexture": {
+      "path": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture.WorldAlignedTexture",
+      "inputs": [
+        "TextureObject",
+        "TextureSize",
+        "WorldPosition",
+        "Export Float 4",
+        "World Space Normal",
+        "ProjectionTransitionContrast"
+      ]
+    },
+    "WorldAlignedNormal": {
+      "path": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal.WorldAlignedNormal",
+      "inputs": [
+        "TextureObject",
+        "TextureSize",
+        "WorldSpace",
+        "Normal",
+        "ProjectionTransitionContrast",
+        "WorldPosition",
+        "Use High Quality Normals"
+      ]
+    }
+  },
+  "classes": [
+    "GeometryScriptCopyMeshFromAssetOptions",
+    "GeometryScriptCopyMeshToAssetOptions",
+    "GeometryScriptCopyMorphTargetToAssetOptions",
+    "GeometryScriptCopySkinWeightProfileToAssetOptions",
+    "GeometryScriptCreateNewSkeletalMeshAssetOptions",
+    "GeometryScriptCreateNewStaticMeshAssetOptions",
+    "GeometryScriptCreateNewTexture2DAssetOptions",
+    "GeometryScriptMeshBevelOptions",
+    "GeometryScriptMeshBevelSelectionMode",
+    "GeometryScriptMeshBevelSelectionOptions",
+    "GeometryScriptPrimitiveOptions",
+    "GeometryScriptPrimitiveOriginMode",
+    "GeometryScriptPrimitivePolygroupMode",
+    "GeometryScriptPrimitiveUVMode",
+    "GeometryScriptUniqueAssetNameOptions",
+    "GeometryScript_AssetUtils",
+    "GeometryScript_MeshModeling",
+    "GeometryScript_NewAssetUtils",
+    "GeometryScript_Primitives"
+  ],
+  "primitives": [
+    "append_bounding_box",
+    "append_bounding_box_with_collision",
+    "append_box",
+    "append_box_with_collision",
+    "append_capsule",
+    "append_capsule_with_collision",
+    "append_cone",
+    "append_curved_stairs",
+    "append_cylinder",
+    "append_delaunay_triangulation2d",
+    "append_disc",
+    "append_linear_stairs",
+    "append_oriented_box",
+    "append_oriented_box_with_collision",
+    "append_polygon_list_triangulation",
+    "append_rectangle",
+    "append_rectangle_compatibility_5_0",
+    "append_rectangle_xy",
+    "append_revolve_path",
+    "append_revolve_polygon",
+    "append_round_rectangle",
+    "append_round_rectangle_compatibility_5_0",
+    "append_round_rectangle_xy",
+    "append_simple_collision_shapes",
+    "append_simple_extrude_polygon",
+    "append_simple_swept_polygon",
+    "append_sphere_box",
+    "append_sphere_box_with_collision",
+    "append_sphere_covering",
+    "append_sphere_lat_long",
+    "append_sphere_lat_long_with_collision",
+    "append_spiral_revolve_polygon",
+    "append_sweep_polygon",
+    "append_sweep_polyline",
+    "append_torus",
+    "append_triangulated_polygon",
+    "append_triangulated_polygon3d",
+    "append_voronoi_diagram2d"
+  ],
+  "create_mesh_doc": "X.create_new_static_mesh_asset_from_mesh(from_dynamic_mesh, asset_path_and_name, options, debug=None) -> (StaticMesh, outcome=GeometryScriptOutcomePins)\r\nCreate a new StaticMesh asset from a DynamicMesh. Save the asset at the AssetPathAndName location.\r\n\r\nArgs:\r\n    from_dynamic_mesh (DynamicMesh): \r\n    asset_path_and_name (str): \r\n    options (GeometryScriptCreateNewStaticMeshAssetOptions): \r\n    debug (GeometryScriptDebug): \r\n\r\nReturns:\r\n    GeometryScriptOutcomePins: \r\n\r\n    outcome (GeometryScriptOutcomePins):"
+}

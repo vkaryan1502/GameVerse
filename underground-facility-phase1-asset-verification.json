@@ -1,0 +1,257 @@
+{
+  "meshes": {
+    "/Game/StarterContent/Props/SM_Chair": {
+      "loaded": true,
+      "bounds_size": [
+        82.15591430664062,
+        80.90147399902344,
+        115.35084533691406
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Chair.M_Chair"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_Shelf": {
+      "loaded": true,
+      "bounds_size": [
+        31.809751510620117,
+        200.0,
+        25.293811798095703
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Shelf.M_Shelf"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_Door": {
+      "loaded": true,
+      "bounds_size": [
+        18.4832763671875,
+        90.0,
+        200.0
+      ],
+      "collision_shapes": 1,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Door.M_Door",
+        "/Game/StarterContent/Materials/M_Glass.M_Glass"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_DoorFrame": {
+      "loaded": true,
+      "bounds_size": [
+        24.837820053100586,
+        113.99267578125,
+        211.996337890625
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Frame.M_Frame"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_Lamp_Ceiling": {
+      "loaded": true,
+      "bounds_size": [
+        44.0,
+        44.0,
+        133.53076171875
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Lamp.M_Lamp"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_Lamp_Wall": {
+      "loaded": true,
+      "bounds_size": [
+        18.37481117248535,
+        36.618160247802734,
+        29.4185848236084
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Lamp.M_Lamp"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_PillarFrame": {
+      "loaded": true,
+      "bounds_size": [
+        21.253108978271484,
+        24.000003814697266,
+        400.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Props/Materials/M_Frame.M_Frame"
+      ]
+    },
+    "/Game/StarterContent/Props/SM_GlassWindow": {
+      "loaded": true,
+      "bounds_size": [
+        2.000004291534424,
+        100.0,
+        200.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Glass.M_Glass"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Cube": {
+      "loaded": true,
+      "bounds_size": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "collision_shapes": 1,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Cylinder": {
+      "loaded": true,
+      "bounds_size": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Torus": {
+      "loaded": true,
+      "bounds_size": [
+        100.0,
+        100.0,
+        30.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Pipe": {
+      "loaded": true,
+      "bounds_size": [
+        30.0,
+        100.00000762939453,
+        30.000017166137695
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Pipe_90": {
+      "loaded": true,
+      "bounds_size": [
+        50.000003814697266,
+        50.000003814697266,
+        30.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Shapes/Shape_Pipe_180": {
+      "loaded": true,
+      "bounds_size": [
+        50.000003814697266,
+        100.0,
+        30.0
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Architecture/Floor_400x400": {
+      "loaded": true,
+      "bounds_size": [
+        400.0,
+        400.0,
+        20.00012969970703
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Floor.M_Basic_Floor"
+      ]
+    },
+    "/Game/StarterContent/Architecture/Wall_Door_400x400": {
+      "loaded": true,
+      "bounds_size": [
+        400.0,
+        20.00006866455078,
+        400.0000305175781
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    },
+    "/Game/StarterContent/Architecture/Pillar_50x500": {
+      "loaded": true,
+      "bounds_size": [
+        50.00000762939453,
+        50.000003814697266,
+        500.0000915527344
+      ],
+      "collision_shapes": 0,
+      "materials": [
+        "/Game/StarterContent/Materials/M_Basic_Wall.M_Basic_Wall"
+      ]
+    }
+  },
+  "materials": {
+    "/Game/StarterContent/Materials/M_Concrete_Poured": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Concrete_Panels": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Concrete_Grime": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Concrete_Tiles": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Metal_Steel": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Metal_Rust": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Glass": {
+      "loaded": true,
+      "class": "Material"
+    },
+    "/Game/StarterContent/Materials/M_Water_Lake": {
+      "loaded": true,
+      "class": "Material"
+    }
+  },
+  "plugin_content": {},
+  "levels_api_available": true,
+  "loaded_levels": [
+    "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel"
+  ],
+  "dirty_maps_api_available": true,
+  "dirty_maps": [],
+  "streaming_query": {
+    "property": "Not exposed through Python property access"
+  },
+  "supported_viewport_api": {
+    "set": true,
+    "get": true
+  }
+}

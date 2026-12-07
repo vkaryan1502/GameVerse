@@ -1,0 +1,1 @@
+{"placed": {"/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_7": {"previous": {"InstantDetectionRange": 125, "CloseRange": 200}, "updated": true, "instant_range": 200}}, "range_cm": 200, "visibility_logic": "Existing EvaluateStealthSight gate retained", "class_set": true, "readback": {"InstantDetectionRange": 200, "CloseRange": 200}, "saved": true}

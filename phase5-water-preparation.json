@@ -1,0 +1,9 @@
+{
+  "water_scalar_names": [],
+  "water_vector_names": [
+    "Color"
+  ],
+  "plane_bounds": "<Struct 'Box' (0x000001C6FB785C80) {min: {x: -50.000000, y: -50.000000, z: -0.000000}, max: {x: 50.000000, y: 50.000000, z: 0.000000}, is_valid: True}>",
+  "nav_modifier_available": true,
+  "nav_null_available": true
+}

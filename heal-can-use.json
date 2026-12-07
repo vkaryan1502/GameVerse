@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn CanUseItem (Index)\\n  (bind _inventoryitems (Variables|Default|GetInventoryItems))\\n  (bind _output (Utilities|Array|Get(aref) _inventoryitems Index))\\n  (bind _allowed (CallFunction|CanOwnerAct))\\n  (if _allowed\\n    (if (not (Utilities|Array|IsValidIndex _inventoryitems Index))\\n      (return false)\\n      (elif (or (<= (Utilities|Struct|BreakSTInventoryItem _output) 0) (or (not (Utilities|Struct|BreakSTInventoryItem _output)) (<= (Utilities|Struct|BreakSTInventoryItem _output) 0.0)))\\n        (return false)\\n        (else\\n          (bind _asbp_player (Utilities|Casting|CastToBP_Player (Components|GetOwner))\\n            (:then\\n              (switch Utilities|FlowControl|Switch|SwitchonE_ItemType (Utilities|Struct|BreakSTInventoryItem _output)\\n                (:NewEnumerator0\\n                  (return false))\\n                (:NewEnumerator1\\n                  (Utilities|IsValid (Class|BPPlayer|GetFlashlight _asbp_player)\\n                    (:\\\"Is Valid\\\"\\n                      (return (< (Class|BPPlayer|GetFlashlightPower _asbp_player) (Class|BPPlayer|GetMaxFlashlightPower _asbp_player))))\\n                    (:\\\"Is Not Valid\\\"\\n                      (return false))))\\n                (:NewEnumerator2\\n                  (return (and (> (Class|BPPlayer|GetHealth _asbp_player) 0.0) (< (Class|BPPlayer|GetHealth _asbp_player) (Class|BPPlayer|GetMaxHealth _asbp_player)))))\\n                (:NewEnumerator3\\n                  (return false))\\n                (:NewEnumerator4\\n                  (return false))\\n                (:NewEnumerator5\\n                  (return false))\\n                (:NewEnumerator6\\n                  (return false))\\n                (:NewEnumerator7\\n                  (return false))))\\n            (:CastFailed\\n              (return false))))))))\\n\"}"
+      }
+    ]
+  }
+}

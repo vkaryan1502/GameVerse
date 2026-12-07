@@ -1,0 +1,40 @@
+import json,traceback
+R='C:/Users/vk285/Documents/New folder/';r={'created':[]};room='10'
+try:
+ exec(compile(open(R+'phase6-lib.py').read(),R+'phase6-lib.py','exec'));assert not any(a.get_actor_label().startswith('R10_') for a in s.get_all_level_actors());z=0;bedding=solid_material('M_Staff_Bedding',(.08,.13,.145),.96)
+ retune('Sleeping_Main',700,(.82,.68,.49))
+ for i,(x,y,side) in enumerate([(-3000,3400,1),(-3000,4100,1),(-3000,4800,1),(-1680,3600,-1),(-1680,4300,-1)]):
+  prefix='Bunk_'+str(i+1)
+  for dx in [-55,55]:
+   for dy in [-108,108]:box(prefix+'_Post_'+str(dx)+'_'+str(dy),(x+dx,y+dy,110),(6,6,220),steel,'Bunk_Beds')
+  for level,h in enumerate([45,165]):
+   box(prefix+'_Frame_'+str(level),(x,y,h),(110,216,8),dark,'Bunk_Beds')
+   box(prefix+'_Mattress_'+str(level),(x,y,h+12),(98,200,15),paper,'Bedding')
+   box(prefix+'_Blanket_'+str(level),(x,y+23,h+22),(100,140,5),bedding,'Bedding')
+   box(prefix+'_Pillow_'+str(level),(x,y-75,h+28),(78,40,14),paper,'Bedding')
+  for dx in [-55,55]:box(prefix+'_Upper_Guard_'+str(dx),(x+dx,y,207),(5,216,6),steel,'Bunk_Beds')
+  for yy in [y+20,y+78]:box(prefix+'_Ladder_Stile_'+str(yy),(x+side*63,yy,100),(6,6,200),steel,'Bunk_Beds')
+  for h in [35,70,105,140,175]:box(prefix+'_Ladder_Rung_'+str(h),(x+side*63,y+49,h),(8,64,5),steel,'Bunk_Beds')
+  box(prefix+'_Personal_Locker',(x,y+165,23),(100,60,46),dark,'Personal_Storage')
+  box(prefix+'_Locker_Handle',(x,y+198,27),(30,4,8),steel,'Personal_Storage',collision=False)
+  text(prefix+'_ID','STAFF '+str(i+1),(x+side*59,y-80,190),0 if side==1 else 180,10)
+ for i,x in enumerate([-2980,-2770,-2560]):
+  cabinet('Staff_Locker_'+str(i),x,3100,z,150)
+  text('Locker_ID_'+str(i),'STAFF '+str(i+1),(x,3143,150),90,12)
+ cabinet('East_Locker',-1630,4710,z,130)
+ box('Writing_Desk',(-2850,5110,78),(170,75,8),wood,'Personal_Furniture')
+ for dx in [-65,65]:box('Desk_Leg_'+str(dx),(-2850+dx,5110,37),(14,60,74),dark,'Personal_Furniture')
+ mesh('Desk_Chair',unreal.load_asset('/Game/StarterContent/Props/SM_Chair'),(-2850,4930,0),(.95,.95,.95),None,'Personal_Furniture',yaw=90,collision=False)
+ box('Closed_Notebook',(-2860,5110,84),(30,22,3),paper,'Personal_Effects',yaw=10,collision=False)
+ cylinder('Thermos',(-2790,5110,83),10,27,steel,'Personal_Effects',False)
+ box('Abandoned_Bag',(-2700,4300,25),(70,45,50),bedding,'Personal_Effects',yaw=17)
+ box('Bag_Handle',(-2700,4300,53),(36,7,9),dark,'Personal_Effects',yaw=17,collision=False)
+ box('Emergency_Supply_Crate',(-2610,5100,30),(100,80,60),dark,'Emergency_Supplies')
+ box('Supply_Cross_Horizontal',(-2610,5058,35),(60,3,10),white,'Emergency_Supplies',collision=False)
+ box('Supply_Cross_Vertical',(-2610,5056,35),(10,3,45),white,'Emergency_Supplies',collision=False)
+ for i,y in enumerate([3450,4200,4900]):luminaire('Practical_Light_'+str(i),-2240,y,425)
+ point('Staff_Desk_Lamp',(-2850,5110,160),160,(1,.72,.40),260)
+ text('Room_ID','10 / STAFF ACCOMMODATION',(-2760,3020,360),90,23,(235,190,125))
+ finish_room((-2130,3190,175),90)
+except Exception:r['error']=traceback.format_exc()
+open(R+'phase6-room10-construction.json','w').write(json.dumps(r,indent=2))

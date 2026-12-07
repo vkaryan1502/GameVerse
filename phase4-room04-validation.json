@@ -1,0 +1,31 @@
+{
+  "routes": [
+    {
+      "target": "storage_centre",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "west_shelf_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "east_shelf_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "holding_room_entry",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 86,
+  "saved": true
+}

@@ -1,0 +1,17 @@
+import unreal as u,json,pathlib
+r=pathlib.Path('C:/Users/vk285/Documents/New folder')
+w=u.EditorLevelLibrary.get_pie_worlds(False)[0]
+p=u.GameplayStatics.get_player_character(w,0)
+gun=p.get_editor_property('EquippedPistol')
+sk=p.get_component_by_class(u.SkeletalMeshComponent)
+socket=sk.get_socket_transform('WeaponSocket')
+cam=p.get_component_by_class(u.CameraComponent)
+old=gun.get_actor_location()
+gun.set_actor_relative_location(u.Vector(-135,0,0),False,True)
+cam.detach_from_component(u.DetachmentRule.KEEP_WORLD,u.DetachmentRule.KEEP_WORLD,u.DetachmentRule.KEEP_WORLD)
+cam.set_editor_property('use_pawn_control_rotation',False)
+cam.set_field_of_view(52)
+target=sk.get_socket_location('WeaponSocket')
+pos=target+p.get_actor_right_vector()*-58+p.get_actor_forward_vector()*12+u.Vector(0,0,13)
+cam.set_world_location_and_rotation(pos,u.MathLibrary.find_look_at_rotation(pos,target),False,True)
+(r/'grip-preview-check.json').write_text(json.dumps({'socket':str(socket),'old':str(old),'new':str(gun.get_actor_location()),'delta_cm':(gun.get_actor_location()-old).length()},indent=2))

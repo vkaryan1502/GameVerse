@@ -1,0 +1,10 @@
+(fn RetryLevel ()
+ (if (or (not (Variables|Default|GetGameOverShown)) (Variables|Default|GetRestartRequested)) (return))
+ (Variables|Default|SetRestartRequested true)
+ (Widget|SetIsEnabled (Variables|Default|GetGameOverRetryButton) false)
+ (bind pc (Game|GetPlayerController 0))
+ (Class|PlayerController|SetShowMouseCursor :self pc :bShowMouseCursor false)
+ (Input|SetInputModeGameOnly pc)
+ (Game|SetGamePaused false)
+ (Game|OpenLevel(byName) :LevelName (Game|GetCurrentLevelName true) :bAbsolute true))
+

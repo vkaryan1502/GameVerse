@@ -1,0 +1,25 @@
+{
+  "0": {
+    "root": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "pelvis": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: 0.215466, y: -0.670454, z: 0.148489, w: 0.694274}, translation: {x: 1.848690, y: -3.384161, z: 93.117043}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "thigh_l": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.318755, y: -0.126576, z: -0.103043, w: 0.933679}, translation: {x: -2.365711, y: 0.110044, z: -9.969203}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "spine_01": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: 0.009728, y: -0.003832, z: 0.179913, w: 0.983627}, translation: {x: 3.677053, y: -0.000000, z: -0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+  },
+  "0.5": {
+    "root": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.000000, y: -0.000000, z: 0.000000, w: 1.000000}, translation: {x: -6.037028, y: -44.385914, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "pelvis": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.183070, y: -0.612416, z: -0.044858, w: 0.767737}, translation: {x: -4.885737, y: -26.872089, z: 85.137405}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "thigh_l": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.044081, y: -0.146514, z: -0.506306, w: 0.848672}, translation: {x: -2.365711, y: 0.110044, z: -9.969203}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "spine_01": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: 0.015118, y: 0.018522, z: 0.392178, w: 0.919579}, translation: {x: 3.677053, y: -0.000000, z: -0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+  },
+  "1.1": {
+    "root": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.000000, y: -0.000000, z: 0.000000, w: 1.000000}, translation: {x: -17.150648, y: -126.096352, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "pelvis": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.147366, y: -0.632671, z: 0.083710, w: 0.755648}, translation: {x: -2.562363, y: -20.913078, z: 88.085205}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "thigh_l": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.087952, y: -0.139684, z: -0.507370, w: 0.845771}, translation: {x: -2.365711, y: 0.110044, z: -9.969203}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "spine_01": "<Struct 'Transform' (0x000001EC6EBF35D0) {rotation: {x: -0.000215, y: 0.015351, z: 0.405776, w: 0.913844}, translation: {x: 3.677053, y: -0.000000, z: -0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+  },
+  "properties": {
+    "additive_anim_type": "<AdditiveAnimationType.AAT_NONE: 0>",
+    "retarget_source": "None",
+    "retarget_source_asset": "None"
+  }
+}

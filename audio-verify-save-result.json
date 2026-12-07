@@ -1,0 +1,155 @@
+{
+  "blueprints": [
+    {
+      "path": "/Game/Blueprints/Components/BPC_GameplayAudio",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    },
+    {
+      "path": "/Game/Blueprints/Characters/BP_Player",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    },
+    {
+      "path": "/Game/Blueprints/AI/AI_Character/BP_Guard",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    },
+    {
+      "path": "/Game/Blueprints/Doors/BP_Door",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    },
+    {
+      "path": "/Game/Blueprints/Interactables/BP_InteractiveStorage",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    },
+    {
+      "path": "/Game/Animations/Notifies/BP_AN_FootstepContact",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+      "saved": true
+    }
+  ],
+  "actors": [
+    {
+      "actor": "R15_A_Security_Door",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "R17_NW_Isolation_Door",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "R17_NE_Isolation_Door",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "R17_SW_Isolation_Door",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "R17_SE_Isolation_Door",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "R18_Lower_Exit_Gate",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "Facility_Door_Control_Lab",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    },
+    {
+      "actor": "Facility_Door_Workshop_Exit",
+      "sound": "<Object '/Game/Audio/Kenney/impactMetal_light_000.impactMetal_light_000' (0x00000237607F2800) Class 'SoundWave'>"
+    }
+  ],
+  "animation_notifies": [
+    {
+      "path": "/Game/Animations/Crouch_Fwd",
+      "count": 17,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Left",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd_Right",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Left",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd_Right",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Left",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Right",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Left",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd_Right",
+      "count": 6,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd",
+      "count": 4,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Left",
+      "count": 4,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd_Right",
+      "count": 4,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Left",
+      "count": 4,
+      "saved": true
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Right",
+      "count": 4,
+      "saved": true
+    }
+  ]
+}

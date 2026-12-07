@@ -1,0 +1,10 @@
+{
+  "parent": "<Object '/Game/StarterContent/Materials/M_Water_Lake.M_Water_Lake' (0x000001C608EBD200) Class 'Material'>",
+  "set_result": false,
+  "names": [
+    "Color"
+  ],
+  "value": "<Struct 'LinearColor' (0x000001C5D16DCFE0) {r: 0.008000, g: 0.100000, b: 0.085000, a: 1.000000}>",
+  "parameters": "[{parameter_info: {name: \"Color\", association: GlobalParameter, index: -1}, parameter_value: {r: 0.008000, g: 0.100000, b: 0.085000, a: 1.000000}}]",
+  "update_doc": "X.update_material_instance(instance) -> None\r\nCalled after making modifications to a Material Instance to recompile shaders etc.\r\n\r\nArgs:\r\n    instance (MaterialInstanceConstant):"
+}

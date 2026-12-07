@@ -1,0 +1,27 @@
+{
+  "navbounds": [
+    [
+      550.0,
+      400.0,
+      700.0
+    ],
+    [
+      4000.0,
+      8000.0,
+      900.0
+    ]
+  ],
+  "recast": [
+    {
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.RecastNavMesh-Default",
+      "props": {
+        "agent_radius": "35.0",
+        "agent_height": "144.0",
+        "runtime_generation": "<RuntimeGenerationType.STATIC: 0>",
+        "nav_mesh_resolution_params": "[{}, {}, {}]"
+      }
+    }
+  ],
+  "custom_enum": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+  "vertex_normal": true
+}

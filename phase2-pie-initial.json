@@ -1,0 +1,27 @@
+{
+  "worlds": [
+    "/Game/Maps/UEDPIE_0_Underground_city_lvl.Underground_city_lvl"
+  ],
+  "player": "/Game/Maps/UEDPIE_0_Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_Player_C_0",
+  "location": [
+    -1500.0,
+    -6000.0,
+    812.1500034332275
+  ],
+  "capsule": [
+    35.0,
+    90.0
+  ],
+  "step_height": 45.0,
+  "doors": [
+    {
+      "name": "BP_Door_C_0",
+      "locked": false
+    },
+    {
+      "name": "BP_Door_C_1",
+      "locked": false
+    }
+  ],
+  "pie_actors": 1538
+}

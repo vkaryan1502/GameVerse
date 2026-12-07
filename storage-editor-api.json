@@ -1,0 +1,5 @@
+{
+  "blueprint_library": [],
+  "toolset_library": [],
+  "subobject_add_doc": "x.add_new_subobject(params) -> (SubobjectDataHandle, fail_reason=Text)\r\nAdd a new subobject as a child to the given parent object\r\n\r\nArgs:\r\n    params (AddNewSubobjectParams): Options to consider when adding this subobject\r\n\r\nReturns:\r\n    Text: FSubobjectDataHandle          Handle to the newly created subobject, Invalid handle if creation failed\r\n\r\n    fail_reason (Text):"
+}

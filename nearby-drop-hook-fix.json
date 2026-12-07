@@ -1,0 +1,7 @@
+{
+  "reachable_count": 26,
+  "removed_exact_misconnected_task_hook": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureWorldDrop.K2Node_CallFunction_150",
+  "actual_terminal": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureWorldDrop.K2Node_CallFunction_137",
+  "hook": "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureWorldDrop.K2Node_CallFunction_151",
+  "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

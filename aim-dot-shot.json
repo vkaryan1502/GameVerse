@@ -1,0 +1,9 @@
+{
+  "ammo_before": 10,
+  "allowed": true,
+  "projection": "<Struct 'Vector2D' (0x0000020B3074FBE0) {x: 714.001343, y: 433.992950}>",
+  "viewport": "(1428, 868)",
+  "dot": "<Struct 'Vector2D' (0x0000020B67FB88A0) {x: 889.116943, y: 540.108337}>",
+  "fired": "True",
+  "ammo_after": 9
+}

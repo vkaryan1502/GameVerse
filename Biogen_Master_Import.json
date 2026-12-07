@@ -1,0 +1,130 @@
+{
+  "bed": {
+    "mesh": "/Game/ResearchFacility/Furniture/bed/bed.bed",
+    "cm": [
+      116.75000381469727,
+      211.0,
+      206.00000286102295
+    ]
+  },
+  "cabinet": {
+    "mesh": "/Game/ResearchFacility/Laboratory/cabinet/cabinet.cabinet",
+    "cm": [
+      96.0,
+      46.69999885559082,
+      180.0000023841858
+    ]
+  },
+  "catwalk": {
+    "mesh": "/Game/ResearchFacility/Industrial/catwalk/catwalk.catwalk",
+    "cm": [
+      200.0,
+      104.8005599975586,
+      350.3446044921875
+    ]
+  },
+  "dining": {
+    "mesh": "/Game/ResearchFacility/Furniture/dining/dining.dining",
+    "cm": [
+      280.0,
+      106.9000015258789,
+      75.09999850019813
+    ]
+  },
+  "exam": {
+    "mesh": "/Game/ResearchFacility/Medical/exam/exam.exam",
+    "cm": [
+      177.98177337646484,
+      96.5,
+      108.8432312309742
+    ]
+  },
+  "flasks": {
+    "mesh": "/Game/ResearchFacility/Industrial/flasks/flasks.flasks",
+    "cm": [
+      37.20000076293945,
+      24.00146484375,
+      20.399513603915693
+    ]
+  },
+  "locker": {
+    "mesh": "/Game/ResearchFacility/Furniture/locker/locker.locker",
+    "cm": [
+      101.39999389648438,
+      50.45000076293945,
+      188.20001219399273
+    ]
+  },
+  "medcart": {
+    "mesh": "/Game/ResearchFacility/Medical/medcart/medcart.medcart",
+    "cm": [
+      85.52942276000977,
+      56.58686065673828,
+      95.30864773271634
+    ]
+  },
+  "pod": {
+    "mesh": "/Game/ResearchFacility/Industrial/pod/pod.pod",
+    "cm": [
+      123.9967269897461,
+      131.05580139160156,
+      224.49998474121094
+    ]
+  },
+  "prep": {
+    "mesh": "/Game/ResearchFacility/Industrial/prep/prep.prep",
+    "cm": [
+      146.0,
+      69.70000457763672,
+      111.74999233335257
+    ]
+  },
+  "rail": {
+    "mesh": "/Game/ResearchFacility/Industrial/rail/rail.rail",
+    "cm": [
+      400.0,
+      9.521775245666504,
+      112.61650013923645
+    ]
+  },
+  "ring": {
+    "mesh": "/Game/ResearchFacility/Industrial/ring/ring.ring",
+    "cm": [
+      720.0,
+      722.2000122070312,
+      292.39215087890625
+    ]
+  },
+  "scope": {
+    "mesh": "/Game/ResearchFacility/Laboratory/scope/scope.scope",
+    "cm": [
+      21.0,
+      25.500000953674316,
+      36.561122896149755
+    ]
+  },
+  "shower": {
+    "mesh": "/Game/ResearchFacility/Architecture/shower/shower.shower",
+    "cm": [
+      95.4000015258789,
+      98.70000076293945,
+      198.3000030964613
+    ]
+  },
+  "tank": {
+    "mesh": "/Game/ResearchFacility/Industrial/tank/tank.tank",
+    "cm": [
+      197.814697265625,
+      213.9720230102539,
+      390.0000305175781
+    ]
+  },
+  "terrarium": {
+    "mesh": "/Game/ResearchFacility/Laboratory/terrarium/terrarium.terrarium",
+    "cm": [
+      105.5,
+      59.20000076293945,
+      94.05000302568078
+    ]
+  }
+}

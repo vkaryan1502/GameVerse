@@ -1,0 +1,15 @@
+{
+  "retuned_recess_lights": [
+    "Light_Hall_East_South_Wing_01",
+    "Light_Hall_North_East_Recess_01",
+    "Light_Hall_West_North_Wing_01",
+    "Light_Hall_West_South_Wing_01",
+    "Light_Hall_North_West_Recess_01",
+    "Light_Hall_East_North_Wing_01"
+  ],
+  "material_errors": [],
+  "created": [
+    "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2863",
+    "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2864"
+  ]
+}

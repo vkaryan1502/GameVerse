@@ -1,0 +1,31 @@
+{
+  "routes": [
+    {
+      "target": "generator_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "maintenance_bench",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "west_crosspassage",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "south_service_spine",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 46,
+  "saved": true
+}

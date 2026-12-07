@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:/Users/vk285/Documents/New folder/capture-biogen-master.py", line 38, in update
+    if now-state['waiting']>125:raise RuntimeError('Screenshot timed out: '+str(state['path']))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Screenshot timed out: C:\Users\vk285\Documents\New folder\Biogen_Master_Views\01_Main_Entrance.png

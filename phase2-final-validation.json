@@ -1,0 +1,264 @@
+{
+  "missing_original": [],
+  "changed_original_transforms": [],
+  "original_count": 728,
+  "total_actors": 1521,
+  "added_actors": 793,
+  "nav": {
+    "agent_radius": "35.0",
+    "agent_height": "144.0",
+    "runtime_generation": "<RuntimeGenerationType.DYNAMIC: 2>",
+    "nav_mesh_resolution_params": "[{}, {}, {}]",
+    "resolution": [
+      {
+        "cell_size": 38.0,
+        "cell_height": 10.0,
+        "step_height": 35.0
+      },
+      {
+        "cell_size": 19.0,
+        "cell_height": 10.0,
+        "step_height": 35.0
+      },
+      {
+        "cell_size": 19.0,
+        "cell_height": 10.0,
+        "step_height": 35.0
+      }
+    ]
+  },
+  "navigation_building": false,
+  "routes": [
+    {
+      "floor": "Floor_Sleeping_Cell_NW",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 8
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SW",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Sleeping_Crosspassage",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Upper_Main",
+      "same_as_start": true,
+      "valid": false,
+      "partial": false,
+      "points": 1
+    },
+    {
+      "floor": "Floor_Lower_Right_South",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 7
+    },
+    {
+      "floor": "Floor_East_Hall_Down_Link",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 2
+    },
+    {
+      "floor": "Floor_Hall_East_South_Wing",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 4
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_NE",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 8
+    },
+    {
+      "floor": "Floor_Sleeping_Cell_SE",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 7
+    },
+    {
+      "floor": "Floor_Lower_Central_Chamber",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Right_Upper_Nook",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 8
+    },
+    {
+      "floor": "Floor_Left_Middle_Link",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 2
+    },
+    {
+      "floor": "Floor_Sleeping_Main",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 2
+    },
+    {
+      "floor": "Floor_Middle_Lower_Across",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Hall_North_East_Recess",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 5
+    },
+    {
+      "floor": "Floor_Left_Middle_Chamber",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 4
+    },
+    {
+      "floor": "Floor_Hall_West_North_Wing",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 3
+    },
+    {
+      "floor": "Floor_Central_Hall",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 2
+    },
+    {
+      "floor": "Floor_Lower_Right_Spine",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Lower_Right_North_Link",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 9
+    },
+    {
+      "floor": "Floor_Lower_Right_North",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 9
+    },
+    {
+      "floor": "Floor_Lower_West_Chamber",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 3
+    },
+    {
+      "floor": "Floor_Upper_Right_Annex",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 2
+    },
+    {
+      "floor": "Floor_Hall_West_South_Wing",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 4
+    },
+    {
+      "floor": "Floor_Hall_North_West_Recess",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 5
+    },
+    {
+      "floor": "Floor_Right_Main_Chamber",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 4
+    },
+    {
+      "floor": "Floor_Hall_East_North_Wing",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 3
+    },
+    {
+      "floor": "Floor_Sleeping_East_Vestibule",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 6
+    },
+    {
+      "floor": "Floor_Lower_Central_West_Spine",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 7
+    },
+    {
+      "floor": "Floor_Lower_Right_South_Link",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 7
+    },
+    {
+      "floor": "Floor_Right_Upper_Chamber",
+      "same_as_start": false,
+      "valid": true,
+      "partial": false,
+      "points": 8
+    }
+  ],
+  "doors": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "locked": false,
+      "open": false
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "locked": false,
+      "open": false
+    }
+  ],
+  "saved": true,
+  "dirty_maps": []
+}

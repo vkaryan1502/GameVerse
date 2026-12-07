@@ -1,0 +1,15 @@
+{
+  "counts": {},
+  "total": 5946,
+  "ref_actor_count": 1439,
+  "classes": {
+    "PointLight": 100,
+    "SpotLight": 111,
+    "StaticMeshActor": 5604
+  },
+  "missing_mesh": [],
+  "missing_material": [],
+  "architecture_collision_errors": [],
+  "protected_transform_changes": [],
+  "saved": true
+}

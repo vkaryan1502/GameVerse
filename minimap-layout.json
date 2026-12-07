@@ -1,0 +1,87 @@
+{
+  "width": 1400,
+  "height": 1100,
+  "origin": [
+    90,
+    104
+  ],
+  "world_min": [
+    -3600,
+    -7500
+  ],
+  "scale": 0.058,
+  "rooms": [
+    {
+      "id": "01",
+      "name": "Main Entrance / Central Hall"
+    },
+    {
+      "id": "02",
+      "name": "Ritual / Research Chamber"
+    },
+    {
+      "id": "03",
+      "name": "Observation / Experiment"
+    },
+    {
+      "id": "04",
+      "name": "Small Storage"
+    },
+    {
+      "id": "05",
+      "name": "Animal Holding / Cages"
+    },
+    {
+      "id": "06",
+      "name": "Security Control"
+    },
+    {
+      "id": "07",
+      "name": "Infected Water Laboratory"
+    },
+    {
+      "id": "08",
+      "name": "Research Workshop"
+    },
+    {
+      "id": "09",
+      "name": "Office / Records"
+    },
+    {
+      "id": "10",
+      "name": "Dormitory / Staff"
+    },
+    {
+      "id": "11",
+      "name": "Bathroom / Showers"
+    },
+    {
+      "id": "12",
+      "name": "Surgery / Autopsy"
+    },
+    {
+      "id": "13",
+      "name": "Utility / Maintenance"
+    },
+    {
+      "id": "14",
+      "name": "Tool Workshop"
+    },
+    {
+      "id": "15",
+      "name": "Secure Corridors / Type A"
+    },
+    {
+      "id": "16",
+      "name": "Service Corridors / Type B"
+    },
+    {
+      "id": "17",
+      "name": "Cells / Isolation"
+    },
+    {
+      "id": "18",
+      "name": "Lower Exit / Gate"
+    }
+  ]
+}

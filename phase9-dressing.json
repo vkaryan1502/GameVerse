@@ -1,0 +1,883 @@
+{
+  "decals": [
+    {
+      "label": "P9_Wear_Sleeping_Cell_NW_Floor",
+      "location": [
+        -750.0,
+        4722.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        115.49999999999999
+      ],
+      "floor": "Floor_Sleeping_Cell_NW"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_NW_Wall",
+      "location": [
+        -835.0,
+        4722.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        99.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Cell_NW"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_SW_Floor",
+      "location": [
+        -750.0,
+        5760.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        105.0
+      ],
+      "floor": "Floor_Sleeping_Cell_SW"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_SW_Wall",
+      "location": [
+        -835.0,
+        5760.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        90.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Cell_SW"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Crosspassage_Floor",
+      "location": [
+        -855.0,
+        5214.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        73.5
+      ],
+      "floor": "Floor_Sleeping_Crosspassage"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Crosspassage_Wall",
+      "location": [
+        -1495.0,
+        5214.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        63.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Crosspassage"
+    },
+    {
+      "label": "P9_Wear_Upper_Main_Floor",
+      "location": [
+        -2175.0,
+        -4602.0,
+        725.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Upper_Main"
+    },
+    {
+      "label": "P9_Wear_Upper_Main_Wall",
+      "location": [
+        -2815.0,
+        -4602.0,
+        850.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Upper_Main"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_South_Floor",
+      "location": [
+        3225.0,
+        6252.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Lower_Right_South"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_South_Wall",
+      "location": [
+        2915.0,
+        6252.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Right_South"
+    },
+    {
+      "label": "P9_Wear_East_Hall_Down_Link_Floor",
+      "location": [
+        -1147.5,
+        253.5,
+        365.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_East_Hall_Down_Link"
+    },
+    {
+      "label": "P9_Wear_East_Hall_Down_Link_Wall",
+      "location": [
+        -1345.0,
+        253.5,
+        490.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_East_Hall_Down_Link"
+    },
+    {
+      "label": "P9_Wear_Hall_East_South_Wing_Floor",
+      "location": [
+        -150.0,
+        -1002.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        94.5
+      ],
+      "floor": "Floor_Hall_East_South_Wing"
+    },
+    {
+      "label": "P9_Wear_Hall_East_South_Wing_Wall",
+      "location": [
+        -235.0,
+        -1002.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        81.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_East_South_Wing"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_NE_Floor",
+      "location": [
+        -90.0,
+        4722.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        115.49999999999999
+      ],
+      "floor": "Floor_Sleeping_Cell_NE"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_NE_Wall",
+      "location": [
+        -175.0,
+        4722.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        99.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Cell_NE"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_SE_Floor",
+      "location": [
+        -90.0,
+        5760.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        105.0
+      ],
+      "floor": "Floor_Sleeping_Cell_SE"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Cell_SE_Wall",
+      "location": [
+        -175.0,
+        5760.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        90.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Cell_SE"
+    },
+    {
+      "label": "P9_Wear_Lower_Central_Chamber_Floor",
+      "location": [
+        465.0,
+        7182.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Lower_Central_Chamber"
+    },
+    {
+      "label": "P9_Wear_Lower_Central_Chamber_Wall",
+      "location": [
+        -175.0,
+        7182.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Central_Chamber"
+    },
+    {
+      "label": "P9_Wear_Right_Upper_Nook_Floor",
+      "location": [
+        1650.0,
+        -3180.0,
+        545.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        105.0
+      ],
+      "floor": "Floor_Right_Upper_Nook"
+    },
+    {
+      "label": "P9_Wear_Right_Upper_Nook_Wall",
+      "location": [
+        1385.0,
+        -3180.0,
+        670.0
+      ],
+      "size": [
+        14.0,
+        90.0,
+        85.0
+      ],
+      "floor": "Floor_Right_Upper_Nook"
+    },
+    {
+      "label": "P9_Wear_Left_Middle_Link_Floor",
+      "location": [
+        -2070.0,
+        306.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        180.0
+      ],
+      "floor": "Floor_Left_Middle_Link"
+    },
+    {
+      "label": "P9_Wear_Left_Middle_Link_Wall",
+      "location": [
+        -2155.0,
+        306.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Left_Middle_Link"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Main_Floor",
+      "location": [
+        -2760.0,
+        4596.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Sleeping_Main"
+    },
+    {
+      "label": "P9_Wear_Sleeping_Main_Wall",
+      "location": [
+        -3175.0,
+        4596.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_Main"
+    },
+    {
+      "label": "P9_Wear_Middle_Lower_Across_Floor",
+      "location": [
+        -161.25,
+        3567.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        141.75
+      ],
+      "floor": "Floor_Middle_Lower_Across"
+    },
+    {
+      "label": "P9_Wear_Middle_Lower_Across_Wall",
+      "location": [
+        -670.0,
+        3567.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Middle_Lower_Across"
+    },
+    {
+      "label": "P9_Wear_Hall_North_East_Recess_Floor",
+      "location": [
+        -750.0,
+        -2946.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        73.5
+      ],
+      "floor": "Floor_Hall_North_East_Recess"
+    },
+    {
+      "label": "P9_Wear_Hall_North_East_Recess_Wall",
+      "location": [
+        -835.0,
+        -2946.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        63.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_North_East_Recess"
+    },
+    {
+      "label": "P9_Wear_Left_Middle_Chamber_Floor",
+      "location": [
+        -1951.0,
+        1812.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Left_Middle_Chamber"
+    },
+    {
+      "label": "P9_Wear_Left_Middle_Chamber_Wall",
+      "location": [
+        -2517.0,
+        1812.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Left_Middle_Chamber"
+    },
+    {
+      "label": "P9_Wear_Hall_West_North_Wing_Floor",
+      "location": [
+        -3090.0,
+        -2100.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        105.0
+      ],
+      "floor": "Floor_Hall_West_North_Wing"
+    },
+    {
+      "label": "P9_Wear_Hall_West_North_Wing_Wall",
+      "location": [
+        -3175.0,
+        -2100.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        90.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_West_North_Wing"
+    },
+    {
+      "label": "P9_Wear_Central_Hall_Floor",
+      "location": [
+        -2175.0,
+        -1308.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Central_Hall"
+    },
+    {
+      "label": "P9_Wear_Central_Hall_Wall",
+      "location": [
+        -2815.0,
+        -1308.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Central_Hall"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_Spine_Floor",
+      "location": [
+        1582.5,
+        5553.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Lower_Right_Spine"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_Spine_Wall",
+      "location": [
+        1385.0,
+        5553.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Right_Spine"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_North_Link_Floor",
+      "location": [
+        2370.0,
+        4692.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        125.99999999999999,
+        141.75
+      ],
+      "floor": "Floor_Lower_Right_North_Link"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_North_Link_Wall",
+      "location": [
+        2195.0,
+        4692.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Right_North_Link"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_North_Floor",
+      "location": [
+        3225.0,
+        4722.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        168.0
+      ],
+      "floor": "Floor_Lower_Right_North"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_North_Wall",
+      "location": [
+        2915.0,
+        4722.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Right_North"
+    },
+    {
+      "label": "P9_Wear_Lower_West_Chamber_Floor",
+      "location": [
+        -2355.0,
+        6882.0,
+        185.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Lower_West_Chamber"
+    },
+    {
+      "label": "P9_Wear_Lower_West_Chamber_Wall",
+      "location": [
+        -2815.0,
+        6882.0,
+        310.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_West_Chamber"
+    },
+    {
+      "label": "P9_Wear_Upper_Right_Annex_Floor",
+      "location": [
+        810.0,
+        -4842.0,
+        905.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Upper_Right_Annex"
+    },
+    {
+      "label": "P9_Wear_Upper_Right_Annex_Wall",
+      "location": [
+        485.0,
+        -4842.0,
+        1030.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Upper_Right_Annex"
+    },
+    {
+      "label": "P9_Wear_Hall_West_South_Wing_Floor",
+      "location": [
+        -3090.0,
+        -1002.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        94.5
+      ],
+      "floor": "Floor_Hall_West_South_Wing"
+    },
+    {
+      "label": "P9_Wear_Hall_West_South_Wing_Wall",
+      "location": [
+        -3175.0,
+        -1002.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        81.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_West_South_Wing"
+    },
+    {
+      "label": "P9_Wear_Hall_North_West_Recess_Floor",
+      "location": [
+        -2430.0,
+        -2946.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        73.5
+      ],
+      "floor": "Floor_Hall_North_West_Recess"
+    },
+    {
+      "label": "P9_Wear_Hall_North_West_Recess_Wall",
+      "location": [
+        -2515.0,
+        -2946.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        63.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_North_West_Recess"
+    },
+    {
+      "label": "P9_Wear_Right_Main_Chamber_Floor",
+      "location": [
+        800,
+        1250,
+        185.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Right_Main_Chamber"
+    },
+    {
+      "label": "P9_Wear_Right_Main_Chamber_Wall",
+      "location": [
+        425.0,
+        1356.0,
+        310.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Right_Main_Chamber"
+    },
+    {
+      "label": "P9_Wear_Hall_East_North_Wing_Floor",
+      "location": [
+        -150.0,
+        -2100.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        105.0
+      ],
+      "floor": "Floor_Hall_East_North_Wing"
+    },
+    {
+      "label": "P9_Wear_Hall_East_North_Wing_Wall",
+      "location": [
+        -235.0,
+        -2100.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        90.0,
+        85.0
+      ],
+      "floor": "Floor_Hall_East_North_Wing"
+    },
+    {
+      "label": "P9_Wear_Sleeping_East_Vestibule_Floor",
+      "location": [
+        630.0,
+        5124.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        105.0,
+        125.99999999999999
+      ],
+      "floor": "Floor_Sleeping_East_Vestibule"
+    },
+    {
+      "label": "P9_Wear_Sleeping_East_Vestibule_Wall",
+      "location": [
+        485.0,
+        5124.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        108.0,
+        85.0
+      ],
+      "floor": "Floor_Sleeping_East_Vestibule"
+    },
+    {
+      "label": "P9_Wear_Lower_Central_West_Spine_Floor",
+      "location": [
+        570.0,
+        6012.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        62.99999999999999,
+        168.0
+      ],
+      "floor": "Floor_Lower_Central_West_Spine"
+    },
+    {
+      "label": "P9_Wear_Lower_Central_West_Spine_Wall",
+      "location": [
+        485.0,
+        6012.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Central_West_Spine"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_South_Link_Floor",
+      "location": [
+        2370.0,
+        5982.0,
+        5.0
+      ],
+      "size": [
+        10.0,
+        125.99999999999999,
+        141.75
+      ],
+      "floor": "Floor_Lower_Right_South_Link"
+    },
+    {
+      "label": "P9_Wear_Lower_Right_South_Link_Wall",
+      "location": [
+        2195.0,
+        5982.0,
+        130.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Lower_Right_South_Link"
+    },
+    {
+      "label": "P9_Wear_Right_Upper_Chamber_Floor",
+      "location": [
+        1575.0,
+        -1356.0,
+        365.0
+      ],
+      "size": [
+        10.0,
+        130.0,
+        180.0
+      ],
+      "floor": "Floor_Right_Upper_Chamber"
+    },
+    {
+      "label": "P9_Wear_Right_Upper_Chamber_Wall",
+      "location": [
+        1085.0,
+        -1356.0,
+        490.0
+      ],
+      "size": [
+        14.0,
+        110.0,
+        85.0
+      ],
+      "floor": "Floor_Right_Upper_Chamber"
+    }
+  ],
+  "props": [
+    "P9_Office_Abandoned_Report_0",
+    "P9_Office_Abandoned_Report_1",
+    "P9_Dormitory_Abandoned_Report_0",
+    "P9_Dormitory_Abandoned_Report_1",
+    "P9_Surgery_Abandoned_Report_0",
+    "P9_Surgery_Abandoned_Report_1",
+    "P9_Workshop_Abandoned_Report_0",
+    "P9_Workshop_Abandoned_Report_1"
+  ],
+  "saved": true
+}

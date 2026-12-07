@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"{\\\"rootNode\\\":{\\\"type\\\":\\\"object\\\",\\\"title\\\":\\\"/Script/AIModule.BTCompositeNode\\\",\\\"description\\\":\\\"root node of loaded tree\\\",\\\"properties\\\":{\\\"refPath\\\":{\\\"type\\\":\\\"string\\\",\\\"description\\\":\\\"The reference stored as a soft path string.\\\"}},\\\"required\\\":[\\\"refPath\\\"]},\\\"blackboardAsset\\\":{\\\"type\\\":\\\"object\\\",\\\"title\\\":\\\"/Script/AIModule.BlackboardData\\\",\\\"description\\\":\\\"blackboard asset for this tree\\\",\\\"properties\\\":{\\\"refPath\\\":{\\\"type\\\":\\\"string\\\",\\\"description\\\":\\\"The reference stored as a soft path string.\\\"}},\\\"required\\\":[\\\"refPath\\\"]},\\\"rootDecorators\\\":{\\\"type\\\":\\\"array\\\",\\\"items\\\":{\\\"type\\\":\\\"object\\\",\\\"title\\\":\\\"/Script/AIModule.BTDecorator\\\",\\\"properties\\\":{\\\"refPath\\\":{\\\"type\\\":\\\"string\\\",\\\"description\\\":\\\"The reference stored as a soft path string.\\\"}},\\\"required\\\":[\\\"refPath\\\"]},\\\"description\\\":\\\"root level decorators, used by subtrees\\\"}}\"}"
+      }
+    ]
+  }
+}

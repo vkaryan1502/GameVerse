@@ -1,0 +1,25 @@
+{
+  "missing_original": [],
+  "original_transform_changes": [],
+  "original_count": 3939,
+  "total_actors": 4426,
+  "room_counts": {
+    "13": 46,
+    "14": 90,
+    "15": 314,
+    "16": 37
+  },
+  "new_mesh_bounds_errors": [],
+  "runtime_navigation_all_complete": true,
+  "runtime_navigation_floor_count": 31,
+  "player_tests_passed": 12,
+  "saved_checkpoint_state": {
+    "locked": false,
+    "open": false,
+    "pivot": [
+      "<Struct 'Rotator' (0x000001C5C9C6B598) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+    ]
+  },
+  "saved": true,
+  "dirty_maps": []
+}

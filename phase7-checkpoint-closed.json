@@ -1,0 +1,31 @@
+{
+  "routes": [
+    {
+      "target": "control_side_of_checkpoint",
+      "valid": true,
+      "partial": true,
+      "waypoints": 22
+    },
+    {
+      "target": "eastern_security_link",
+      "valid": true,
+      "partial": false,
+      "waypoints": 5
+    },
+    {
+      "target": "lower_crossing",
+      "valid": true,
+      "partial": false,
+      "waypoints": 10
+    },
+    {
+      "target": "landing_to_service",
+      "valid": true,
+      "partial": false,
+      "waypoints": 9
+    }
+  ],
+  "room_actors": 314,
+  "bounds_errors": [],
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\vk285\\Documents\\New folder\\phase7-regional-check.py\", line 16, in <module>\n    assert all(x['valid'] and not x['partial'] for x in r['routes']),'Room route blocked'\nAssertionError: Room route blocked\n"
+}

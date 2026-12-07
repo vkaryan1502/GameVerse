@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":[\"Default Camera Height\",\"IsCrouched\",\"IsSprinting\",\"IsHidden\",\"CollectedKeyCards\",\"CanIntract\",\"FootStep\",\"InteractionDistance\",\"Start\",\"End\",\"InteractionWidget\",\"Item ID\",\"Keycard Type\",\"FlashlightPower\",\"MaxFlashlightPower\",\"Health\",\"MaxHealth\",\"FlashlightDrainPerSecond\",\"IsFlashlightOn\",\"OnVitalsChanged\",\"IsInventoryOpen\",\"InventoryWidget\",\"LastSurvivalUpdate\",\"IsDead\",\"DeathPoseFinalized\",\"DeathStartedAt\",\"NearbyPromptItem\",\"NearbyPromptDoor\",\"NearbyPromptDistance\",\"ItemPromptActive\"]}"
+      }
+    ]
+  }
+}

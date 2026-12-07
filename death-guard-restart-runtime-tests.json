@@ -1,0 +1,181 @@
+{
+  "tests": [
+    {
+      "name": "Restart restores living player",
+      "passed": true,
+      "actual": [
+        100,
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected": [
+        100,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Battery dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Ammo dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Medkit dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Blue dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Dropping required keycard restores acquisition objective",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "Recollecting keycard restores exit objective",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "Green dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Red dropped mesh responds to interaction trace",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        true
+      ],
+      "expected": [
+        true,
+        1,
+        true
+      ]
+    },
+    {
+      "name": "Keycard drop button enabled",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Existing guard attack starts",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Guard overkill clamps health and enters death",
+      "passed": true,
+      "actual": [
+        0,
+        true
+      ],
+      "expected": [
+        0,
+        true
+      ]
+    },
+    {
+      "name": "Guard cancels attack on dead target",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Guard cannot start another dead-target attack",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Repeated guard damage cannot restart death",
+      "passed": true,
+      "actual": [
+        0,
+        4.890955612063408
+      ],
+      "expected": [
+        0,
+        4.890955612063408
+      ]
+    },
+    {
+      "name": "Guard clears dead player blackboard target",
+      "passed": true,
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    }
+  ],
+  "pending": [],
+  "passed": 16,
+  "total": 16
+}

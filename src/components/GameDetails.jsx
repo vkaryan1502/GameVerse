@@ -1,0 +1,3 @@
+import React from 'react';
+import Icon from './Icon';
+export default function GameDetails({game}){return <div className="game-information"><section><span className="eyebrow">THE MISSION</span><h2>How to play</h2><p>{game.howTo}</p><div className="feature-list">{game.features.map(f=><span key={f}><Icon name="check" size={16}/>{f}</span>)}</div><div className="tag-row">{game.tags.map(tag=><span key={tag}>{tag}</span>)}</div></section><section className="controls-card"><h3>Know your controls</h3>{game.controls.map(([key,action])=><div key={key}><kbd>{key}</kbd><span>{action}</span></div>)}</section></div>}

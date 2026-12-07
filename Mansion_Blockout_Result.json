@@ -1,0 +1,68 @@
+{
+  "planned_boxes": 877,
+  "rooms": {
+    "ground": [
+      "Grand foyer",
+      "West gallery",
+      "East security corridor",
+      "Study office",
+      "Powder room",
+      "Study alcove",
+      "Music room",
+      "Library",
+      "Guest bedroom",
+      "Guest hall",
+      "Guest bathroom",
+      "Family room",
+      "Dining room",
+      "Kitchen",
+      "Media room",
+      "Target vault",
+      "CCTV control",
+      "Garage",
+      "Service corridor",
+      "Service lobby",
+      "Storage",
+      "Laundry",
+      "Pantry",
+      "Courtyard"
+    ],
+    "first": [
+      "South stair gallery",
+      "West courtyard gallery",
+      "East courtyard gallery",
+      "North suite gallery",
+      "Additional lounge",
+      "Bedroom 3 bath",
+      "Bedroom 3",
+      "West suite vestibule",
+      "Bedroom 3 dressing",
+      "Guest lounge",
+      "Bedroom 4 bath",
+      "Bedroom 4",
+      "East suite vestibule",
+      "Bedroom 4 dressing",
+      "Master bedroom",
+      "Walk-in closet",
+      "Master bathroom"
+    ],
+    "basement": [
+      "Basement hall",
+      "Storage",
+      "Wine cellar",
+      "Utility electrical",
+      "Armory",
+      "Safe room",
+      "Archive records",
+      "Maintenance"
+    ]
+  },
+  "open_internal_connections": [
+    28,
+    17,
+    7
+  ],
+  "built": 877,
+  "saved": true,
+  "map": "/Game/Maps/LVL_LuxuryMansionEstate.LVL_LuxuryMansionEstate"
+}

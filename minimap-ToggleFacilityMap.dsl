@@ -1,0 +1,7 @@
+(fn ToggleFacilityMap ()
+ (CallFunction|BuildFacilityMap)
+ (Variables|Default|SetFacilityMapVisible (not (Variables|Default|GetFacilityMapVisible)))
+ (if (Variables|Default|GetFacilityMapVisible)
+  (Widget|SetVisibility (Variables|Default|GetFacilityMapRoot) "HitTestInvisible")
+  (CallFunction|UpdateFacilityMap)
+  (else (Widget|SetVisibility (Variables|Default|GetFacilityMapRoot) "Collapsed"))))

@@ -1,0 +1,18 @@
+{
+  "corrected": [
+    "R11_Shower_Arm_0",
+    "R11_Shower_Valve_0_-22",
+    "R11_Shower_Valve_0_22",
+    "R11_Shower_Arm_1",
+    "R11_Shower_Valve_1_-22",
+    "R11_Shower_Valve_1_22",
+    "R11_Shower_Arm_2",
+    "R11_Shower_Valve_2_-22",
+    "R11_Shower_Valve_2_22",
+    "R11_Tap_Spout_0",
+    "R11_Tap_Spout_1",
+    "R11_Ceiling_Water_Main",
+    "R12_Wash_Tap_Spout"
+  ],
+  "bounds_errors": []
+}

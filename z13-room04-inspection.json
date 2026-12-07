@@ -1,0 +1,161 @@
+{
+  "map": "/Game/Maps/LVL_Z13_ContainmentHall.LVL_Z13_ContainmentHall",
+  "existing_room04": [
+    {
+      "label": "R03_Z13_End_Wall",
+      "location": [
+        1800.0,
+        -820.0,
+        490.0
+      ]
+    },
+    {
+      "label": "R03_Z13_End_Wall",
+      "location": [
+        1800.0,
+        820.0,
+        490.0
+      ]
+    }
+  ],
+  "blueprints": {
+    "keycard": {
+      "class": "/Game/Blueprints/Items/BP_Keycard_Blue.BP_Keycard_Blue_C",
+      "defaults": {
+        "KeycardType": "<KeycardType.BLUE: 1>"
+      },
+      "components": []
+    },
+    "storage": {
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "defaults": {
+        "StorageMotion": "0",
+        "StorageAngle": "0.0",
+        "StorageTravel": "0.0"
+      },
+      "components": []
+    }
+  },
+  "assets": [
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/Textures/T_metal_toolbox_diff_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/Textures/T_metal_toolbox_metal_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/Textures/T_metal_toolbox_nor_gl_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/Textures/T_metal_toolbox_rough_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/M_PH_metal_toolbox",
+      "class": "Material"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/M_PH_adjustable_wrench",
+      "class": "Material"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/SM_adjustable_wrench",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/Textures/T_adjustable_wrench_diff_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/Textures/T_adjustable_wrench_metal_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/Textures/T_adjustable_wrench_nor_gl_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/adjustable_wrench/Textures/T_adjustable_wrench_rough_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox_body",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_toolbox/SM_metal_toolbox_moving",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/M_PH_metal_tool_chest",
+      "class": "Material"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest_body",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/SM_metal_tool_chest_moving",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/Textures/T_metal_tool_chest_diff_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/Textures/T_metal_tool_chest_metal_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/Textures/T_metal_tool_chest_nor_gl_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/metal_tool_chest/Textures/T_metal_tool_chest_rough_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/M_PH_pipe_wrench",
+      "class": "Material"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/SM_pipe_wrench",
+      "class": "StaticMesh"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/Textures/T_pipe_wrench_diff_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/Textures/T_pipe_wrench_metal_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/Textures/T_pipe_wrench_nor_gl_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Art/PolyHaven/pipe_wrench/Textures/T_pipe_wrench_rough_1k",
+      "class": "Texture2D"
+    },
+    {
+      "path": "/Game/Blueprints/Interactables/BP_InteractiveStorage",
+      "class": "Blueprint"
+    },
+    {
+      "path": "/Game/Blueprints/Items/BP_Keycard_Blue",
+      "class": "Blueprint"
+    }
+  ]
+}

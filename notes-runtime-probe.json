@@ -1,0 +1,11 @@
+{
+  "player_active": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_InteractableNote_C_0' (0x000001D71C0A1E00) Class 'BP_InteractableNote_C'>",
+  "reader_current": "None",
+  "reader_player": "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0' (0x000001D5CE4C2800) Class 'BP_Player_C'>",
+  "graphs": {
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:OpenNote": "(fn OpenNote (Note FromJournal)\n  (bind _allowed (CallFunction|CanPerformGameplay))\n  (if (or (not _allowed) (Variables|Default|GetIsInventoryOpen))\n    _\n    (elif (not (|GetbPlayerCanRead Note))\n      _\n      (elif FromJournal\n        (if (|GetbIsDiscovered Note)\n          (CallFunction|RegisterDiscoveredNote Note)\n          (if (not (Variables|Default|GetIsReadingNote))\n            (CallFunction|PresentNoteReader))\n          (Variables|Default|SetActiveNote Note)\n          (Class|WBPNoteReader|DisplayNote (Variables|Default|GetNoteReader) Note))\n        (elif (> (Transformation|GetDistanceTo Note) (Class|BPInteractableNote|GetNoteInteractionRange Note))\n          _\n          (else\n            _))))))\n",
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:DisplayNote": "(fn DisplayNote (Note))\n",
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:RefreshJournal": "(fn RefreshJournal ())\n"
+  },
+  "orphans": []
+}

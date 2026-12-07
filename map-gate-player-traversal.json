@@ -1,0 +1,45 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "route": "01_hall",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.96041794069242,
+      "feet_z": 722.1499991416931,
+      "goal_z": 730.0,
+      "seconds": 5.219000000040978,
+      "waypoints": 2
+    },
+    {
+      "route": "18_exit_approach",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.15515262805367,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 4.125,
+      "waypoints": 3
+    },
+    {
+      "route": "18_gate_crossing",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 48.881203278878274,
+      "feet_z": 2.1500015258789062,
+      "goal_z": 10.0,
+      "seconds": 1.5940000000409782,
+      "waypoints": 2
+    },
+    {
+      "route": "18_exterior_stairs",
+      "passed": true,
+      "nav_complete": true,
+      "distance_to_goal": 49.14467670433078,
+      "feet_z": -27.84999990463257,
+      "goal_z": -50.0,
+      "seconds": 1.6559999999590218,
+      "waypoints": 2
+    }
+  ]
+}

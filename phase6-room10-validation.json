@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "target": "central_aisle",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "west_bunk_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    },
+    {
+      "target": "east_bunk_access",
+      "valid": true,
+      "partial": false,
+      "waypoints": 2
+    },
+    {
+      "target": "east_crosspassage",
+      "valid": true,
+      "partial": false,
+      "waypoints": 4
+    },
+    {
+      "target": "south_stairs",
+      "valid": true,
+      "partial": false,
+      "waypoints": 3
+    }
+  ],
+  "bounds_errors": [],
+  "room_actors": 162,
+  "saved": true
+}

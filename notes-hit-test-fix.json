@@ -1,0 +1,9 @@
+{
+  "/Game/UI/WBP_NoteReader.WBP_NoteReader": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/UI/WBP_NoteJournalEntry.WBP_NoteJournalEntry": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "size_types": {
+    "GetSizeX": "[\"Texture|GetSizeX\", \"Rendering|Texture|GetSizeX\", \"Class|TextureRenderTarget2D|GetSizeX\", \"Class|TextureRenderTarget2DArray|GetSizeX\", \"Class|TextureRenderTargetCube|GetSizeX\", \"Class|TextureRenderTargetVolume|GetSizeX\"]",
+    "GetSizeY": "[\"Texture|GetSizeY\", \"Rendering|Texture|GetSizeY\", \"Class|TextureRenderTarget2D|GetSizeY\", \"Class|TextureRenderTarget2DArray|GetSizeY\", \"Class|TextureRenderTargetVolume|GetSizeY\"]",
+    "GetSlot": "[\"Variables|Layout|GetSlot\", \"UserInterface|SetWidgetSlot\", \"UserInterface|GetWidgetSlot\", \"GameViewportWidgetSlot|SetWidgetSlotPosition\", \"GameViewportWidgetSlot|SetWidgetSlotDesiredSize\", \"Class|UniformGridPanel|GetSlotPadding\", \"Utilities|Struct|BreakGameViewportWidgetSlot\", \"Utilities|Struct|MakeGameViewportWidgetSlot\", \"Utilities|Struct|SetmembersinGameViewportWidgetSlot\", \"Animation|Montage|GetSlotLocalWeight\", \"Class|AnimMontage|GetSlotAnimTracks\", \"Interchange|Node|Meshes|GetSlotMaterialDependencyUid\", \"Interchange|Node|Meshes|GetSlotMaterialDependencies\", \"Interchange|Node|StaticMesh|GetSlotMaterialDependencyUid\", \"Interchange|Node|StaticMesh|GetSlotMaterialDependencies\", \"Interchange|Node|StaticMesh|GetSlotMaterialDependencyUid\", \"Interchange|Node|StaticMesh|GetSlotMaterialDependencies\", \"Interchange|FactoryNode|Mesh|GetSlotMaterialDependencyUid\", \"Interchange|FactoryNode|Mesh|GetSlotMaterialDependencies\", \"Class|WidgetPreview|GetSlotWidgets\", \"Class|MVVMBlueprintViewExtensionPanelWidget|GetSlotObj\", \"Class|WBPInventorySlot|GetSlotButton\"]"
+  }
+}

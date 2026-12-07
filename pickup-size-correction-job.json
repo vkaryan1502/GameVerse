@@ -1,0 +1,40 @@
+{
+  "graphs": {
+    "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureWorldDrop": "(fn ConfigureWorldDrop (Data)\n(Variables|Default|SetItemData Data)\n(Variables|Default|SetIsCollected false)\n(Variables|Default|SetPickupInProgress false)\n(Fn|Hidden :bNewHidden false)\n(Fn|EnableCollision :bNewActorEnableCollision true)\n(Fn|LifeSpan :InLifespan 0.0)\n(bind mesh (Variables|Default|GetItemMesh))\n(Collision|SetCollisionEnabled :self mesh :NewType \"NoCollision\")\n(Components|StaticMesh|SetStaticMesh :self mesh :NewMesh (Variables|Default|GetNewMesh))\n(Transformation|SetRelativeScale3D :self mesh :NewScale3D (Math|Vector|MakeVector :X 0.2 :Y 0.2 :Z 0.2))\n(bind (id label category count stack icon consumable value description) (Utilities|Struct|BreakSTInventoryItem Data))\n(if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator2\")) (Transformation|SetRelativeScale3D :self mesh :NewScale3D (Math|Vector|MakeVector :X 1.488672 :Y 1.488672 :Z 1.488672)))\n(if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator1\")) (Components|StaticMesh|SetStaticMesh :self mesh :NewMesh \"/Game/SketchFab/battery__rechargeable_battery_set/StaticMeshes/Object_4.Object_4\") (Transformation|SetRelativeScale3D :self mesh :NewScale3D (Math|Vector|MakeVector :X 0.035993 :Y 0.035993 :Z 0.035993)))\n(if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator0\")) (Components|StaticMesh|SetStaticMesh :self mesh :NewMesh \"/Game/Blueprints/Items/key/StaticMeshes/key.key\") (Transformation|SetRelativeScale3D :self mesh :NewScale3D (Math|Vector|MakeVector :X 0.00028949 :Y 0.00028949 :Z 0.00028949)))\n(if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator6\")) (Components|StaticMesh|SetStaticMesh :self mesh :NewMesh \"/Engine/BasicShapes/Cube.Cube\") (Transformation|SetRelativeScale3D :self mesh :NewScale3D (Math|Vector|MakeVector :X 0.2 :Y 0.12 :Z 0.08)))\n(bind (low high) (Components|StaticMesh|GetLocalBounds :self mesh))\n(bind scale (Class|SceneComponent|GetRelativeScale3D :self mesh))\n(bind (sx sy sz) (Math|Vector|BreakVector scale))\n(bind (lx ly lz) (Math|Vector|BreakVector low))\n(bind (hx hy hz) (Math|Vector|BreakVector high))\n(Transformation|SetRelativeLocation :self mesh :NewLocation (Math|Vector|MakeVector :X (* (* (+ lx hx) -0.5) sx) :Y (* (* (+ ly hy) -0.5) sy) :Z (* (- 0.0 lz) sz)))\n(Rendering|SetVisibility :self mesh :bNewVisibility true)\n(Collision|SetCollisionEnabled :self mesh :NewType \"QueryOnly\")\n(Collision|SetCollisionResponsetoAllChannels :self mesh :NewResponse \"ECR_Ignore\")\n(Collision|SetCollisionResponsetoChannel :self mesh :Channel \"ECC_Visibility\" :NewResponse \"ECR_Block\"))"
+  },
+  "functions": {
+    "Fn|Text": "/Script/UMG.TextBlock:SetText",
+    "Fn|Font": "/Script/UMG.TextBlock:SetFontSize",
+    "Fn|Wrap": "/Script/UMG.TextBlock:SetAutoWrapText",
+    "Fn|Content": "/Script/UMG.ContentWidget:SetContent",
+    "Fn|BorderColor": "/Script/UMG.Border:SetBrushColor",
+    "Fn|ButtonColor": "/Script/UMG.Button:SetBackgroundColor",
+    "Fn|GridWidth": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotWidth",
+    "Fn|GridHeight": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotHeight",
+    "Fn|Anchors": "/Script/UMG.CanvasPanelSlot:SetAnchors",
+    "Fn|Alignment": "/Script/UMG.CanvasPanelSlot:SetAlignment",
+    "Fn|IntText": "/Script/Engine.KismetTextLibrary:Conv_IntToText",
+    "Fn|FloatString": "/Script/Engine.KismetStringLibrary:Conv_DoubleToString",
+    "Fn|InitializeSlot": "/Game/UI/WBP_InventorySlot.WBP_InventorySlot_C:InitializeSlot",
+    "Fn|SelectItem": "/Game/UI/WBP_Inventory.WBP_Inventory_C:SelectItem",
+    "Fn|UseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:UseItem",
+    "Fn|DropItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:DropItem",
+    "Fn|CanUseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:CanUseItem",
+    "Fn|InitializeInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:InitializeInventory",
+    "Fn|RefreshInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:RefreshInventory",
+    "Fn|PlayerClose": "/Game/Blueprints/Characters/BP_Player.BP_Player_C:CloseInventory",
+    "Fn|Join": "/Script/Engine.KismetStringLibrary:Concat_StrStr",
+    "Fn|StringText": "/Script/Engine.KismetTextLibrary:Conv_StringToText",
+    "Fn|TextString": "/Script/Engine.KismetTextLibrary:Conv_TextToString",
+    "Fn|IntString": "/Script/Engine.KismetStringLibrary:Conv_IntToString",
+    "Fn|Percent": "/Script/UMG.ProgressBar:SetPercent",
+    "Fn|BarColor": "/Script/UMG.ProgressBar:SetFillColorAndOpacity",
+    "Fn|FontColor": "/Script/UMG.TextBlock:SetColorAndOpacity",
+    "Fn|Head": "/Script/Engine.KismetStringLibrary:GetSubstring",
+    "Fn|RelativeScale": "/Script/Engine.SceneComponent:GetRelativeScale3D",
+    "Fn|Hidden": "/Script/Engine.Actor:SetActorHiddenInGame",
+    "Fn|EnableCollision": "/Script/Engine.Actor:SetActorEnableCollision",
+    "Fn|LifeSpan": "/Script/Engine.Actor:SetLifeSpan",
+    "Fn|Abs": "/Script/Engine.KismetMathLibrary:Abs"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "/Game/Blueprints/Characters/BP_Player.BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "guard_pistol_defaults": {
+    "AttachmentSocket": "WeaponSocket",
+    "MuzzleOffset": {
+      "x": 15,
+      "y": 0,
+      "z": 3
+    },
+    "InfiniteAmmo": true
+  },
+  "timer_api": [
+    "clear_and_invalidate_timer_handle",
+    "clear_timer",
+    "clear_timer_delegate",
+    "clear_timer_handle",
+    "get_timer_elapsed_time",
+    "get_timer_elapsed_time_delegate",
+    "get_timer_elapsed_time_handle",
+    "get_timer_remaining_time",
+    "get_timer_remaining_time_delegate",
+    "get_timer_remaining_time_handle",
+    "invalidate_timer_handle",
+    "is_timer_active",
+    "is_timer_active_delegate",
+    "is_timer_active_handle",
+    "is_timer_paused",
+    "is_timer_paused_delegate",
+    "is_timer_paused_handle",
+    "is_valid_timer_handle",
+    "pause_timer",
+    "pause_timer_delegate",
+    "pause_timer_handle",
+    "set_timer",
+    "set_timer_delegate",
+    "set_timer_for_next_tick",
+    "set_timer_for_next_tick_delegate",
+    "timer_exists",
+    "timer_exists_delegate",
+    "timer_exists_handle",
+    "un_pause_timer",
+    "un_pause_timer_delegate",
+    "un_pause_timer_handle"
+  ],
+  "saved": true
+}

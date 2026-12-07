@@ -1,0 +1,14 @@
+{
+  "target": "<Struct 'Vector' (0x0000020B5F03A130) {x: -3913.886420, y: 1922.813476, z: 120.193429}>",
+  "origin": "<Struct 'Vector' (0x0000020BA17543D0) {x: 1673.180870, y: 1922.825425, z: 120.142335}>",
+  "direction": "<Struct 'Vector' (0x0000020BA1754420) {x: -1.000000, y: 0.000000, z: 0.000000}>",
+  "dot": "<Struct 'Vector2D' (0x0000020B5BCAA2A0) {x: 889.116943, y: 540.108337}>",
+  "outline": "<Struct 'Vector2D' (0x0000020B5BCAA2A0) {x: 889.116943, y: 540.108337}>",
+  "anchor": "<Struct 'Anchors' (0x0000020C66CDAD80) {minimum: {x: 0.000000, y: 0.000000}, maximum: {x: 0.000000, y: 0.000000}}>",
+  "pc_projection_methods": [
+    "deproject_mouse_position_to_world",
+    "deproject_screen_position_to_world",
+    "project_world_location_to_screen"
+  ],
+  "shot_fired": true
+}

@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn Interact (Interactor)\\n  (bind _hitactor (Collision|BreakHitResult (Collision|LineTraceByChannel (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector+vector (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector*vector (Transformation|GetForwardVector (Variables|Camera|GetFollowCamera)) (Variables|Default|GetInteractionDistance))) \\\"TraceTypeQuery1\\\" false 0 \\\"None\\\" false)))\\n  (bind _followcamera (Variables|Camera|GetFollowCamera))\\n  (bind _handled (CallFunction|TryInteractNearbyItem))\\n  (if (not _handled)\\n    (bind _allowed (CallFunction|CanPerformGameplay))\\n    (if _allowed\\n      (if (not (Variables|Default|GetIsInventoryOpen))\\n        (bind _output_get (Variables|Default|SetStart (Transformation|GetWorldLocation _followcamera)))\\n        (bind (_outhit _returnvalue) (Collision|LineTraceByChannel _output_get (Math|Vector|vector+vector _output_get (Math|Vector|vector*vector (Transformation|GetForwardVector _followcamera) (Variables|Default|GetInteractionDistance))) \\\"TraceTypeQuery1\\\" false 0 \\\"None\\\" false))\\n        (if _returnvalue\\n          (if (Utilities|DoesObjectImplementInterface _hitactor \\\"/Game/Blueprints/Interfaces/BPI_Interactable.BPI_Interactable_C\\\")\\n            (Development|PrintString \\\"\\\\\\\"TRACE HIT\\\\\\\"\\\" false false)\\n            (Class|BPIInteractable|Interact _hitactor self))\\n          (else\\n            (Development|PrintString \\\"\\\\\\\"TRACE Miss\\\" false false)))))))\\n\"}"
+      }
+    ]
+  }
+}

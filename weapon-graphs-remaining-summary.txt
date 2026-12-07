@@ -1,0 +1,8 @@
+line 11: RuntimeError: Script error in editor_toolset.toolsets.blueprint.BlueprintTools.write_graph_dsl:
+RuntimeError: Could not connect pin ReturnValue to B. The pins may be incompatible types.
+  in: (if (== (Variables|Default|GetRangedPistol) "None") (bind pistol (Game|SpawnA...
+  in: (fn TryRangedAttack)
+Traceback (script frames only):
+  File "<script>", line 11, in run
+    out['/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:RefreshWeaponHUD']=execute_tool(B+"write_graph_dsl",'{"graph": {"refPath": "/Game/Blueprints/Weapons/BP_Pistol.BP_Pistol:RefreshWeaponHUD"}, "code": "(fn RefreshWeaponHUD ()\\n (if (Variables|Default|GetInfiniteAmmo) (return))\\n (for widget (Widget|GetAllWidgetsOfClass :WidgetClass \\"/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD_C\\" :TopLevelOnly true)\\n  (bind hud (Utilities|Casting|CastToWBP_GameplayHUD widget)\\n   (:then (Class|WBPGameplayHUD|UpdateWeapon :self hud)) (:CastFailed))))"}')
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -1,0 +1,511 @@
+/Game/Blueprints/Characters/BP_Player.BP_Player:EventGraph
+(event EventBeginPlay
+  (bind _returnvalue (UserInterface|CreateWidget "/Game/UI/WBP_Interaction.WBP_Interaction_C" (Game|GetPlayerController 0)))
+  (bind _output_get (Variables|Default|SetInteractionWidget _returnvalue))
+  (UserInterface|Viewport|AddToViewport _output_get)
+  (Widget|SetVisibility _output_get "Hidden")
+  (CallFunction|InitializeInventorySystems)
+  (CallFunction|StartGameplayAudio))
+
+(event EnhancedInputActionIA_Move (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))
+
+(event EnhancedInputActionIA_Look (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))
+
+(event Touch|EventPrimaryThumbstick (Axis_X Axis_Y)
+  (CallFunction|Move Axis_X Axis_Y))
+
+(event Touch|EventSecondaryThumbstick (Axis_X Axis_Y)
+  (CallFunction|Aim Axis_X Axis_Y))
+
+(event EnhancedInputActionIA_MouseLook (ActionValue_X ActionValue_Y ElapsedSeconds TriggeredSeconds InputAction))
+
+(event EnhancedInputActionIA_Jump (ActionValue ElapsedSeconds TriggeredSeconds InputAction))
+
+(event EnhancedInputActionIA_Sprint (ActionValue ElapsedSeconds TriggeredSeconds InputAction))
+
+(event EnhancedInputActionIA_Crouch (ActionValue ElapsedSeconds TriggeredSeconds InputAction))
+
+(event Touch|EventTouchJumpStart
+  (Character|Jump))
+
+(event Touch|EventTouchJumpEnd
+  (Character|StopJumping))
+
+(event EnhancedInputActionIA_Interact (ActionValue ElapsedSeconds TriggeredSeconds InputAction))
+
+(event N (Key))
+
+(event Custom|ShowInteractionWidget
+  (Widget|SetVisibility (Variables|Default|GetInteractionWidget)))
+
+(event Custom|HideInteractionWidget
+  (Widget|SetVisibility (Variables|Default|GetInteractionWidget) "Hidden"))
+
+(event I (Key))
+
+(event F (Key))
+
+(event Game|Damage|EventAnyDamage (Damage DamageType InstigatedBy DamageCauser)
+  (CallFunction|ApplyHealthDamage Damage))
+
+(event M (Key))
+
+(event H (Key))
+
+(event Character|EventOnJumped
+  (CallFunction|PlayJumpFeedback))
+
+(event EventOnLanded (Hit)
+  (CallFunction|PlayLandFeedback))
+
+
+/Game/Blueprints/Characters/BP_Player.BP_Player:Interact
+(fn Interact (Interactor)
+  (bind _hitactor (Collision|BreakHitResult (Collision|LineTraceByChannel (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector+vector (Variables|Default|SetStart (Transformation|GetWorldLocation (Variables|Camera|GetFollowCamera))) (Math|Vector|vector*vector (Transformation|GetForwardVector (Variables|Camera|GetFollowCamera)) (Variables|Default|GetInteractionDistance))) "TraceTypeQuery1" false 0 "None" false)))
+  (bind _followcamera (Variables|Camera|GetFollowCamera))
+  (bind _handled (CallFunction|TryInteractNearbyItem))
+  (if (not _handled)
+    (bind _allowed (CallFunction|CanPerformGameplay))
+    (if _allowed
+      (if (not (Variables|Default|GetIsInventoryOpen))
+        (bind _output_get (Variables|Default|SetStart (Transformation|GetWorldLocation _followcamera)))
+        (bind (_outhit _returnvalue) (Collision|LineTraceByChannel _output_get (Math|Vector|vector+vector _output_get (Math|Vector|vector*vector (Transformation|GetForwardVector _followcamera) (Variables|Default|GetInteractionDistance))) "TraceTypeQuery1" false 0 "None" false))
+        (if _returnvalue
+          (if (Utilities|DoesObjectImplementInterface _hitactor "/Game/Blueprints/Interfaces/BPI_Interactable.BPI_Interactable_C")
+            (Development|PrintString "\"TRACE HIT\"" false false)
+            (Class|BPIInteractable|Interact _hitactor self))
+          (else
+            (Development|PrintString "\"TRACE Miss" false false)))))))
+
+
+/Game/Blueprints/Characters/BP_Player.BP_Player:RefreshNearbyItemPrompt
+(fn RefreshNearbyItemPrompt ()
+  (bind _self self)
+  (bind _returnvalue (Transformation|GetDistanceTo _self (Utilities|Casting|CastToBP_Door (Utilities|Array|ForEachLoop (Collision|GetOverlappingActors _self "/Game/Blueprints/Doors/BP_Door.BP_Door_C")))))
+  (bind _returnvalue_1 (Transformation|GetDistanceTo _self (Utilities|Casting|CastToBP_ItemBase (Utilities|Array|ForEachLoop (Collision|GetOverlappingActors _self "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase_C")))))
+  (bind _allowed (CallFunction|CanPerformGameplay))
+  (if (and _allowed (not (Variables|Default|GetIsInventoryOpen)))
+    (Variables|Default|SetNearbyPromptItem 0)
+    (Variables|Default|SetNearbyPromptDistance 200.0)
+    (for _array_element (Collision|GetOverlappingActors _self "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase_C")
+      (bind _asbp_item_base (Utilities|Casting|CastToBP_ItemBase _array_element))
+      (if (and (not (Class|BPItemBase|GetIsCollected _asbp_item_base)) (and (> (Utilities|Struct|BreakSTInventoryItem (Class|BPItemBase|GetItemData _asbp_item_base)) 0) (< _returnvalue_1 (Variables|Default|GetNearbyPromptDistance))))
+        (bind (_outhit _returnvalue_2) (Collision|LineTraceByChannel (Transformation|GetActorLocation) (Collision|GetComponentBounds (Class|BPItemBase|GetItemMesh _asbp_item_base))))
+        (if (or (not _returnvalue_2) (Utilities|Equal(Object) (Collision|BreakHitResult _outhit) _asbp_item_base))
+          (Variables|Default|SetNearbyPromptItem _asbp_item_base)
+          (Variables|Default|SetNearbyPromptDistance _returnvalue_1))))
+    (Utilities|IsValid (Variables|Default|GetNearbyPromptItem)
+      (:"Is Valid"
+        (Variables|Default|SetItemPromptActive true)
+        (CallFunction|UpdateInteractionPrompt "NSLOCTEXT(\"\", \"CFCE7CE8440BE9C45523AB92AFB913EA\", \"Press E to Pick Up\")" (Utilities|Struct|BreakSTInventoryItem (Class|BPItemBase|GetItemData (Variables|Default|GetNearbyPromptItem))))
+        (CallFunction|ShowInteractionWidget _self))
+      (:"Is Not Valid"
+        (if (Variables|Default|GetItemPromptActive)
+          (Variables|Default|SetItemPromptActive false)
+          (Variables|Default|SetNearbyPromptDoor 0)
+          (Variables|Default|SetNearbyPromptDistance 300.0)
+          (for _array_element_1 (Collision|GetOverlappingActors _self "/Game/Blueprints/Doors/BP_Door.BP_Door_C")
+            (bind _asbp_door (Utilities|Casting|CastToBP_Door _array_element_1))
+            (if (< _returnvalue (Variables|Default|GetNearbyPromptDistance))
+              (Variables|Default|SetNearbyPromptDoor _asbp_door)
+              (Variables|Default|SetNearbyPromptDistance _returnvalue)))
+          (Utilities|IsValid (Variables|Default|GetNearbyPromptDoor)
+            (:"Is Valid"
+              (Class|BPDoor|SetCurrentPlayer _self (Variables|Default|GetNearbyPromptDoor))
+              (Class|BPDoor|UpdateDoorPrompt (Variables|Default|GetNearbyPromptDoor))
+              (CallFunction|ShowInteractionWidget _self))
+            (:"Is Not Valid"
+              (CallFunction|HideInteractionWidget _self))))))
+    (else
+      (Variables|Default|SetNearbyPromptItem 0)
+      (Variables|Default|SetItemPromptActive false)
+      (CallFunction|HideInteractionWidget _self))))
+
+
+/Game/Blueprints/Characters/BP_Player.BP_Player:TryInteractNearbyItem
+(fn TryInteractNearbyItem ()
+  (bind _allowed (CallFunction|CanPerformGameplay))
+  (if (or (not _allowed) (Variables|Default|GetIsInventoryOpen))
+    (return false)
+    (else
+      (CallFunction|RefreshNearbyItemPrompt)
+      (Utilities|IsValid (Variables|Default|GetNearbyPromptItem)
+        (:"Is Valid"
+          (Class|BPIInteractable|Interact (Variables|Default|GetNearbyPromptItem) self)
+          (CallFunction|RefreshNearbyItemPrompt)
+          (return true))
+        (:"Is Not Valid"
+          (return false))))))
+
+
+/Game/Blueprints/Characters/BP_Player.BP_Player:UpdateInteractionPrompt
+(fn UpdateInteractionPrompt (Prompt Requirement)
+  (bind _allowed (CallFunction|CanPerformGameplay))
+  (if _allowed
+    (Class|WBPInteraction|UpdatePrompt (Variables|Default|GetInteractionWidget) Prompt Requirement)))
+
+
+/Game/Blueprints/Characters/BP_Player.BP_Player:ApplyHealthDamage
+(fn ApplyHealthDamage (Amount)
+  (if (not (or (Variables|Default|GetIsDead) (<= Amount 0.0)))
+    (Variables|Default|SetHealth (Math|Float|Clamp(Float) (- (Variables|Default|GetHealth) Amount) 0.0 (Variables|Default|GetMaxHealth)))
+    (if (<= (Variables|Default|GetHealth) 0.0)
+      (CallFunction|Die)
+      (else
+        (bind _asbpc_gameplay_audio (Utilities|Casting|CastToBPC_GameplayAudio (Actor|GetComponentByClass self "/Game/Blueprints/Components/BPC_GameplayAudio.BPC_GameplayAudio_C")))
+        (Class|BPCGameplayAudio|PlayDamage _asbpc_gameplay_audio)
+        (Default|CallOnVitalsChanged)))))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:EventGraph
+(event EventBeginPlay)
+
+(event OnComponentBeginOverlap(AttackRange) (OverlappedComponent OtherActor OtherComp OtherBodyIndex bFromSweep SweepResult))
+
+(event EventEndPlay (EndPlayReason)
+  (CallFunction|CleanupGuardResources))
+
+(event OnComponentEndOverlap(AttackRange) (OverlappedComponent OtherActor OtherComp OtherBodyIndex))
+
+(event Custom|Attack
+  (CallFunction|TryStartAttack))
+
+(event Custom|UpdateDetection
+  (CallFunction|PumpStealthAI))
+
+(event Custom|UpdateDetectionSpeed
+  (bind _returnvalue (Game|GetPlayerCharacter 0))
+  (bind _self self)
+  (bind _returnvalue_1 (Transformation|GetDistanceTo _self _returnvalue))
+  (if (<= _returnvalue_1 (Variables|StealthAI|Vision|GetInstantDetectionRange))
+    (Variables|Default|SetDetectionValue (Variables|StealthAI|Vision|GetMaxDetection))
+    (elif (<= _returnvalue_1 (Variables|StealthAI|Vision|GetCloseRange))
+      (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetCloseDetectionSpeed))
+      (elif (<= _returnvalue_1 (Variables|StealthAI|Vision|GetMediumRange))
+        (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetMediumDetectionSpeed))
+        (elif (<= _returnvalue_1 (Variables|StealthAI|Vision|GetFarRange))
+          (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetFarDetectionSpeed))
+          (else
+            (Variables|Default|SetCurrentDetectionSpeed 20.000000)))))))
+
+(event Custom|GenerateSearchPoints
+  (CallFunction|BuildSearchPoints))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TryStartAttack
+(fn TryStartAttack ()
+  (if (Variables|Default|GetIsAttacking)
+    (return false)
+    (elif (< (Utilities|Time|GetGameTimeInSeconds) (Variables|Default|GetNextAttackTime))
+      (return false)
+      (else
+        (bind _allowed (CallFunction|CanAttackTarget))
+        (if (not _allowed)
+          (return false)
+          (else
+            (Variables|Default|SetIsAttacking true)
+            (Variables|Default|SetAttackHitConsumed false)
+            (Variables|Default|SetAttackHitRequested false)
+            (Variables|Default|SetAttackTarget (Variables|Default|GetDetectedActor))
+            (Variables|Default|SetAttackStartedAt (Utilities|Time|GetGameTimeInSeconds))
+            (Variables|Default|SetNextAttackTime (+ (Variables|Default|GetAttackStartedAt) (Variables|StealthAI|Combat|GetAttackCooldown)))
+            (bind _asaicontroller (Utilities|Casting|CastToAIController (Pawn|GetController))
+              (:then
+                (AI|Navigation|StopMovement _asaicontroller)
+                (Animation|PlayAnimMontage "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage.MM_Attack_01_Montage")
+                (return true))
+              (:CastFailed
+                (Variables|Default|SetIsAttacking false)
+                (return false)))))))))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack
+(fn TickGuardAttack ()
+  (bind _returnvalue (Utilities|Time|GetGameTimeInSeconds))
+  (bind _attackstartedat (Variables|Default|GetAttackStartedAt))
+  (bind _returnvalue_1 (- _returnvalue _attackstartedat))
+  (if (not (Variables|Default|GetIsAttacking))
+    _
+    (elif (and (not (Variables|Default|GetAttackHitConsumed)) (or (Variables|Default|GetAttackHitRequested) (and (Variables|StealthAI|Combat|GetUseTimedAttackFallback) (>= _returnvalue_1 (Variables|StealthAI|Combat|GetAttackWindup)))))
+      (Variables|Default|SetAttackHitConsumed true)
+      (bind _allowed (CallFunction|CanAttackTarget))
+      (if _allowed
+        (Game|Damage|ApplyDamage (Variables|Default|GetAttackTarget) (Variables|StealthAI|Combat|GetAttackDamage) (Pawn|GetController) self))
+      (if (>= _returnvalue_1 (+ (Variables|StealthAI|Combat|GetAttackWindup) (Variables|StealthAI|Combat|GetAttackRecovery)))
+        (Variables|Default|SetIsAttacking false)
+        (Variables|Default|SetAttackTarget 0))
+      (else
+        _))))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI
+(fn UpdateStealthAI (DeltaSeconds)
+  (bind _returnvalue (Game|GetPlayerCharacter 0))
+  (bind _self self)
+  (bind _returnvalue_1 (Transformation|GetDistanceTo _self _returnvalue))
+  (bind _alive (CallFunction|HasLivingPlayer))
+  (if (not _alive)
+    (CallFunction|FinishGuardInvestigation)
+    (CallFunction|CancelGuardAttack)
+    (Variables|Default|SetCanSeePlayer false)
+    (Variables|Default|SetDetectedActor 0)
+    (Variables|Default|SetIsinAttackRange false)
+    (CallFunction|PublishStealthState)
+    (else
+      (bind _visible (CallFunction|EvaluateStealthSight))
+      (Variables|Default|SetCanSeePlayer _visible)
+      (if _visible
+        (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetFarDetectionSpeed))
+        (if (<= _returnvalue_1 (Variables|StealthAI|Vision|GetMediumRange))
+          (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetMediumDetectionSpeed)))
+        (if (<= _returnvalue_1 (Variables|StealthAI|Vision|GetCloseRange))
+          (Variables|Default|SetCurrentDetectionSpeed (Variables|StealthAI|Vision|GetCloseDetectionSpeed)))
+        (if (< (Transformation|GetHorizontalDotProductTo _self _returnvalue) 0.85)
+          (Variables|Default|SetCurrentDetectionSpeed (* (Variables|Default|GetCurrentDetectionSpeed) (Variables|StealthAI|Vision|GetPeripheralVisibilityMultiplier))))
+        (bind _asbp_player (Utilities|Casting|CastToBP_Player _returnvalue))
+        (if (Variables|Character|GetIsCrouched _asbp_player)
+          (Variables|Default|SetCurrentDetectionSpeed (* (Variables|Default|GetCurrentDetectionSpeed) (Variables|StealthAI|Vision|GetCrouchVisibilityMultiplier))))
+        (if (> (Math|Vector|VectorLength (Transformation|GetVelocity _returnvalue)) 150.0)
+          (Variables|Default|SetCurrentDetectionSpeed (* (Variables|Default|GetCurrentDetectionSpeed) (Variables|StealthAI|Vision|GetMovingVisibilityMultiplier))))
+        (Variables|Default|SetDetectionValue (Math|Float|Clamp(Float) (+ (Variables|Default|GetDetectionValue) (* (Variables|Default|GetCurrentDetectionSpeed) DeltaSeconds)) 0.0 (Variables|StealthAI|Vision|GetMaxDetection)))
+        (if (<= _returnvalue_1 (Variables|StealthAI|Vision|GetInstantDetectionRange))
+          (Variables|Default|SetDetectionValue (Variables|StealthAI|Vision|GetMaxDetection)))
+        (if (>= (Variables|Default|GetDetectionValue) (Variables|StealthAI|Vision|GetSuspiciousThreshold))
+          (Variables|Default|SetLastKnownLoacation (Transformation|GetActorLocation _returnvalue))
+          (Variables|Default|SetHasLastKnownLocation true)
+          (Variables|Default|SetSearchEndsAt (+ (Utilities|Time|GetGameTimeInSeconds) (Variables|StealthAI|Search|GetSearchDuration))))
+        (if (>= (Variables|Default|GetDetectionValue) (Variables|StealthAI|Vision|GetDetectedThreshold))
+          (|SetbPlayerDetected true))
+        (if (|GetbPlayerDetected)
+          (Variables|Default|SetDetectedActor _returnvalue)
+          (Variables|Default|SetIsSearching false)
+          (Variables|Default|SetReturningtoPatrol false)
+          (Variables|Default|SetCanHearNoise false))
+        (else
+          (Variables|Default|SetDetectedActor 0)
+          (Variables|Default|SetDetectionValue (Math|Float|Clamp(Float) (- (Variables|Default|GetDetectionValue) (* (Variables|StealthAI|Vision|GetDetectionDecreaseSpeed) DeltaSeconds)) 0.0 (Variables|StealthAI|Vision|GetMaxDetection)))
+          (if (<= (Variables|Default|GetDetectionValue) (Variables|StealthAI|Vision|GetDetectionReleaseThreshold))
+            (|SetbPlayerDetected false))))
+      (if (and (and (not _visible) (Variables|Default|GetHasLastKnownLocation)) (> (Utilities|Time|GetGameTimeInSeconds) (Variables|Default|GetSearchEndsAt)))
+        (CallFunction|FinishGuardInvestigation))
+      (if (and (Variables|Default|GetCanHearNoise) (> (- (Utilities|Time|GetGameTimeInSeconds) (Variables|Default|GetLastStimulusTime)) (Variables|StealthAI|Hearing|GetNoiseMemoryDuration)))
+        (Variables|Default|SetCanHearNoise false))
+      (Variables|Default|SetIsinAttackRange false)
+      (if (and _visible (|GetbPlayerDetected))
+        (Variables|Default|SetIsinAttackRange (<= (Transformation|GetDistanceTo _self (Variables|Default|GetDetectedActor)) (Variables|StealthAI|Combat|GetMeleeRange))))
+      (CallFunction|TickGuardAttack)
+      (CallFunction|RefreshGuardInspection)
+      (CallFunction|PublishStealthState)
+      (CallFunction|ApplyInspectionPresentation))))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:CanAttackTarget
+(fn CanAttackTarget ()
+  (bind _self self)
+  (if (and (Variables|Default|GetIsAttacking) (not (Utilities|Equal(Object) (Variables|Default|GetAttackTarget) (Variables|Default|GetDetectedActor))))
+    (return false)
+    (elif (not (|GetbPlayerDetected))
+      (return false)
+      (elif (not (Variables|Default|GetCanSeePlayer))
+        (return false)
+        (else
+          (bind _asbp_player (Utilities|Casting|CastToBP_Player (Variables|Default|GetDetectedActor))
+            (:then
+              (if (<= (Class|BPPlayer|GetHealth _asbp_player) 0)
+                (return false)
+                (elif (Class|BPPlayer|GetIsHidden _asbp_player)
+                  (return false)
+                  (elif (> (Transformation|GetDistanceTo _self _asbp_player) (Variables|StealthAI|Combat|GetMeleeRange))
+                    (return false)
+                    (elif (< (Transformation|GetHorizontalDotProductTo _self _asbp_player) (Variables|StealthAI|Combat|GetAttackFacingDot))
+                      (return false)
+                      (else
+                        (bind _asaicontroller (Utilities|Casting|CastToAIController (Pawn|GetController))
+                          (:then
+                            (return (Controller|LineOfSightTo _asaicontroller _asbp_player)))
+                          (:CastFailed
+                            (return false)))))))))
+            (:CastFailed
+              (return false))))))))
+
+
+/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:CleanupGuardResources
+(fn CleanupGuardResources ()
+  (Variables|Default|SetIsAttacking false)
+  (Variables|Default|SetAttackHitConsumed true)
+  (Variables|Default|SetAttackHitRequested false)
+  (Variables|Default|SetAttackTarget 0)
+  (Utilities|IsValid (Variables|Default|GetCurrentWeapon)
+    (:"Is Valid"
+      (Actor|DestroyActor (Variables|Default|GetCurrentWeapon))
+      (Variables|Default|SetCurrentWeapon 0))))
+
+
+/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:RemoveItem
+(fn RemoveItem (Index Quantity)
+  (bind _inventoryitems (Variables|Default|GetInventoryItems))
+  (bind _output (Utilities|Array|Get(aref) _inventoryitems Index))
+  (bind _quantity_12_41bf355a462470b972a8bb90ba1ff95d (Utilities|Struct|BreakSTInventoryItem _output))
+  (if (not (Utilities|Array|IsValidIndex _inventoryitems Index))
+    (return false)
+    (elif (<= Quantity 0)
+      (return false)
+      (elif (> Quantity _quantity_12_41bf355a462470b972a8bb90ba1ff95d)
+        (return false)
+        (elif (== Quantity _quantity_12_41bf355a462470b972a8bb90ba1ff95d)
+          (Utilities|Array|RemoveIndex _inventoryitems Index)
+          (Default|CallOnInventoryChanged)
+          (return true)
+          (else
+            (Utilities|Array|SetArrayElem _inventoryitems Index (Utilities|Struct|MakeSTInventoryItem (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output) (- _quantity_12_41bf355a462470b972a8bb90ba1ff95d Quantity) (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output) (Utilities|Struct|BreakSTInventoryItem _output)))))))))
+
+
+/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:GetAmmunitionQuantity
+(fn GetAmmunitionQuantity ()
+  (bind _total (CallFunction|GetTypeQuantity (Utilities|Struct|MakeSTInventoryItem "" "" "NewEnumerator6" 0)))
+  (return _total))
+
+
+/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:GetItemQuantity
+(fn GetItemQuantity (ItemID)
+  (Variables|Default|SetTotalQuantity 0)
+  (for _array_element (Variables|Default|GetInventoryItems)
+    (if (Utilities|Name|Equal(Name) (Utilities|Struct|BreakSTInventoryItem _array_element) ItemID)
+      (Variables|Default|SetTotalQuantity (+ (Variables|Default|GetTotalQuantity) (Utilities|Struct|BreakSTInventoryItem _array_element)))))
+  (return (Variables|Default|GetTotalQuantity)))
+
+
+/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:AddItemQuantity
+(fn AddItemQuantity (NewItem)
+  (bind _itemid_2_b64650bd4cab332941930489734b0dd2 (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308 (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _quantity_12_41bf355a462470b972a8bb90ba1ff95d (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _itemtype_9_4f444d8b429a513d46cea69e960e565c (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _canstack_15_54d703c240f2f1a0ed29feb952645d26 (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _usevalue_26_bdf242934adbf277e06013aa0d5b2432 (Utilities|Struct|BreakSTInventoryItem NewItem))
+  (bind _inventoryitems (Variables|Default|GetInventoryItems))
+  (bind _output (Utilities|Array|Get(aref) _inventoryitems (Utilities|FlowControl|ForLoop 0 (- (Utilities|Array|Length _inventoryitems) 1))))
+  (bind _canstack_15_54d703c240f2f1a0ed29feb952645d26_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _usevalue_26_bdf242934adbf277e06013aa0d5b2432_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _itemtype_9_4f444d8b429a513d46cea69e960e565c_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _itemid_2_b64650bd4cab332941930489734b0dd2_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _quantity_12_41bf355a462470b972a8bb90ba1ff95d_1 (Utilities|Struct|BreakSTInventoryItem _output))
+  (bind _acceptedquantity (Variables|Default|GetAcceptedQuantity))
+  (bind _allowed (CallFunction|CanOwnerAct))
+  (if _allowed
+    (Variables|Default|SetLastFailureReason "NSLOCTEXT(\"\", \"8FF79F044FD7E8B9C0BBD99D4C85191E\", \"Inventory full or invalid pickup.\")")
+    (if (or (Utilities|Name|Equal(Name) _itemid_2_b64650bd4cab332941930489734b0dd2 (Utilities|Name|MakeLiteralName "None")) (<= _quantity_12_41bf355a462470b972a8bb90ba1ff95d 0))
+      (return 0)
+      (else
+        (bind _remaining (CallFunction|GetRemainingCapacity NewItem))
+        (Variables|Default|SetAcceptedQuantity (Math|Integer|Min(Integer) _quantity_12_41bf355a462470b972a8bb90ba1ff95d _remaining))
+        (if (<= _acceptedquantity 0)
+          (return 0)
+          (elif (< _acceptedquantity _quantity_12_41bf355a462470b972a8bb90ba1ff95d)
+            (Variables|Default|SetLastFailureReason "NSLOCTEXT(\"\", \"FEC58AD44F40BFD738C198BF5B719D61\", \"Partial pickup: inventory capacity reached. Remaining items stay here.\")")
+            (if _canstack_15_54d703c240f2f1a0ed29feb952645d26
+              (for _index (range (Utilities|Array|Length _inventoryitems))
+                (if (and _canstack_15_54d703c240f2f1a0ed29feb952645d26_1 (and (Utilities|Name|Equal(Name) _itemid_2_b64650bd4cab332941930489734b0dd2_1 _itemid_2_b64650bd4cab332941930489734b0dd2) (and (Utilities|Enum|Equal(Enum) _itemtype_9_4f444d8b429a513d46cea69e960e565c_1 _itemtype_9_4f444d8b429a513d46cea69e960e565c) (and (Math|Boolean|Equal(Boolean) _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308_1 _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308) (== _usevalue_26_bdf242934adbf277e06013aa0d5b2432_1 _usevalue_26_bdf242934adbf277e06013aa0d5b2432)))))
+                  (if (> _acceptedquantity (- 2147483647 _quantity_12_41bf355a462470b972a8bb90ba1ff95d_1))
+                    (return 0)
+                    (else
+                      (Utilities|Array|SetArrayElem _inventoryitems _index (Utilities|Struct|MakeSTInventoryItem _itemid_2_b64650bd4cab332941930489734b0dd2_1 (Utilities|Struct|BreakSTInventoryItem _output) _itemtype_9_4f444d8b429a513d46cea69e960e565c_1 (+ _quantity_12_41bf355a462470b972a8bb90ba1ff95d_1 _acceptedquantity) _canstack_15_54d703c240f2f1a0ed29feb952645d26_1 (Utilities|Struct|BreakSTInventoryItem _output) _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308_1 _usevalue_26_bdf242934adbf277e06013aa0d5b2432_1 (Utilities|Struct|BreakSTInventoryItem _output)))
+                      (Default|CallOnInventoryChanged)
+                      (return _acceptedquantity))))))
+            (Utilities|Array|Add _inventoryitems (Utilities|Struct|MakeSTInventoryItem _itemid_2_b64650bd4cab332941930489734b0dd2 (Utilities|Struct|BreakSTInventoryItem NewItem) _itemtype_9_4f444d8b429a513d46cea69e960e565c _acceptedquantity _canstack_15_54d703c240f2f1a0ed29feb952645d26 (Utilities|Struct|BreakSTInventoryItem NewItem) _consumable_23_f6b4a7d1464b5c2b1c2b7f831b8e6308 _usevalue_26_bdf242934adbf277e06013aa0d5b2432 (Utilities|Struct|BreakSTInventoryItem NewItem)))
+            (Default|CallOnInventoryChanged)
+            (return _acceptedquantity)
+            (else
+              (Variables|Default|SetLastFailureReason "NSLOCTEXT(\"\", \"64EF087E45E71037B5C47AACCD6C3BA3\", \"Item collected.\")"))))))))
+
+
+/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:PickupItem
+(fn PickupItem (Player)
+  (bind _itemdata (Variables|Default|GetItemData))
+  (if (or (Variables|Default|GetIsCollected) (Variables|Default|GetPickupinProgress))
+    (return false)
+    (else
+      (bind _asbpc_inventory (Utilities|Casting|CastToBPC_Inventory (Actor|GetComponentByClass Player "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C")))
+      (Utilities|IsValid _asbpc_inventory
+        (:"Is Valid"
+          (Variables|Default|SetPickupinProgress true)
+          (Variables|Default|SetOriginalPickupQuantity (Utilities|Struct|BreakSTInventoryItem _itemdata))
+          (bind _added (Class|BPCInventory|AddItemQuantity _asbpc_inventory (Variables|Default|GetItemData)))
+          (Variables|Default|SetAcceptedPickupQuantity _added)
+          (if (> _added 0)
+            (Variables|Default|SetItemData (Utilities|Struct|MakeSTInventoryItem (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata) (- (Variables|Default|GetOriginalPickupQuantity) _added) (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata) (Utilities|Struct|BreakSTInventoryItem _itemdata)))
+            (Variables|Default|SetIsCollected (<= (- (Variables|Default|GetOriginalPickupQuantity) _added) 0)))
+          (Class|BPCInventory|PublishFeedback _asbpc_inventory)
+          (Variables|Default|SetPickupinProgress false)
+          (return (> (Variables|Default|GetAcceptedPickupQuantity) 0)))
+        (:"Is Not Valid"
+          (return false))))))
+
+
+/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureNearbyPickup
+(fn ConfigureNearbyPickup ()
+  (bind _sphere_collision (Variables|Default|GetSphereCollision))
+  (Components|Sphere|SetSphereRadius _sphere_collision 160.0)
+  (Collision|SetCollisionEnabled _sphere_collision "QueryOnly")
+  (Collision|SetCollisionResponseToAllChannels _sphere_collision)
+  (Collision|SetCollisionResponseToChannel _sphere_collision "ECC_Pawn" "ECR_Overlap")
+  (Class|PrimitiveComponent|SetGenerateOverlapEvents _sphere_collision true))
+
+
+/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:EventGraph
+(event EventBeginPlay)
+
+(event Collision|EventActorBeginOverlap (OtherActor))
+
+(event EventTick (DeltaSeconds))
+
+(event EventInteract (Interactor)
+  (bind _asbp_player (Utilities|Casting|CastToBP_Player Interactor))
+  (bind _success (CallFunction|PickupItem _asbp_player))
+  (if (and _success (Variables|Default|GetIsCollected))
+    (Actor|DestroyActor)))
+
+
+/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:UpdateWeapon
+(fn UpdateWeapon ()
+  (Widget|SetText(Text) (Variables|Default|GetWeaponText) "NSLOCTEXT(\"\", \"243D4EC1432B0DFD52B3228DE9FE13A3\", \"UNARMED\")"))
+
+
+/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:SetWeaponPresentation
+(fn SetWeaponPresentation (Equipped Name Magazine Reserve)
+  (if Equipped
+    (Widget|SetText(Text) (Variables|Default|GetWeaponText) (Utilities|Text|ToText(String) (Utilities|String|Append (Utilities|String|ToString(Text) Name) (Utilities|String|Append "
+" (Utilities|String|Append (Utilities|String|ToString(Integer) (Math|Integer|Max(Integer) Magazine)) (Utilities|String|Append " / " (Utilities|String|ToString(Integer) (Math|Integer|Max(Integer) Reserve))))))))
+    (else
+      (CallFunction|UpdateWeapon))))
+
+
+/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:EventGraph
+(event UserInterface|EventPreConstruct (IsDesignTime))
+
+(event UserInterface|EventConstruct
+  (CallFunction|InitializeHUD))
+
+(event UserInterface|EventTick (MyGeometry InDeltaTime)
+  (CallFunction|UpdateFacilityMap))
+
+(event UserInterface|EventDestruct
+  (bind _self self)
+  (Utilities|Time|ClearTimerbyFunctionName _self "ClearInventoryFeedback")
+  (Utilities|Time|ClearTimerbyFunctionName _self "InitializeHUD")
+  (Utilities|Time|ClearTimerbyFunctionName _self "ClearDamageFeedback")
+  (if (Variables|Default|GetHUDInitialized)
+    (Default|UnbindEventfromOnVitalsChanged (Variables|Default|GetPlayerReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnStaminaChanged (Variables|Default|GetStaminaReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnInventoryChanged (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnMissionChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnTimeChanged (Variables|Default|GetSessionReference) (EventDispatchers|CreateEvent _self))
+    (Default|UnbindEventfromOnInventoryFeedback (Variables|Default|GetInventoryReference) (EventDispatchers|CreateEvent _self))
+    (Variables|Default|SetHUDInitialized false)))
+
+
+/Game/Animations/ABP_Player.ABP_Player:AnimGraph
+
+
+/Game/Animations/ABP_Guard.ABP_Guard:AnimGraph

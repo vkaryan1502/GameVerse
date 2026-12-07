@@ -1,0 +1,46 @@
+{
+  "M_Master_BrushedBronze": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_CharcoalStone": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_Concrete": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_Garden": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_GraphiteMetal": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_InteriorPlaster": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_Limestone": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_OutdoorPaving": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_PoolBasin": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_Travertine": {
+    "corrected_height_masks": 1,
+    "saved": false
+  },
+  "M_Master_Walnut": {
+    "corrected_height_masks": 1,
+    "saved": false
+  }
+}

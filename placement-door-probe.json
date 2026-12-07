@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "closed": "<Struct 'HitResult' (0x000001E09DB19740) {}>",
+      "opened": "None"
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "closed": "<Struct 'HitResult' (0x000001E09DB167C0) {}>",
+      "opened": "None"
+    },
+    {
+      "label": "R15_A_Security_Door",
+      "closed": "<Struct 'HitResult' (0x000001E09DB1A3C0) {}>",
+      "opened": "None"
+    }
+  ],
+  "probed": true
+}

@@ -1,0 +1,10 @@
+import unreal,json
+m=unreal.load_asset('/Game/Maps/Underground_City_Geometry/M_Facility_Localized_Grime_Decal');ml=unreal.MaterialEditingLibrary;ml.delete_all_material_expressions(m);m.set_editor_property('material_domain',unreal.MaterialDomain.MD_SURFACE);m.set_editor_property('blend_mode',unreal.BlendMode.BLEND_TRANSLUCENT);m.set_editor_property('two_sided',True)
+nodes=[]
+for cls,name in [(unreal.MaterialExpressionWorldPosition,'P'),(unreal.MaterialExpressionObjectPositionWS,'C'),(unreal.MaterialExpressionObjectBounds,'B')]:nodes.append((ml.create_material_expression(m,cls,-500,len(nodes)*150),name))
+mask=ml.create_material_expression(m,unreal.MaterialExpressionCustom,-100,150);mask.set_editor_property('output_type',unreal.CustomMaterialOutputType.CMOT_FLOAT1);inputs=[]
+for node,name in nodes:
+ i=unreal.CustomInput();i.set_editor_property('input_name',name);inputs.append(i)
+mask.set_editor_property('inputs',inputs);mask.set_editor_property('code','float3 q=(P-C)/max(B,float3(0.01,0.01,0.01)); float2 t=B.z<1?q.xy:(B.x<1?q.yz:q.xz); float f=saturate(1-dot(t,t)); return 0.30*f*f*(0.8+0.2*sin(P.x*0.05+P.y*0.07+P.z*0.04));')
+for node,name in nodes:assert ml.connect_material_expressions(node,'',mask,name)
+assert ml.connect_material_property(mask,'',unreal.MaterialProperty.MP_OPACITY);c=ml.create_material_expression(m,unreal.MaterialExpressionConstant3Vector,-100,-100);c.set_editor_property('constant',unreal.LinearColor(.045,.05,.035,1));assert ml.connect_material_property(c,'',unreal.MaterialProperty.MP_BASE_COLOR);rough=ml.create_material_expression(m,unreal.MaterialExpressionConstant,100,300);rough.set_editor_property('r',.9);assert ml.connect_material_property(rough,'',unreal.MaterialProperty.MP_ROUGHNESS);errors=list(ml.recompile_material(m));assert not errors;unreal.EditorAssetLibrary.save_loaded_asset(m);open('C:/Users/vk285/Documents/New folder/phase9-decal-material.json','w').write(json.dumps({'asset':m.get_path_name(),'compile_errors':errors,'domain':'Surface','opacity':'world-position feathered grime, maximum 0.30'},indent=2))

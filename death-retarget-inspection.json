@@ -1,0 +1,503 @@
+{
+  "skeleton_api": [
+    "copy_bones_from_skeleton"
+  ],
+  "animation_library": [
+    "get_bone_pose_for_frame",
+    "get_bone_pose_for_time",
+    "get_bone_poses_for_frame",
+    "get_bone_poses_for_time"
+  ],
+  "bone_tree": [
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.SKELETON: 1>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION_SCALED: 2>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    },
+    {
+      "mode": "<BoneTranslationRetargetingMode.ANIMATION: 0>"
+    }
+  ],
+  "skeleton_methods": {},
+  "animation_methods": {
+    "get_bone_pose_for_frame": "X.get_bone_pose_for_frame(animation_sequence_base, bone_name, frame, extract_root_motion) -> Transform\r\nGet Bone Pose for Frame\r\n\r\nArgs:\r\n    animation_sequence_base (AnimSequenceBase): \r\n    bone_name (Name): \r\n    frame (int32): \r\n    extract_root_motion (bool): \r\n\r\nReturns:\r\n    Transform: \r\n\r\n    pose (Transform):",
+    "get_bone_pose_for_time": "X.get_bone_pose_for_time(animation_sequence_base, bone_name, time, extract_root_motion) -> Transform\r\nGet Bone Pose for Time\r\n\r\nArgs:\r\n    animation_sequence_base (AnimSequenceBase): \r\n    bone_name (Name): \r\n    time (float): \r\n    extract_root_motion (bool): \r\n\r\nReturns:\r\n    Transform: \r\n\r\n    pose (Transform):",
+    "get_bone_poses_for_frame": "X.get_bone_poses_for_frame(animation_sequence_base, bone_names, frame, extract_root_motion, preview_mesh=None) -> Array[Transform]\r\nGet Bone Poses for Frame\r\n\r\nArgs:\r\n    animation_sequence_base (AnimSequenceBase): \r\n    bone_names (Array[Name]): \r\n    frame (int32): \r\n    extract_root_motion (bool): \r\n    preview_mesh (SkeletalMesh): \r\n\r\nReturns:\r\n    Array[Transform]: \r\n\r\n    poses (Array[Transform]):",
+    "get_bone_poses_for_time": "X.get_bone_poses_for_time(animation_sequence_base, bone_names, time, extract_root_motion, preview_mesh=None) -> Array[Transform]\r\nGet Bone Poses for Time\r\n\r\nArgs:\r\n    animation_sequence_base (AnimSequenceBase): \r\n    bone_names (Array[Name]): \r\n    time (float): \r\n    extract_root_motion (bool): \r\n    preview_mesh (SkeletalMesh): \r\n\r\nReturns:\r\n    Array[Transform]: \r\n\r\n    poses (Array[Transform]):"
+  }
+}

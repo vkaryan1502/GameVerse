@@ -1,0 +1,52 @@
+{
+  "tests": [
+    {
+      "name": "Player has one audio component",
+      "passed": true
+    },
+    {
+      "name": "Player healing SoundWave assigned",
+      "passed": true
+    },
+    {
+      "name": "Stationary contact rejected",
+      "passed": true
+    },
+    {
+      "name": "Existing damage reduces health once",
+      "passed": true
+    },
+    {
+      "name": "Existing heal restores health",
+      "passed": true
+    },
+    {
+      "name": "Negative healing rejected",
+      "passed": true
+    },
+    {
+      "name": "All 100 storage actors inherit audio",
+      "passed": true
+    },
+    {
+      "name": "Storage still toggles open",
+      "passed": true
+    },
+    {
+      "name": "Storage still closes",
+      "passed": true
+    },
+    {
+      "name": "Lethal damage enters existing death",
+      "passed": true
+    },
+    {
+      "name": "Damage cannot restart death",
+      "passed": true
+    },
+    {
+      "name": "Dead player contact rejected",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "label": "Facility_Door_Control_Lab",
+      "closed_blocks": true,
+      "open_clear": false,
+      "passed": false
+    },
+    {
+      "label": "Facility_Door_Workshop_Exit",
+      "closed_blocks": true,
+      "open_clear": false,
+      "passed": false
+    },
+    {
+      "label": "R15_A_Security_Door",
+      "closed_blocks": true,
+      "open_clear": false,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

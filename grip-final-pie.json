@@ -1,0 +1,9 @@
+{
+  "saved offset reached the equipped pistol": true,
+  "shift from original socket center cm": 5.774646399169424,
+  "mesh scale": "<Struct 'Vector' (0x000001996C0683B0) {x: 0.090000, y: 0.090000, z: 0.090000}>",
+  "holsters": true,
+  "re-equips on the same grip": true,
+  "firing consumes one round": true,
+  "fire montage played": true
+}

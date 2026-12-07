@@ -1,0 +1,42 @@
+{
+  "out of range rejected": true,
+  "trace": [
+    "True",
+    "False",
+    "0.3499999940395355",
+    "42.0",
+    "<Struct 'Vector' (0x000001961BA0FE90) {x: 1230.841674, y: 1324.013317, z: 135.500207}>",
+    "<Struct 'Vector' (0x00000197402DD190) {x: 1252.841675, y: 1324.013317, z: 135.500214}>",
+    "<Struct 'Vector' (0x00000197402DDC80) {x: -1.000000, y: 0.000000, z: 0.000000}>",
+    "<Struct 'Vector' (0x00000197402DD690) {x: -1.000000, y: 0.000000, z: 0.000000}>",
+    "<Object '/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial' (0x0000019710B15DC0) Class 'PhysicalMaterial'>",
+    "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1' (0x0000019642418400) Class 'BP_Guard_C'>",
+    "<Object '/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_1.CollisionCylinder' (0x000001993A4BCB00) Class 'CapsuleComponent'>",
+    "None",
+    "None",
+    "-1",
+    "0",
+    "-1",
+    "<Struct 'Vector' (0x00000197402DDE10) {x: 1188.841675, y: 1324.013317, z: 135.500207}>",
+    "<Struct 'Vector' (0x00000197402DDFA0) {x: 1308.841675, y: 1324.013317, z: 135.500207}>"
+  ],
+  "positions": [
+    "<Struct 'Vector' (0x000001961BA0FE90) {x: 1188.841675, y: 1324.013317, z: 111.500207}>",
+    "<Struct 'Vector' (0x000001961BA0FE90) {x: 1286.841675, y: 1324.013317, z: 111.500207}>",
+    "<Struct 'Vector' (0x000001961BA0FE90) {x: 1.000000, y: 0.000000, z: 0.000000}>"
+  ],
+  "collision": "<CollisionResponseType.ECR_BLOCK: 2>",
+  "state": [
+    true,
+    "None",
+    0.0,
+    100.0
+  ],
+  "front E does no damage": true,
+  "left click melee deals 35 damage": true,
+  "direct melee after input": false,
+  "melee montage active": true,
+  "repeat left click blocked during swing": true,
+  "E from behind takes guard down": true,
+  "guard health zero": true
+}

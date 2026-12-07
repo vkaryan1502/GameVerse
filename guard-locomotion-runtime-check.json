@@ -1,0 +1,524 @@
+{
+  "samples": [
+    {
+      "time": 0.018,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.435
+    },
+    {
+      "time": 0.362,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.5
+    },
+    {
+      "time": 0.462,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.926
+    },
+    {
+      "time": 0.568,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.463
+    },
+    {
+      "time": 0.675,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 84.311
+    },
+    {
+      "time": 0.782,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 84.8
+    },
+    {
+      "time": 0.898,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 81.822
+    },
+    {
+      "time": 1.015,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 82.625
+    },
+    {
+      "time": 1.129,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.439
+    },
+    {
+      "time": 1.239,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.176
+    },
+    {
+      "time": 1.346,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.852
+    },
+    {
+      "time": 1.464,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.081
+    },
+    {
+      "time": 1.577,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 84.265
+    },
+    {
+      "time": 1.679,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 82.997
+    },
+    {
+      "time": 1.787,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.75
+    },
+    {
+      "time": 1.888,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.692
+    },
+    {
+      "time": 2.003,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.824
+    },
+    {
+      "time": 2.115,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 84.088
+    },
+    {
+      "time": 2.221,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.324
+    },
+    {
+      "time": 2.326,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.453
+    },
+    {
+      "time": 2.433,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 81.327
+    },
+    {
+      "time": 2.549,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.802
+    },
+    {
+      "time": 2.659,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.263
+    },
+    {
+      "time": 2.771,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 82.503
+    },
+    {
+      "time": 2.89,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 83.576
+    },
+    {
+      "time": 2.998,
+      "phase": "patrol",
+      "speed": 180.0,
+      "acceleration": 0.0,
+      "ground_speed": 180.0,
+      "should_move": true,
+      "left_foot_to_pelvis": 85.34
+    },
+    {
+      "time": 3.11,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 85.192
+    },
+    {
+      "time": 3.22,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.36
+    },
+    {
+      "time": 3.326,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.482
+    },
+    {
+      "time": 3.436,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.502
+    },
+    {
+      "time": 3.549,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.516
+    },
+    {
+      "time": 3.661,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.525
+    },
+    {
+      "time": 3.772,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.53
+    },
+    {
+      "time": 3.884,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.55
+    },
+    {
+      "time": 3.991,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.577
+    },
+    {
+      "time": 4.098,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.593
+    },
+    {
+      "time": 4.214,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.601
+    },
+    {
+      "time": 4.323,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.609
+    },
+    {
+      "time": 4.425,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.612
+    },
+    {
+      "time": 4.529,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.58
+    },
+    {
+      "time": 4.649,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.53
+    },
+    {
+      "time": 4.768,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.513
+    },
+    {
+      "time": 4.893,
+      "phase": "patrol",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.514
+    },
+    {
+      "time": 5.009,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.519
+    },
+    {
+      "time": 5.135,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.519
+    },
+    {
+      "time": 5.243,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.525
+    },
+    {
+      "time": 5.361,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.53
+    },
+    {
+      "time": 5.478,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.523
+    },
+    {
+      "time": 5.604,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.504
+    },
+    {
+      "time": 5.714,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.475
+    },
+    {
+      "time": 5.827,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.437
+    },
+    {
+      "time": 5.941,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.42
+    },
+    {
+      "time": 6.043,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.414
+    },
+    {
+      "time": 6.151,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.419
+    },
+    {
+      "time": 6.265,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.437
+    },
+    {
+      "time": 6.377,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.423
+    },
+    {
+      "time": 6.487,
+      "phase": "stopped",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "ground_speed": 0.0,
+      "should_move": false,
+      "left_foot_to_pelvis": 86.385
+    }
+  ],
+  "checks": {
+    "moving_samples_present": true,
+    "moving_without_acceleration_animates": true,
+    "stopped_returns_to_idle": true,
+    "foot_pose_changes_while_moving": true
+  },
+  "passed": true
+}

@@ -1,0 +1,2 @@
+import unreal,json,pathlib
+w=unreal.EditorLevelLibrary.get_pie_worlds(False)[0];p=unreal.GameplayStatics.get_player_character(w,0);r=p.get_editor_property('NoteReader');out={'reading':p.get_editor_property('IsReadingNote'),'title':str(r.get_editor_property('ReaderTitle').get_text()),'journal':r.get_editor_property('JournalVisible'),'scroll':r.get_editor_property('BodyScroll').get_scroll_offset(),'ignoreMove':p.get_controller().is_move_input_ignored()};pathlib.Path('C:/Users/vk285/Documents/New folder/notes-physical-observation.json').write_text(json.dumps(out,indent=2))

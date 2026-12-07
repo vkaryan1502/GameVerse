@@ -1,0 +1,353 @@
+[
+  {
+    "description": "Adds a member or local variable that holds an object reference to a Blueprint.\n\n        Args:\n            blueprint: The Blueprint to add the variable to.\n            name: The variable name.\n            object_class: The class of object this variable will reference.\n            graph: If provided, adds a local variable to this function graph instead of a\n                member variable.\n            container_type: Container type for the variable. MAP uses string as the key type.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_object_variable",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "object_class": {
+          "type": "object",
+          "title": "/Script/CoreUObject.Class",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "container_type": {
+          "default": null,
+          "type": "string",
+          "title": "ContainerType",
+          "enum": [
+            "ARRAY",
+            "SET",
+            "MAP"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "name",
+        "object_class"
+      ]
+    }
+  },
+  {
+    "description": "Adds a new node to the graph.\n\n        Args:\n            graph: The graph to add a node to\n            type_id: The type of the node to add. Eg 'Development|PrintString',\n                'Utilities|Operators|Add', a macro like 'Utilities|FlowControl|ForLoop', a\n                dispatcher event handler like 'Default|EventDispatcherOnDamaged', an event\n                like 'AddEvent|EventBeginPlay', or a named custom event with\n                'AddEvent|Custom|MyEventName'.\n            pos: The x, y position of the created node\n            declaring_class: The class that should own the created node. Only set this when you need\n                to disambiguate nodes that share the same type_id to ensure the correct one is used.\n\n        Returns:\n            Returns the new node",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.create_node",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "type_id": {
+          "type": "string"
+        },
+        "pos": {
+          "title": "IntPoint",
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        },
+        "declaring_class": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/CoreUObject.Class",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "graph",
+        "type_id",
+        "pos"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraphNode",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Finds nodes in a graph by title, class, and/or execution role.\n\n        All filters are optional and ANDed together. Useful for locating specific\n        event chains in large graphs like EventGraph before reading them with\n        get_connected_subgraph.\n\n        Args:\n            graph: The graph to search.\n            title: Case-insensitive substring to match against the node's displayed\n                title. Pass an empty string to match any title.\n            node_class: If provided, only returns nodes that are instances of this\n                class or its subclasses.\n            entry_points_only: If True, only returns entry point nodes - nodes with\n                an exec output but no exec input (event nodes, function entry nodes,\n                macro input tunnels, etc.). Nothing can drive these nodes; they\n                start execution themselves.\n\n        Returns:\n            All nodes in the graph matching the given filters.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.find_nodes",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "node_class": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/CoreUObject.Class",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "entry_points_only": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "graph",
+        "title"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "title": "/Script/Engine.EdGraphNode",
+            "properties": {
+              "refPath": {
+                "type": "string",
+                "description": "The reference stored as a soft path string."
+              }
+            },
+            "required": [
+              "refPath"
+            ]
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Adds an event node to the Blueprint's event graph.\n\n        If event_name matches an inherited overridable event, the new node is an\n        override of that event. Otherwise a new custom event with the given name is\n        created. Idempotent — if an event node with that name already exists,\n        that node is returned.\n\n        Args:\n            blueprint: The Blueprint asset to add the event to.\n            event_name: The name of an inherited event to override (e.g.\n                'ReceiveAnyDamage') or a name for a new custom event.\n            position: Position of the new node in the event graph.\n\n        Returns:\n            The event node.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_event",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "event_name": {
+          "type": "string"
+        },
+        "position": {
+          "title": "IntPoint",
+          "default": {
+            "x": 0,
+            "y": 0
+          },
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "event_name"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraphNode",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Adds a function graph to the Blueprint.\n\n        If graph_name matches an inherited overridable function, the new graph is a\n        function-graph override of that function. Idempotent — if a graph with that\n        name already exists, that graph is returned.\n\n        Args:\n            blueprint: The Blueprint asset to add the function to.\n            graph_name: The name of the new function graph.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_function_graph",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "blueprint",
+        "graph_name"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  }
+]

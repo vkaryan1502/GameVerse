@@ -1,0 +1,25 @@
+{
+  "player": {
+    "socket": "WeaponSocket",
+    "loc": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pitch": 0.0,
+    "roll": 0.0,
+    "muzzle_elevation": -0.700876200744702
+  },
+  "guard": {
+    "socket": "WeaponSocket",
+    "loc": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pitch": 0.0,
+    "roll": 0.0,
+    "muzzle_elevation": -0.36713999129146757
+  },
+  "view": "player-side"
+}

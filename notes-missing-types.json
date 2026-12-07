@@ -1,0 +1,23 @@
+{
+  "ScrollToStart": "[\"Widget|ScrolltoStart\"]",
+  "HeightOverride": "[\"Layout|SizeBox|SetHeightOverride\", \"Layout|SizeBox|ClearHeightOverride\", \"Layout|SizeBox|ClearHeightOverride\", \"Class|SizeBox|GetHeightOverride\", \"Class|SizeBox|SetHeightOverride\", \"Class|SizeBoxComponent|GetHeightOverride\", \"Class|SizeBoxComponent|SetHeightOverride\"]",
+  "AddChildtoVerticalBox": "[\"Panel|AddChildtoVerticalBox\"]",
+  "BindEventtoOnClicked": "[\"Input|MouseInput|BindEventtoOnClicked\", \"Input|MouseInput|BindEventtoOnClicked\", \"Button|Event|BindEventtoOnClicked\"]",
+  "node_counts": {
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:EnsureNoteReader": 11,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:PresentNoteReader": 22,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:OpenNote": 25,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:RegisterDiscoveredNote": 10,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:CloseNoteReader": 17,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:OpenNotesJournal": 18,
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:RefreshNotePrompt": 11,
+    "/Game/Blueprints/Items/BP_InteractableNote.BP_InteractableNote:UserConstructionScript": 1,
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:InitializeReader": 5,
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader": 3,
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:DisplayNote": 1,
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:ToggleJournal": 38,
+    "/Game/UI/WBP_NoteReader.WBP_NoteReader:RefreshJournal": 1,
+    "/Game/UI/WBP_NoteJournalEntry.WBP_NoteJournalEntry:InitializeEntry": 12,
+    "/Game/UI/WBP_NoteJournalEntry.WBP_NoteJournalEntry:SelectNote": 5
+  }
+}

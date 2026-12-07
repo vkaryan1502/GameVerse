@@ -1,0 +1,52 @@
+<Struct 'MergeStaticMeshActorsOptions' (0x000001C710691C00) {destroy_source_actors: True, new_actor_label: "", rename_components_from_source: True, spawn_merged_actor: True, base_package_name: "", mesh_merging_settings: {target_light_map_resolution: 256, material_settings: {texture_sizing_type: TextureSizingType_UseSingleTextureSize, target_texel_density_per_meter: 5.000000, mesh_max_screen_size_percent: 0.500000, mesh_min_draw_distance: 10000.000000, gutter_space: 4.000000, metallic_constant: 0.000000, roughness_constant: 0.500000, anisotropy_constant: 0.000000, specular_constant: 0.500000, opacity_constant: 1.000000, opacity_mask_constant: 1.000000, ambient_occlusion_constant: 1.000000, blend_mode: BLEND_Opaque, allow_two_sided_material: True, normal_map: True, tangent_map: False, metallic_map: False, roughness_map: False, anisotropy_map: False, specular_map: False, emissive_map: False, opacity_map: False, opacity_mask_map: False, ambient_occlusion_map: False, diffuse_texture_size: {x: 1024, y: 1024}, normal_texture_size: {x: 1024, y: 1024}, tangent_texture_size: {x: 1024, y: 1024}, metallic_texture_size: {x: 1024, y: 1024}, roughness_texture_size: {x: 1024, y: 1024}, anisotropy_texture_size: {x: 1024, y: 1024}, specular_texture_size: {x: 1024, y: 1024}, emissive_texture_size: {x: 1024, y: 1024}, opacity_texture_size: {x: 1024, y: 1024}, opacity_mask_texture_size: {x: 1024, y: 1024}, ambient_occlusion_texture_size: {x: 1024, y: 1024}}, lod_selection_type: CalculateLOD, specific_lod: 0, generate_light_map_uv: True, computed_light_map_resolution: False, merge_physics_data: False, merge_mesh_sockets: False, merge_materials: False, bake_vertex_data_to_mesh: False, use_vertex_data_for_baking_material: True, use_texture_binning: False, use_landscape_culling: False, include_imposters: True, support_ray_tracing: True, nanite_settings: {enabled: False, explicit_tangents: False, lerp_u_vs: True, separable: False, voxel_ndf: True, voxel_opacity: False, shape_preservation: None, position_precision: -2147483648, normal_precision: -1, tangent_precision: -1, bone_weight_precision: -1, keep_percent_triangles: 1.000000, trim_relative_error: 0.000000, generate_fallback: PlatformDefault, fallback_target: Auto, fallback_percent_triangles: 1.000000, fallback_relative_error: 1.000000, max_edge_length_factor: 0.000000, num_rays: 64, voxel_level: 0, ray_back_up: 0.000000, displacement_uv_channel: 0}, pivot_type: Automatic, custom_pivot_location: {x: 0.000000, y: 0.000000, z: 0.000000}}}>
+Merge Static Mesh Actors Options
+
+**C++ Source:**
+
+- **Module**: StaticMeshEditor
+- **File**: StaticMeshEditorSubsystemHelpers.h
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+- ``base_package_name`` (str):  [Read-Write] The package path you want to save to. ie: /Game/MyFolder
+- ``destroy_source_actors`` (bool):  [Read-Write] Destroy the provided Actors after the operation.
+- ``mesh_merging_settings`` (MeshMergingSettings):  [Read-Write]
+- ``new_actor_label`` (str):  [Read-Write] Name of the new spawned Actor to replace the provided Actors.
+- ``rename_components_from_source`` (bool):  [Read-Write] Rename StaticMeshComponents based on source Actor's name.
+- ``spawn_merged_actor`` (bool):  [Read-Write] Spawn the new merged actors
+Mesh merging settings
+
+**C++ Source:**
+
+- **Module**: Engine
+- **File**: MeshMergingSettings.h
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+- ``allow_distance_field`` (bool):  [Read-Write] Whether to allow distance field to be computed for this mesh. Disable this to save memory if the merged mesh will only be rendered in the distance.
+- ``bake_vertex_data_to_mesh`` (bool):  [Read-Write] Whether or not vertex data such as vertex colours should be baked into the resulting mesh
+- ``computed_light_map_resolution`` (bool):  [Read-Write] Whether or not the lightmap resolution should be computed by summing the lightmap resolutions for the input Mesh Components
+- ``custom_pivot_location`` (Vector):  [Read-Write] The world-space location to use as the merged mesh's pivot point.
+  Only used when PivotType is set to Custom.
+- ``generate_light_map_uv`` (bool):  [Read-Write] Whether to generate lightmap UVs for a merged mesh
+- ``gutter_size`` (int32):  [Read-Write] The gutter (in texels) to add to each sub-chart for our baked-out material for the top mip level
+- ``include_imposters`` (bool):  [Read-Write] Whether or not to include any imposter LODs that are part of the source static meshes
+- ``lod_selection_type`` (MeshLODSelectionType):  [Read-Write] Which selection mode should be used when generating the merged static mesh
+- ``material_settings`` (MaterialProxySettings):  [Read-Write] Material simplification
+- ``merge_equivalent_materials`` (bool):  [Read-Write] Whether to attempt to merge materials that are deemed equivalent. This can cause artifacts in the merged mesh if world position/actor position etc. is used to determine output color.
+- ``merge_materials`` (bool):  [Read-Write] Whether to merge source materials into one flat material, ONLY available when LOD Selection Type is set to LowestDetailLOD
+- ``merge_mesh_sockets`` (bool):  [Read-Write] Whether to merge sockets
+- ``merge_physics_data`` (bool):  [Read-Write] Whether to merge physics data (collision primitives)
+- ``nanite_settings`` (MeshNaniteSettings):  [Read-Write] Settings related to building Nanite data.
+- ``output_u_vs`` (UVOutput):  [Read-Write] Whether to output the specified UV channels into the merged mesh (only if the source meshes contain valid UVs for the specified channel)
+- ``pivot_type`` (MeshMergePivotType):  [Read-Write] Determines how the pivot point of the merged mesh is calculated.
+  - WorldOrigin: Pivot at (0,0,0)
+  - Automatic: Pivot at the first merged component's location (default)
+  - Custom: Pivot at CustomPivotLocation
+- ``reuse_mesh_lightmap_u_vs`` (bool):  [Read-Write] Whether to attempt to re-use the source mesh's lightmap UVs when baking the material or always generate a new set.
+- ``specific_lod`` (int32):  [Read-Write] A given LOD level to export from the source meshes, used if LOD Selection Type is set to SpecificLOD
+- ``support_ray_tracing`` (bool):  [Read-Write] Whether ray tracing will be supported on this mesh. Disable this to save memory if the generated mesh will only be rendered in the distance.
+- ``target_light_map_resolution`` (int32):  [Read-Write] The lightmap resolution used both for generating lightmap UV coordinates, and also set on the generated static mesh
+- ``use_landscape_culling`` (bool):  [Read-Write] Whether or not to use available landscape geometry to cull away invisible triangles
+- ``use_texture_binning`` (bool):  [Read-Write] Whether or not to calculate varying output texture sizes according to their importance in the final atlas texture
+- ``use_vertex_data_for_baking_material`` (bool):  [Read-Write] Whether or not vertex data such as vertex colours should be used when baking out materials

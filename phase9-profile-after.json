@@ -1,0 +1,29 @@
+{
+  "type": "PIE world frame delta; editor overhead included, not a packaged GPU benchmark",
+  "views": [
+    {
+      "view": "hall",
+      "frames": 292,
+      "median_ms": 16.666799783706665,
+      "p95_ms": 20.455598831176758,
+      "mean_ms": 17.217331846589094,
+      "approx_fps": 58.08100865513078
+    },
+    {
+      "view": "water",
+      "frames": 292,
+      "median_ms": 16.666799783706665,
+      "p95_ms": 20.298000425100327,
+      "mean_ms": 17.17093185049622,
+      "approx_fps": 58.23795753816943
+    },
+    {
+      "view": "quarantine",
+      "frames": 291,
+      "median_ms": 16.666799783706665,
+      "p95_ms": 21.405402570962906,
+      "mean_ms": 17.259252580887672,
+      "approx_fps": 57.93993658261697
+    }
+  ]
+}

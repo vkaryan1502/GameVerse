@@ -1,0 +1,40 @@
+{
+  "graphs": {
+    "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:DropItemQuantity": "(fn DropItemQuantity (Index Quantity)\n(if (not (CallFunction|CanOwnerAct)) (return false))\n(if (Variables|Default|GetDropInProgress) (return false))\n(Variables|Default|SetLastFailureReason \"Unable to drop: no reachable clear floor nearby.\")\n(bind items (Variables|Default|GetInventoryItems))\n(if (not (Utilities|Array|IsValidIndex items Index)) (return false))\n(Variables|Default|SetPreparedDropItem (Utilities|Array|Get(aref) items Index))\n(bind data (Variables|Default|GetPreparedDropItem))\n(bind (id label category count stack icon consumable value description) (Utilities|Struct|BreakSTInventoryItem data))\n(if (or (<= Quantity 0) (> Quantity count)) (return false))\n(if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator4\")) (Variables|Default|SetLastFailureReason \"This mission item cannot be dropped.\") (return false))\n(Variables|Default|SetDropInProgress true)\n(bind owner (Components|GetOwner))\n(bind origin (Transformation|GetActorLocation :self owner))\n(bind player (Utilities|Casting|CastToBP_Player owner))\n(bind feet (- origin (Math|Vector|MakeVector :Z (Components|Capsule|GetScaledCapsuleHalfHeight :self (Class|Character|GetCapsuleComponent :self player)))))\n(bind (fx fy fz) (Math|Vector|BreakVector feet))\n(Utilities|Array|Clear (Variables|Default|GetDropIgnoredActors))\n(Utilities|Array|Add (Variables|Default|GetDropIgnoredActors) owner)\n(for attempt (range 4)\n (Variables|Default|SetDropCandidate (+ origin (* (Transformation|GetActorForwardVector :self owner) 140.0)))\n (if (== attempt 1) (Variables|Default|SetDropCandidate (+ origin (* (Transformation|GetActorRightVector :self owner) 140.0))))\n (if (== attempt 2) (Variables|Default|SetDropCandidate (- origin (* (Transformation|GetActorRightVector :self owner) 140.0))))\n (if (== attempt 3) (Variables|Default|SetDropCandidate (- origin (* (Transformation|GetActorForwardVector :self owner) 140.0))))\n (bind (pathHit blocked) (Collision|SphereTraceByChannel :Start origin :End (Variables|Default|GetDropCandidate) :Radius 24.0 :TraceChannel \"TraceTypeQuery1\" :bTraceComplex false :ActorsToIgnore (Variables|Default|GetDropIgnoredActors) :DrawDebugType \"None\" :bIgnoreSelf true))\n (if (not blocked)\n  (bind (groundHit grounded) (Collision|LineTraceByChannel :Start (+ (Variables|Default|GetDropCandidate) (Math|Vector|MakeVector :Z 60.0)) :End (- (Variables|Default|GetDropCandidate) (Math|Vector|MakeVector :Z 450.0)) :TraceChannel \"TraceTypeQuery1\" :bTraceComplex false :ActorsToIgnore (Variables|Default|GetDropIgnoredActors) :DrawDebugType \"None\" :bIgnoreSelf true))\n  (if grounded\n   (bind (blocking overlap t distance loc point normal impactnormal) (Collision|BreakHitResult groundHit))\n   (bind (nx ny nz) (Math|Vector|BreakVector impactnormal))\n   (bind (gx gy gz) (Math|Vector|BreakVector point))\n   (if (and (>= nz 0.65) (<= (Fn|Abs (- gz fz)) 120.0))\n    (bind drop (CallFunction|SpawnDropPickup :Data data :Location (+ point (Math|Vector|MakeVector :Z 2.0))))\n    (Utilities|IsValid drop\n     (:\"Is Valid\"\n      (Class|BPItemBase|ConfigureWorldDrop :self drop :Data (Utilities|Struct|MakeSTInventoryItem id label category Quantity stack icon consumable value description))\n      (Utilities|Array|Add (Variables|Default|GetDropIgnoredActors) drop)\n      (bind (center extent radius) (Collision|GetComponentBounds :Component (Class|BPItemBase|GetItemMesh :self drop)))\n      (bind (boxHit occupied) (Collision|BoxTraceByChannel :Start center :End (+ center (Math|Vector|MakeVector :Z 0.1)) :HalfSize (+ extent (Math|Vector|MakeVector :X 1.0 :Y 1.0 :Z 1.0)) :TraceChannel \"TraceTypeQuery1\" :bTraceComplex false :ActorsToIgnore (Variables|Default|GetDropIgnoredActors) :DrawDebugType \"None\" :bIgnoreSelf true))\n      (if occupied\n       (Actor|DestroyActor :self drop)\n       (else\n        (bind removed (CallFunction|RemoveItem :Index Index :Quantity Quantity))\n        (if removed\n         (if (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator0\"))\n          (if (<= (CallFunction|GetItemQuantity :ItemID id) 0)\n           (bind card (Utilities|Casting|CastToBP_Keycard_Base drop))\n           (Utilities|Array|RemoveItem (Variables|Default|GetOwnedKeycards) (Class|BPKeycardBase|GetKeycardType :self card))\n           (CallFunction|RefreshKeycardMission)\n           (Default|CallOnInventoryChanged)))\n         (Variables|Default|SetLastFailureReason \"Item dropped.\")\n         (Variables|Default|SetDropInProgress false)\n         (return true)\n         (else (Actor|DestroyActor :self drop) (Variables|Default|SetDropInProgress false) (return false)))))))))))\n(Variables|Default|SetDropInProgress false)\n(return false))"
+  },
+  "functions": {
+    "Fn|Text": "/Script/UMG.TextBlock:SetText",
+    "Fn|Font": "/Script/UMG.TextBlock:SetFontSize",
+    "Fn|Wrap": "/Script/UMG.TextBlock:SetAutoWrapText",
+    "Fn|Content": "/Script/UMG.ContentWidget:SetContent",
+    "Fn|BorderColor": "/Script/UMG.Border:SetBrushColor",
+    "Fn|ButtonColor": "/Script/UMG.Button:SetBackgroundColor",
+    "Fn|GridWidth": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotWidth",
+    "Fn|GridHeight": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotHeight",
+    "Fn|Anchors": "/Script/UMG.CanvasPanelSlot:SetAnchors",
+    "Fn|Alignment": "/Script/UMG.CanvasPanelSlot:SetAlignment",
+    "Fn|IntText": "/Script/Engine.KismetTextLibrary:Conv_IntToText",
+    "Fn|FloatString": "/Script/Engine.KismetStringLibrary:Conv_DoubleToString",
+    "Fn|InitializeSlot": "/Game/UI/WBP_InventorySlot.WBP_InventorySlot_C:InitializeSlot",
+    "Fn|SelectItem": "/Game/UI/WBP_Inventory.WBP_Inventory_C:SelectItem",
+    "Fn|UseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:UseItem",
+    "Fn|DropItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:DropItem",
+    "Fn|CanUseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:CanUseItem",
+    "Fn|InitializeInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:InitializeInventory",
+    "Fn|RefreshInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:RefreshInventory",
+    "Fn|PlayerClose": "/Game/Blueprints/Characters/BP_Player.BP_Player_C:CloseInventory",
+    "Fn|Join": "/Script/Engine.KismetStringLibrary:Concat_StrStr",
+    "Fn|StringText": "/Script/Engine.KismetTextLibrary:Conv_StringToText",
+    "Fn|TextString": "/Script/Engine.KismetTextLibrary:Conv_TextToString",
+    "Fn|IntString": "/Script/Engine.KismetStringLibrary:Conv_IntToString",
+    "Fn|Percent": "/Script/UMG.ProgressBar:SetPercent",
+    "Fn|BarColor": "/Script/UMG.ProgressBar:SetFillColorAndOpacity",
+    "Fn|FontColor": "/Script/UMG.TextBlock:SetColorAndOpacity",
+    "Fn|Head": "/Script/Engine.KismetStringLibrary:GetSubstring",
+    "Fn|RelativeScale": "/Script/Engine.SceneComponent:GetRelativeScale3D",
+    "Fn|Hidden": "/Script/Engine.Actor:SetActorHiddenInGame",
+    "Fn|EnableCollision": "/Script/Engine.Actor:SetActorEnableCollision",
+    "Fn|LifeSpan": "/Script/Engine.Actor:SetLifeSpan",
+    "Fn|Abs": "/Script/Engine.KismetMathLibrary:Abs"
+  }
+}

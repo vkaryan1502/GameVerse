@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101717"><title>Shadow Escape — The Nocturne Heist</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" tabindex="0" aria-label="First-person 3D mansion"></canvas><div class="vignette"></div>
+<header><a class="brand" href="#" id="brand">S<span class="brand-line"></span>E <small>SHADOW ESCAPE</small></a><div class="chapter">THE NOCTURNE HEIST <span> / </span> BLACKWOOD ESTATE</div><button id="menuButton" class="icon-button" title="Pause / menu">Ⅱ</button></header>
+<main id="hud"><section class="mission"><div class="eyebrow">CURRENT OBJECTIVE</div><h2 id="objective">Enter the estate</h2><p id="subobjective">Find the three chamber keys.</p><div class="fragments"><span id="frag0">◇</span><span id="frag1">◇</span><span id="frag2">◇</span><small id="fragmentText">KEY FRAGMENTS · 0 / 3</small></div></section>
+<div class="location"><span class="location-dot"></span><span id="roomName">SOUTH GARDEN</span><small id="phase">RESTRICTED AREA</small></div>
+<section class="map-panel"><div class="eyebrow">ESTATE / DISCOVERED AREAS <span>N ↑</span></div><canvas id="map" width="190" height="170"></canvas><div class="map-caption"><i></i> YOU <span>·</span> EXPLORE TO REVEAL</div></section>
+<section class="vitals"><div class="vital"><span>＋</span><div><small>HEALTH</small><div class="track"><i id="healthBar"></i></div></div><b id="healthText">100</b></div><div class="vital"><span>ϟ</span><div><small>STAMINA</small><div class="track"><i id="staminaBar"></i></div></div><b id="staminaText">100</b></div><div class="stealth"><span id="stance">◈ STANDING</span><span id="noise">QUIET</span></div></section>
+<section class="quickbar"><button data-panel="inventory"><kbd>I</kbd><span>INVENTORY</span><b id="bagCount">0 / 8</b></button><button data-panel="journal"><kbd>J</kbd><span>CLUE JOURNAL</span><b id="journalCount">0</b></button><button id="throwButton"><kbd>Q</kbd><span>THROW BOTTLE</span><b id="bottleCount">3</b></button></section>
+<div id="detection"><span id="alertLabel">EXPOSURE</span><div class="track"><i id="detectBar"></i></div></div><div id="crosshair">·</div><div id="prompt"></div><div id="toast" role="status"></div><div class="bottom-guide">W A S D <span>MOVE</span> MOUSE / ← → <span>LOOK</span> SHIFT <span>SPRINT</span> C <span>CROUCH</span> E <span>INTERACT</span></div></main>
+<div id="overlay" class="overlay"></div><div id="damage"></div>
+<script src="game.js"></script></body></html>

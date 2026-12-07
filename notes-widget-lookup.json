@@ -1,0 +1,34 @@
+{
+  "WidgetFromName": "[]",
+  "GetChildAt": "[\"Widget|Panel|GetChildAt\"]",
+  "FindWidget": "[]",
+  "CanvasPanel_52": "[]",
+  "EqualEqual_KeyKey": "[]",
+  "Equal(Key": "[]",
+  "SetInputModeUIOnly": "[\"Input|SetInputModeUIOnly\"]",
+  "SetIsFocusable": "[\"Variables|Interaction|SetIsFocusable\", \"Scroll|SetIsFocusable\", \"Class|ScrollBox|SetIsFocusable\"]",
+  "unrealwidgettypes": [
+    "EditorUtilityDialogWidget",
+    "EditorUtilityWidget",
+    "EditorUtilityWidgetBlueprint",
+    "EditorUtilityWidgetBlueprintFactory",
+    "ObjectMixerEditorUWidget",
+    "UserWidgetFunctionLibrary",
+    "VREditorBaseUserWidget",
+    "VREditorCameraWidgetComponent",
+    "VREditorWidgetComponent",
+    "WidgetAnimationHandleFunctionLibrary",
+    "WidgetLayoutLibrary",
+    "WidgetLibrary",
+    "WidgetLibrary_OnGameWindowCloseButtonClickedDelegate"
+  ],
+  "widgetmethods": [
+    "get_fname",
+    "get_full_name",
+    "get_name",
+    "get_path_name",
+    "rename",
+    "set_desired_focus_widget",
+    "tool_tip_widget"
+  ]
+}

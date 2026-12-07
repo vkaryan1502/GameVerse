@@ -1,0 +1,12 @@
+{
+  "player": {
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "slot": "<Struct 'AnimNode_Slot' (0x00000182FF860AA8) {source: {}, slot_name: \"Arms\", always_update_source_pose: True}>",
+    "layer": "<Struct 'AnimNode_LayeredBoneBlend' (0x000001837D9DB1B0) {base_pose: {}, blend_poses: (()), blend_weights: (1.000000), lod_threshold: -1, mesh_space_rotation_blend: True, root_space_rotation_blend: False, mesh_space_scale_blend: False, curve_blend_option: Override, update_base_pose_first: False}>"
+  },
+  "guard": {
+    "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "slot": "<Struct 'AnimNode_Slot' (0x000001818DA572A8) {source: {}, slot_name: \"Arms\", always_update_source_pose: True}>",
+    "layer": "<Struct 'AnimNode_LayeredBoneBlend' (0x00000183E2640CB0) {base_pose: {}, blend_poses: (()), blend_weights: (1.000000), lod_threshold: -1, mesh_space_rotation_blend: True, root_space_rotation_blend: False, mesh_space_scale_blend: False, curve_blend_option: Override, update_base_pose_first: False}>"
+  }
+}

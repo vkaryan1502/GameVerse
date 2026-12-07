@@ -1,0 +1,479 @@
+{
+  "tests": [
+    {
+      "name": "HUD initialized and visible",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Initial health and stamina bars",
+      "passed": true,
+      "actual": [
+        1.0,
+        1.0
+      ],
+      "expected": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Battery first pickup",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "Battery second pickup",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "Battery third pickup retained",
+      "passed": true,
+      "actual": [
+        2,
+        true,
+        1
+      ],
+      "expected": [
+        2,
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Full feedback reaches HUD",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Use battery frees capacity",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Previously rejected battery collectable after use",
+      "passed": true,
+      "actual": [
+        2,
+        false
+      ],
+      "expected": [
+        2,
+        false
+      ]
+    },
+    {
+      "name": "Ammo partial pickup and retained remainder",
+      "passed": true,
+      "actual": [
+        10,
+        true,
+        3
+      ],
+      "expected": [
+        10,
+        true,
+        3
+      ]
+    },
+    {
+      "name": "Repeated full pickup preserves remainder",
+      "passed": true,
+      "actual": [
+        10,
+        3
+      ],
+      "expected": [
+        10,
+        3
+      ]
+    },
+    {
+      "name": "Partial feedback presented",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Medkit partial pickup",
+      "passed": true,
+      "actual": [
+        3,
+        1
+      ],
+      "expected": [
+        3,
+        1
+      ]
+    },
+    {
+      "name": "Capacity applies across IDs",
+      "passed": true,
+      "actual": [
+        2,
+        0,
+        true
+      ],
+      "expected": [
+        2,
+        0,
+        true
+      ]
+    },
+    {
+      "name": "Drop one exact quantities",
+      "passed": true,
+      "actual": [
+        true,
+        9,
+        1,
+        1
+      ],
+      "expected": [
+        true,
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Dropped item can be collected again",
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "Drop two exact quantities",
+      "passed": true,
+      "actual": [
+        true,
+        8,
+        2
+      ],
+      "expected": [
+        true,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "Over-drop rejected",
+      "passed": true,
+      "actual": [
+        false,
+        8
+      ],
+      "expected": [
+        false,
+        8
+      ]
+    },
+    {
+      "name": "Zero, negative and invalid index rejected",
+      "passed": true,
+      "actual": [
+        false,
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Drop all removes empty entry",
+      "passed": true,
+      "actual": [
+        true,
+        0,
+        8
+      ],
+      "expected": [
+        true,
+        0,
+        8
+      ]
+    },
+    {
+      "name": "Blocked spawn preserves inventory",
+      "passed": true,
+      "actual": [
+        false,
+        2,
+        0
+      ],
+      "expected": [
+        false,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "Existing Drop opens quantity dialog",
+      "passed": true,
+      "actual": [
+        true,
+        1,
+        2
+      ],
+      "expected": [
+        true,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Shortcut clamps to owned quantity",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "Repeated confirm drops once",
+      "passed": true,
+      "actual": [
+        1,
+        false,
+        -1
+      ],
+      "expected": [
+        1,
+        false,
+        -1
+      ]
+    },
+    {
+      "name": "HUD remains when inventory opens",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Inventory mutation cancels stale dialog",
+      "passed": true,
+      "actual": [
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        false
+      ]
+    },
+    {
+      "name": "Closing inventory restores input",
+      "passed": true,
+      "actual": [
+        false,
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Quest drop blocked",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "Keycard ownership and mission progress",
+      "passed": true,
+      "actual": [
+        [
+          "Blue"
+        ],
+        1,
+        false
+      ],
+      "expected": [
+        [
+          "Blue"
+        ],
+        1,
+        false
+      ]
+    },
+    {
+      "name": "Mission HUD reads authoritative objective",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Damage immediately updates actual health and HUD",
+      "passed": true,
+      "actual": [
+        75,
+        0.75,
+        true
+      ],
+      "expected": [
+        75,
+        0.75,
+        true
+      ]
+    },
+    {
+      "name": "Configurable low health warning",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Stamina drain updates component and HUD",
+      "passed": true,
+      "actual": [
+        90,
+        0.9
+      ],
+      "expected": [
+        90,
+        0.9
+      ]
+    },
+    {
+      "name": "Recovery disabled preserves stamina",
+      "passed": true,
+      "actual": 90,
+      "expected": 90
+    },
+    {
+      "name": "Recovery delay respected",
+      "passed": true,
+      "actual": 90,
+      "expected": 90
+    },
+    {
+      "name": "Regeneration after delay",
+      "passed": true,
+      "actual": 97.5,
+      "expected": 97.5
+    },
+    {
+      "name": "Exhaustion prevents sprint",
+      "passed": true,
+      "actual": [
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        false
+      ]
+    },
+    {
+      "name": "Regeneration clamps at maximum",
+      "passed": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "Weapon absent represented honestly",
+      "passed": true,
+      "actual": "UNARMED",
+      "expected": "UNARMED"
+    },
+    {
+      "name": "Session started from player gameplay",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Session restart resets elapsed time",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "Live player sprint drains stamina",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live sprint movement speed",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Live stop sprint regenerates after delay",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Pause freezes elapsed gameplay time",
+      "passed": true,
+      "actual": [
+        3,
+        94.39803064614534
+      ],
+      "expected": [
+        3,
+        94.39803064614534
+      ]
+    },
+    {
+      "name": "Resume advances gameplay timer",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Completed session freezes timer",
+      "passed": true,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "name": "Session end updates mission HUD",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "pending": [],
+  "runtime": {
+    "player": "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Player_C_0",
+    "game_state": "/Game/Blueprints/BP_ShadowEscapeGameState.BP_ShadowEscapeGameState_C",
+    "hud": "/Engine/Transient.UnrealEdEngine_0:GameInstance_66.WBP_GameplayHUD_C_0"
+  },
+  "vitals_bindings": "(/Engine/Transient.UnrealEdEngine_0:GameInstance_66.WBP_GameplayHUD_C_0.UpdateHealth,/Engine/Transient.UnrealEdEngine_0:GameInstance_66.WBP_Inventory_C_0.UpdateVitals)",
+  "passed": 47,
+  "total": 47
+}

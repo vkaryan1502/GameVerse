@@ -1,0 +1,17 @@
+import json
+B='editor_toolset.toolsets.blueprint.BlueprintTools.'
+def call(n,a):return execute_tool(B+n,json.dumps(a)).get('returnValue')
+def run():
+ code=CAN_CODE
+ call('write_graph_dsl',{'graph':{'refPath':'/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:CanUseItem'},'code':code})
+ toggle='''(fn ToggleFlashlight ()
+ (Utilities|IsValid (Variables|Default|GetFlashlight)
+  (:"Is Valid"
+   (Variables|Default|SetIsFlashlightOn (and (> (Variables|Default|GetFlashlightPower) 0.0) (not (Variables|Default|GetIsFlashlightOn))))
+   (Rendering|SetVisibility :self (Variables|Default|GetFlashlight) :bNewVisibility (Variables|Default|GetIsFlashlightOn))
+   (Default|CallOnVitalsChanged))
+  (:"Is Not Valid" (Variables|Default|SetIsFlashlightOn false))))'''
+ call('write_graph_dsl',{'graph':{'refPath':'/Game/Blueprints/Characters/BP_Player.BP_Player:ToggleFlashlight'},'code':toggle})
+ medkit='''(fn ConstructionScript () (CallFunction|ConfigureWorldDrop :Data (Variables|Default|GetItemData)))'''
+ call('write_graph_dsl',{'graph':{'refPath':'/Game/Blueprints/Items/BP_Medkit.BP_Medkit:UserConstructionScript'},'code':medkit})
+ return {'CanUseItem':'compiled','ToggleFlashlight':'compiled','Medkit visual':'compiled'}

@@ -1,0 +1,21 @@
+{
+  "variables": [
+    "PlayerReference",
+    "InventoryComponent"
+  ],
+  "defaults": "{\"PlayerReference\":\"None\",\"InventoryComponent\":\"None\"}",
+  "graphs": [
+    {
+      "graph": {
+        "refPath": "/Game/UI/WBP_Inventory.WBP_Inventory:RefreshInventory"
+      },
+      "dsl": "(fn RefreshInventory ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/UI/WBP_Inventory.WBP_Inventory:EventGraph"
+      },
+      "dsl": "(event UserInterface|EventPreConstruct (IsDesignTime))\n\n(event UserInterface|EventConstruct)\n\n(event UserInterface|EventTick (MyGeometry InDeltaTime))\n"
+    }
+  ]
+}

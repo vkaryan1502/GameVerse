@@ -1,0 +1,177 @@
+{
+  "tests": [
+    {
+      "name": "HUD recreation produces one active replacement",
+      "passed": true,
+      "actual": [
+        true,
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "name": "Recreation preserves authoritative session start and elapsed",
+      "passed": true,
+      "actual": [
+        0,
+        45
+      ],
+      "expected": [
+        0,
+        45
+      ]
+    },
+    {
+      "name": "OnVitalsChanged cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "OnStaminaChanged cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "OnInventoryChanged cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "OnInventoryFeedback cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "OnTimeChanged cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "OnMissionChanged cleans old HUD and binds replacement once",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "Recreated HUD receives health updates",
+      "passed": true,
+      "actual": [
+        0.9,
+        1.0
+      ],
+      "expected": [
+        0.9,
+        1.0
+      ]
+    },
+    {
+      "name": "Type totals include alternate item IDs",
+      "passed": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "HUD total matches alternate-ID inventory",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Dialog shows owned label and bounded quantity",
+      "passed": true,
+      "actual": [
+        "OWNED: 2",
+        1
+      ],
+      "expected": [
+        "OWNED: 2",
+        1
+      ]
+    },
+    {
+      "name": "HUD recreation preserves inventory controls and HUD",
+      "passed": true,
+      "actual": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Zero health ends session as defeat",
+      "passed": true,
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "name": "Defeat reflected in mission HUD",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Defeat freezes timer",
+      "passed": true,
+      "actual": 45,
+      "expected": 45
+    }
+  ],
+  "pending": [],
+  "passed": 16,
+  "total": 16
+}

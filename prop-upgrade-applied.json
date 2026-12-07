@@ -1,0 +1,3046 @@
+{
+  "created": [
+    {
+      "label": "R02_Chemical_Cabinet_0_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_0",
+      "source_key": "R02_Chemical_Cabinet_0_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R02_Chemical_Cabinet_1_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_1",
+      "source_key": "R02_Chemical_Cabinet_1_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R03_Supply_Cabinet_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_2",
+      "source_key": "R03_Supply_Cabinet_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Server_Rack_A_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_3",
+      "source_key": "R06_Server_Rack_A_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Server_Rack_B_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_4",
+      "source_key": "R06_Server_Rack_B_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Specimen_Refrigerator_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_5",
+      "source_key": "R08_Specimen_Refrigerator_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Chemical_Cabinet_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_6",
+      "source_key": "R08_Chemical_Cabinet_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R09_Filing_Cabinet_A_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_7",
+      "source_key": "R09_Filing_Cabinet_A_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R09_Filing_Cabinet_B_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_8",
+      "source_key": "R09_Filing_Cabinet_B_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Staff_Locker_0_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_9",
+      "source_key": "R10_Staff_Locker_0_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Staff_Locker_1_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_10",
+      "source_key": "R10_Staff_Locker_1_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Staff_Locker_2_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_11",
+      "source_key": "R10_Staff_Locker_2_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_East_Locker_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_12",
+      "source_key": "R10_East_Locker_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R12_Sterile_Storage_A_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_13",
+      "source_key": "R12_Sterile_Storage_A_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R12_Sterile_Storage_B_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_14",
+      "source_key": "R12_Sterile_Storage_B_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R13_Electrical_Cabinet_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_15",
+      "source_key": "R13_Electrical_Cabinet_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Storage_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_16",
+      "source_key": "R01_Storage_0",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Storage_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_17",
+      "source_key": "R01_Storage_1",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Storage_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_18",
+      "source_key": "R01_Storage_2",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Storage_3_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_19",
+      "source_key": "R01_Storage_3",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Ref_Service_West_A_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_20",
+      "source_key": "R01_Ref_Service_West_A_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Ref_Service_West_B_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_21",
+      "source_key": "R01_Ref_Service_West_B_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Ref_Service_West_C_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_22",
+      "source_key": "R01_Ref_Service_West_C_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Ref_Service_East_A_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_23",
+      "source_key": "R01_Ref_Service_East_A_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Ref_Service_East_B_Body_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_24",
+      "source_key": "R01_Ref_Service_East_B_Body",
+      "model": "utility_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_Equipment_Case_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_25",
+      "source_key": "R01_West_Equipment_Case_0",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_Equipment_Case_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_26",
+      "source_key": "R01_West_Equipment_Case_1",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_Equipment_Case_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_27",
+      "source_key": "R01_West_Equipment_Case_2",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_East_Equipment_Case_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_28",
+      "source_key": "R01_East_Equipment_Case_0",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_East_Equipment_Case_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_29",
+      "source_key": "R01_East_Equipment_Case_1",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_East_Equipment_Case_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_30",
+      "source_key": "R01_East_Equipment_Case_2",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R03_Abandoned_Transport_Case_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_31",
+      "source_key": "R03_Abandoned_Transport_Case",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_0_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_32",
+      "source_key": "R04_Supply_Box_0_0_-1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_0_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_33",
+      "source_key": "R04_Supply_Box_0_0_0",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_0_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_34",
+      "source_key": "R04_Supply_Box_0_0_1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_2_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_35",
+      "source_key": "R04_Supply_Box_0_2_-1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_2_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_36",
+      "source_key": "R04_Supply_Box_0_2_0",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_0_2_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_37",
+      "source_key": "R04_Supply_Box_0_2_1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_0_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_38",
+      "source_key": "R04_Supply_Box_1_0_-1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_0_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_39",
+      "source_key": "R04_Supply_Box_1_0_0",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_0_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_40",
+      "source_key": "R04_Supply_Box_1_0_1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_2_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_41",
+      "source_key": "R04_Supply_Box_1_2_-1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_2_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_42",
+      "source_key": "R04_Supply_Box_1_2_0",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Supply_Box_1_2_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_43",
+      "source_key": "R04_Supply_Box_1_2_1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Medical_Crate_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_44",
+      "source_key": "R04_Medical_Crate",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Toolbox_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_45",
+      "source_key": "R04_Toolbox",
+      "model": "metal_tool_chest",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Damaged_Packing_Case_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_46",
+      "source_key": "R04_Damaged_Packing_Case",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R05_Transport_Crate_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_47",
+      "source_key": "R05_Transport_Crate_0",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R05_Transport_Crate_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_48",
+      "source_key": "R05_Transport_Crate_1",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Evacuation_Case_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_49",
+      "source_key": "R08_Evacuation_Case",
+      "model": "old_military_crate",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_0_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_50",
+      "source_key": "R08_Instrument_Case_0_-1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_0_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_51",
+      "source_key": "R08_Instrument_Case_0_0",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_0_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_52",
+      "source_key": "R08_Instrument_Case_0_1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_1_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_53",
+      "source_key": "R08_Instrument_Case_1_-1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_1_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_54",
+      "source_key": "R08_Instrument_Case_1_0",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_1_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_55",
+      "source_key": "R08_Instrument_Case_1_1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_2_-1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_56",
+      "source_key": "R08_Instrument_Case_2_-1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_2_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_57",
+      "source_key": "R08_Instrument_Case_2_0",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Case_2_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_58",
+      "source_key": "R08_Instrument_Case_2_1",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R09_Archive_Box_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_59",
+      "source_key": "R09_Archive_Box",
+      "model": "wooden_crate_02",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Bunk_1_Personal_Locker_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_60",
+      "source_key": "R10_Bunk_1_Personal_Locker",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Bunk_2_Personal_Locker_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_61",
+      "source_key": "R10_Bunk_2_Personal_Locker",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Bunk_3_Personal_Locker_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_62",
+      "source_key": "R10_Bunk_3_Personal_Locker",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Bunk_4_Personal_Locker_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_63",
+      "source_key": "R10_Bunk_4_Personal_Locker",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Bunk_5_Personal_Locker_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_64",
+      "source_key": "R10_Bunk_5_Personal_Locker",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R10_Emergency_Supply_Crate_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_65",
+      "source_key": "R10_Emergency_Supply_Crate",
+      "model": "medical_box",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_0_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_66",
+      "source_key": "R14_Parts_Bin_0_0",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_0_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_67",
+      "source_key": "R14_Parts_Bin_0_1",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_0_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_68",
+      "source_key": "R14_Parts_Bin_0_2",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_1_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_69",
+      "source_key": "R14_Parts_Bin_1_0",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_1_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_70",
+      "source_key": "R14_Parts_Bin_1_1",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_1_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_71",
+      "source_key": "R14_Parts_Bin_1_2",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_2_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_72",
+      "source_key": "R14_Parts_Bin_2_0",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_2_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_73",
+      "source_key": "R14_Parts_Bin_2_1",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_2_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_74",
+      "source_key": "R14_Parts_Bin_2_2",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_3_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_75",
+      "source_key": "R14_Parts_Bin_3_0",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_3_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_76",
+      "source_key": "R14_Parts_Bin_3_1",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Parts_Bin_3_2_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_77",
+      "source_key": "R14_Parts_Bin_3_2",
+      "model": "metal_toolbox",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_1_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_78",
+      "source_key": "R01_West_1_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_2_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_79",
+      "source_key": "R01_West_2_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_East_1_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_80",
+      "source_key": "R01_East_1_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_East_2_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_81",
+      "source_key": "R01_East_2_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R02_Research_Console_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_82",
+      "source_key": "R02_Research_Console_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R03_Monitoring_Station_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_83",
+      "source_key": "R03_Monitoring_Station_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Control_Desk_0_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_84",
+      "source_key": "R06_Control_Desk_0_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Control_Desk_1_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_85",
+      "source_key": "R06_Control_Desk_1_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R07_Pump_Control_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_86",
+      "source_key": "R07_Pump_Control_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Lab_Bench_Top_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_87",
+      "source_key": "R08_Lab_Bench_Top",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Research_Computer_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_88",
+      "source_key": "R08_Research_Computer_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Instrument_Bench_Top_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_89",
+      "source_key": "R08_Instrument_Bench_Top",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R09_Primary_Desk_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_90",
+      "source_key": "R09_Primary_Desk_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R09_Records_Desk_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_91",
+      "source_key": "R09_Records_Desk_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Repair_Bench_Top_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_92",
+      "source_key": "R14_Repair_Bench_Top",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R14_Assembly_Bench_Top_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_93",
+      "source_key": "R14_Assembly_Bench_Top",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R08_Ref_Island_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_94",
+      "source_key": "R08_Ref_Island_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Ref_East_Console_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_95",
+      "source_key": "R06_Ref_East_Console_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R06_Ref_East_Console_South_Worktop_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_96",
+      "source_key": "R06_Ref_East_Console_South_Worktop",
+      "model": "metal_office_desk",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_West_1_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1446",
+      "source_key": "R01_West_1_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R01_West_2_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1447",
+      "source_key": "R01_West_2_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R01_East_1_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1448",
+      "source_key": "R01_East_1_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R01_East_2_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1482",
+      "source_key": "R01_East_2_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_1_-1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1483",
+      "source_key": "R04_Chemical_Drum_0_1_-1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_1_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1484",
+      "source_key": "R04_Chemical_Drum_0_1_0",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_1_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1485",
+      "source_key": "R04_Chemical_Drum_0_1_1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_3_-1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1519",
+      "source_key": "R04_Chemical_Drum_0_3_-1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_3_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1520",
+      "source_key": "R04_Chemical_Drum_0_3_0",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_0_3_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1521",
+      "source_key": "R04_Chemical_Drum_0_3_1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_1_-1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1522",
+      "source_key": "R04_Chemical_Drum_1_1_-1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_1_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1556",
+      "source_key": "R04_Chemical_Drum_1_1_0",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_1_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1557",
+      "source_key": "R04_Chemical_Drum_1_1_1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_3_-1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1558",
+      "source_key": "R04_Chemical_Drum_1_3_-1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_3_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1559",
+      "source_key": "R04_Chemical_Drum_1_3_0",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Chemical_Drum_1_3_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1808",
+      "source_key": "R04_Chemical_Drum_1_3_1",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Floor_Barrel_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1809",
+      "source_key": "R04_Floor_Barrel_0",
+      "model": "Barrel_01",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Floor_Barrel_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1810",
+      "source_key": "R04_Floor_Barrel_1",
+      "model": "Barrel_01",
+      "kind": "static"
+    },
+    {
+      "label": "R05_Cleaning_Water_Drum_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_1811",
+      "source_key": "R05_Cleaning_Water_Drum",
+      "model": "Barrel_02",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Operator_Chair_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2399",
+      "source_key": "R06_Operator_Chair_0",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Operator_Chair_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2400",
+      "source_key": "R06_Operator_Chair_1",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Storage_Tank_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2401",
+      "source_key": "R07_Storage_Tank_0",
+      "model": "propane_tank",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Storage_Tank_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2402",
+      "source_key": "R07_Storage_Tank_1",
+      "model": "propane_tank",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Chemical_Drum_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2869",
+      "source_key": "R07_Chemical_Drum_0",
+      "model": "Barrel_01",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Chemical_Drum_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2870",
+      "source_key": "R07_Chemical_Drum_1",
+      "model": "Barrel_01",
+      "kind": "static"
+    },
+    {
+      "label": "R08_Research_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2871",
+      "source_key": "R08_Research_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Primary_Desk_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2872",
+      "source_key": "R09_Primary_Desk_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Records_Desk_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2881",
+      "source_key": "R09_Records_Desk_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2882",
+      "source_key": "R09_Bound_Record_0_0",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2883",
+      "source_key": "R09_Bound_Record_0_1",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_2884",
+      "source_key": "R09_Bound_Record_0_2",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3113",
+      "source_key": "R09_Bound_Record_0_3",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3114",
+      "source_key": "R09_Bound_Record_0_4",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3115",
+      "source_key": "R09_Bound_Record_0_5",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_6_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3116",
+      "source_key": "R09_Bound_Record_0_6",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_7_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3166",
+      "source_key": "R09_Bound_Record_0_7",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_8_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3167",
+      "source_key": "R09_Bound_Record_0_8",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_0_9_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3168",
+      "source_key": "R09_Bound_Record_0_9",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3169",
+      "source_key": "R09_Bound_Record_1_0",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3227",
+      "source_key": "R09_Bound_Record_1_1",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3228",
+      "source_key": "R09_Bound_Record_1_2",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3229",
+      "source_key": "R09_Bound_Record_1_3",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3230",
+      "source_key": "R09_Bound_Record_1_4",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3237",
+      "source_key": "R09_Bound_Record_1_5",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_6_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3238",
+      "source_key": "R09_Bound_Record_1_6",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_7_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3239",
+      "source_key": "R09_Bound_Record_1_7",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_8_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3240",
+      "source_key": "R09_Bound_Record_1_8",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_1_9_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3511",
+      "source_key": "R09_Bound_Record_1_9",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3512",
+      "source_key": "R09_Bound_Record_2_0",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3513",
+      "source_key": "R09_Bound_Record_2_1",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3514",
+      "source_key": "R09_Bound_Record_2_2",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3515",
+      "source_key": "R09_Bound_Record_2_3",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3522",
+      "source_key": "R09_Bound_Record_2_4",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3523",
+      "source_key": "R09_Bound_Record_2_5",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_6_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3524",
+      "source_key": "R09_Bound_Record_2_6",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_7_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3525",
+      "source_key": "R09_Bound_Record_2_7",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_8_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3526",
+      "source_key": "R09_Bound_Record_2_8",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_2_9_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3646",
+      "source_key": "R09_Bound_Record_2_9",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3647",
+      "source_key": "R09_Bound_Record_3_0",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3648",
+      "source_key": "R09_Bound_Record_3_1",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3649",
+      "source_key": "R09_Bound_Record_3_2",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3666",
+      "source_key": "R09_Bound_Record_3_3",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3667",
+      "source_key": "R09_Bound_Record_3_4",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3668",
+      "source_key": "R09_Bound_Record_3_5",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_6_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_3669",
+      "source_key": "R09_Bound_Record_3_6",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_7_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4194",
+      "source_key": "R09_Bound_Record_3_7",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_8_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4195",
+      "source_key": "R09_Bound_Record_3_8",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bound_Record_3_9_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4209",
+      "source_key": "R09_Bound_Record_3_9",
+      "model": "book_encyclopedia_set_01",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Desk_Chair_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4210",
+      "source_key": "R10_Desk_Chair",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Thermos_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4211",
+      "source_key": "R10_Thermos",
+      "model": "bleach_bottle",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Abandoned_Tool_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4212",
+      "source_key": "R12_Abandoned_Tool_0",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Abandoned_Tool_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4213",
+      "source_key": "R12_Abandoned_Tool_1",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Abandoned_Tool_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4227",
+      "source_key": "R12_Abandoned_Tool_2",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Abandoned_Tool_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4228",
+      "source_key": "R12_Abandoned_Tool_3",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Abandoned_Tool_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4229",
+      "source_key": "R12_Abandoned_Tool_4",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Generator_Plinth_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4230",
+      "source_key": "R13_Generator_Plinth",
+      "model": "portable_generator",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Tool_Handle_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4231",
+      "source_key": "R13_Tool_Handle_0",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Tool_Handle_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4311",
+      "source_key": "R13_Tool_Handle_1",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Tool_Handle_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4312",
+      "source_key": "R13_Tool_Handle_2",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Tool_Handle_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4313",
+      "source_key": "R13_Tool_Handle_3",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4314",
+      "source_key": "R14_Rack_Handle_0",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4315",
+      "source_key": "R14_Rack_Handle_1",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4316",
+      "source_key": "R14_Rack_Handle_2",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4317",
+      "source_key": "R14_Rack_Handle_3",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4318",
+      "source_key": "R14_Rack_Handle_4",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Rack_Handle_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4319",
+      "source_key": "R14_Rack_Handle_5",
+      "model": "pipe_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Hammer_Handle_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4320",
+      "source_key": "R14_Hammer_Handle_0",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Hammer_Handle_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4321",
+      "source_key": "R14_Hammer_Handle_1",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Hammer_Handle_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4322",
+      "source_key": "R14_Hammer_Handle_2",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Hammer_Handle_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4323",
+      "source_key": "R14_Hammer_Handle_3",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Hammer_Handle_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4324",
+      "source_key": "R14_Hammer_Handle_4",
+      "model": "adjustable_wrench",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1340_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4325",
+      "source_key": "R06_Ref_East_Operator_Chair_1340",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Ref_East_Operator_Chair_1660_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4326",
+      "source_key": "R06_Ref_East_Operator_Chair_1660",
+      "model": "SchoolChair_01",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_0_-2300_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4327",
+      "source_key": "R01_Luminaire_Housing_0_-2300",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_0_-760_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4328",
+      "source_key": "R01_Luminaire_Housing_0_-760",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_1_-2300_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4329",
+      "source_key": "R01_Luminaire_Housing_1_-2300",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_1_-760_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4330",
+      "source_key": "R01_Luminaire_Housing_1_-760",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_2_-2300_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4331",
+      "source_key": "R01_Luminaire_Housing_2_-2300",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_2_-760_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4332",
+      "source_key": "R01_Luminaire_Housing_2_-760",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_3_-2300_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4333",
+      "source_key": "R01_Luminaire_Housing_3_-2300",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Luminaire_Housing_3_-760_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4334",
+      "source_key": "R01_Luminaire_Housing_3_-760",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R02_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4335",
+      "source_key": "R02_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R02_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4336",
+      "source_key": "R02_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R02_Light_2_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4337",
+      "source_key": "R02_Light_2_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R03_Lab_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4338",
+      "source_key": "R03_Lab_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R03_Lab_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4339",
+      "source_key": "R03_Lab_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R03_Lab_Light_2_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4340",
+      "source_key": "R03_Lab_Light_2_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Warm_Ceiling_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4341",
+      "source_key": "R04_Warm_Ceiling_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R05_Holding_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4342",
+      "source_key": "R05_Holding_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R05_Holding_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4343",
+      "source_key": "R05_Holding_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Dim_Overhead_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4344",
+      "source_key": "R06_Dim_Overhead_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Dim_Overhead_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4345",
+      "source_key": "R06_Dim_Overhead_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Utility_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4346",
+      "source_key": "R07_Utility_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Utility_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4347",
+      "source_key": "R07_Utility_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R08_Lab_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4348",
+      "source_key": "R08_Lab_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R08_Lab_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4349",
+      "source_key": "R08_Lab_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Office_Ceiling_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4350",
+      "source_key": "R09_Office_Ceiling_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Practical_Light_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4351",
+      "source_key": "R10_Practical_Light_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Practical_Light_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4352",
+      "source_key": "R10_Practical_Light_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Practical_Light_2_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4353",
+      "source_key": "R10_Practical_Light_2_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R11_Cold_Practical_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4354",
+      "source_key": "R11_Cold_Practical_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R11_Cold_Practical_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4355",
+      "source_key": "R11_Cold_Practical_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Surgical_Light_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4356",
+      "source_key": "R12_Surgical_Light_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Clinical_Overhead_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4357",
+      "source_key": "R12_Clinical_Overhead_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Clinical_Overhead_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4358",
+      "source_key": "R12_Clinical_Overhead_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Warm_Industrial_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4359",
+      "source_key": "R13_Warm_Industrial_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Workshop_Ceiling_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4360",
+      "source_key": "R14_Workshop_Ceiling_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_A_Wall_Light_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4388",
+      "source_key": "R15_A_Wall_Light_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_A_Wall_Light_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4389",
+      "source_key": "R15_A_Wall_Light_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_A_Wall_Light_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4390",
+      "source_key": "R15_A_Wall_Light_2",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_A_Wall_Light_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4391",
+      "source_key": "R15_A_Wall_Light_3",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_B_Wall_Light_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4392",
+      "source_key": "R15_B_Wall_Light_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_B_Wall_Light_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4393",
+      "source_key": "R15_B_Wall_Light_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_B_Wall_Light_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4394",
+      "source_key": "R15_B_Wall_Light_2",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_B_Wall_Light_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4395",
+      "source_key": "R15_B_Wall_Light_3",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4396",
+      "source_key": "R15_C_Wall_Light_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4397",
+      "source_key": "R15_C_Wall_Light_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4398",
+      "source_key": "R15_C_Wall_Light_2",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4399",
+      "source_key": "R15_C_Wall_Light_3",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_4_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4400",
+      "source_key": "R15_C_Wall_Light_4",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_C_Wall_Light_5_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4401",
+      "source_key": "R15_C_Wall_Light_5",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_D_Wall_Light_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4402",
+      "source_key": "R15_D_Wall_Light_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_D_Wall_Light_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4403",
+      "source_key": "R15_D_Wall_Light_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_D_Wall_Light_2_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4404",
+      "source_key": "R15_D_Wall_Light_2",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_D_Wall_Light_3_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4405",
+      "source_key": "R15_D_Wall_Light_3",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_NW_Interior_Light_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4406",
+      "source_key": "R17_NW_Interior_Light_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_NE_Interior_Light_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4407",
+      "source_key": "R17_NE_Interior_Light_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_SW_Interior_Light_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4408",
+      "source_key": "R17_SW_Interior_Light_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_SE_Interior_Light_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4409",
+      "source_key": "R17_SE_Interior_Light_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R18_Transit_Ceiling_0_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4410",
+      "source_key": "R18_Transit_Ceiling_0_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R18_Transit_Ceiling_1_Housing_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4411",
+      "source_key": "R18_Transit_Ceiling_1_Housing",
+      "model": "hanging_industrial_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4412",
+      "source_key": "R01_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4413",
+      "source_key": "R01_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R02_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4414",
+      "source_key": "R02_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R02_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4415",
+      "source_key": "R02_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R03_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4416",
+      "source_key": "R03_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R03_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4417",
+      "source_key": "R03_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4418",
+      "source_key": "R04_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4419",
+      "source_key": "R04_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R05_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4420",
+      "source_key": "R05_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R05_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4421",
+      "source_key": "R05_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4422",
+      "source_key": "R06_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R06_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4423",
+      "source_key": "R06_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4424",
+      "source_key": "R07_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R07_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4425",
+      "source_key": "R07_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R08_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4426",
+      "source_key": "R08_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R08_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4427",
+      "source_key": "R08_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4428",
+      "source_key": "R09_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4429",
+      "source_key": "R09_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4430",
+      "source_key": "R10_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4431",
+      "source_key": "R10_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R11_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4432",
+      "source_key": "R11_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R11_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4433",
+      "source_key": "R11_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4434",
+      "source_key": "R12_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4435",
+      "source_key": "R12_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4436",
+      "source_key": "R13_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R13_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4437",
+      "source_key": "R13_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4438",
+      "source_key": "R14_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4439",
+      "source_key": "R14_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4440",
+      "source_key": "R15_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4441",
+      "source_key": "R15_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_1_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_4442",
+      "source_key": "R15_Ref_1_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_1_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5482",
+      "source_key": "R15_Ref_1_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_2_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5483",
+      "source_key": "R15_Ref_2_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_2_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5484",
+      "source_key": "R15_Ref_2_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_3_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5485",
+      "source_key": "R15_Ref_3_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R15_Ref_3_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5486",
+      "source_key": "R15_Ref_3_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R16_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5487",
+      "source_key": "R16_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R16_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5488",
+      "source_key": "R16_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R16_Ref_1_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5489",
+      "source_key": "R16_Ref_1_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R16_Ref_1_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5490",
+      "source_key": "R16_Ref_1_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5491",
+      "source_key": "R17_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R17_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5492",
+      "source_key": "R17_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R18_Ref_0_Caged_Sconce_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5493",
+      "source_key": "R18_Ref_0_Caged_Sconce_0",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R18_Ref_0_Caged_Sconce_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5791",
+      "source_key": "R18_Ref_0_Caged_Sconce_1",
+      "model": "industrial_wall_lamp",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Shelf_Post_0_-160_-28_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5792",
+      "source_key": "R04_Shelf_Post_0_-160_-28",
+      "model": "steel_frame_shelves_01",
+      "kind": "static"
+    },
+    {
+      "label": "R04_Shelf_Post_1_-160_-28_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5793",
+      "source_key": "R04_Shelf_Post_1_-160_-28",
+      "model": "steel_frame_shelves_01",
+      "kind": "static"
+    },
+    {
+      "label": "R14_Shelf_Post_1030_6390_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5794",
+      "source_key": "R14_Shelf_Post_1030_6390",
+      "model": "steel_frame_shelves_01",
+      "kind": "static"
+    },
+    {
+      "label": "R09_Bookcase_Upright_4070_4280_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5795",
+      "source_key": "R09_Bookcase_Upright_4070_4280",
+      "model": "steel_frame_shelves_01",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_1_Frame_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5796",
+      "source_key": "R10_Bunk_1_Frame_0",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_1_Frame_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5797",
+      "source_key": "R10_Bunk_1_Frame_1",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_2_Frame_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5798",
+      "source_key": "R10_Bunk_2_Frame_0",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_2_Frame_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5799",
+      "source_key": "R10_Bunk_2_Frame_1",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_3_Frame_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5800",
+      "source_key": "R10_Bunk_3_Frame_0",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_3_Frame_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5801",
+      "source_key": "R10_Bunk_3_Frame_1",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_4_Frame_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5802",
+      "source_key": "R10_Bunk_4_Frame_0",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_4_Frame_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5803",
+      "source_key": "R10_Bunk_4_Frame_1",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_5_Frame_0_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5804",
+      "source_key": "R10_Bunk_5_Frame_0",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R10_Bunk_5_Frame_1_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5805",
+      "source_key": "R10_Bunk_5_Frame_1",
+      "model": "old_bed_frame",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Cart_Wheel_0_-45_-30_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5806",
+      "source_key": "R12_Cart_Wheel_0_-45_-30",
+      "model": "tool_cart",
+      "kind": "static"
+    },
+    {
+      "label": "R12_Cart_Wheel_1_-45_-30_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5807",
+      "source_key": "R12_Cart_Wheel_1_-45_-30",
+      "model": "tool_cart",
+      "kind": "static"
+    },
+    {
+      "label": "R01_Electrical_Panel_0_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_97",
+      "source_key": "R01_Electrical_Panel_0",
+      "model": "power_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R01_Electrical_Panel_1_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_98",
+      "source_key": "R01_Electrical_Panel_1",
+      "model": "power_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R04_Electrical_Panel_Interactive",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.BP_InteractiveStorage_C_99",
+      "source_key": "R04_Electrical_Panel",
+      "model": "power_box_01",
+      "kind": "storage"
+    },
+    {
+      "label": "R12_Medical_Waste_Bin_PH",
+      "path": "/Game/Maps/Underground_city_lvl.Underground_city_lvl:PersistentLevel.StaticMeshActor_5808",
+      "source_key": "R12_Medical_Waste_Bin",
+      "model": "plastic_crate_01",
+      "kind": "static"
+    }
+  ],
+  "removed": [
+    "R02_Chemical_Cabinet_0_Body",
+    "R02_Chemical_Cabinet_0_Doors",
+    "R02_Chemical_Cabinet_0_Seam",
+    "R02_Chemical_Cabinet_0_Handle_-45.0",
+    "R02_Chemical_Cabinet_0_Handle_45.0",
+    "R02_Chemical_Cabinet_1_Body",
+    "R02_Chemical_Cabinet_1_Doors",
+    "R02_Chemical_Cabinet_1_Seam",
+    "R02_Chemical_Cabinet_1_Handle_-45.0",
+    "R02_Chemical_Cabinet_1_Handle_45.0",
+    "R03_Supply_Cabinet_Body",
+    "R03_Supply_Cabinet_Doors",
+    "R03_Supply_Cabinet_Seam",
+    "R03_Supply_Cabinet_Handle_-57.0",
+    "R03_Supply_Cabinet_Handle_57.0",
+    "R03_Ref_Rivet_15_-1_-1",
+    "R03_Ref_Rivet_15_-1_1",
+    "R03_Ref_Rivet_15_1_-1",
+    "R03_Ref_Rivet_15_1_1",
+    "R06_Server_Rack_A_Body",
+    "R06_Server_Rack_A_Doors",
+    "R06_Server_Rack_A_Seam",
+    "R06_Server_Rack_A_Handle_-54.0",
+    "R06_Server_Rack_A_Handle_54.0",
+    "R06_Server_Vent_0_0",
+    "R06_Server_Vent_0_1",
+    "R06_Server_Vent_0_2",
+    "R06_Server_Vent_0_3",
+    "R06_Server_Vent_0_4",
+    "R06_Server_Vent_0_5",
+    "R06_Server_Vent_0_6",
+    "R06_Server_Status_0_0",
+    "R06_Server_Status_0_1",
+    "R06_Server_Status_0_2",
+    "R06_Server_Status_0_3",
+    "R06_Server_Status_0_4",
+    "R06_Server_Status_0_5",
+    "R06_Server_Status_0_6",
+    "R06_Server_Rack_B_Body",
+    "R06_Server_Rack_B_Doors",
+    "R06_Server_Rack_B_Seam",
+    "R06_Server_Rack_B_Handle_-54.0",
+    "R06_Server_Rack_B_Handle_54.0",
+    "R06_Server_Vent_1_0",
+    "R06_Server_Vent_1_1",
+    "R06_Server_Vent_1_2",
+    "R06_Server_Vent_1_3",
+    "R06_Server_Vent_1_4",
+    "R06_Server_Vent_1_5",
+    "R06_Server_Vent_1_6",
+    "R06_Server_Status_1_0",
+    "R06_Server_Status_1_1",
+    "R06_Server_Status_1_2",
+    "R06_Server_Status_1_3",
+    "R06_Server_Status_1_4",
+    "R06_Server_Status_1_5",
+    "R06_Server_Status_1_6",
+    "R08_Specimen_Refrigerator_Body",
+    "R08_Specimen_Refrigerator_Doors",
+    "R08_Specimen_Refrigerator_Seam",
+    "R08_Specimen_Refrigerator_Handle_-57.0",
+    "R08_Specimen_Refrigerator_Handle_57.0",
+    "R08_Fridge_Status",
+    "R08_Cold_Label",
+    "R08_Chemical_Cabinet_Body",
+    "R08_Chemical_Cabinet_Doors",
+    "R08_Chemical_Cabinet_Seam",
+    "R08_Chemical_Cabinet_Handle_-54.0",
+    "R08_Chemical_Cabinet_Handle_54.0",
+    "R08_Chemical_Label",
+    "R08_Ref_Rivet_17_-1_-1",
+    "R08_Ref_Rivet_17_-1_1",
+    "R08_Ref_Rivet_17_1_-1",
+    "R08_Ref_Rivet_17_1_1",
+    "R09_Filing_Cabinet_A_Body",
+    "R09_Filing_Cabinet_A_Doors",
+    "R09_Filing_Cabinet_A_Seam",
+    "R09_Filing_Cabinet_A_Handle_-48.0",
+    "R09_Filing_Cabinet_A_Handle_48.0",
+    "R09_File_Drawer_3080_45",
+    "R09_File_Drawer_3080_95",
+    "R09_File_Drawer_3080_145",
+    "R09_File_Drawer_3080_195",
+    "R09_Filing_Cabinet_B_Body",
+    "R09_Filing_Cabinet_B_Doors",
+    "R09_Filing_Cabinet_B_Seam",
+    "R09_Filing_Cabinet_B_Handle_-48.0",
+    "R09_Filing_Cabinet_B_Handle_48.0",
+    "R09_File_Drawer_3260_45",
+    "R09_File_Drawer_3260_95",
+    "R09_File_Drawer_3260_145",
+    "R09_File_Drawer_3260_195",
+    "R10_Staff_Locker_0_Body",
+    "R10_Staff_Locker_0_Doors",
+    "R10_Staff_Locker_0_Seam",
+    "R10_Staff_Locker_0_Handle_-45.0",
+    "R10_Staff_Locker_0_Handle_45.0",
+    "R10_Locker_ID_0",
+    "R10_Staff_Locker_1_Body",
+    "R10_Staff_Locker_1_Doors",
+    "R10_Staff_Locker_1_Seam",
+    "R10_Staff_Locker_1_Handle_-45.0",
+    "R10_Staff_Locker_1_Handle_45.0",
+    "R10_Locker_ID_1",
+    "R10_Staff_Locker_2_Body",
+    "R10_Staff_Locker_2_Doors",
+    "R10_Staff_Locker_2_Seam",
+    "R10_Staff_Locker_2_Handle_-45.0",
+    "R10_Staff_Locker_2_Handle_45.0",
+    "R10_Locker_ID_2",
+    "R10_East_Locker_Body",
+    "R10_East_Locker_Doors",
+    "R10_East_Locker_Seam",
+    "R10_East_Locker_Handle_-39.0",
+    "R10_East_Locker_Handle_39.0",
+    "R10_Ref_Rivet_18_-1_-1",
+    "R10_Ref_Rivet_18_-1_1",
+    "R10_Ref_Rivet_18_1_-1",
+    "R10_Ref_Rivet_18_1_1",
+    "R12_Sterile_Storage_A_Body",
+    "R12_Sterile_Storage_A_Doors",
+    "R12_Sterile_Storage_A_Seam",
+    "R12_Sterile_Storage_A_Handle_-45.0",
+    "R12_Sterile_Storage_A_Handle_45.0",
+    "R12_Cabinet_Label_0",
+    "R12_Sterile_Storage_B_Body",
+    "R12_Sterile_Storage_B_Doors",
+    "R12_Sterile_Storage_B_Seam",
+    "R12_Sterile_Storage_B_Handle_-45.0",
+    "R12_Sterile_Storage_B_Handle_45.0",
+    "R12_Cabinet_Label_1",
+    "R13_Electrical_Cabinet_Body",
+    "R13_Electrical_Cabinet_Doors",
+    "R13_Electrical_Cabinet_Seam",
+    "R13_Electrical_Cabinet_Handle_-48.0",
+    "R13_Electrical_Cabinet_Handle_48.0",
+    "R13_Ref_Rivet_22_-1_-1",
+    "R13_Ref_Rivet_22_-1_1",
+    "R13_Ref_Rivet_22_1_-1",
+    "R13_Ref_Rivet_22_1_1",
+    "R01_Storage_0",
+    "R01_Storage_Door_0",
+    "R01_Storage_Handle_0",
+    "R01_Storage_ID_0",
+    "R01_Storage_Vent_0_0",
+    "R01_Storage_Vent_0_1",
+    "R01_Storage_Vent_0_2",
+    "R01_Storage_Vent_0_3",
+    "R01_Storage_1",
+    "R01_Storage_Door_1",
+    "R01_Storage_Handle_1",
+    "R01_Storage_ID_1",
+    "R01_Storage_Vent_1_0",
+    "R01_Storage_Vent_1_1",
+    "R01_Storage_Vent_1_2",
+    "R01_Storage_Vent_1_3",
+    "R01_Storage_2",
+    "R01_Storage_Door_2",
+    "R01_Storage_Handle_2",
+    "R01_Storage_ID_2",
+    "R01_Storage_Vent_2_0",
+    "R01_Storage_Vent_2_1",
+    "R01_Storage_Vent_2_2",
+    "R01_Storage_Vent_2_3",
+    "R01_Storage_3",
+    "R01_Storage_Door_3",
+    "R01_Storage_Handle_3",
+    "R01_Storage_ID_3",
+    "R01_Storage_Vent_3_0",
+    "R01_Storage_Vent_3_1",
+    "R01_Storage_Vent_3_2",
+    "R01_Storage_Vent_3_3",
+    "R01_Ref_Service_West_A_Body",
+    "R01_Ref_Service_West_A_Front_Panel",
+    "R01_Ref_Service_West_A_Telemetry",
+    "R01_Ref_Service_West_A_Vent_0",
+    "R01_Ref_Service_West_A_Vent_1",
+    "R01_Ref_Service_West_A_Vent_2",
+    "R01_Ref_Service_West_A_Vent_3",
+    "R01_Ref_Service_West_A_Vent_4",
+    "R01_Ref_Service_West_A_Gauge_Case_0",
+    "R01_Ref_Service_West_A_Gauge_Face_0",
+    "R01_Ref_Service_West_A_Gauge_Needle_0",
+    "R01_Ref_Service_West_A_Overhead_Feed_0",
+    "R01_Ref_Service_West_A_Gauge_Case_1",
+    "R01_Ref_Service_West_A_Gauge_Face_1",
+    "R01_Ref_Service_West_A_Gauge_Needle_1",
+    "R01_Ref_Service_West_A_Overhead_Feed_1",
+    "R01_Ref_Service_West_A_ID",
+    "R01_Ref_Service_West_A_Work_Light",
+    "R01_Ref_Service_West_A_Floor_Plinth",
+    "R01_Ref_Service_West_B_Body",
+    "R01_Ref_Service_West_B_Front_Panel",
+    "R01_Ref_Service_West_B_Telemetry",
+    "R01_Ref_Service_West_B_Vent_0",
+    "R01_Ref_Service_West_B_Vent_1",
+    "R01_Ref_Service_West_B_Vent_2",
+    "R01_Ref_Service_West_B_Vent_3",
+    "R01_Ref_Service_West_B_Vent_4",
+    "R01_Ref_Service_West_B_Gauge_Case_0",
+    "R01_Ref_Service_West_B_Gauge_Face_0",
+    "R01_Ref_Service_West_B_Gauge_Needle_0",
+    "R01_Ref_Service_West_B_Overhead_Feed_0",
+    "R01_Ref_Service_West_B_Gauge_Case_1",
+    "R01_Ref_Service_West_B_Gauge_Face_1",
+    "R01_Ref_Service_West_B_Gauge_Needle_1",
+    "R01_Ref_Service_West_B_Overhead_Feed_1",
+    "R01_Ref_Service_West_B_ID",
+    "R01_Ref_Service_West_B_Work_Light",
+    "R01_Ref_Service_West_B_Floor_Plinth",
+    "R01_Ref_Service_West_C_Body",
+    "R01_Ref_Service_West_C_Front_Panel",
+    "R01_Ref_Service_West_C_Telemetry",
+    "R01_Ref_Service_West_C_Vent_0",
+    "R01_Ref_Service_West_C_Vent_1",
+    "R01_Ref_Service_West_C_Vent_2",
+    "R01_Ref_Service_West_C_Vent_3",
+    "R01_Ref_Service_West_C_Vent_4",
+    "R01_Ref_Service_West_C_Gauge_Case_0",
+    "R01_Ref_Service_West_C_Gauge_Face_0",
+    "R01_Ref_Service_West_C_Gauge_Needle_0",
+    "R01_Ref_Service_West_C_Overhead_Feed_0",
+    "R01_Ref_Service_West_C_Gauge_Case_1",
+    "R01_Ref_Service_West_C_Gauge_Face_1",
+    "R01_Ref_Service_West_C_Gauge_Needle_1",
+    "R01_Ref_Service_West_C_Overhead_Feed_1",
+    "R01_Ref_Service_West_C_ID",
+    "R01_Ref_Service_West_C_Work_Light",
+    "R01_Ref_Service_West_C_Floor_Plinth",
+    "R01_Ref_Service_East_A_Body",
+    "R01_Ref_Service_East_A_Front_Panel",
+    "R01_Ref_Service_East_A_Telemetry",
+    "R01_Ref_Service_East_A_Vent_0",
+    "R01_Ref_Service_East_A_Vent_1",
+    "R01_Ref_Service_East_A_Vent_2",
+    "R01_Ref_Service_East_A_Vent_3",
+    "R01_Ref_Service_East_A_Vent_4",
+    "R01_Ref_Service_East_A_Gauge_Case_0",
+    "R01_Ref_Service_East_A_Gauge_Face_0",
+    "R01_Ref_Service_East_A_Gauge_Needle_0",
+    "R01_Ref_Service_East_A_Overhead_Feed_0",
+    "R01_Ref_Service_East_A_Gauge_Case_1",
+    "R01_Ref_Service_East_A_Gauge_Face_1",
+    "R01_Ref_Service_East_A_Gauge_Needle_1",
+    "R01_Ref_Service_East_A_Overhead_Feed_1",
+    "R01_Ref_Service_East_A_ID",
+    "R01_Ref_Service_East_A_Work_Light",
+    "R01_Ref_Service_East_A_Floor_Plinth",
+    "R01_Ref_Service_East_B_Body",
+    "R01_Ref_Service_East_B_Front_Panel",
+    "R01_Ref_Service_East_B_Telemetry",
+    "R01_Ref_Service_East_B_Vent_0",
+    "R01_Ref_Service_East_B_Vent_1",
+    "R01_Ref_Service_East_B_Vent_2",
+    "R01_Ref_Service_East_B_Vent_3",
+    "R01_Ref_Service_East_B_Vent_4",
+    "R01_Ref_Service_East_B_Gauge_Case_0",
+    "R01_Ref_Service_East_B_Gauge_Face_0",
+    "R01_Ref_Service_East_B_Gauge_Needle_0",
+    "R01_Ref_Service_East_B_Overhead_Feed_0",
+    "R01_Ref_Service_East_B_Gauge_Case_1",
+    "R01_Ref_Service_East_B_Gauge_Face_1",
+    "R01_Ref_Service_East_B_Gauge_Needle_1",
+    "R01_Ref_Service_East_B_Overhead_Feed_1",
+    "R01_Ref_Service_East_B_ID",
+    "R01_Ref_Service_East_B_Work_Light",
+    "R01_Ref_Service_East_B_Floor_Plinth",
+    "R01_West_Equipment_Case_0",
+    "R01_West_Case_Trim_0",
+    "R01_West_Equipment_Case_1",
+    "R01_West_Case_Trim_1",
+    "R01_West_Equipment_Case_2",
+    "R01_West_Case_Trim_2",
+    "R01_East_Equipment_Case_0",
+    "R01_East_Case_Trim_0",
+    "R01_East_Equipment_Case_1",
+    "R01_East_Case_Trim_1",
+    "R01_East_Equipment_Case_2",
+    "R01_East_Case_Trim_2",
+    "R03_Abandoned_Transport_Case",
+    "R04_Supply_Box_0_0_-1",
+    "R04_Packing_Tape_0_0_-1",
+    "R04_Supply_Box_0_0_0",
+    "R04_Packing_Tape_0_0_0",
+    "R04_Supply_Box_0_0_1",
+    "R04_Packing_Tape_0_0_1",
+    "R04_Supply_Box_0_2_-1",
+    "R04_Packing_Tape_0_2_-1",
+    "R04_Supply_Box_0_2_0",
+    "R04_Packing_Tape_0_2_0",
+    "R04_Supply_Box_0_2_1",
+    "R04_Packing_Tape_0_2_1",
+    "R04_Supply_Box_1_0_-1",
+    "R04_Packing_Tape_1_0_-1",
+    "R04_Supply_Box_1_0_0",
+    "R04_Packing_Tape_1_0_0",
+    "R04_Supply_Box_1_0_1",
+    "R04_Packing_Tape_1_0_1",
+    "R04_Supply_Box_1_2_-1",
+    "R04_Packing_Tape_1_2_-1",
+    "R04_Supply_Box_1_2_0",
+    "R04_Packing_Tape_1_2_0",
+    "R04_Supply_Box_1_2_1",
+    "R04_Packing_Tape_1_2_1",
+    "R04_Medical_Crate",
+    "R04_Medical_Marking",
+    "R04_Medical_Marking_Vertical",
+    "R04_Toolbox",
+    "R04_Toolbox_Lid",
+    "R04_Damaged_Packing_Case",
+    "R04_Broken_Case_Flap",
+    "R05_Transport_Crate_0",
+    "R05_Crate_Vent_0_-40",
+    "R05_Crate_Vent_0_0",
+    "R05_Crate_Vent_0_40",
+    "R05_Crate_Handle_0",
+    "R05_Transport_Crate_1",
+    "R05_Crate_Vent_1_-40",
+    "R05_Crate_Vent_1_0",
+    "R05_Crate_Vent_1_40",
+    "R05_Crate_Handle_1",
+    "R08_Evacuation_Case",
+    "R08_Evacuation_Case_Lid",
+    "R08_Instrument_Case_0_-1",
+    "R08_Instrument_Case_Label_0_-1",
+    "R08_Instrument_Case_0_0",
+    "R08_Instrument_Case_Label_0_0",
+    "R08_Instrument_Case_0_1",
+    "R08_Instrument_Case_Label_0_1",
+    "R08_Instrument_Case_1_-1",
+    "R08_Instrument_Case_Label_1_-1",
+    "R08_Instrument_Case_1_0",
+    "R08_Instrument_Case_Label_1_0",
+    "R08_Instrument_Case_1_1",
+    "R08_Instrument_Case_Label_1_1",
+    "R08_Instrument_Case_2_-1",
+    "R08_Instrument_Case_Label_2_-1",
+    "R08_Instrument_Case_2_0",
+    "R08_Instrument_Case_Label_2_0",
+    "R08_Instrument_Case_2_1",
+    "R08_Instrument_Case_Label_2_1",
+    "R09_Archive_Box",
+    "R10_Bunk_1_Personal_Locker",
+    "R10_Bunk_1_Locker_Handle",
+    "R10_Bunk_2_Personal_Locker",
+    "R10_Bunk_2_Locker_Handle",
+    "R10_Bunk_3_Personal_Locker",
+    "R10_Bunk_3_Locker_Handle",
+    "R10_Bunk_4_Personal_Locker",
+    "R10_Bunk_4_Locker_Handle",
+    "R10_Bunk_5_Personal_Locker",
+    "R10_Bunk_5_Locker_Handle",
+    "R10_Emergency_Supply_Crate",
+    "R10_Supply_Cross_Horizontal",
+    "R10_Supply_Cross_Vertical",
+    "R14_Parts_Bin_0_0",
+    "R14_Bin_Label_0_0",
+    "R14_Parts_Bin_0_1",
+    "R14_Bin_Label_0_1",
+    "R14_Parts_Bin_0_2",
+    "R14_Bin_Label_0_2",
+    "R14_Parts_Bin_1_0",
+    "R14_Bin_Label_1_0",
+    "R14_Parts_Bin_1_1",
+    "R14_Bin_Label_1_1",
+    "R14_Parts_Bin_1_2",
+    "R14_Bin_Label_1_2",
+    "R14_Parts_Bin_2_0",
+    "R14_Bin_Label_2_0",
+    "R14_Parts_Bin_2_1",
+    "R14_Bin_Label_2_1",
+    "R14_Parts_Bin_2_2",
+    "R14_Bin_Label_2_2",
+    "R14_Parts_Bin_3_0",
+    "R14_Bin_Label_3_0",
+    "R14_Parts_Bin_3_1",
+    "R14_Bin_Label_3_1",
+    "R14_Parts_Bin_3_2",
+    "R14_Bin_Label_3_2",
+    "R01_West_1_Worktop",
+    "R01_West_1_Pedestal_-92",
+    "R01_West_1_Drawer_-92_747",
+    "R01_West_1_Drawer_-92_777",
+    "R01_West_1_Drawer_-92_797",
+    "R01_West_1_Pedestal_92",
+    "R01_West_1_Drawer_92_747",
+    "R01_West_1_Drawer_92_777",
+    "R01_West_1_Drawer_92_797",
+    "R01_Ref_Rivet_0_-1_-1",
+    "R01_Ref_Rivet_0_1_-1",
+    "R01_West_2_Worktop",
+    "R01_West_2_Pedestal_-92",
+    "R01_West_2_Drawer_-92_747",
+    "R01_West_2_Drawer_-92_777",
+    "R01_West_2_Drawer_-92_797",
+    "R01_West_2_Pedestal_92",
+    "R01_West_2_Drawer_92_747",
+    "R01_West_2_Drawer_92_777",
+    "R01_West_2_Drawer_92_797",
+    "R01_Ref_Rivet_1_-1_-1",
+    "R01_Ref_Rivet_1_1_-1",
+    "R01_East_1_Worktop",
+    "R01_East_1_Pedestal_-92",
+    "R01_East_1_Drawer_-92_747",
+    "R01_East_1_Drawer_-92_777",
+    "R01_East_1_Drawer_-92_797",
+    "R01_East_1_Pedestal_92",
+    "R01_East_1_Drawer_92_747",
+    "R01_East_1_Drawer_92_777",
+    "R01_East_1_Drawer_92_797",
+    "R01_Ref_Rivet_2_-1_-1",
+    "R01_Ref_Rivet_2_1_-1",
+    "R01_East_2_Worktop",
+    "R01_East_2_Pedestal_-92",
+    "R01_East_2_Drawer_-92_747",
+    "R01_East_2_Drawer_-92_777",
+    "R01_East_2_Drawer_-92_797",
+    "R01_East_2_Pedestal_92",
+    "R01_East_2_Drawer_92_747",
+    "R01_East_2_Drawer_92_777",
+    "R01_East_2_Drawer_92_797",
+    "R01_Ref_Rivet_3_-1_-1",
+    "R01_Ref_Rivet_3_1_-1",
+    "R02_Research_Console_Worktop",
+    "R02_Research_Console_Base",
+    "R03_Monitoring_Station_Worktop",
+    "R03_Monitoring_Station_Base",
+    "R03_Ref_Rivet_12_-1_-1",
+    "R03_Ref_Rivet_12_-1_1",
+    "R03_Ref_Rivet_12_1_-1",
+    "R03_Ref_Rivet_12_1_1",
+    "R03_Ref_Rivet_13_-1_-1",
+    "R03_Ref_Rivet_13_-1_1",
+    "R03_Ref_Rivet_13_1_-1",
+    "R03_Ref_Rivet_13_1_1",
+    "R03_Ref_Rivet_14_-1_-1",
+    "R03_Ref_Rivet_14_-1_1",
+    "R03_Ref_Rivet_14_1_-1",
+    "R03_Ref_Rivet_14_1_1",
+    "R06_Control_Desk_0_Worktop",
+    "R06_Control_Desk_0_Base",
+    "R06_Control_Desk_1_Worktop",
+    "R06_Control_Desk_1_Base",
+    "R07_Pump_Control_Worktop",
+    "R07_Pump_Control_Base",
+    "R08_Lab_Bench_Top",
+    "R08_Lab_Bench_Base",
+    "R08_Research_Computer_Worktop",
+    "R08_Research_Computer_Base",
+    "R08_Instrument_Bench_Top",
+    "R08_Instrument_Bench_Base",
+    "R09_Primary_Desk_Worktop",
+    "R09_Primary_Desk_Base",
+    "R09_Records_Desk_Worktop",
+    "R09_Records_Desk_Base",
+    "R14_Repair_Bench_Top",
+    "R14_Repair_Bench_Pedestal_-102.00000000000001",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_25",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_50",
+    "R14_Repair_Bench_Drawer_-102.00000000000001_72",
+    "R14_Repair_Bench_Pedestal_102.00000000000001",
+    "R14_Repair_Bench_Drawer_102.00000000000001_25",
+    "R14_Repair_Bench_Drawer_102.00000000000001_50",
+    "R14_Repair_Bench_Drawer_102.00000000000001_72",
+    "R14_Assembly_Bench_Top",
+    "R14_Assembly_Bench_Pedestal_-156.4",
+    "R14_Assembly_Bench_Drawer_-156.4_25",
+    "R14_Assembly_Bench_Drawer_-156.4_50",
+    "R14_Assembly_Bench_Drawer_-156.4_72",
+    "R14_Assembly_Bench_Pedestal_156.4",
+    "R14_Assembly_Bench_Drawer_156.4_25",
+    "R14_Assembly_Bench_Drawer_156.4_50",
+    "R14_Assembly_Bench_Drawer_156.4_72",
+    "R08_Ref_Island_Worktop",
+    "R06_Ref_East_Console_Worktop",
+    "R06_Ref_East_Console_Pedestal_1280",
+    "R06_Ref_East_Console_Pedestal_1720",
+    "R06_Ref_East_Console_South_Worktop",
+    "R01_West_1_Chair",
+    "R01_West_2_Chair",
+    "R01_East_1_Chair",
+    "R01_East_2_Chair",
+    "R04_Chemical_Drum_0_1_-1",
+    "R04_Drum_Cap_0_1_-1",
+    "R04_Chemical_Drum_0_1_0",
+    "R04_Drum_Cap_0_1_0",
+    "R04_Chemical_Drum_0_1_1",
+    "R04_Drum_Cap_0_1_1",
+    "R04_Chemical_Drum_0_3_-1",
+    "R04_Drum_Cap_0_3_-1",
+    "R04_Chemical_Drum_0_3_0",
+    "R04_Drum_Cap_0_3_0",
+    "R04_Chemical_Drum_0_3_1",
+    "R04_Drum_Cap_0_3_1",
+    "R04_Chemical_Drum_1_1_-1",
+    "R04_Drum_Cap_1_1_-1",
+    "R04_Chemical_Drum_1_1_0",
+    "R04_Drum_Cap_1_1_0",
+    "R04_Chemical_Drum_1_1_1",
+    "R04_Drum_Cap_1_1_1",
+    "R04_Chemical_Drum_1_3_-1",
+    "R04_Drum_Cap_1_3_-1",
+    "R04_Chemical_Drum_1_3_0",
+    "R04_Drum_Cap_1_3_0",
+    "R04_Chemical_Drum_1_3_1",
+    "R04_Drum_Cap_1_3_1",
+    "R04_Floor_Barrel_0",
+    "R04_Barrel_Rim_0",
+    "R04_Floor_Barrel_1",
+    "R04_Barrel_Rim_1",
+    "R05_Cleaning_Water_Drum",
+    "R06_Operator_Chair_0",
+    "R06_Operator_Chair_1",
+    "R07_Storage_Tank_0",
+    "R07_Tank_Collar_0",
+    "R07_Tank_Status_0",
+    "R07_Storage_Tank_1",
+    "R07_Tank_Collar_1",
+    "R07_Tank_Status_1",
+    "R07_Chemical_Drum_0",
+    "R07_Chemical_Cap_0",
+    "R07_Chemical_Drum_1",
+    "R07_Chemical_Cap_1",
+    "R08_Research_Chair",
+    "R09_Primary_Desk_Chair",
+    "R09_Records_Desk_Chair",
+    "R09_Bound_Record_0_0",
+    "R09_Bound_Record_0_1",
+    "R09_Bound_Record_0_2",
+    "R09_Bound_Record_0_3",
+    "R09_Bound_Record_0_4",
+    "R09_Bound_Record_0_5",
+    "R09_Bound_Record_0_6",
+    "R09_Bound_Record_0_7",
+    "R09_Bound_Record_0_8",
+    "R09_Bound_Record_0_9",
+    "R09_Bound_Record_1_0",
+    "R09_Bound_Record_1_1",
+    "R09_Bound_Record_1_2",
+    "R09_Bound_Record_1_3",
+    "R09_Bound_Record_1_4",
+    "R09_Bound_Record_1_5",
+    "R09_Bound_Record_1_6",
+    "R09_Bound_Record_1_7",
+    "R09_Bound_Record_1_8",
+    "R09_Bound_Record_1_9",
+    "R09_Bound_Record_2_0",
+    "R09_Bound_Record_2_1",
+    "R09_Bound_Record_2_2",
+    "R09_Bound_Record_2_3",
+    "R09_Bound_Record_2_4",
+    "R09_Bound_Record_2_5",
+    "R09_Bound_Record_2_6",
+    "R09_Bound_Record_2_7",
+    "R09_Bound_Record_2_8",
+    "R09_Bound_Record_2_9",
+    "R09_Bound_Record_3_0",
+    "R09_Bound_Record_3_1",
+    "R09_Bound_Record_3_2",
+    "R09_Bound_Record_3_3",
+    "R09_Bound_Record_3_4",
+    "R09_Bound_Record_3_5",
+    "R09_Bound_Record_3_6",
+    "R09_Bound_Record_3_7",
+    "R09_Bound_Record_3_8",
+    "R09_Bound_Record_3_9",
+    "R10_Desk_Chair",
+    "R10_Thermos",
+    "R12_Abandoned_Tool_0",
+    "R12_Abandoned_Tool_1",
+    "R12_Abandoned_Tool_2",
+    "R12_Abandoned_Tool_3",
+    "R12_Abandoned_Tool_4",
+    "R13_Generator_Plinth",
+    "R13_Generator_Engine",
+    "R13_Generator_Endcap",
+    "R13_Generator_Housing",
+    "R13_Engine_Mount_4720",
+    "R13_Engine_Mount_4840",
+    "R13_Cooling_Vent_0",
+    "R13_Cooling_Vent_1",
+    "R13_Cooling_Vent_2",
+    "R13_Ref_Rivet_21_-1_-1",
+    "R13_Ref_Rivet_21_-1_1",
+    "R13_Ref_Rivet_21_1_-1",
+    "R13_Ref_Rivet_21_1_1",
+    "R13_Tool_Handle_0",
+    "R13_Tool_Head_0",
+    "R13_Tool_Handle_1",
+    "R13_Tool_Head_1",
+    "R13_Tool_Handle_2",
+    "R13_Tool_Head_2",
+    "R13_Tool_Handle_3",
+    "R13_Tool_Head_3",
+    "R14_Rack_Handle_0",
+    "R14_Rack_Ring_0",
+    "R14_Rack_Handle_1",
+    "R14_Rack_Ring_1",
+    "R14_Rack_Handle_2",
+    "R14_Rack_Ring_2",
+    "R14_Rack_Handle_3",
+    "R14_Rack_Ring_3",
+    "R14_Rack_Handle_4",
+    "R14_Rack_Ring_4",
+    "R14_Rack_Handle_5",
+    "R14_Rack_Ring_5",
+    "R14_Hammer_Handle_0",
+    "R14_Hammer_Head_0",
+    "R14_Hammer_Handle_1",
+    "R14_Hammer_Head_1",
+    "R14_Hammer_Handle_2",
+    "R14_Hammer_Head_2",
+    "R14_Hammer_Handle_3",
+    "R14_Hammer_Head_3",
+    "R14_Hammer_Handle_4",
+    "R14_Hammer_Head_4",
+    "R06_Ref_East_Operator_Chair_1340",
+    "R06_Ref_East_Operator_Chair_1660",
+    "R01_Luminaire_Housing_0_-2300",
+    "R01_Luminaire_Diffuser_0_-2300",
+    "R01_Luminaire_Housing_0_-760",
+    "R01_Luminaire_Diffuser_0_-760",
+    "R01_Luminaire_Housing_1_-2300",
+    "R01_Luminaire_Diffuser_1_-2300",
+    "R01_Luminaire_Housing_1_-760",
+    "R01_Luminaire_Diffuser_1_-760",
+    "R01_Luminaire_Housing_2_-2300",
+    "R01_Luminaire_Diffuser_2_-2300",
+    "R01_Luminaire_Housing_2_-760",
+    "R01_Luminaire_Diffuser_2_-760",
+    "R01_Luminaire_Housing_3_-2300",
+    "R01_Luminaire_Diffuser_3_-2300",
+    "R01_Luminaire_Housing_3_-760",
+    "R01_Luminaire_Diffuser_3_-760",
+    "R02_Light_0_Housing",
+    "R02_Light_0_Diffuser",
+    "R02_Light_1_Housing",
+    "R02_Light_1_Diffuser",
+    "R02_Light_2_Housing",
+    "R02_Light_2_Diffuser",
+    "R03_Lab_Light_0_Housing",
+    "R03_Lab_Light_0_Diffuser",
+    "R03_Lab_Light_1_Housing",
+    "R03_Lab_Light_1_Diffuser",
+    "R03_Lab_Light_2_Housing",
+    "R03_Lab_Light_2_Diffuser",
+    "R04_Warm_Ceiling_Housing",
+    "R04_Warm_Ceiling_Diffuser",
+    "R05_Holding_Light_0_Housing",
+    "R05_Holding_Light_0_Diffuser",
+    "R05_Holding_Light_1_Housing",
+    "R05_Holding_Light_1_Diffuser",
+    "R06_Dim_Overhead_0_Housing",
+    "R06_Dim_Overhead_0_Diffuser",
+    "R06_Dim_Overhead_1_Housing",
+    "R06_Dim_Overhead_1_Diffuser",
+    "R07_Utility_Light_0_Housing",
+    "R07_Utility_Light_0_Diffuser",
+    "R07_Utility_Light_1_Housing",
+    "R07_Utility_Light_1_Diffuser",
+    "R08_Lab_Light_0_Housing",
+    "R08_Lab_Light_0_Diffuser",
+    "R08_Lab_Light_1_Housing",
+    "R08_Lab_Light_1_Diffuser",
+    "R09_Office_Ceiling_Housing",
+    "R09_Office_Ceiling_Diffuser",
+    "R10_Practical_Light_0_Housing",
+    "R10_Practical_Light_0_Diffuser",
+    "R10_Practical_Light_1_Housing",
+    "R10_Practical_Light_1_Diffuser",
+    "R10_Practical_Light_2_Housing",
+    "R10_Practical_Light_2_Diffuser",
+    "R11_Cold_Practical_0_Housing",
+    "R11_Cold_Practical_0_Diffuser",
+    "R11_Cold_Practical_1_Housing",
+    "R11_Cold_Practical_1_Diffuser",
+    "R12_Surgical_Light_Housing",
+    "R12_Surgical_Light_Diffuser",
+    "R12_Clinical_Overhead_0_Housing",
+    "R12_Clinical_Overhead_0_Diffuser",
+    "R12_Clinical_Overhead_1_Housing",
+    "R12_Clinical_Overhead_1_Diffuser",
+    "R13_Warm_Industrial_Housing",
+    "R13_Warm_Industrial_Diffuser",
+    "R14_Workshop_Ceiling_Housing",
+    "R14_Workshop_Ceiling_Diffuser",
+    "R15_A_Wall_Light_0",
+    "R15_A_Diffuser_0",
+    "R15_A_Wall_Light_1",
+    "R15_A_Diffuser_1",
+    "R15_A_Wall_Light_2",
+    "R15_A_Diffuser_2",
+    "R15_A_Wall_Light_3",
+    "R15_A_Diffuser_3",
+    "R15_B_Wall_Light_0",
+    "R15_B_Diffuser_0",
+    "R15_B_Wall_Light_1",
+    "R15_B_Diffuser_1",
+    "R15_B_Wall_Light_2",
+    "R15_B_Diffuser_2",
+    "R15_B_Wall_Light_3",
+    "R15_B_Diffuser_3",
+    "R15_C_Wall_Light_0",
+    "R15_C_Diffuser_0",
+    "R15_C_Wall_Light_1",
+    "R15_C_Diffuser_1",
+    "R15_C_Wall_Light_2",
+    "R15_C_Diffuser_2",
+    "R15_C_Wall_Light_3",
+    "R15_C_Diffuser_3",
+    "R15_C_Wall_Light_4",
+    "R15_C_Diffuser_4",
+    "R15_C_Wall_Light_5",
+    "R15_C_Diffuser_5",
+    "R15_D_Wall_Light_0",
+    "R15_D_Diffuser_0",
+    "R15_D_Wall_Light_1",
+    "R15_D_Diffuser_1",
+    "R15_D_Wall_Light_2",
+    "R15_D_Diffuser_2",
+    "R15_D_Wall_Light_3",
+    "R15_D_Diffuser_3",
+    "R17_NW_Interior_Light_Housing",
+    "R17_NW_Interior_Light_Diffuser",
+    "R17_NE_Interior_Light_Housing",
+    "R17_NE_Interior_Light_Diffuser",
+    "R17_SW_Interior_Light_Housing",
+    "R17_SW_Interior_Light_Diffuser",
+    "R17_SE_Interior_Light_Housing",
+    "R17_SE_Interior_Light_Diffuser",
+    "R18_Transit_Ceiling_0_Housing",
+    "R18_Transit_Ceiling_0_Diffuser",
+    "R18_Transit_Ceiling_1_Housing",
+    "R18_Transit_Ceiling_1_Diffuser",
+    "R01_Ref_0_Caged_Sconce_0",
+    "R01_Ref_0_Caged_Sconce_1",
+    "R02_Ref_0_Caged_Sconce_0",
+    "R02_Ref_0_Caged_Sconce_1",
+    "R03_Ref_0_Caged_Sconce_0",
+    "R03_Ref_0_Caged_Sconce_1",
+    "R04_Ref_0_Caged_Sconce_0",
+    "R04_Ref_0_Caged_Sconce_1",
+    "R05_Ref_0_Caged_Sconce_0",
+    "R05_Ref_0_Caged_Sconce_1",
+    "R06_Ref_0_Caged_Sconce_0",
+    "R06_Ref_0_Caged_Sconce_1",
+    "R07_Ref_0_Caged_Sconce_0",
+    "R07_Ref_0_Caged_Sconce_1",
+    "R08_Ref_0_Caged_Sconce_0",
+    "R08_Ref_0_Caged_Sconce_1",
+    "R09_Ref_0_Caged_Sconce_0",
+    "R09_Ref_0_Caged_Sconce_1",
+    "R10_Ref_0_Caged_Sconce_0",
+    "R10_Ref_0_Caged_Sconce_1",
+    "R11_Ref_0_Caged_Sconce_0",
+    "R11_Ref_0_Caged_Sconce_1",
+    "R12_Ref_0_Caged_Sconce_0",
+    "R12_Ref_0_Caged_Sconce_1",
+    "R13_Ref_0_Caged_Sconce_0",
+    "R13_Ref_0_Caged_Sconce_1",
+    "R14_Ref_0_Caged_Sconce_0",
+    "R14_Ref_0_Caged_Sconce_1",
+    "R15_Ref_0_Caged_Sconce_0",
+    "R15_Ref_0_Caged_Sconce_1",
+    "R15_Ref_1_Caged_Sconce_0",
+    "R15_Ref_1_Caged_Sconce_1",
+    "R15_Ref_2_Caged_Sconce_0",
+    "R15_Ref_2_Caged_Sconce_1",
+    "R15_Ref_3_Caged_Sconce_0",
+    "R15_Ref_3_Caged_Sconce_1",
+    "R16_Ref_0_Caged_Sconce_0",
+    "R16_Ref_0_Caged_Sconce_1",
+    "R16_Ref_1_Caged_Sconce_0",
+    "R16_Ref_1_Caged_Sconce_1",
+    "R17_Ref_0_Caged_Sconce_0",
+    "R17_Ref_0_Caged_Sconce_1",
+    "R18_Ref_0_Caged_Sconce_0",
+    "R18_Ref_0_Caged_Sconce_1",
+    "R04_Shelf_Post_0_-160_-28",
+    "R04_Shelf_Post_0_-160_28",
+    "R04_Shelf_Post_0_160_-28",
+    "R04_Shelf_Post_0_160_28",
+    "R04_Shelf_Deck_0_0",
+    "R04_Shelf_Deck_0_1",
+    "R04_Shelf_Deck_0_2",
+    "R04_Shelf_Deck_0_3",
+    "R04_Shelf_Post_1_-160_-28",
+    "R04_Shelf_Post_1_-160_28",
+    "R04_Shelf_Post_1_160_-28",
+    "R04_Shelf_Post_1_160_28",
+    "R04_Shelf_Deck_1_0",
+    "R04_Shelf_Deck_1_1",
+    "R04_Shelf_Deck_1_2",
+    "R04_Shelf_Deck_1_3",
+    "R14_Shelf_Post_1030_6390",
+    "R14_Shelf_Post_1080_6390",
+    "R14_Shelf_Post_1030_6550",
+    "R14_Shelf_Post_1080_6550",
+    "R14_Parts_Shelf_0",
+    "R14_Parts_Shelf_1",
+    "R14_Parts_Shelf_2",
+    "R14_Parts_Shelf_3",
+    "R09_Bookcase_Upright_4070_4280",
+    "R09_Bookcase_Upright_4130_4280",
+    "R09_Bookcase_Upright_4070_4580",
+    "R09_Bookcase_Upright_4130_4580",
+    "R09_Bookcase_Shelf_0",
+    "R09_Bookcase_Shelf_1",
+    "R09_Bookcase_Shelf_2",
+    "R09_Bookcase_Shelf_3",
+    "R10_Bunk_1_Frame_0",
+    "R10_Bunk_1_Frame_1",
+    "R10_Bunk_2_Frame_0",
+    "R10_Bunk_2_Frame_1",
+    "R10_Bunk_3_Frame_0",
+    "R10_Bunk_3_Frame_1",
+    "R10_Bunk_4_Frame_0",
+    "R10_Bunk_4_Frame_1",
+    "R10_Bunk_5_Frame_0",
+    "R10_Bunk_5_Frame_1",
+    "R12_Cart_Wheel_0_-45_-30",
+    "R12_Cart_Post_0_-45_-30",
+    "R12_Cart_Wheel_0_-45_30",
+    "R12_Cart_Post_0_-45_30",
+    "R12_Cart_Wheel_0_45_-30",
+    "R12_Cart_Post_0_45_-30",
+    "R12_Cart_Wheel_0_45_30",
+    "R12_Cart_Post_0_45_30",
+    "R12_Cart_Shelf_0_30",
+    "R12_Cart_Shelf_0_85",
+    "R12_Cart_Wheel_1_-45_-30",
+    "R12_Cart_Post_1_-45_-30",
+    "R12_Cart_Wheel_1_-45_30",
+    "R12_Cart_Post_1_-45_30",
+    "R12_Cart_Wheel_1_45_-30",
+    "R12_Cart_Post_1_45_-30",
+    "R12_Cart_Wheel_1_45_30",
+    "R12_Cart_Post_1_45_30",
+    "R12_Cart_Shelf_1_30",
+    "R12_Cart_Shelf_1_85",
+    "R01_Electrical_Panel_0",
+    "R01_Electrical_Inset_0",
+    "R01_Electrical_Text_0",
+    "R01_Electrical_Panel_1",
+    "R01_Electrical_Inset_1",
+    "R01_Electrical_Text_1",
+    "R04_Electrical_Panel",
+    "R04_Electrical_Warning",
+    "R12_Medical_Waste_Bin"
+  ],
+  "errors": [],
+  "complete": true,
+  "counts": {
+    "storage": 100,
+    "static": 212
+  },
+  "saved": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": {
+    "Blueprints/Characters/BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "Blueprints/Weapons/BP_Pistol": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "Animations/ABP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+  },
+  "saved": true
+}

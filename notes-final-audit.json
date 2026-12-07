@@ -1,0 +1,45 @@
+{
+  "blueprints": {
+    "/Game/Blueprints/Characters/BP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Blueprints/Items/BP_InteractableNote": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/UI/WBP_NoteReader": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/UI/WBP_NoteJournalEntry": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+  },
+  "input": {
+    "journal_events": 1,
+    "started_connections": [
+      1
+    ],
+    "journal_mappings": [
+      {
+        "action": "/Game/Input/Actions/IA_NotesJournal.IA_NotesJournal",
+        "key": "J"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "title": "The Last Observation",
+      "id": "Z13_OBSERVATION_17",
+      "discovered": false,
+      "readable": true,
+      "mesh": "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001D587616800) Class 'StaticMesh'>"
+    },
+    {
+      "title": "Lower Gate Route",
+      "id": "Z13_LOWER_GATE_ROUTE",
+      "discovered": false,
+      "readable": true,
+      "mesh": "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001D587616800) Class 'StaticMesh'>"
+    },
+    {
+      "title": "Containment Protocol",
+      "id": "Z13_DIRECTIVE_04",
+      "discovered": false,
+      "readable": true,
+      "mesh": "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001D587616800) Class 'StaticMesh'>"
+    }
+  ],
+  "saved": true,
+  "map": "/Game/Maps/LVL_Facility.LVL_Facility"
+}

@@ -1,0 +1,4204 @@
+{
+  "actors": [
+    {
+      "name": "StaticMeshActor_142",
+      "label": "Stair_Upper_Annex_Link_06",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -5160.0,
+        420.0
+      ],
+      "origin": [
+        420.0,
+        -5160.0,
+        420.0
+      ],
+      "extent": [
+        60.0,
+        405.0,
+        480.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_143",
+      "label": "Stair_Upper_Annex_Link_05",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -5160.0,
+        405.0
+      ],
+      "origin": [
+        300.0,
+        -5160.0,
+        404.99999999999994
+      ],
+      "extent": [
+        60.0,
+        405.0,
+        465.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_162",
+      "label": "Floor_Upper_Right_Annex",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1140.0,
+        -5310.0,
+        420.0
+      ],
+      "origin": [
+        1140.0,
+        -5310.0,
+        420.0
+      ],
+      "extent": [
+        660.0,
+        1170.0,
+        480.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_231",
+      "label": "Wall_Elevated_Main_Chamber_224_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -4125.0,
+        1150.0
+      ],
+      "origin": [
+        1470.0,
+        -4125.0,
+        1150.0
+      ],
+      "extent": [
+        330.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_239",
+      "label": "Wall_Elevated_Corridors_214",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -4740.0,
+        1150.0
+      ],
+      "origin": [
+        420.0,
+        -4740.0,
+        1150.0
+      ],
+      "extent": [
+        60.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_260",
+      "label": "Wall_Elevated_Right_Chambers_247_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1650.0,
+        -3615.0,
+        790.0
+      ],
+      "origin": [
+        1650.0,
+        -3615.0,
+        790.0
+      ],
+      "extent": [
+        270.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_262",
+      "label": "Wall_Elevated_Main_Chamber_221_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -6495.0,
+        1150.0
+      ],
+      "origin": [
+        1470.0,
+        -6495.0,
+        1150.0
+      ],
+      "extent": [
+        330.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_273",
+      "label": "Wall_Elevated_Corridors_211",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -5580.0,
+        1120.0
+      ],
+      "origin": [
+        300.0,
+        -5580.0,
+        1120.0
+      ],
+      "extent": [
+        60.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_274",
+      "label": "Wall_Elevated_Corridors_212",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -4740.0,
+        1120.0
+      ],
+      "origin": [
+        300.0,
+        -4740.0,
+        1120.0
+      ],
+      "extent": [
+        60.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_275",
+      "label": "Wall_Elevated_Corridors_213",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -5580.0,
+        1150.0
+      ],
+      "origin": [
+        420.0,
+        -5580.0,
+        1150.0
+      ],
+      "extent": [
+        60.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_286",
+      "label": "Wall_Elevated_Main_Chamber_224_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -4125.0,
+        1150.0
+      ],
+      "origin": [
+        810.0,
+        -4125.0,
+        1150.0
+      ],
+      "extent": [
+        330.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_307",
+      "label": "Wall_Elevated_Main_Chamber_222_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -6251.25,
+        1150.0
+      ],
+      "origin": [
+        465.0,
+        -6251.25,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        228.75,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_317",
+      "label": "Wall_Elevated_Main_Chamber_254_B_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5017.5,
+        1150.0
+      ],
+      "origin": [
+        1815.0,
+        -5017.5,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        292.5,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_347",
+      "label": "Wall_Elevated_Main_Chamber_223",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -4447.5,
+        1150.0
+      ],
+      "origin": [
+        465.0,
+        -4447.5,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        307.5,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_366",
+      "label": "Wall_Elevated_Main_Chamber_254_A_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -6187.5,
+        1150.0
+      ],
+      "origin": [
+        1815.0,
+        -6187.5,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        292.5,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_367",
+      "label": "Wall_Elevated_Main_Chamber_254_A_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5602.5,
+        1150.0
+      ],
+      "origin": [
+        1815.0,
+        -5602.5,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        292.5,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_391",
+      "label": "Wall_Elevated_Main_Chamber_254_B_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -4432.5,
+        1150.0
+      ],
+      "origin": [
+        1815.0,
+        -4432.5,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        292.5,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_450",
+      "label": "Wall_Elevated_Main_Chamber_222_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -5793.75,
+        1150.0
+      ],
+      "origin": [
+        465.0,
+        -5793.75,
+        1150.0
+      ],
+      "extent": [
+        15.0,
+        228.75,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_457",
+      "label": "Wall_Elevated_Main_Chamber_221_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -6495.0,
+        1150.0
+      ],
+      "origin": [
+        810.0,
+        -6495.0,
+        1150.0
+      ],
+      "extent": [
+        330.0,
+        15.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_841",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_224_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -4125.0,
+        1385.0
+      ],
+      "origin": [
+        1470.0,
+        -4125.0,
+        1385.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_842",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_224_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -4125.0,
+        912.0
+      ],
+      "origin": [
+        1470.0,
+        -4125.0,
+        912.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_857",
+      "label": "Facility_Crown_Wall_Elevated_Corridors_214",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -4740.0,
+        1385.0
+      ],
+      "origin": [
+        420.0,
+        -4740.0,
+        1385.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_858",
+      "label": "Facility_Plinth_Wall_Elevated_Corridors_214",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -4740.0,
+        912.0
+      ],
+      "origin": [
+        420.0,
+        -4740.0,
+        912.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_899",
+      "label": "Facility_Crown_Wall_Elevated_Right_Chambers_247_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1650.0,
+        -3615.0,
+        1025.0
+      ],
+      "origin": [
+        1650.0,
+        -3615.0,
+        1025.0
+      ],
+      "extent": [
+        272.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_900",
+      "label": "Facility_Plinth_Wall_Elevated_Right_Chambers_247_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1650.0,
+        -3615.0,
+        552.0
+      ],
+      "origin": [
+        1650.0,
+        -3615.0,
+        552.0
+      ],
+      "extent": [
+        272.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_903",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_221_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -6495.0,
+        1385.0
+      ],
+      "origin": [
+        1470.0,
+        -6495.0,
+        1385.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_904",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_221_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1470.0,
+        -6495.0,
+        912.0
+      ],
+      "origin": [
+        1470.0,
+        -6495.0,
+        912.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_925",
+      "label": "Facility_Crown_Wall_Elevated_Corridors_211",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -5580.0,
+        1355.0
+      ],
+      "origin": [
+        300.0,
+        -5580.0,
+        1355.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_926",
+      "label": "Facility_Plinth_Wall_Elevated_Corridors_211",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -5580.0,
+        882.0
+      ],
+      "origin": [
+        300.0,
+        -5580.0,
+        882.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_927",
+      "label": "Facility_Crown_Wall_Elevated_Corridors_212",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -4740.0,
+        1355.0
+      ],
+      "origin": [
+        300.0,
+        -4740.0,
+        1355.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_928",
+      "label": "Facility_Plinth_Wall_Elevated_Corridors_212",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        300.0,
+        -4740.0,
+        882.0
+      ],
+      "origin": [
+        300.0,
+        -4740.0,
+        882.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_929",
+      "label": "Facility_Crown_Wall_Elevated_Corridors_213",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -5580.0,
+        1385.0
+      ],
+      "origin": [
+        420.0,
+        -5580.0,
+        1385.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_930",
+      "label": "Facility_Plinth_Wall_Elevated_Corridors_213",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        420.0,
+        -5580.0,
+        912.0
+      ],
+      "origin": [
+        420.0,
+        -5580.0,
+        912.0
+      ],
+      "extent": [
+        62.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_951",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_224_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -4125.0,
+        1385.0
+      ],
+      "origin": [
+        810.0,
+        -4125.0,
+        1385.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_952",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_224_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -4125.0,
+        912.0
+      ],
+      "origin": [
+        810.0,
+        -4125.0,
+        912.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_993",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_222_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -6251.25,
+        1385.0
+      ],
+      "origin": [
+        465.0,
+        -6251.25,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        230.75,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_994",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_222_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -6251.25,
+        912.0
+      ],
+      "origin": [
+        465.0,
+        -6251.25,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        230.75,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1013",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_254_B_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5017.5,
+        1385.0
+      ],
+      "origin": [
+        1815.0,
+        -5017.5,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1014",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_254_B_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5017.5,
+        912.0
+      ],
+      "origin": [
+        1815.0,
+        -5017.5,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1073",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_223",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -4447.5,
+        1385.0
+      ],
+      "origin": [
+        465.0,
+        -4447.5,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        309.5,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1074",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_223",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -4447.5,
+        912.0
+      ],
+      "origin": [
+        465.0,
+        -4447.5,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        309.5,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1111",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_254_A_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -6187.5,
+        1385.0
+      ],
+      "origin": [
+        1815.0,
+        -6187.5,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1112",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_254_A_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -6187.5,
+        912.0
+      ],
+      "origin": [
+        1815.0,
+        -6187.5,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1113",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_254_A_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5602.5,
+        1385.0
+      ],
+      "origin": [
+        1815.0,
+        -5602.5,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1114",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_254_A_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -5602.5,
+        912.0
+      ],
+      "origin": [
+        1815.0,
+        -5602.5,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1161",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_254_B_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -4432.5,
+        1385.0
+      ],
+      "origin": [
+        1815.0,
+        -4432.5,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1162",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_254_B_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1815.0,
+        -4432.5,
+        912.0
+      ],
+      "origin": [
+        1815.0,
+        -4432.5,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        294.5,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1279",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_222_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -5793.75,
+        1385.0
+      ],
+      "origin": [
+        465.0,
+        -5793.75,
+        1385.0
+      ],
+      "extent": [
+        17.0,
+        230.75,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1280",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_222_B",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        465.0,
+        -5793.75,
+        912.0
+      ],
+      "origin": [
+        465.0,
+        -5793.75,
+        912.0
+      ],
+      "extent": [
+        17.0,
+        230.75,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1293",
+      "label": "Facility_Crown_Wall_Elevated_Main_Chamber_221_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -6495.0,
+        1385.0
+      ],
+      "origin": [
+        810.0,
+        -6495.0,
+        1385.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1294",
+      "label": "Facility_Plinth_Wall_Elevated_Main_Chamber_221_A",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        810.0,
+        -6495.0,
+        912.0
+      ],
+      "origin": [
+        810.0,
+        -6495.0,
+        912.0
+      ],
+      "extent": [
+        332.0,
+        17.0,
+        12.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1367",
+      "label": "Facility_Corner_Floor_Right_Upper_Nook_-1_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1392.0,
+        -3588.0,
+        790.0
+      ],
+      "origin": [
+        1392.0,
+        -3588.0,
+        790.0
+      ],
+      "extent": [
+        12.0,
+        12.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1391",
+      "label": "Facility_Corner_Floor_Upper_Right_Annex_-1_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        492.0,
+        -6468.0,
+        1150.0
+      ],
+      "origin": [
+        492.0,
+        -6468.0,
+        1150.0
+      ],
+      "extent": [
+        12.0,
+        12.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1392",
+      "label": "Facility_Corner_Floor_Upper_Right_Annex_-1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        492.0,
+        -4152.0,
+        1150.0
+      ],
+      "origin": [
+        492.0,
+        -4152.0,
+        1150.0
+      ],
+      "extent": [
+        12.0,
+        12.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1393",
+      "label": "Facility_Corner_Floor_Upper_Right_Annex_1_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1788.0,
+        -6468.0,
+        1150.0
+      ],
+      "origin": [
+        1788.0,
+        -6468.0,
+        1150.0
+      ],
+      "extent": [
+        12.0,
+        12.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1394",
+      "label": "Facility_Corner_Floor_Upper_Right_Annex_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1788.0,
+        -4152.0,
+        1150.0
+      ],
+      "origin": [
+        1788.0,
+        -4152.0,
+        1150.0
+      ],
+      "extent": [
+        12.0,
+        12.0,
+        250.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1347",
+      "label": "R02_Experimental_Dais_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        908.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        908.0
+      ],
+      "extent": [
+        325.0,
+        220.0,
+        8.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1761",
+      "label": "R02_Unit_Base_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        932.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        932.0
+      ],
+      "extent": [
+        190.0,
+        150.0,
+        24.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1762",
+      "label": "R02_Unit_Post_0_-180_-135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        990.0,
+        -6095.0,
+        1075.0
+      ],
+      "origin": [
+        990.0,
+        -6095.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1763",
+      "label": "R02_Unit_Post_0_-180_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        990.0,
+        -5825.0,
+        1075.0
+      ],
+      "origin": [
+        990.0,
+        -5825.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1764",
+      "label": "R02_Unit_Post_0_180_-135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1350.0,
+        -6095.0,
+        1075.0
+      ],
+      "origin": [
+        1350.0,
+        -6095.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1765",
+      "label": "R02_Unit_Post_0_180_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1350.0,
+        -5825.0,
+        1075.0
+      ],
+      "origin": [
+        1350.0,
+        -5825.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1766",
+      "label": "R02_Unit_Cap_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        1205.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        1205.0
+      ],
+      "extent": [
+        200.0,
+        160.0,
+        14.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1767",
+      "label": "R02_Observation_Glass_0_-140",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -6100.0,
+        1075.0
+      ],
+      "origin": [
+        1170.0,
+        -6100.0,
+        1075.0
+      ],
+      "extent": [
+        170.0,
+        1.5,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1768",
+      "label": "R02_Observation_Glass_0_140",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5820.0,
+        1075.0
+      ],
+      "origin": [
+        1170.0,
+        -5820.0,
+        1075.0
+      ],
+      "extent": [
+        170.0,
+        1.5,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1769",
+      "label": "R02_Side_Glass_0_-175",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        995.0,
+        -5960.0,
+        1075.0
+      ],
+      "origin": [
+        995.0,
+        -5960.0,
+        1075.0
+      ],
+      "extent": [
+        1.5,
+        130.0,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1770",
+      "label": "R02_Side_Glass_0_175",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.0,
+        -5960.0,
+        1075.0
+      ],
+      "origin": [
+        1345.0,
+        -5960.0,
+        1075.0
+      ],
+      "extent": [
+        1.5,
+        130.0,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1771",
+      "label": "R02_Pressure_Vessel_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        956.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        1043.5
+      ],
+      "extent": [
+        55.0,
+        55.0,
+        87.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1772",
+      "label": "R02_Vessel_Lid_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        1131.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        1137.0
+      ],
+      "extent": [
+        62.5,
+        62.5,
+        6.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1773",
+      "label": "R02_Containment_Core_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        978.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        1025.5
+      ],
+      "extent": [
+        57.5,
+        57.5,
+        47.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1774",
+      "label": "R02_Fluid_Reservoir_0_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1055.0,
+        -5960.0,
+        957.0
+      ],
+      "origin": [
+        1055.0,
+        -5960.0,
+        1017.0
+      ],
+      "extent": [
+        17.0,
+        17.0,
+        60.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1775",
+      "label": "R02_Fluid_Reservoir_0_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1285.0,
+        -5960.0,
+        957.0
+      ],
+      "origin": [
+        1285.0,
+        -5960.0,
+        1017.0
+      ],
+      "extent": [
+        17.0,
+        17.0,
+        60.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1776",
+      "label": "R02_Unit_Status_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -6119.0,
+        1182.0
+      ],
+      "origin": [
+        1170.0,
+        -6119.0,
+        1182.0
+      ],
+      "extent": [
+        120.0,
+        1.5,
+        3.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_17",
+      "label": "R02_Unit_Label_0",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1170.0,
+        -6125.0,
+        1145.0
+      ],
+      "origin": [
+        1170.0,
+        -6125.0,
+        1145.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "PointLight_118",
+      "label": "R02_Unit_Accent_0",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        1170.0,
+        -6150.0,
+        1120.0
+      ],
+      "origin": [
+        1170.0,
+        -6150.0,
+        1120.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1777",
+      "label": "R02_Experimental_Dais_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        908.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        908.0
+      ],
+      "extent": [
+        325.0,
+        220.0,
+        8.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1778",
+      "label": "R02_Unit_Base_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        932.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        932.0
+      ],
+      "extent": [
+        190.0,
+        150.0,
+        24.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1779",
+      "label": "R02_Unit_Post_1_-180_-135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        990.0,
+        -4625.0,
+        1075.0
+      ],
+      "origin": [
+        990.0,
+        -4625.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1780",
+      "label": "R02_Unit_Post_1_-180_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        990.0,
+        -4355.0,
+        1075.0
+      ],
+      "origin": [
+        990.0,
+        -4355.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1781",
+      "label": "R02_Unit_Post_1_180_-135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1350.0,
+        -4625.0,
+        1075.0
+      ],
+      "origin": [
+        1350.0,
+        -4625.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1782",
+      "label": "R02_Unit_Post_1_180_135",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1350.0,
+        -4355.0,
+        1075.0
+      ],
+      "origin": [
+        1350.0,
+        -4355.0,
+        1075.0
+      ],
+      "extent": [
+        8.0,
+        8.0,
+        125.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1783",
+      "label": "R02_Unit_Cap_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        1205.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        1205.0
+      ],
+      "extent": [
+        200.0,
+        160.0,
+        14.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1784",
+      "label": "R02_Observation_Glass_1_-140",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4630.0,
+        1075.0
+      ],
+      "origin": [
+        1170.0,
+        -4630.0,
+        1075.0
+      ],
+      "extent": [
+        170.0,
+        1.5,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1785",
+      "label": "R02_Observation_Glass_1_140",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4350.0,
+        1075.0
+      ],
+      "origin": [
+        1170.0,
+        -4350.0,
+        1075.0
+      ],
+      "extent": [
+        170.0,
+        1.5,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1786",
+      "label": "R02_Side_Glass_1_-175",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        995.0,
+        -4490.0,
+        1075.0
+      ],
+      "origin": [
+        995.0,
+        -4490.0,
+        1075.0
+      ],
+      "extent": [
+        1.5,
+        130.0,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1787",
+      "label": "R02_Side_Glass_1_175",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.0,
+        -4490.0,
+        1075.0
+      ],
+      "origin": [
+        1345.0,
+        -4490.0,
+        1075.0
+      ],
+      "extent": [
+        1.5,
+        130.0,
+        117.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1788",
+      "label": "R02_Pressure_Vessel_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        956.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        1043.5
+      ],
+      "extent": [
+        55.0,
+        55.0,
+        87.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1789",
+      "label": "R02_Vessel_Lid_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        1131.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        1137.0
+      ],
+      "extent": [
+        62.5,
+        62.5,
+        6.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1790",
+      "label": "R02_Containment_Core_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        978.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        1025.5
+      ],
+      "extent": [
+        57.5,
+        57.5,
+        47.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1791",
+      "label": "R02_Fluid_Reservoir_1_-1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1055.0,
+        -4490.0,
+        957.0
+      ],
+      "origin": [
+        1055.0,
+        -4490.0,
+        1017.0
+      ],
+      "extent": [
+        17.0,
+        17.0,
+        60.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1792",
+      "label": "R02_Fluid_Reservoir_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1285.0,
+        -4490.0,
+        957.0
+      ],
+      "origin": [
+        1285.0,
+        -4490.0,
+        1017.0
+      ],
+      "extent": [
+        17.0,
+        17.0,
+        60.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1793",
+      "label": "R02_Unit_Status_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4649.0,
+        1182.0
+      ],
+      "origin": [
+        1170.0,
+        -4649.0,
+        1182.0
+      ],
+      "extent": [
+        120.0,
+        1.5,
+        3.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_18",
+      "label": "R02_Unit_Label_1",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1170.0,
+        -4655.0,
+        1145.0
+      ],
+      "origin": [
+        1170.0,
+        -4655.0,
+        1145.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "PointLight_119",
+      "label": "R02_Unit_Accent_1",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        1170.0,
+        -4680.0,
+        1120.0
+      ],
+      "origin": [
+        1170.0,
+        -4680.0,
+        1120.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1806",
+      "label": "R02_Research_Console_Monitor",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1523.8701565140943,
+        -5219.558546236478,
+        996.0388659697312
+      ],
+      "origin": [
+        1522.0,
+        -5220.0,
+        1021.9545981084383
+      ],
+      "extent": [
+        6.786744050245943,
+        41.0,
+        24.45459810843829
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1807",
+      "label": "R02_Research_Console_Screen",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1513.0,
+        -5220.0,
+        1026.0
+      ],
+      "origin": [
+        1513.0,
+        -5220.0,
+        1026.0
+      ],
+      "extent": [
+        1.0,
+        36.0,
+        21.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1812",
+      "label": "R02_Research_Console_Keyboard",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1485.0,
+        -5220.0,
+        996.0
+      ],
+      "origin": [
+        1485.0,
+        -5220.0,
+        996.0
+      ],
+      "extent": [
+        12.5,
+        32.5,
+        1.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1813",
+      "label": "R02_Shutdown_Panel",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1775.0,
+        -5480.0,
+        1050.0
+      ],
+      "origin": [
+        1775.0,
+        -5480.0,
+        1050.0
+      ],
+      "extent": [
+        12.5,
+        60.0,
+        75.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1814",
+      "label": "R02_Shutdown_Button",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1759.0,
+        -5480.0,
+        1055.0
+      ],
+      "origin": [
+        1759.0,
+        -5480.0,
+        1055.0
+      ],
+      "extent": [
+        2.5,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "name": "TextRenderActor_19",
+      "label": "R02_Shutdown_Label",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1754.0,
+        -5480.0,
+        1105.0
+      ],
+      "origin": [
+        1754.0,
+        -5480.0,
+        1105.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1821",
+      "label": "R02_Overhead_Fluid_Pipe_570",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        570.0,
+        -6370.0,
+        1305.0
+      ],
+      "origin": [
+        570.0000000000001,
+        -5300.0,
+        1305.0000000000002
+      ],
+      "extent": [
+        9.000000000000114,
+        1070.0,
+        9.000000000000227
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1822",
+      "label": "R02_Pipe_Bracket_570_-6200",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        570.0,
+        -6200.0,
+        1310.0
+      ],
+      "origin": [
+        570.0,
+        -6200.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1823",
+      "label": "R02_Pipe_Bracket_570_-5600",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        570.0,
+        -5600.0,
+        1310.0
+      ],
+      "origin": [
+        570.0,
+        -5600.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1824",
+      "label": "R02_Pipe_Bracket_570_-4800",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        570.0,
+        -4800.0,
+        1310.0
+      ],
+      "origin": [
+        570.0,
+        -4800.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1825",
+      "label": "R02_Pipe_Bracket_570_-4300",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        570.0,
+        -4300.0,
+        1310.0
+      ],
+      "origin": [
+        570.0,
+        -4300.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1826",
+      "label": "R02_Overhead_Fluid_Pipe_1700",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1700.0,
+        -6370.0,
+        1305.0
+      ],
+      "origin": [
+        1700.0000000000002,
+        -5300.0,
+        1305.0000000000002
+      ],
+      "extent": [
+        9.000000000000227,
+        1070.0,
+        9.000000000000227
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1827",
+      "label": "R02_Pipe_Bracket_1700_-6200",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1700.0,
+        -6200.0,
+        1310.0
+      ],
+      "origin": [
+        1700.0,
+        -6200.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1828",
+      "label": "R02_Pipe_Bracket_1700_-5600",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1700.0,
+        -5600.0,
+        1310.0
+      ],
+      "origin": [
+        1700.0,
+        -5600.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1829",
+      "label": "R02_Pipe_Bracket_1700_-4800",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1700.0,
+        -4800.0,
+        1310.0
+      ],
+      "origin": [
+        1700.0,
+        -4800.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1830",
+      "label": "R02_Pipe_Bracket_1700_-4300",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1700.0,
+        -4300.0,
+        1310.0
+      ],
+      "origin": [
+        1700.0,
+        -4300.0,
+        1310.0
+      ],
+      "extent": [
+        25.0,
+        5.0,
+        27.5
+      ]
+    },
+    {
+      "name": "TextRenderActor_20",
+      "label": "R02_Entrance_Sign",
+      "class": "/Script/Engine.TextRenderActor",
+      "location": [
+        1780.0,
+        -5140.0,
+        1240.0
+      ],
+      "origin": [
+        1780.0,
+        -5140.0,
+        1240.0
+      ],
+      "extent": [
+        128.0,
+        168.00001525878906,
+        128.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1831",
+      "label": "R02_Dropped_Tray",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1550.0,
+        -5780.0,
+        905.0
+      ],
+      "origin": [
+        1550.0,
+        -5780.0,
+        905.0
+      ],
+      "extent": [
+        57.59587813194344,
+        46.36018649834023,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1832",
+      "label": "R02_Dropped_Instrument_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1540.0,
+        -5780.0,
+        910.0
+      ],
+      "origin": [
+        1525.2278837048168,
+        -5780.0,
+        912.6047226650039
+      ],
+      "extent": [
+        15.466709005850817,
+        4.0,
+        6.543953677052741
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1833",
+      "label": "R02_Dropped_Instrument_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1560.0,
+        -5780.0,
+        910.0
+      ],
+      "origin": [
+        1546.1187513240252,
+        -5785.052361332502,
+        912.6047226650039
+      ],
+      "extent": [
+        15.90203289394367,
+        9.048696514100811,
+        6.543953677052741
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1834",
+      "label": "R02_Dropped_Instrument_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1580.0,
+        -5780.0,
+        910.0
+      ],
+      "origin": [
+        1568.6839023989676,
+        -5789.4953333233925,
+        912.6047226650039
+      ],
+      "extent": [
+        14.419336926016513,
+        13.005986684063828,
+        6.543953677052741
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1835",
+      "label": "R02_Disconnected_Hose_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1550.0,
+        -5590.0,
+        904.0
+      ],
+      "origin": [
+        1550.0,
+        -5590.0,
+        904.0
+      ],
+      "extent": [
+        20.725226741906454,
+        16.182077995054897,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1836",
+      "label": "R02_Disconnected_Hose_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1585.0,
+        -5565.0,
+        904.0
+      ],
+      "origin": [
+        1585.0,
+        -5565.0,
+        904.0
+      ],
+      "extent": [
+        20.725226741906454,
+        16.182077995054897,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1837",
+      "label": "R02_Disconnected_Hose_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1620.0,
+        -5540.0,
+        904.0
+      ],
+      "origin": [
+        1620.0,
+        -5540.0,
+        904.0
+      ],
+      "extent": [
+        20.725226741906454,
+        16.182077995054897,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1838",
+      "label": "R02_Disconnected_Hose_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1655.0,
+        -5515.0,
+        904.0
+      ],
+      "origin": [
+        1655.0,
+        -5515.0,
+        904.0
+      ],
+      "extent": [
+        20.725226741906454,
+        16.182077995054897,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1839",
+      "label": "R02_East_Drain_Bed",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5900.0,
+        901.0
+      ],
+      "origin": [
+        1640.0,
+        -5900.0,
+        901.0
+      ],
+      "extent": [
+        21.0,
+        230.0,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1840",
+      "label": "R02_East_Drain_Bar_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -6118.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -6118.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1841",
+      "label": "R02_East_Drain_Bar_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -6094.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -6094.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1842",
+      "label": "R02_East_Drain_Bar_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -6070.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -6070.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1843",
+      "label": "R02_East_Drain_Bar_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -6046.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -6046.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1844",
+      "label": "R02_East_Drain_Bar_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -6022.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -6022.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1845",
+      "label": "R02_East_Drain_Bar_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5998.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5998.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1846",
+      "label": "R02_East_Drain_Bar_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5974.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5974.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1847",
+      "label": "R02_East_Drain_Bar_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5950.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5950.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1848",
+      "label": "R02_East_Drain_Bar_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5926.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5926.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1849",
+      "label": "R02_East_Drain_Bar_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5902.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5902.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1850",
+      "label": "R02_East_Drain_Bar_10",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5878.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5878.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1851",
+      "label": "R02_East_Drain_Bar_11",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5854.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5854.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1852",
+      "label": "R02_East_Drain_Bar_12",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5830.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5830.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1853",
+      "label": "R02_East_Drain_Bar_13",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5806.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5806.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1854",
+      "label": "R02_East_Drain_Bar_14",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5782.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5782.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1855",
+      "label": "R02_East_Drain_Bar_15",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5758.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5758.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1856",
+      "label": "R02_East_Drain_Bar_16",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5734.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5734.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1857",
+      "label": "R02_East_Drain_Bar_17",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5710.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5710.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1858",
+      "label": "R02_East_Drain_Bar_18",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1640.0,
+        -5686.0,
+        903.0
+      ],
+      "origin": [
+        1640.0,
+        -5686.0,
+        903.0
+      ],
+      "extent": [
+        21.0,
+        2.5,
+        1.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4499",
+      "label": "R02_Ref_0_Supply_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -6400.0,
+        1325.0
+      ],
+      "origin": [
+        514.0000000000001,
+        -5310.0,
+        1325.0000000000002
+      ],
+      "extent": [
+        6.500000000000114,
+        1090.0,
+        6.500000000000227
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4500",
+      "label": "R02_Ref_0_Flange_0_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -6332.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -6330.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4501",
+      "label": "R02_Ref_0_Flange_0_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -6092.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -6090.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4502",
+      "label": "R02_Ref_0_Flange_0_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -5852.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -5850.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4503",
+      "label": "R02_Ref_0_Flange_0_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -5612.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -5610.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4504",
+      "label": "R02_Ref_0_Flange_0_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -5372.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -5370.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4505",
+      "label": "R02_Ref_0_Flange_0_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -5132.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -5130.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4506",
+      "label": "R02_Ref_0_Flange_0_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -4892.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -4890.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4507",
+      "label": "R02_Ref_0_Flange_0_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -4652.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -4650.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4508",
+      "label": "R02_Ref_0_Flange_0_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        514.0,
+        -4412.0,
+        1325.0
+      ],
+      "origin": [
+        514.0,
+        -4410.2,
+        1325.0
+      ],
+      "extent": [
+        9.100000000000023,
+        1.800000000000182,
+        9.099999999999909
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4509",
+      "label": "R02_Ref_0_Supply_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -6400.0,
+        1339.0
+      ],
+      "origin": [
+        539.0000000000001,
+        -5310.0,
+        1339.0000000000002
+      ],
+      "extent": [
+        4.500000000000114,
+        1090.0,
+        4.500000000000227
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4510",
+      "label": "R02_Ref_0_Flange_1_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -6332.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -6330.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4511",
+      "label": "R02_Ref_0_Flange_1_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -6092.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -6090.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4512",
+      "label": "R02_Ref_0_Flange_1_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -5852.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -5850.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4513",
+      "label": "R02_Ref_0_Flange_1_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -5612.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -5610.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4514",
+      "label": "R02_Ref_0_Flange_1_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -5372.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -5370.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4515",
+      "label": "R02_Ref_0_Flange_1_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -5132.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -5130.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4516",
+      "label": "R02_Ref_0_Flange_1_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -4892.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -4890.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4517",
+      "label": "R02_Ref_0_Flange_1_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -4652.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -4650.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4518",
+      "label": "R02_Ref_0_Flange_1_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        539.0,
+        -4412.0,
+        1339.0
+      ],
+      "origin": [
+        539.0,
+        -4410.2,
+        1339.0
+      ],
+      "extent": [
+        6.2999999999999545,
+        1.800000000000182,
+        6.2999999999999545
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4519",
+      "label": "R02_Ref_0_Supply_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        564.0,
+        -6400.0,
+        1353.0
+      ],
+      "origin": [
+        564.0000000000001,
+        -5310.0,
+        1353.0000000000002
+      ],
+      "extent": [
+        2.0000000000001137,
+        1090.0,
+        2.0000000000002274
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4520",
+      "label": "R02_Ref_0_Service_Clamp_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -6330.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -6330.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4521",
+      "label": "R02_Ref_0_Service_Clamp_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -6090.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -6090.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4522",
+      "label": "R02_Ref_0_Service_Clamp_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -5850.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -5850.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4523",
+      "label": "R02_Ref_0_Service_Clamp_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -5610.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -5610.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4524",
+      "label": "R02_Ref_0_Service_Clamp_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -5370.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -5370.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4525",
+      "label": "R02_Ref_0_Service_Clamp_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -5130.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -5130.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4526",
+      "label": "R02_Ref_0_Service_Clamp_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -4890.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -4890.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4527",
+      "label": "R02_Ref_0_Service_Clamp_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -4650.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -4650.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4528",
+      "label": "R02_Ref_0_Service_Clamp_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        538.0,
+        -4410.0,
+        1359.0
+      ],
+      "origin": [
+        538.0,
+        -4410.0,
+        1359.0
+      ],
+      "extent": [
+        47.5,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "PointLight_158",
+      "label": "R02_Ref_0_Warm_Practical_0",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        524.8,
+        -5895.0,
+        1163.0
+      ],
+      "origin": [
+        524.8,
+        -5895.0,
+        1163.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "PointLight_159",
+      "label": "R02_Ref_0_Warm_Practical_1",
+      "class": "/Script/Engine.PointLight",
+      "location": [
+        1755.2,
+        -4725.0,
+        1163.0
+      ],
+      "origin": [
+        1755.2,
+        -4725.0,
+        1163.0
+      ],
+      "extent": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4531",
+      "label": "R02_Ref_0_Vent_Frame",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        486.2,
+        -5654.0,
+        1215.0
+      ],
+      "origin": [
+        486.2,
+        -5654.0,
+        1215.0
+      ],
+      "extent": [
+        6.0,
+        55.0,
+        42.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4532",
+      "label": "R02_Ref_0_Vent_Louvre_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1182.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1182.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4533",
+      "label": "R02_Ref_0_Vent_Louvre_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1193.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1193.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4534",
+      "label": "R02_Ref_0_Vent_Louvre_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1204.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1204.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4535",
+      "label": "R02_Ref_0_Vent_Louvre_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1215.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1215.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4536",
+      "label": "R02_Ref_0_Vent_Louvre_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1226.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1226.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4537",
+      "label": "R02_Ref_0_Vent_Louvre_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1237.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1237.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4538",
+      "label": "R02_Ref_0_Vent_Louvre_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        494.2,
+        -5654.0,
+        1248.0
+      ],
+      "origin": [
+        494.2,
+        -5654.0,
+        1248.0
+      ],
+      "extent": [
+        2.5,
+        47.5,
+        2.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4539",
+      "label": "R02_Ref_0_Panel_Feed",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        484.2,
+        -5569.0,
+        1020.0
+      ],
+      "origin": [
+        484.2,
+        -5569.0,
+        1172.0
+      ],
+      "extent": [
+        2.0,
+        2.0,
+        152.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5337",
+      "label": "R02_Ref_Examination_Pad_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -5960.0,
+        966.0
+      ],
+      "origin": [
+        1170.0,
+        -5960.0,
+        966.0
+      ],
+      "extent": [
+        127.5,
+        55.0,
+        7.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5338",
+      "label": "R02_Ref_Pad_Restraint_0_1080",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1080.0,
+        -5960.0,
+        974.0
+      ],
+      "origin": [
+        1080.0,
+        -5960.0,
+        974.0
+      ],
+      "extent": [
+        6.0,
+        60.0,
+        1.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5339",
+      "label": "R02_Ref_Pad_Restraint_0_1260",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1260.0,
+        -5960.0,
+        974.0
+      ],
+      "origin": [
+        1260.0,
+        -5960.0,
+        974.0
+      ],
+      "extent": [
+        6.0,
+        60.0,
+        1.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5340",
+      "label": "R02_Ref_Examination_Pad_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1170.0,
+        -4490.0,
+        966.0
+      ],
+      "origin": [
+        1170.0,
+        -4490.0,
+        966.0
+      ],
+      "extent": [
+        127.5,
+        55.0,
+        7.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5341",
+      "label": "R02_Ref_Pad_Restraint_1_1080",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1080.0,
+        -4490.0,
+        974.0
+      ],
+      "origin": [
+        1080.0,
+        -4490.0,
+        974.0
+      ],
+      "extent": [
+        6.0,
+        60.0,
+        1.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5342",
+      "label": "R02_Ref_Pad_Restraint_1_1260",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1260.0,
+        -4490.0,
+        974.0
+      ],
+      "origin": [
+        1260.0,
+        -4490.0,
+        974.0
+      ],
+      "extent": [
+        6.0,
+        60.0,
+        1.5
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5522",
+      "label": "R02_Ref_Tray_0_0",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -6300.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -6300.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5523",
+      "label": "R02_Ref_Tray_Hanger_0_0_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1277.6,
+        -6300.0,
+        1345.0
+      ],
+      "origin": [
+        1277.6,
+        -6300.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5524",
+      "label": "R02_Ref_Tray_Hanger_0_0_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.6,
+        -6300.0,
+        1345.0
+      ],
+      "origin": [
+        1345.6,
+        -6300.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5525",
+      "label": "R02_Ref_Tray_0_1",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -6100.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -6100.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5526",
+      "label": "R02_Ref_Tray_0_2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -5900.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -5900.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5527",
+      "label": "R02_Ref_Tray_0_3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -5700.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -5700.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5528",
+      "label": "R02_Ref_Tray_Hanger_0_3_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1277.6,
+        -5700.0,
+        1345.0
+      ],
+      "origin": [
+        1277.6,
+        -5700.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5529",
+      "label": "R02_Ref_Tray_Hanger_0_3_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.6,
+        -5700.0,
+        1345.0
+      ],
+      "origin": [
+        1345.6,
+        -5700.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5530",
+      "label": "R02_Ref_Tray_0_4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -5500.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -5500.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5531",
+      "label": "R02_Ref_Tray_0_5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -5300.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -5300.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5532",
+      "label": "R02_Ref_Tray_0_6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -5100.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -5100.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5533",
+      "label": "R02_Ref_Tray_Hanger_0_6_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1277.6,
+        -5100.0,
+        1345.0
+      ],
+      "origin": [
+        1277.6,
+        -5100.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5534",
+      "label": "R02_Ref_Tray_Hanger_0_6_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.6,
+        -5100.0,
+        1345.0
+      ],
+      "origin": [
+        1345.6,
+        -5100.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5535",
+      "label": "R02_Ref_Tray_0_7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -4900.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -4900.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5536",
+      "label": "R02_Ref_Tray_0_8",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -4700.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -4700.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5537",
+      "label": "R02_Ref_Tray_0_9",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1311.6,
+        -4500.0,
+        1345.0
+      ],
+      "origin": [
+        1311.6,
+        -4500.0,
+        1346.25
+      ],
+      "extent": [
+        41.5,
+        100.0,
+        8.25
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5538",
+      "label": "R02_Ref_Tray_Hanger_0_9_-34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1277.6,
+        -4500.0,
+        1345.0
+      ],
+      "origin": [
+        1277.6,
+        -4500.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_5539",
+      "label": "R02_Ref_Tray_Hanger_0_9_34",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1345.6,
+        -4500.0,
+        1345.0
+      ],
+      "origin": [
+        1345.6,
+        -4500.0,
+        1374.0
+      ],
+      "extent": [
+        1.5,
+        1.5,
+        29.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4335",
+      "label": "R02_Light_0_Housing_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1140.0,
+        -6100.0,
+        1279.0
+      ],
+      "origin": [
+        1140.0,
+        -6100.0,
+        1309.0
+      ],
+      "extent": [
+        32.5,
+        32.5,
+        30.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4336",
+      "label": "R02_Light_1_Housing_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1140.0,
+        -5250.0,
+        1279.0
+      ],
+      "origin": [
+        1140.0,
+        -5250.0,
+        1309.0
+      ],
+      "extent": [
+        32.5,
+        32.5,
+        30.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4337",
+      "label": "R02_Light_2_Housing_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1140.0,
+        -4400.0,
+        1279.0
+      ],
+      "origin": [
+        1140.0,
+        -4400.0,
+        1309.0
+      ],
+      "extent": [
+        32.5,
+        32.5,
+        30.0
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4414",
+      "label": "R02_Ref_0_Caged_Sconce_0_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        491.25,
+        -5895.0,
+        1147.25
+      ],
+      "origin": [
+        491.25,
+        -5895.0,
+        1170.0
+      ],
+      "extent": [
+        11.050000000000011,
+        15.600000000000364,
+        22.75
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4415",
+      "label": "R02_Ref_0_Caged_Sconce_1_PH",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        1788.75,
+        -4725.0,
+        1147.25
+      ],
+      "origin": [
+        1788.75,
+        -4725.0,
+        1170.0
+      ],
+      "extent": [
+        11.049999999999955,
+        15.600000000000364,
+        22.75
+      ]
+    },
+    {
+      "name": "BP_InteractiveStorage_C_82",
+      "label": "R02_Research_Console_Worktop_Interactive",
+      "class": "/Game/Blueprints/Interactables/BP_InteractiveStorage.BP_InteractiveStorage_C",
+      "location": [
+        1510.0,
+        -5220.0,
+        900.0
+      ],
+      "origin": [
+        1510.0,
+        -5220.0,
+        1019.620174407959
+      ],
+      "extent": [
+        128.0,
+        157.5,
+        247.62017440795898
+      ]
+    }
+  ]
+}

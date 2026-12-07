@@ -1,0 +1,5 @@
+{
+  "graphs": {
+    "/Game/Blueprints/Characters/BP_Player.BP_Player:TryInteractNearbyItem": "(fn TryInteractNearbyItem ()\n(if (or (not (CallFunction|CanPerformGameplay)) (Variables|Default|GetIsInventoryOpen)) (return false))\n(CallFunction|RefreshNearbyItemPrompt)\n(Utilities|IsValid (Variables|Default|GetNearbyPromptItem)\n (:\"Is Valid\"\n  (Class|BPIInteractable|Interact :self (Variables|Default|GetNearbyPromptItem) :Interactor self)\n  (CallFunction|RefreshNearbyItemPrompt)\n  (return true))\n (:\"Is Not Valid\" (return false))))"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "PlayRun": "compiled",
+  "ResumeRun": "compiled",
+  "ReturnMain": "compiled",
+  "QuitApplication": "compiled",
+  "ShowSettings": "compiled",
+  "HideSettings": "compiled",
+  "ShowCredits": "compiled",
+  "CycleMasterVolume": "compiled",
+  "SetMasterVolume": "compiled",
+  "CycleMusicVolume": "compiled",
+  "SetMusicVolume": "compiled",
+  "CycleSFXVolume": "compiled",
+  "SetSFXVolume": "compiled",
+  "ConfigureMenu": "compiled",
+  "BuildMenu": "compiled",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\vk285\\Documents\\New folder\\menu-build-blueprint.py\", line 87, in <module>\n    write('BuildMenu','\\n'.join(code));write('EventGraph','(event EventConstruct (CallFunction|BuildMenu))')\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\vk285\\Documents\\New folder\\menu-build-blueprint.py\", line 16, in write\n    blueprint_dsl.Transpiler(graph,create,BT.connect_pins,BT._get_node_info,BT.set_pin_value,lambda g:BT.find_nodes(g),delete_node_fn=BT.delete_node,find_node_types_fn=lambda f:BT.find_node_types(graph,f)).transpile(code)\n  File \"C:\\Program Files/Epic Games/UE_5.8/Engine/Plugins/Experimental/Toolsets/EditorToolset/Content/Python\\editor_toolset\\toolsets\\blueprint_dsl.py\", line 1708, in transpile\n    raise RuntimeError(f'{msg}\\n  in: {context}') from None\nRuntimeError: AssertionError: The node could not be created / AddEvent|EventConstruct does not exist\n  in: (event EventConstruct)\n"
+}

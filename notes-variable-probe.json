@@ -1,0 +1,8 @@
+{
+  "NoteTitleText": "TextBlock: Property 'bIsVariable' for attribute 'bIsVariable' on 'TextBlock' is protected and cannot be set",
+  "CanvasPanel_52": "CanvasPanel: Property 'bIsVariable' for attribute 'bIsVariable' on 'CanvasPanel' is protected and cannot be set",
+  "lookups": {
+    "CanvasPanel_52": "[]",
+    "NoteTitleText": "[]"
+  }
+}

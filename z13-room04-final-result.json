@@ -1,0 +1,31 @@
+{
+  "hardware_attached_to_moving_leaf": [
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Drawer_Handle",
+    "R04_Z13_Lock_Block",
+    "R04_Z13_Handle",
+    "R04_Z13_Door_Reinforcement",
+    "R04_Z13_Door_Reinforcement",
+    "R04_Z13_Door_Hinge",
+    "R04_Z13_Door_Hinge"
+  ],
+  "editor_function_diagnostic": [
+    {
+      "actor": "R04_Z13_Toolbox_Interactive",
+      "alpha_after_function_calls": 1.0,
+      "pivot_rotation": "<Struct 'Rotator' (0x000002438ACA0A98) {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+      "expected_angle": -100.0
+    },
+    {
+      "actor": "R04_Z13_Storage_R04_Door",
+      "alpha_after_function_calls": 1.0,
+      "pivot_rotation": "<Struct 'Rotator' (0x000002438ACA9798) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "expected_angle": -90.0
+    }
+  ],
+  "saved": true
+}

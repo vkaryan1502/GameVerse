@@ -1,0 +1,220 @@
+{
+  "Blueprints/Characters/BP_Player": {
+    "vars": "[\"Default Camera Height\", \"IsCrouched\", \"IsSprinting\", \"IsHidden\", \"CollectedKeyCards\", \"CanIntract\", \"FootStep\", \"InteractionDistance\", \"Start\", \"End\", \"InteractionWidget\", \"Item ID\", \"Keycard Type\", \"FlashlightPower\", \"MaxFlashlightPower\", \"Health\", \"MaxHealth\", \"FlashlightDrainPerSecond\", \"IsFlashlightOn\", \"OnVitalsChanged\", \"IsInventoryOpen\", \"InventoryWidget\", \"LastSurvivalUpdate\", \"IsDead\", \"DeathPoseFinalized\", \"DeathStartedAt\", \"NearbyPromptItem\", \"NearbyPromptDoor\", \"NearbyPromptDistance\", \"ItemPromptActive\", \"EquippedPistol\", \"IsReadingNote\", \"ReaderPreviousCursor\", \"NoteReader\", \"ActiveNote\", \"DiscoveredNotes\"]",
+    "graphs": [
+      "UserConstructionScript",
+      "Move",
+      "Aim",
+      "StartSprint",
+      "StopSprint",
+      "StartCrouch",
+      "StopCrouch",
+      "ReportFootstepNoise",
+      "Interact",
+      "UpdateInteractionPrompt",
+      "RechargeFlashlight",
+      "Heal",
+      "ToggleFlashlight",
+      "DrainFlashlight",
+      "InitializeInventorySystems",
+      "ApplyHealthDamage",
+      "ToggleInventory",
+      "CloseInventory",
+      "ShowInventory",
+      "UpdateSurvivalSystems",
+      "CompleteGameplay",
+      "CanPerformGameplay",
+      "Die",
+      "FinalizeDeathPose",
+      "BeginDeathRagdoll",
+      "RefreshNearbyItemPrompt",
+      "TryInteractNearbyItem",
+      "ToggleLevelMap",
+      "QuickHeal",
+      "FootstepContact",
+      "PlayJumpFeedback",
+      "PlayLandFeedback",
+      "StartGameplayAudio",
+      "FireEquippedPistol",
+      "ReloadEquippedPistol",
+      "InteractNearbyDoor",
+      "OpenNotesJournal",
+      "CloseNoteReader",
+      "RefreshNotePrompt",
+      "OpenNote",
+      "RegisterDiscoveredNote",
+      "EnsureNoteReader",
+      "PresentNoteReader",
+      "EventGraph",
+      "OnVitalsChanged"
+    ]
+  },
+  "Blueprints/Weapons/BP_Pistol": {
+    "vars": "[\"Damage\", \"FireDelay\", \"MaximumRange\", \"MagazineCapacity\", \"CurrentMagazineAmmo\", \"IsEquipped\", \"IsFiring\", \"IsReloading\", \"NextFireTime\", \"ReloadDuration\", \"InfiniteAmmo\", \"AttachmentSocket\", \"AttachmentLocation\", \"AttachmentRotation\", \"MuzzleOffset\", \"WeaponOwner\"]",
+    "graphs": [
+      "UserConstructionScript",
+      "TryEquip",
+      "EquipGuard",
+      "TryFire",
+      "FireFromPlayer",
+      "CanWeaponAct",
+      "Reload",
+      "CompleteReload",
+      "StopFiring",
+      "GetReserveAmmo",
+      "RefreshWeaponHUD",
+      "EventGraph"
+    ]
+  },
+  "Animations/ABP_Player": {
+    "vars": "[\"Character\", \"MovementComponent\", \"Velocity\", \"GroundSpeed\", \"Direction\", \"ShouldMove\", \"IsFalling\", \"IsCrouched\", \"PistolPoseAlpha\"]",
+    "graphs": [
+      "AnimGraph",
+      "Locomotion",
+      "Idle",
+      "Walk / Run",
+      "Transition",
+      "Transition",
+      "Crouch",
+      "Transition",
+      "Transition",
+      "Transition",
+      "Transition",
+      "Main States",
+      "Locomotion",
+      "Jump",
+      "Transition",
+      "Fall Loop",
+      "Transition",
+      "Transition",
+      "Land",
+      "Transition",
+      "Transition",
+      "Transition",
+      "Crouch",
+      "Crouch_Idle",
+      "UpdatePistolPose",
+      "EventGraph"
+    ]
+  },
+  "UI/WBP_GameplayHUD": {
+    "vars": "[\"HUDInitialized\", \"HUDConstructed\", \"PreviousHealth\", \"LowHealthThreshold\", \"DamageFeedbackActive\", \"HealthBar\", \"StaminaBar\", \"HealthText\", \"StaminaText\", \"MissionText\", \"TimeText\", \"WeaponText\", \"CapacityText\", \"DamageText\", \"PlayerReference\", \"StaminaReference\", \"SessionReference\", \"InventoryReference\", \"NotificationText\", \"FacilityMapRoot\", \"FacilityPlayerMarkerSlot\", \"FacilityMapConstructed\", \"FacilityMapVisible\", \"GameOverRoot\", \"GameOverRetryButton\", \"GameOverTitleText\", \"GameOverBuilt\", \"GameOverShown\", \"RestartRequested\"]",
+    "graphs": [
+      "BuildHUD",
+      "InitializeHUD",
+      "UpdateHealth",
+      "UpdateStamina",
+      "UpdateInventory",
+      "UpdateMission",
+      "UpdateTime",
+      "UpdateWeapon",
+      "ClearDamageFeedback",
+      "SetWeaponPresentation",
+      "ShowInventoryFeedback",
+      "ClearInventoryFeedback",
+      "BuildFacilityMap",
+      "ToggleFacilityMap",
+      "UpdateFacilityMap",
+      "BuildGameOver",
+      "ShowGameOver",
+      "EvaluateGameOver",
+      "RetryLevel",
+      "EventGraph"
+    ]
+  },
+  "IMC_Default": [
+    [
+      "IA_Jump",
+      "SpaceBar"
+    ],
+    [
+      "IA_Jump",
+      "Gamepad_FaceButton_Bottom"
+    ],
+    [
+      "IA_Move",
+      "W"
+    ],
+    [
+      "IA_Move",
+      "S"
+    ],
+    [
+      "IA_Move",
+      "A"
+    ],
+    [
+      "IA_Move",
+      "D"
+    ],
+    [
+      "IA_Move",
+      "Up"
+    ],
+    [
+      "IA_Move",
+      "Down"
+    ],
+    [
+      "IA_Move",
+      "Right"
+    ],
+    [
+      "IA_Move",
+      "Left"
+    ],
+    [
+      "IA_Move",
+      "Gamepad_Left2D"
+    ],
+    [
+      "IA_Look",
+      "Mouse2D"
+    ],
+    [
+      "IA_Sprint",
+      "LeftShift"
+    ],
+    [
+      "IA_Crouch",
+      "LeftControl"
+    ],
+    [
+      "IA_Interact",
+      "E"
+    ],
+    [
+      "IA_FirePistol",
+      "LeftMouseButton"
+    ],
+    [
+      "IA_ReloadPistol",
+      "R"
+    ],
+    [
+      "IA_NotesJournal",
+      "J"
+    ]
+  ],
+  "IMC_MouseLook": [
+    [
+      "IA_MouseLook",
+      "Mouse2D"
+    ]
+  ],
+  "MM_Pistol_Equip": {
+    "class": "AnimSequence",
+    "length": 1.399999976158142,
+    "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+  },
+  "MM_Pistol_Fire": {
+    "class": "AnimSequence",
+    "length": 0.6666666865348816,
+    "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+  },
+  "MF_Pistol_Idle_ADS": {
+    "class": "AnimSequence",
+    "length": 9.033333778381348,
+    "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+  }
+}

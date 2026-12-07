@@ -1,0 +1,42 @@
+{
+  "EquippedPistol:-25:0": [
+    10.77,
+    31.7
+  ],
+  "EquippedPistol:-34:0": [
+    3.1,
+    31.36
+  ],
+  "EquippedPistol:-34:20": [
+    2.49,
+    51.43
+  ],
+  "EquippedPistol:-34:-20": [
+    3.81,
+    11.22
+  ],
+  "EquippedPistol:-34:-35": [
+    3.84,
+    -3.75
+  ],
+  "RangedPistol:-25:0": [
+    11.38,
+    32.49
+  ],
+  "RangedPistol:-34:0": [
+    3.81,
+    31.99
+  ],
+  "RangedPistol:-34:20": [
+    3.35,
+    52.04
+  ],
+  "RangedPistol:-34:-20": [
+    3.93,
+    11.89
+  ],
+  "RangedPistol:-34:-35": [
+    3.64,
+    -3.02
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "old": "{\"AttachmentLocation\":{\"x\":0,\"y\":0,\"z\":0},\"AttachmentRotation\":{\"pitch\":0,\"yaw\":0,\"roll\":0},\"MuzzleOffset\":{\"x\":15,\"y\":0,\"z\":3}}",
+  "new": "{\"AttachmentLocation\":{\"x\":-120,\"y\":0,\"z\":155},\"AttachmentRotation\":{\"pitch\":-25,\"yaw\":0,\"roll\":0},\"MuzzleOffset\":{\"x\":-10.800000000000001,\"y\":0,\"z\":-5.2999999999999998}}",
+  "saved": true
+}

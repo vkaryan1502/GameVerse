@@ -1,0 +1,71 @@
+{
+  "variables": [
+    "InventoryItems",
+    "FoundIndex",
+    "OwnedKeycards",
+    "OnInventoryChanged"
+  ],
+  "defaults": "{\"InventoryItems\":[],\"FoundIndex\":-1,\"OwnedKeycards\":[],\"OnInventoryChanged\":\"()\"}",
+  "graphs": [
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:AddItem"
+      },
+      "dsl": "(fn AddItem (NewItem)\n  (Variables|Default|SetFoundIndex (Variables|Default|GetFoundIndex))\n  (for _array_element (Variables|Default|GetInventoryItems)\n    (if (Utilities|Name|Equal(Name) (Utilities|Struct|BreakSTInventoryItem _array_element) (Utilities|Struct|BreakSTInventoryItem NewItem))\n      (Variables|Default|SetFoundIndex (Utilities|Array|ForEachLoop (Variables|Default|GetInventoryItems)))\n      (Utilities|Array|ForEachLoopwithBreak 0)))\n  (if (== (Variables|Default|GetFoundIndex) -1)\n    (Utilities|Array|Add (Variables|Default|GetInventoryItems) NewItem)\n    (return true)\n    (else\n      (if (Utilities|Struct|BreakSTInventoryItem NewItem)\n        (Utilities|Array|SetArrayElem (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex) (Utilities|Struct|MakeSTInventoryItem (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex))) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex))) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex))) (+ (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex))) (Utilities|Struct|BreakSTInventoryItem NewItem)) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex))) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) (Variables|Default|GetInventoryItems) (Variables|Default|GetFoundIndex)))))\n        (return true)\n        (else\n          (return false))))))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:RemoveItem"
+      },
+      "dsl": "(fn RemoveItem ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:HasItem"
+      },
+      "dsl": "(fn HasItem (ItemID)\n  (for _array_element (Variables|Default|GetInventoryItems)\n    (if (Utilities|Name|Equal(Name) ItemID (Utilities|Struct|BreakSTInventoryItem _array_element))\n      (return true)\n      (else\n        (Utilities|Array|ForEachLoopwithBreak 0\n          (:Completed\n            (return false)))))))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:GetItemQuantity"
+      },
+      "dsl": "(fn GetItemQuantity ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:GetInventory"
+      },
+      "dsl": "(fn GetInventory ())\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:AddKeycard"
+      },
+      "dsl": "(fn AddKeycard (KeycardType)\n  (Utilities|Array|AddUnique (Variables|Default|GetOwnedKeycards) KeycardType))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:HasKeycard"
+      },
+      "dsl": "(fn HasKeycard (KeycardType)\n  (return (Utilities|Array|ContainsItem (Variables|Default|GetOwnedKeycards) KeycardType)))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:PrintOwnedKeycards"
+      },
+      "dsl": "(fn PrintOwnedKeycards ()\n  (for _array_element (Variables|Default|GetOwnedKeycards)\n    (Development|PrintString (Utilities|String|EnumtoString _array_element))))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:EventGraph"
+      },
+      "dsl": "(event EventBeginPlay)\n\n(event EventTick (DeltaSeconds))\n"
+    },
+    {
+      "graph": {
+        "refPath": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory:OnInventoryChanged"
+      },
+      "dsl": "(fn OnInventoryChanged ())\n"
+    }
+  ]
+}

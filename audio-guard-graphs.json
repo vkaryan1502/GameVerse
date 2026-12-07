@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":[{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UserConstructionScript\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:IsPlayerDetected\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:GetNextSearchPoint\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:StartSearch\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:MoveToNextSearchPoint\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:Move\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:EvaluateStealthSight\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateStealthAI\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PublishStealthState\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:CanAttackTarget\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TryStartAttack\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TickGuardAttack\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:CancelGuardAttack\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:BuildSearchPoints\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:FinishGuardInvestigation\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:PumpStealthAI\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:HasLivingPlayer\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateCombatFocus\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:CleanupGuardResources\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:BeginGuardInspection\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:RefreshGuardInspection\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:UpdateInspectionLook\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:ApplyInspectionPresentation\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:TryGenerateSearchCandidate\"},{\"refPath\":\"/Game/Blueprints/AI/AI_Character/BP_Guard.BP_Guard:EventGraph\"}]}"
+      }
+    ]
+  }
+}

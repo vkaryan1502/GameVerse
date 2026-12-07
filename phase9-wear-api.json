@@ -1,0 +1,57 @@
+{
+  "MaterialExpressionTextureSample": [
+    {
+      "name": "MaterialExpressionTextureSample_0",
+      "inputs": [
+        "UVs",
+        "Tex",
+        "Apply View MipBias"
+      ]
+    },
+    {
+      "name": "MaterialExpressionTextureSample_1",
+      "inputs": [
+        "UVs",
+        "Tex",
+        "Apply View MipBias"
+      ]
+    }
+  ],
+  "MaterialExpressionMultiply": [
+    {
+      "name": "MaterialExpressionMultiply_0",
+      "inputs": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "name": "MaterialExpressionMultiply_1",
+      "inputs": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "MaterialExpressionOneMinus": [
+    {
+      "name": "MaterialExpressionOneMinus_0",
+      "inputs": [
+        "None"
+      ]
+    }
+  ],
+  "receives_decals": true,
+  "bounds": [
+    [
+      3225.0,
+      4722.0,
+      -51.0
+    ],
+    [
+      128.0,
+      128.0,
+      184.0
+    ]
+  ]
+}

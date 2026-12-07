@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*-source.zip
+Shadow-Escape.zip
+shadow-escape/preview.png
+.DS_Store
+.netlify/
+.vercel/

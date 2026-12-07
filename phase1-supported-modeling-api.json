@@ -1,0 +1,5 @@
+{
+  "GeometryScript_Primitives.append_box": true,
+  "GeometryScript_NewAssetUtils.create_new_static_mesh_asset_from_mesh": true,
+  "EditorActorSubsystem.spawn_actor_from_class": true
+}

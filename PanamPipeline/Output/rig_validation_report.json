@@ -1,0 +1,111 @@
+{
+  "bones": 23,
+  "meshes": [
+    {
+      "name": "Object_4",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_5",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_6",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_7",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_8",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_9",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_10",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_11",
+      "vertices": 65532,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    },
+    {
+      "name": "Object_12",
+      "vertices": 30863,
+      "unweighted": 0,
+      "invalid_weights": 0,
+      "uv_layers": 4,
+      "material_slots": 1
+    }
+  ],
+  "pose_tests": [
+    {
+      "test": "arms",
+      "max_displacement_m": 0.25445456497762103,
+      "finite_geometry": true
+    },
+    {
+      "test": "elbows",
+      "max_displacement_m": 0.23260678940247043,
+      "finite_geometry": true
+    },
+    {
+      "test": "knees",
+      "max_displacement_m": 0.38967821515640655,
+      "finite_geometry": true
+    },
+    {
+      "test": "hips",
+      "max_displacement_m": 0.47431230200636654,
+      "finite_geometry": true
+    },
+    {
+      "test": "head",
+      "max_displacement_m": 0.07666945401074346,
+      "finite_geometry": true
+    }
+  ],
+  "limitations": [
+    "No facial or individual finger rig.",
+    "Automatic weights need visual review at extreme poses.",
+    "No gameplay animation, IK retargeter, or character blueprint configured."
+  ],
+  "structural_validation": "PASS",
+  "visual_review": "PASS for five modest test poses; rendered previews reviewed. Extreme poses require further review."
+}

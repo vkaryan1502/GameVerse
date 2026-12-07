@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "Fn|Text": "/Script/UMG.TextBlock:SetText",
+    "Fn|Font": "/Script/UMG.TextBlock:SetFontSize",
+    "Fn|Wrap": "/Script/UMG.TextBlock:SetAutoWrapText",
+    "Fn|Content": "/Script/UMG.ContentWidget:SetContent",
+    "Fn|BorderColor": "/Script/UMG.Border:SetBrushColor",
+    "Fn|ButtonColor": "/Script/UMG.Button:SetBackgroundColor",
+    "Fn|GridWidth": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotWidth",
+    "Fn|GridHeight": "/Script/UMG.UniformGridPanel:SetMinDesiredSlotHeight",
+    "Fn|Anchors": "/Script/UMG.CanvasPanelSlot:SetAnchors",
+    "Fn|Alignment": "/Script/UMG.CanvasPanelSlot:SetAlignment",
+    "Fn|IntText": "/Script/Engine.KismetTextLibrary:Conv_IntToText",
+    "Fn|FloatString": "/Script/Engine.KismetStringLibrary:Conv_DoubleToString",
+    "Fn|InitializeSlot": "/Game/UI/WBP_InventorySlot.WBP_InventorySlot_C:InitializeSlot",
+    "Fn|SelectItem": "/Game/UI/WBP_Inventory.WBP_Inventory_C:SelectItem",
+    "Fn|UseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:UseItem",
+    "Fn|DropItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:DropItem",
+    "Fn|CanUseItem": "/Game/Blueprints/Components/BPC_Inventory.BPC_Inventory_C:CanUseItem",
+    "Fn|InitializeInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:InitializeInventory",
+    "Fn|RefreshInventory": "/Game/UI/WBP_Inventory.WBP_Inventory_C:RefreshInventory",
+    "Fn|PlayerClose": "/Game/Blueprints/Characters/BP_Player.BP_Player_C:CloseInventory",
+    "Fn|Join": "/Script/Engine.KismetStringLibrary:Concat_StrStr",
+    "Fn|StringText": "/Script/Engine.KismetTextLibrary:Conv_StringToText",
+    "Fn|TextString": "/Script/Engine.KismetTextLibrary:Conv_TextToString",
+    "Fn|IntString": "/Script/Engine.KismetStringLibrary:Conv_IntToString",
+    "Fn|Percent": "/Script/UMG.ProgressBar:SetPercent",
+    "Fn|BarColor": "/Script/UMG.ProgressBar:SetFillColorAndOpacity",
+    "Fn|FontColor": "/Script/UMG.TextBlock:SetColorAndOpacity"
+  },
+  "graphs": {
+    "/Game/UI/WBP_GameplayHUD.WBP_GameplayHUD:UpdateInventory": "(fn UpdateInventory () (Fn|Text :self (Variables|Default|GetCapacityText) :InText (Fn|StringText :InString (Fn|Join :A \"BAT \" :B (Fn|Join :A (Fn|IntString :InInt (Class|BPCInventory|GetBatteryQuantity :self (Variables|Default|GetInventoryReference))) :B (Fn|Join :A \" / \" :B (Fn|Join :A (Fn|IntString :InInt (Class|BPCInventory|GetBatteryCapacity :self (Variables|Default|GetInventoryReference))) :B (Fn|Join :A \"    MED \" :B (Fn|Join :A (Fn|IntString :InInt (Class|BPCInventory|GetMedkitQuantity :self (Variables|Default|GetInventoryReference))) :B (Fn|Join :A \" / \" :B (Fn|Join :A (Fn|IntString :InInt (Class|BPCInventory|GetMedkitCapacity :self (Variables|Default|GetInventoryReference))) :B (Fn|Join :A \"    AMMO \" :B (Fn|Join :A (Fn|IntString :InInt (Class|BPCInventory|GetAmmunitionQuantity :self (Variables|Default|GetInventoryReference))) :B (Fn|Join :A \" / \" :B (Fn|IntString :InInt (Class|BPCInventory|GetAmmunitionCapacity :self (Variables|Default|GetInventoryReference)))))))))))))))))",
+    "/Game/UI/WBP_Inventory.WBP_Inventory:DropSelectedItem": "(fn DropSelectedItem ()\n (bind items (Class|BPCInventory|GetInventoryItems :self (Variables|Default|GetInventoryComponent)))\n (bind index (Variables|Default|GetSelectedItemIndex))\n (if (not (Utilities|Array|IsValidIndex items index)) (return))\n (bind (id label category count stack icon consumable value description) (Utilities|Struct|BreakSTInventoryItem (Utilities|Array|Get(aref) items index)))\n (if (or (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator0\")) (Utilities|Enum|Equal(Enum) category (Utilities|Enum|LiteralenumE_ItemType :Enum \"NewEnumerator4\")))\n  (Fn|Text :self (Variables|Default|GetStatusText) :InText \"Mission items and keycards cannot be dropped.\") (return))\n (CallFunction|BuildDropDialog)\n (Variables|Default|SetPendingDropIndex index) (Variables|Default|SetPendingDropID id)\n (Variables|Default|SetPendingDropOwned count) (Variables|Default|SetDropQuantity 1)\n (Fn|Text :self (Variables|Default|GetDropNameText) :InText label)\n (Fn|Text :self (Variables|Default|GetDropOwnedText) :InText (Fn|StringText :InString (Fn|Join :A \"OWNED: \" :B (Fn|IntString :InInt count))))\n (Appearance|SetBrushfromSoftTexture :self (Variables|Default|GetDropIcon) :SoftTexture icon)\n (CallFunction|UpdateDropQuantity)\n (Variables|Default|SetDropDialogOpen true)\n (Widget|SetVisibility :self (Variables|Default|GetDropDialog) :InVisibility \"Visible\"))",
+    "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode:RecreateGameplayHUD": "(fn RecreateGameplayHUD ()\n (Utilities|IsValid (Variables|Default|GetGameplayHUD)\n  (:\"Is Valid\"\n   (Widget|RemovefromParent :self (Variables|Default|GetGameplayHUD))\n   (Variables|Default|SetGameplayHUD 0)\n   (CallFunction|InitializeGameplayHUD))\n  (:\"Is Not Valid\" (CallFunction|InitializeGameplayHUD))))"
+  }
+}

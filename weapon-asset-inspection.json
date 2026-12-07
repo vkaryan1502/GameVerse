@@ -1,0 +1,548 @@
+{
+  "characters": {
+    "player": {
+      "mesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple",
+      "anim_class": "<Object '/Game/Animations/ABP_Player.ABP_Player_C' (0x0000016D1F6B0000) Class 'AnimBlueprintGeneratedClass'>",
+      "sockets": [
+        "weapon_r_muzzle",
+        "foot_r_Socket",
+        "foot_l_Socket",
+        "HandGrip_R",
+        "HandGrip_L",
+        "WeaponSocket",
+        "root",
+        "pelvis",
+        "spine_01",
+        "spine_02",
+        "spine_03",
+        "spine_04",
+        "spine_05",
+        "neck_01",
+        "neck_02",
+        "head",
+        "clavicle_l",
+        "upperarm_l",
+        "lowerarm_l",
+        "lowerarm_twist_02_l",
+        "lowerarm_twist_01_l",
+        "hand_l",
+        "middle_metacarpal_l",
+        "middle_01_l",
+        "middle_02_l",
+        "middle_03_l",
+        "pinky_metacarpal_l",
+        "pinky_01_l",
+        "pinky_02_l",
+        "pinky_03_l",
+        "ring_metacarpal_l",
+        "ring_01_l",
+        "ring_02_l",
+        "ring_03_l",
+        "thumb_01_l",
+        "thumb_02_l",
+        "thumb_03_l",
+        "index_metacarpal_l",
+        "index_01_l",
+        "index_02_l",
+        "index_03_l",
+        "upperarm_twist_01_l",
+        "upperarm_twist_02_l",
+        "clavicle_r",
+        "upperarm_r",
+        "lowerarm_r",
+        "lowerarm_twist_02_r",
+        "lowerarm_twist_01_r",
+        "hand_r",
+        "middle_metacarpal_r",
+        "middle_01_r",
+        "middle_02_r",
+        "middle_03_r",
+        "pinky_metacarpal_r",
+        "pinky_01_r",
+        "pinky_02_r",
+        "pinky_03_r",
+        "ring_metacarpal_r",
+        "ring_01_r",
+        "ring_02_r",
+        "ring_03_r",
+        "thumb_01_r",
+        "thumb_02_r",
+        "thumb_03_r",
+        "index_metacarpal_r",
+        "index_01_r",
+        "index_02_r",
+        "index_03_r",
+        "upperarm_twist_01_r",
+        "upperarm_twist_02_r",
+        "thigh_r",
+        "calf_r",
+        "foot_r",
+        "ball_r",
+        "calf_twist_02_r",
+        "calf_twist_01_r",
+        "thigh_twist_01_r",
+        "thigh_twist_02_r",
+        "thigh_l",
+        "calf_l",
+        "foot_l",
+        "ball_l",
+        "calf_twist_02_l",
+        "calf_twist_01_l",
+        "thigh_twist_01_l",
+        "thigh_twist_02_l",
+        "ik_foot_root",
+        "ik_foot_l",
+        "ik_foot_r",
+        "ik_hand_root",
+        "ik_hand_gun",
+        "ik_hand_l",
+        "ik_hand_r",
+        "interaction",
+        "center_of_mass"
+      ],
+      "defaults": {
+        "Health": "100.0",
+        "MaxHealth": "100.0"
+      },
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+    },
+    "guard": {
+      "mesh": "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple",
+      "anim_class": "<Object '/Game/Animations/ABP_Guard.ABP_Guard_C' (0x0000016D21F40E00) Class 'AnimBlueprintGeneratedClass'>",
+      "sockets": [
+        "weapon_r_muzzle",
+        "foot_r_Socket",
+        "foot_l_Socket",
+        "HandGrip_R",
+        "HandGrip_L",
+        "WeaponSocket",
+        "root",
+        "pelvis",
+        "spine_01",
+        "spine_02",
+        "spine_03",
+        "spine_04",
+        "spine_05",
+        "neck_01",
+        "neck_02",
+        "head",
+        "clavicle_l",
+        "upperarm_l",
+        "lowerarm_l",
+        "lowerarm_twist_02_l",
+        "lowerarm_twist_01_l",
+        "hand_l",
+        "index_metacarpal_l",
+        "index_01_l",
+        "index_02_l",
+        "index_03_l",
+        "middle_metacarpal_l",
+        "middle_01_l",
+        "middle_02_l",
+        "middle_03_l",
+        "thumb_01_l",
+        "thumb_02_l",
+        "thumb_03_l",
+        "pinky_metacarpal_l",
+        "pinky_01_l",
+        "pinky_02_l",
+        "pinky_03_l",
+        "ring_metacarpal_l",
+        "ring_01_l",
+        "ring_02_l",
+        "ring_03_l",
+        "upperarm_twist_01_l",
+        "upperarm_twist_02_l",
+        "clavicle_r",
+        "upperarm_r",
+        "lowerarm_r",
+        "lowerarm_twist_02_r",
+        "lowerarm_twist_01_r",
+        "hand_r",
+        "pinky_metacarpal_r",
+        "pinky_01_r",
+        "pinky_02_r",
+        "pinky_03_r",
+        "ring_metacarpal_r",
+        "ring_01_r",
+        "ring_02_r",
+        "ring_03_r",
+        "middle_metacarpal_r",
+        "middle_01_r",
+        "middle_02_r",
+        "middle_03_r",
+        "index_metacarpal_r",
+        "index_01_r",
+        "index_02_r",
+        "index_03_r",
+        "thumb_01_r",
+        "thumb_02_r",
+        "thumb_03_r",
+        "upperarm_twist_01_r",
+        "upperarm_twist_02_r",
+        "thigh_r",
+        "calf_r",
+        "foot_r",
+        "ball_r",
+        "calf_twist_02_r",
+        "calf_twist_01_r",
+        "thigh_twist_01_r",
+        "thigh_twist_02_r",
+        "thigh_l",
+        "calf_l",
+        "foot_l",
+        "ball_l",
+        "calf_twist_02_l",
+        "calf_twist_01_l",
+        "thigh_twist_01_l",
+        "thigh_twist_02_l",
+        "ik_foot_root",
+        "ik_foot_l",
+        "ik_foot_r",
+        "ik_hand_root",
+        "ik_hand_gun",
+        "ik_hand_l",
+        "ik_hand_r",
+        "interaction",
+        "center_of_mass"
+      ],
+      "defaults": {
+        "WeaponSocket": "WeaponSocket",
+        "CurrentWeapon": "None",
+        "AttackDamage": "20.0",
+        "MeleeRange": "175.0"
+      },
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+    }
+  },
+  "assets": [
+    {
+      "path": "/Game/Blueprints/AI/Tasks/BTT_Attack",
+      "class": "Blueprint"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Back_01",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_01",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_02",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_03",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Left_01",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Right_01",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_DryFire",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Equip",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage",
+      "class": "AnimMontage"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Reload",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS1",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CD",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CU",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Fall_Loop",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_RecoveryAdditive",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Start",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Left",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Right",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage",
+      "class": "AnimMontage"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_02",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_03",
+      "class": "AnimSequence"
+    },
+    {
+      "path": "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_ChargedAttack",
+      "class": "AnimSequence"
+    }
+  ],
+  "animation_details": {
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Back_01": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.100000023841858
+    },
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_01": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.100000023841858
+    },
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_02": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.1333333253860474
+    },
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_03": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.9333333373069763
+    },
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Left_01": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.9666666388511658
+    },
+    "/Game/Characters/Mannequins/Anims/Death/MM_Death_Right_01": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.100000023841858
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 9.033333778381348
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_DryFire": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.800000011920929
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Equip": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.399999976158142
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.6666666865348816
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire_Montage": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.6666666865348816,
+      "slots": [
+        "Arms"
+      ]
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Reload": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 2.0
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS1": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 9.033333778381348
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CD": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.06666667014360428
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CU": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.06666667014360428
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0333333015441895
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.9666666388511658
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.9666666388511658
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0666667222976685
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0333333015441895
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Fall_Loop": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 2.0
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_RecoveryAdditive": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.699999988079071
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Start": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 0.20000000298023224
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.7666666507720947
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.7666666507720947
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.7666666507720947
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.4333332777023315
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.4333332777023315
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.4333332777023315
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Left": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.7999999523162842
+    },
+    "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Right": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.8666666746139526
+    },
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0
+    },
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_01_Montage": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0,
+      "slots": [
+        "DefaultSlot"
+      ]
+    },
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_02": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.0
+    },
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_Attack_03": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.6666666269302368
+    },
+    "/Game/Characters/Mannequins/Anims/Unarmed/Attack/MM_ChargedAttack": {
+      "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin",
+      "length": 1.8333333730697632
+    }
+  },
+  "input": {
+    "/Game/Input/IMC_Default": [],
+    "/Game/Input/IMC_MouseLook": []
+  }
+}

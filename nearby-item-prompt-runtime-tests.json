@@ -1,0 +1,291 @@
+{
+  "tests": [
+    {
+      "name": "Battery nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Battery displays actual item name",
+      "passed": true,
+      "actual": "Battery",
+      "expected": "Battery"
+    },
+    {
+      "name": "Battery pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "Battery prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Ammo nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Ammo displays actual item name",
+      "passed": true,
+      "actual": "Ammo",
+      "expected": "Ammo"
+    },
+    {
+      "name": "Ammo pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "Ammo prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Medkit nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Medkit displays actual item name",
+      "passed": true,
+      "actual": "Medkit",
+      "expected": "Medkit"
+    },
+    {
+      "name": "Medkit pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "Medkit prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "BlueKeycard nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "BlueKeycard displays actual item name",
+      "passed": true,
+      "actual": "Blue Security Keycard",
+      "expected": "Blue Security Keycard"
+    },
+    {
+      "name": "BlueKeycard pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "BlueKeycard prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "GreenKeycard nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "GreenKeycard displays actual item name",
+      "passed": true,
+      "actual": "Green Security Keycard",
+      "expected": "Green Security Keycard"
+    },
+    {
+      "name": "GreenKeycard pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "GreenKeycard prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "RedKeycard nearby widget visible",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "RedKeycard displays actual item name",
+      "passed": true,
+      "actual": "Red Security Keycard",
+      "expected": "Red Security Keycard"
+    },
+    {
+      "name": "RedKeycard pickup instruction",
+      "passed": true,
+      "actual": "Press E to Pick Up",
+      "expected": "Press E to Pick Up"
+    },
+    {
+      "name": "RedKeycard prompt hides after leaving",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Item prompt hidden while inventory open",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Item prompt returns after inventory close",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Collected item no longer owns widget",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Inventory item drops successfully",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Dropped item also shows name",
+      "passed": true,
+      "actual": [
+        true,
+        "Medkit"
+      ],
+      "expected": [
+        true,
+        "Medkit"
+      ]
+    },
+    {
+      "name": "Closest item wins when two items are near",
+      "passed": true,
+      "actual": "Ammo",
+      "expected": "Ammo"
+    },
+    {
+      "name": "Prompt switches back after closer item leaves",
+      "passed": true,
+      "actual": "Medkit",
+      "expected": "Medkit"
+    },
+    {
+      "name": "Closed door hides item behind it",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Door prompt restored when item is occluded",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Opening door reveals nearby item name",
+      "passed": true,
+      "actual": [
+        true,
+        "Medkit"
+      ],
+      "expected": [
+        true,
+        "Medkit"
+      ]
+    },
+    {
+      "name": "Closing door restores door interaction",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Death hides nearby item widget",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "Player death remains authoritative",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "pending": [],
+  "passed": 37,
+  "total": 37,
+  "Battery": {
+    "prompt": "Press E to Pick Up",
+    "name": "Battery",
+    "visible": true
+  },
+  "Ammo": {
+    "prompt": "Press E to Pick Up",
+    "name": "Ammo",
+    "visible": true
+  },
+  "Medkit": {
+    "prompt": "Press E to Pick Up",
+    "name": "Medkit",
+    "visible": true
+  },
+  "BlueKeycard": {
+    "prompt": "Press E to Pick Up",
+    "name": "Blue Security Keycard",
+    "visible": true
+  },
+  "GreenKeycard": {
+    "prompt": "Press E to Pick Up",
+    "name": "Green Security Keycard",
+    "visible": true
+  },
+  "RedKeycard": {
+    "prompt": "Press E to Pick Up",
+    "name": "Red Security Keycard",
+    "visible": true
+  },
+  "door_occlusion_widget": {
+    "texts": {
+      "prompt": "Press E to Open",
+      "name": "",
+      "visible": true
+    },
+    "locked": false,
+    "overlaps": [
+      "BP_Medkit_C_0",
+      "BP_ExitDoor_C_3"
+    ]
+  },
+  "door_closed_widget": {
+    "texts": {
+      "prompt": "Press E to Open",
+      "name": "",
+      "visible": true
+    },
+    "locked": false
+  }
+}

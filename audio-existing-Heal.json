@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"returnValue\":\"(fn Heal (Amount)\\n  (bind _allowed (CallFunction|CanPerformGameplay))\\n  (if _allowed\\n    (if (or (<= Amount 0.0) (or (<= (Variables|Default|GetHealth) 0.0) (>= (Variables|Default|GetHealth) (Variables|Default|GetMaxHealth))))\\n      (return false)\\n      (else\\n        (Variables|Default|SetHealth (Math|Float|Clamp(Float) (+ (Variables|Default|GetHealth) Amount) 0.0 (Variables|Default|GetMaxHealth)))\\n        (Default|CallOnVitalsChanged)\\n        (return true)))))\\n\"}"
+      }
+    ]
+  }
+}

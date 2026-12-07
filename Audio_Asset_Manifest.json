@@ -1,0 +1,276 @@
+[
+  {
+    "name": "footstep_concrete_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_concrete_000",
+    "imported": true,
+    "assigned_variables": [
+      "WalkSound",
+      "CrouchSound"
+    ]
+  },
+  {
+    "name": "footstep_concrete_001",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_concrete_001",
+    "imported": true,
+    "assigned_variables": [
+      "RunSound",
+      "SprintSound",
+      "JumpSound"
+    ]
+  },
+  {
+    "name": "footstep_wood_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_wood_000",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "footstep_grass_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_grass_000",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "impactMetal_light_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactMetal_light_000",
+    "imported": true,
+    "assigned_variables": [
+      "OpenSound"
+    ]
+  },
+  {
+    "name": "impactMetal_medium_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactMetal_medium_000",
+    "imported": true,
+    "assigned_variables": [
+      "CloseSound"
+    ]
+  },
+  {
+    "name": "impactSoft_heavy_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactSoft_heavy_000",
+    "imported": true,
+    "assigned_variables": [
+      "DeathSound",
+      "LandSound"
+    ]
+  },
+  {
+    "name": "impactPunch_medium_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactPunch_medium_000",
+    "imported": true,
+    "assigned_variables": [
+      "DamageSound"
+    ]
+  },
+  {
+    "name": "confirmation_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/confirmation_001",
+    "imported": true,
+    "assigned_variables": [
+      "HealSound"
+    ]
+  },
+  {
+    "name": "open_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/open_001",
+    "imported": true,
+    "assigned_variables": [
+      "InventorySound"
+    ]
+  },
+  {
+    "name": "close_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/close_001",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "click_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/click_001",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "error_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/error_001",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "drop_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/drop_001",
+    "imported": true,
+    "assigned_variables": []
+  },
+  {
+    "name": "cloth1",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/cloth1",
+    "imported": true
+  },
+  {
+    "name": "cloth2",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/cloth2",
+    "imported": true
+  },
+  {
+    "name": "clothBelt",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/clothBelt",
+    "imported": true
+  },
+  {
+    "name": "metalClick",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/metalClick",
+    "imported": true
+  },
+  {
+    "name": "metalLatch",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/metalLatch",
+    "imported": true
+  },
+  {
+    "name": "doorOpen_1",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/doorOpen_1",
+    "imported": true
+  },
+  {
+    "name": "doorClose_1",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/doorClose_1",
+    "imported": true
+  },
+  {
+    "name": "knifeSlice",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/knifeSlice",
+    "imported": true
+  },
+  {
+    "name": "handleSmallLeather",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Kenney/handleSmallLeather",
+    "imported": true
+  },
+  {
+    "name": "DeepHumidity",
+    "source": "https://opengameart.org/content/deep-humidity",
+    "creator": "TinyWorlds",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-31",
+    "asset": "/Game/Audio/Music/DeepHumidity",
+    "imported": true
+  }
+]

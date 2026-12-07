@@ -1,0 +1,73 @@
+{
+  "Equal": [],
+  "GetKey": [
+    "Widget|GetKeyEventfromAnalogInputEvent",
+    "Class|InputKeySelector|GetKeySelectionText",
+    "Utilities|Map|GetKeyValueByIndex",
+    "Synth|Components|Audio|GetKeyFrameValuesforTable",
+    "GameOptions|GetKeyValue",
+    "Input|Key|GetKeyDisplayName",
+    "Input|KeyEvent|GetKeyEventNavigationDirection",
+    "Input|KeyEvent|GetKeyEventNavigationAction",
+    "Input|KeyEvent|GetKey",
+    "Utilities|StringTable|GetKeysfromStringTable",
+    "EnhancedInput|UserSettings|GetKeyProfilewithId",
+    "Input|PlayerMappable|GetKeysBoundtoAction",
+    "URigHierarchy|GetKeys",
+    "URigHierarchy|GetKey",
+    "Sprite|GetKeyFrameIndexatTime",
+    "Class|PCGSelectGrammarSettings|GetKeyasAttribute",
+    "Class|PCGSelectGrammarSettings|GetKey",
+    "Class|PCGSelectGrammarSettings|GetKeyAttribute",
+    "Sequencer|Keys|GetKeysByIndex(ActorReference)",
+    "Sequencer|Keys|GetKeys(ActorReference)",
+    "Sequencer|Keys|GetKeysByIndex(Bool)",
+    "Sequencer|Keys|GetKeys(Bool)",
+    "Sequencer|Keys|GetKeysByIndex(Enum)",
+    "Sequencer|Keys|GetKeys(Enum)",
+    "Sequencer|Keys|GetKeysByIndex(Double)",
+    "Sequencer|Keys|GetKeys(Double)",
+    "Sequencer|Keys|GetKeysByIndex(Event)",
+    "Sequencer|Keys|GetKeys(Event)",
+    "Sequencer|Keys|GetKeysByIndex(Float)",
+    "Sequencer|Keys|GetKeys(Float)",
+    "Sequencer|Keys|GetKeysByIndex(Integer)",
+    "Sequencer|Keys|GetKeys(Integer)",
+    "Sequencer|Keys|GetKeysByIndex(ObjectPath)",
+    "Sequencer|Keys|GetKeys(ObjectPath)",
+    "Sequencer|Keys|GetKeysByIndex(Particle)",
+    "Sequencer|Keys|GetKeys(Particle)",
+    "Sequencer|Keys|GetKeysByIndex(String)",
+    "Sequencer|Keys|GetKeys(String)",
+    "Sequencer|Keys|GetKeysByIndex(Text)",
+    "Sequencer|Keys|GetKeys(Text)",
+    "Class|BPPlayer|GetKeycardType",
+    "Class|BPKeycardBase|GetKeycardType"
+  ],
+  "SetInputModeUIOnly": [
+    "Input|SetInputModeUIOnly"
+  ],
+  "SetKeyboardFocus": [
+    "Widget|SetKeyboardFocus"
+  ],
+  "SetBrushfromTexture": [
+    "Appearance|SetBrushfromTexture",
+    "Appearance|SetBrushfromTextureDynamic",
+    "Appearance|SetBrushfromTexture"
+  ],
+  "SetShowMouseCursor": [
+    "Class|PlayerController|SetShowMouseCursor"
+  ],
+  "NoteTitle": [
+    "Class|BPInteractableNote|GetNoteTitle",
+    "Class|BPInteractableNote|SetNoteTitle"
+  ],
+  "PlayerCanRead": [
+    "Class|BPInteractableNote|GetPlayerCanRead",
+    "Class|BPInteractableNote|SetPlayerCanRead"
+  ],
+  "Input|SetInputModeUIOnly": "<Struct 'NodeInfo' (0x000001D73FFEB940) {type_id: \"Input|SetInputModeUIOnly\", node: \"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\", position: {x: 0, y: 0}, input_pins: ((pin_id=(node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"Exec\",name=\"execute\"),(pin_id=(index_id=1,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"Player Controller Object Reference\",name=\"PlayerController\"),(pin_id=(index_id=2,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"Widget Object Reference\",name=\"InWidgetToFocus\"),(value=\"DoNotLock\",pin_id=(index_id=3,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"EMouseLockMode Enum\",name=\"InMouseLockMode\"),(value=\"false\",pin_id=(index_id=4,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"Boolean\",name=\"bFlushInput\")), output_pins: ((pin_id=(direction=EGPD_Output,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_0'\"),type_id=\"Exec\",name=\"then\"))}>",
+  "Input|SetInputModeGameOnly": "<Struct 'NodeInfo' (0x000001D73FFEE5C0) {type_id: \"Input|SetInputMode_GameOnly\", node: \"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_1'\", position: {x: 0, y: 0}, input_pins: ((pin_id=(node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_1'\"),type_id=\"Exec\",name=\"execute\"),(pin_id=(index_id=1,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_1'\"),type_id=\"Player Controller Object Reference\",name=\"PlayerController\"),(value=\"false\",pin_id=(index_id=2,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_1'\"),type_id=\"Boolean\",name=\"bFlushInput\")), output_pins: ((pin_id=(direction=EGPD_Output,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_1'\"),type_id=\"Exec\",name=\"then\"))}>",
+  "Input|Key|Equal(Key)": "<Struct 'NodeInfo' (0x000001D73FFE04C0) {type_id: \"\", node: None, position: {x: 0, y: 0}, input_pins: , output_pins: }>",
+  "Widget|SetKeyboardFocus": "<Struct 'NodeInfo' (0x000001D73FFEB540) {type_id: \"Widget|SetKeyboardFocus\", node: \"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_2'\", position: {x: 0, y: 0}, input_pins: ((pin_id=(node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_2'\"),type_id=\"Exec\",name=\"execute\"),(pin_id=(index_id=1,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_2'\"),type_id=\"Widget Object Reference\",name=\"self\")), output_pins: ((pin_id=(direction=EGPD_Output,node=\"/Script/BlueprintGraph.K2Node_CallFunction'/Game/UI/WBP_NoteReader.WBP_NoteReader:CloseReader.K2Node_CallFunction_2'\"),type_id=\"Exec\",name=\"then\"))}>"
+}

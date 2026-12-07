@@ -1,0 +1,141 @@
+{
+  "tests": [
+    {
+      "name": "Wall blocks forward but side fallback succeeds",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Wall fallback sits two cm above support",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Wall fallback remains on player side",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Furniture provides stable reachable top or fallback",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Furniture placement sits two cm above support",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "All candidates blocked leaves inventory untouched",
+      "passed": true,
+      "actual": [
+        false,
+        0,
+        1
+      ],
+      "expected": [
+        false,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Elevated platform drop succeeds",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Elevated platform sits two cm above support",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Return to lower floor drop succeeds",
+      "passed": true,
+      "actual": [
+        true,
+        1
+      ],
+      "expected": [
+        true,
+        1
+      ]
+    },
+    {
+      "name": "Lower floor sits two cm above support",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Dropped pickup persists after delay",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "Delayed pickup remains collectible",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    }
+  ],
+  "Wall fallback": {
+    "root": "<Struct 'Vector' (0x000001EB6397B9E0) {x: 1188.841675, y: 1784.013317, z: 21.500100}>",
+    "meshMin": "<Struct 'Vector' (0x000001EB6397B990) {x: -47.918003, y: 91.253601, z: -241.216232}>",
+    "meshMax": "<Struct 'Vector' (0x000001EB6397B440) {x: 47.918003, y: 187.089600, z: 258.881989}>",
+    "meshScale": "<Struct 'Vector' (0x000001EAD74F29B0) {x: 0.035993, y: 0.035993, z: 0.035993}>"
+  },
+  "Furniture placement": {
+    "root": "<Struct 'Vector' (0x000001EB6397B9E0) {x: 1188.841675, y: 1784.013317, z: 21.500100}>",
+    "meshMin": "<Struct 'Vector' (0x000001EB6397B990) {x: -47.918003, y: 91.253601, z: -241.216232}>",
+    "meshMax": "<Struct 'Vector' (0x000001EB6397B440) {x: 47.918003, y: 187.089600, z: 258.881989}>",
+    "meshScale": "<Struct 'Vector' (0x000001EAD74FF1B0) {x: 0.035993, y: 0.035993, z: 0.035993}>"
+  },
+  "Elevated platform": {
+    "root": "<Struct 'Vector' (0x000001EB6397B9E0) {x: 1048.841675, y: 1924.013317, z: 423.500207}>",
+    "meshMin": "<Struct 'Vector' (0x000001EB6397B990) {x: -47.918003, y: 91.253601, z: -241.216232}>",
+    "meshMax": "<Struct 'Vector' (0x000001EB6397B440) {x: 47.918003, y: 187.089600, z: 258.881989}>",
+    "meshScale": "<Struct 'Vector' (0x000001EA392A97B0) {x: 0.035993, y: 0.035993, z: 0.035993}>"
+  },
+  "Lower floor": {
+    "root": "<Struct 'Vector' (0x000001EB6397B9E0) {x: 1048.841675, y: 1924.013317, z: 21.500100}>",
+    "meshMin": "<Struct 'Vector' (0x000001EB6397B440) {x: -47.918003, y: 91.253601, z: -241.216232}>",
+    "meshMax": "<Struct 'Vector' (0x000001EB6397B990) {x: 47.918003, y: 187.089600, z: 258.881989}>",
+    "meshScale": "<Struct 'Vector' (0x000001EA392A47B0) {x: 0.035993, y: 0.035993, z: 0.035993}>"
+  },
+  "persistence": {
+    "paths": [
+      "/Game/Maps/UEDPIE_0_LVL_Facility.LVL_Facility:PersistentLevel.BP_Battery_C_23"
+    ],
+    "started": 451491.312
+  },
+  "pending": [],
+  "passed": 12,
+  "total": 12
+}

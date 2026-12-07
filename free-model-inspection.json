@@ -1,0 +1,3003 @@
+[
+  {
+    "id": "utility_box_01",
+    "objects": [
+      {
+        "name": "utility_box_01_box_low",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5200002193450928,
+          0.43199998140335083,
+          1.1203334331512451
+        ],
+        "hide_render": false,
+        "vertices": 2655,
+        "materials": [
+          "utility_box_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "utility_box_01_diff.png",
+        "path": "//textures\\utility_box_01_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "utility_box_01_metal.png",
+        "path": "//textures\\utility_box_01_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "utility_box_01_nor_gl.png",
+        "path": "//textures\\utility_box_01_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "utility_box_01_rough.png",
+        "path": "//textures\\utility_box_01_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "old_military_crate",
+    "objects": [
+      {
+        "name": "old_military_crate_a",
+        "type": "MESH",
+        "location": [
+          -0.5,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.8046999573707581,
+          0.4480036497116089,
+          0.25794047117233276
+        ],
+        "hide_render": false,
+        "vertices": 2501,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_b",
+        "type": "MESH",
+        "location": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.8046999573707581,
+          0.4480036497116089,
+          0.25794047117233276
+        ],
+        "hide_render": false,
+        "vertices": 2501,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_cloth_a",
+        "type": "MESH",
+        "location": [
+          -0.5,
+          0.0,
+          0.02412991225719452
+        ],
+        "dimensions": [
+          0.7171860933303833,
+          0.49675121903419495,
+          0.2120072841644287
+        ],
+        "hide_render": false,
+        "vertices": 941,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_cloth_b",
+        "type": "MESH",
+        "location": [
+          0.5,
+          0.0,
+          0.02412991225719452
+        ],
+        "dimensions": [
+          0.7171860933303833,
+          0.49675121903419495,
+          0.2120072841644287
+        ],
+        "hide_render": false,
+        "vertices": 941,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_latch_a",
+        "type": "MESH",
+        "location": [
+          -0.5,
+          -0.22715239226818085,
+          0.2271214872598648
+        ],
+        "dimensions": [
+          0.4155272841453552,
+          0.019502894952893257,
+          0.11046186089515686
+        ],
+        "hide_render": false,
+        "vertices": 600,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_latch_b",
+        "type": "MESH",
+        "location": [
+          0.5,
+          -0.22715239226818085,
+          0.2271214872598648
+        ],
+        "dimensions": [
+          0.4155272841453552,
+          0.019502894952893257,
+          0.11046186089515686
+        ],
+        "hide_render": false,
+        "vertices": 600,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_lid_a",
+        "type": "MESH",
+        "location": [
+          -0.35402026772499084,
+          0.22201603651046753,
+          0.2509384751319885
+        ],
+        "dimensions": [
+          0.7699995040893555,
+          0.46223822236061096,
+          0.056967511773109436
+        ],
+        "hide_render": false,
+        "vertices": 1171,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_lid_b",
+        "type": "MESH",
+        "location": [
+          0.6459797620773315,
+          0.22201603651046753,
+          0.2509384751319885
+        ],
+        "dimensions": [
+          0.7699995040893555,
+          0.4622381925582886,
+          0.05696750804781914
+        ],
+        "hide_render": false,
+        "vertices": 1171,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_loop_a",
+        "type": "MESH",
+        "location": [
+          -0.5,
+          -0.22309820353984833,
+          0.20923833549022675
+        ],
+        "dimensions": [
+          0.4360879063606262,
+          0.006025535054504871,
+          0.06270124018192291
+        ],
+        "hide_render": false,
+        "vertices": 330,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "old_military_crate_loop_b",
+        "type": "MESH",
+        "location": [
+          0.5,
+          -0.22309820353984833,
+          0.20923833549022675
+        ],
+        "dimensions": [
+          0.4360879063606262,
+          0.006025535054504871,
+          0.06270124018192291
+        ],
+        "hide_render": false,
+        "vertices": 330,
+        "materials": [
+          "military_crate_m_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "old_military_crate_diff.png",
+        "path": "//textures\\old_military_crate_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "old_military_crate_metal.png",
+        "path": "//textures\\old_military_crate_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "old_military_crate_nor_gl.png",
+        "path": "//textures\\old_military_crate_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "old_military_crate_rough.png",
+        "path": "//textures\\old_military_crate_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "medical_box",
+    "objects": [
+      {
+        "name": "medical_box",
+        "type": "MESH",
+        "location": [
+          -7.450580596923828e-09,
+          7.450580596923828e-09,
+          0.0
+        ],
+        "dimensions": [
+          0.5167397856712341,
+          0.34413132071495056,
+          0.07818616926670074
+        ],
+        "hide_render": false,
+        "vertices": 692,
+        "materials": [
+          "medical_box"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "medical_box_handle",
+        "type": "MESH",
+        "location": [
+          -2.4835269396561444e-09,
+          -0.1691111922264099,
+          0.04422575235366821
+        ],
+        "dimensions": [
+          0.16254398226737976,
+          0.004458487965166569,
+          0.041479893028736115
+        ],
+        "hide_render": false,
+        "vertices": 108,
+        "materials": [
+          "medical_box"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "medical_box_latch",
+        "type": "MESH",
+        "location": [
+          -7.450580596923828e-09,
+          -0.16993090510368347,
+          0.05740829184651375
+        ],
+        "dimensions": [
+          0.34492337703704834,
+          0.007268617395311594,
+          0.044798046350479126
+        ],
+        "hide_render": false,
+        "vertices": 416,
+        "materials": [
+          "medical_box"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "medical_box_latch_rings",
+        "type": "MESH",
+        "location": [
+          -1.4901161193847656e-08,
+          -0.17115692794322968,
+          0.03510414808988571
+        ],
+        "dimensions": [
+          0.35225430130958557,
+          0.004695730749517679,
+          0.0331418439745903
+        ],
+        "hide_render": false,
+        "vertices": 216,
+        "materials": [
+          "medical_box"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "medical_box_lid",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.16924864053726196,
+          0.06554923951625824
+        ],
+        "dimensions": [
+          0.5254814624786377,
+          0.34708738327026367,
+          0.03328636288642883
+        ],
+        "hide_render": false,
+        "vertices": 496,
+        "materials": [
+          "medical_box"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "medical_box_diff.png",
+        "path": "//textures\\medical_box_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "medical_box_metal.png",
+        "path": "//textures\\medical_box_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "medical_box_nor_gl.png",
+        "path": "//textures\\medical_box_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "medical_box_rough.png",
+        "path": "//textures\\medical_box_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "metal_office_desk",
+    "objects": [
+      {
+        "name": "metal_office_desk",
+        "type": "MESH",
+        "location": [
+          -6.258487701416016e-07,
+          0.0,
+          1.4901161193847656e-08
+        ],
+        "dimensions": [
+          2.000000476837158,
+          0.9170824885368347,
+          0.7875000238418579
+        ],
+        "hide_render": false,
+        "vertices": 2215,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_01",
+        "type": "MESH",
+        "location": [
+          -6.556510925292969e-07,
+          -2.605401771470185e-15,
+          0.0
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786853909492493,
+          0.16192787885665894
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_02",
+        "type": "MESH",
+        "location": [
+          -6.556510925292969e-07,
+          -2.605401771470185e-15,
+          2.9802322387695312e-08
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786852717399597,
+          0.1619279384613037
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_03",
+        "type": "MESH",
+        "location": [
+          -5.960464477539062e-07,
+          2.605401771470185e-15,
+          2.9802322387695312e-08
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786852121353149,
+          0.1619279384613037
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_04",
+        "type": "MESH",
+        "location": [
+          -5.960464477539062e-07,
+          2.605401771470185e-15,
+          0.0
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786853909492493,
+          0.1619279384613037
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_05",
+        "type": "MESH",
+        "location": [
+          -5.960464477539062e-07,
+          2.605401771470185e-15,
+          0.0
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786852717399597,
+          0.16192790865898132
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_drawer_06",
+        "type": "MESH",
+        "location": [
+          -5.960464477539062e-07,
+          2.605401771470185e-15,
+          2.9802322387695312e-08
+        ],
+        "dimensions": [
+          0.41133296489715576,
+          0.7786852121353149,
+          0.1619279384613037
+        ],
+        "hide_render": false,
+        "vertices": 188,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_tray_01",
+        "type": "MESH",
+        "location": [
+          -6.556510925292969e-07,
+          -2.605401771470185e-15,
+          0.0
+        ],
+        "dimensions": [
+          0.41345351934432983,
+          0.5519028902053833,
+          0.02276068925857544
+        ],
+        "hide_render": false,
+        "vertices": 128,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "metal_office_desk_tray_02",
+        "type": "MESH",
+        "location": [
+          -6.556510925292969e-07,
+          -2.605401771470185e-15,
+          0.0
+        ],
+        "dimensions": [
+          0.4134534001350403,
+          0.5519029498100281,
+          0.02276068925857544
+        ],
+        "hide_render": false,
+        "vertices": 128,
+        "materials": [
+          "metal_office_desk"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "metal_office_desk_diff.png",
+        "path": "//textures\\metal_office_desk_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "metal_office_desk_metal.png",
+        "path": "//textures\\metal_office_desk_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_office_desk_nor_gl.png",
+        "path": "//textures\\metal_office_desk_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_office_desk_rough.png",
+        "path": "//textures\\metal_office_desk_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "SchoolChair_01",
+    "objects": [
+      {
+        "name": "SchoolChair_01",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5658532977104187,
+          0.6752548813819885,
+          1.006035566329956
+        ],
+        "hide_render": false,
+        "vertices": 2538,
+        "materials": [
+          "SchoolChair_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "SchoolChair_01_diff.png",
+        "path": "//textures\\SchoolChair_01_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "SchoolChair_01_metallic.png",
+        "path": "//textures\\SchoolChair_01_metallic_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "SchoolChair_01_nor_gl.png",
+        "path": "//textures\\SchoolChair_01_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "SchoolChair_01_roughness.png",
+        "path": "//textures\\SchoolChair_01_roughness_1k.jpg",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "steel_frame_shelves_01",
+    "objects": [
+      {
+        "name": "steel_frame_shelves_01",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.0974148511886597,
+          0.5021176338195801,
+          2.140501022338867
+        ],
+        "hide_render": false,
+        "vertices": 2360,
+        "materials": [
+          "steel_frame_shelves_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "steel_frame_shelves_01_diff.png",
+        "path": "//textures\\steel_frame_shelves_01_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "steel_frame_shelves_01_metal.png",
+        "path": "//textures\\steel_frame_shelves_01_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "steel_frame_shelves_01_nor_gl.png",
+        "path": "//textures\\steel_frame_shelves_01_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "steel_frame_shelves_01_rough.png",
+        "path": "//textures\\steel_frame_shelves_01_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "metal_tool_chest",
+    "objects": [
+      {
+        "name": "metal_tool_chest",
+        "type": "MESH",
+        "location": [
+          -1.6763806343078613e-08,
+          -0.02674218639731407,
+          0.19080910086631775
+        ],
+        "dimensions": [
+          0.685388445854187,
+          0.3156551420688629,
+          0.3479160964488983
+        ],
+        "hide_render": false,
+        "vertices": 3038,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_root",
+          "def_lid_1.L",
+          "def_lid_1_middle",
+          "def_lid_1.R",
+          "def_lid_2",
+          "def_lid_3",
+          "def_lid_4"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_handle_left",
+        "type": "MESH",
+        "location": [
+          -0.33638787269592285,
+          -0.026742160320281982,
+          0.21811121702194214
+        ],
+        "dimensions": [
+          0.008763164281845093,
+          0.1307593435049057,
+          0.06640240550041199
+        ],
+        "hide_render": false,
+        "vertices": 296,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_handle.L"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_handle_right",
+        "type": "MESH",
+        "location": [
+          0.33638787269592285,
+          -0.02674219012260437,
+          0.21811112761497498
+        ],
+        "dimensions": [
+          0.00876307487487793,
+          0.1307593435049057,
+          0.06640240550041199
+        ],
+        "hide_render": false,
+        "vertices": 296,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_handle.R"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_hinge_chest",
+        "type": "MESH",
+        "location": [
+          -1.4901161193847656e-08,
+          -0.009747087955474854,
+          0.32267966866493225
+        ],
+        "dimensions": [
+          0.6646988987922668,
+          0.09024152904748917,
+          0.09737807512283325
+        ],
+        "hide_render": false,
+        "vertices": 621,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_hinge_chest"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_hinge_lid",
+        "type": "MESH",
+        "location": [
+          1.4901161193847656e-08,
+          0.14437337219715118,
+          0.47680288553237915
+        ],
+        "dimensions": [
+          0.6642459630966187,
+          0.10803123563528061,
+          0.10803616046905518
+        ],
+        "hide_render": false,
+        "vertices": 804,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_hinge_lid"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_lid",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.12888431549072266,
+          0.3450417220592499
+        ],
+        "dimensions": [
+          0.6602831482887268,
+          0.07783325016498566,
+          0.312676340341568
+        ],
+        "hide_render": false,
+        "vertices": 1270,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_lid"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      {
+        "name": "metal_tool_chest_lock",
+        "type": "MESH",
+        "location": [
+          -2.9802322387695312e-08,
+          -0.1832839399576187,
+          0.3034884035587311
+        ],
+        "dimensions": [
+          0.05524470657110214,
+          0.05520431697368622,
+          0.02719736099243164
+        ],
+        "hide_render": false,
+        "vertices": 562,
+        "materials": [
+          "metal_tool_chest"
+        ],
+        "vertex_groups": [
+          "def_root",
+          "def_lock",
+          "key"
+        ],
+        "modifiers": [
+          "ARMATURE",
+          "MASK"
+        ]
+      },
+      {
+        "name": "rig_metal_tool_chest",
+        "type": "ARMATURE",
+        "location": [
+          0.02674200013279915,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.0228404998779297,
+          0.6186472177505493,
+          0.7319783568382263
+        ],
+        "hide_render": false,
+        "bones": [
+          "def_root",
+          "def_lid",
+          "def_hinge_chest",
+          "def_lock",
+          "def_handle.R",
+          "def_handle.L",
+          "def_lid_1_middle",
+          "def_lid_2",
+          "def_lid_3",
+          "def_lid_4",
+          "def_lid_1.L",
+          "def_lid_1.R",
+          "tgt_lid_1_middle",
+          "tgt_lid_2",
+          "tgt_lid_3",
+          "tgt_lid_4",
+          "tgt_lid_1.L",
+          "tgt_lid_1.R",
+          "ctrl_lid_1_middle",
+          "ctrl_lid_2",
+          "ctrl_lid_3",
+          "ctrl_lid_4",
+          "ctrl_lid_1.L",
+          "ctrl_lid_1.R",
+          "def_hinge_lid",
+          "tgt_root",
+          "tgt_lid",
+          "tech_hinge_lid_pivot",
+          "tgt_hinge_chest",
+          "tgt_hinge_lid",
+          "tgt_lock",
+          "tgt_handle.R",
+          "tgt_handle.L",
+          "ctrl_lid",
+          "ctrl_handle.R",
+          "ctrl_handle.L",
+          "ctrl_root",
+          "ctrl_lock",
+          "ctrl_key_or_not",
+          "ctrl_key_or_not_arrow"
+        ]
+      },
+      {
+        "name": "wdg_arrow_double_bended",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.13720262050628662,
+          0.7284778356552124,
+          0.2214358150959015
+        ],
+        "hide_render": false,
+        "vertices": 112,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_arrow_simple",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.3332858681678772,
+          0.44823092222213745,
+          2.9802322387695312e-08
+        ],
+        "hide_render": false,
+        "vertices": 36,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_dble_arrow_circular-quarter",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          6.634925853177265e-08,
+          0.5687524080276489,
+          0.5668425559997559
+        ],
+        "hide_render": false,
+        "vertices": 112,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_key-no_key",
+        "type": "MESH",
+        "location": [
+          -0.0026472806930541992,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.8196221590042114,
+          0.123972587287426,
+          0.0
+        ],
+        "hide_render": false,
+        "vertices": 1212,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_root",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.0027847290039062,
+          0.7364847660064697,
+          2.9802322387695312e-08
+        ],
+        "hide_render": false,
+        "vertices": 200,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "metal_tool_chest_diff.png",
+        "path": "//textures\\metal_tool_chest_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "metal_tool_chest_metal.png",
+        "path": "//textures\\metal_tool_chest_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_tool_chest_nor_gl.png",
+        "path": "//textures\\metal_tool_chest_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_tool_chest_rough.png",
+        "path": "//textures\\metal_tool_chest_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "metal_toolbox",
+    "objects": [
+      {
+        "name": "metal_toolbox",
+        "type": "MESH",
+        "location": [
+          -0.0001489296555519104,
+          2.3283064365386963e-10,
+          0.0006703957915306091
+        ],
+        "dimensions": [
+          0.40000012516975403,
+          0.2194594442844391,
+          0.12210717797279358
+        ],
+        "hide_render": false,
+        "vertices": 2297,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      },
+      {
+        "name": "metal_toolbox_handle",
+        "type": "MESH",
+        "location": [
+          -9.801238775253296e-06,
+          7.788167567923665e-05,
+          0.2052585780620575
+        ],
+        "dimensions": [
+          0.17653363943099976,
+          0.05145348235964775,
+          0.029142780229449272
+        ],
+        "hide_render": false,
+        "vertices": 1964,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      },
+      {
+        "name": "metal_toolbox_handle_latch_l",
+        "type": "MESH",
+        "location": [
+          -0.11793386936187744,
+          -0.10683942586183548,
+          0.12766970694065094
+        ],
+        "dimensions": [
+          0.023703020066022873,
+          0.009910495951771736,
+          0.04590486362576485
+        ],
+        "hide_render": false,
+        "vertices": 98,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      },
+      {
+        "name": "metal_toolbox_handle_latch_r",
+        "type": "MESH",
+        "location": [
+          0.11793385446071625,
+          -0.10718004405498505,
+          0.12766970694065094
+        ],
+        "dimensions": [
+          0.023894645273685455,
+          0.009910480119287968,
+          0.04622972756624222
+        ],
+        "hide_render": false,
+        "vertices": 98,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      },
+      {
+        "name": "metal_toolbox_lid",
+        "type": "MESH",
+        "location": [
+          -9.275972843170166e-06,
+          0.10313405096530914,
+          0.1195942610502243
+        ],
+        "dimensions": [
+          0.400000661611557,
+          0.21670381724834442,
+          0.0912514477968216
+        ],
+        "hide_render": false,
+        "vertices": 3467,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      },
+      {
+        "name": "metal_toolbox_tray",
+        "type": "MESH",
+        "location": [
+          1.3148084843095376e-09,
+          -3.4102840551497593e-09,
+          0.15213841199874878
+        ],
+        "dimensions": [
+          0.3863373398780823,
+          0.18665003776550293,
+          0.08689296245574951
+        ],
+        "hide_render": false,
+        "vertices": 68,
+        "materials": [
+          "metal_toolbox"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "NODES"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "metal_toolbox_diff.png",
+        "path": "//textures\\metal_toolbox_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "metal_toolbox_metal.png",
+        "path": "//textures\\metal_toolbox_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_toolbox_nor_gl.png",
+        "path": "//textures\\metal_toolbox_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "metal_toolbox_rough.png",
+        "path": "//textures\\metal_toolbox_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "Barrel_01",
+    "objects": [
+      {
+        "name": "Barrel_01",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5630351305007935,
+          0.563035249710083,
+          0.8799999952316284
+        ],
+        "hide_render": false,
+        "vertices": 1363,
+        "materials": [
+          "Barrel_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "Barrel_01_explosive_diff.png",
+        "path": "//textures\\Barrel_01_explosive_diff_1k.png",
+        "packed": false
+      },
+      {
+        "name": "Barrel_01_explosive_metallic.png",
+        "path": "//textures\\Barrel_01_explosive_metallic_1k.png",
+        "packed": false
+      },
+      {
+        "name": "Barrel_01_explosive_nor_gl.png",
+        "path": "//textures\\Barrel_01_explosive_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "Barrel_01_explosive_roughness.png",
+        "path": "//textures\\Barrel_01_explosive_roughness_1k.png",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "Barrel_02",
+    "objects": [
+      {
+        "name": "Barrel_02",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.48817557096481323,
+          0.4846164584159851,
+          0.8799999952316284
+        ],
+        "hide_render": false,
+        "vertices": 1346,
+        "materials": [
+          "Barrel_02"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "Barrel_02_diff.png",
+        "path": "//textures\\Barrel_02_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "Barrel_02_metallic.png",
+        "path": "//textures\\Barrel_02_metallic_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "Barrel_02_nor_gl.png",
+        "path": "//textures\\Barrel_02_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "Barrel_02_roughness.png",
+        "path": "//textures\\Barrel_02_roughness_1k.jpg",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "propane_tank",
+    "objects": [
+      {
+        "name": "propane_tank",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.3373616933822632,
+          0.3373616933822632,
+          0.5537950396537781
+        ],
+        "hide_render": false,
+        "vertices": 2655,
+        "materials": [
+          "propane_tank"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "propane_tank_diff.png",
+        "path": "//textures\\propane_tank_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "propane_tank_metal.png",
+        "path": "//textures\\propane_tank_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "propane_tank_nor_gl.png",
+        "path": "//textures\\propane_tank_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "propane_tank_rough.png",
+        "path": "//textures\\propane_tank_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "power_box_01",
+    "objects": [
+      {
+        "name": "power_box_01_box",
+        "type": "MESH",
+        "location": [
+          0.0,
+          -0.04748108983039856,
+          0.0
+        ],
+        "dimensions": [
+          0.345506489276886,
+          0.09450642764568329,
+          0.503142774105072
+        ],
+        "hide_render": false,
+        "vertices": 10238,
+        "materials": [
+          "power_box_01"
+        ],
+        "vertex_groups": [
+          "def_line1_a",
+          "def_line1_b",
+          "def_line1_c",
+          "def_line1_d",
+          "def_line1_e",
+          "def_line1_f",
+          "def_line1_g",
+          "def_line1_h",
+          "def_line2_a",
+          "def_line2_b",
+          "def_line2_c",
+          "def_line2_d",
+          "def_line2_e",
+          "def_line2_f",
+          "def_line2_g",
+          "def_line2_h",
+          "def_line3_a",
+          "def_line3_b",
+          "def_push_test",
+          "def_root"
+        ],
+        "modifiers": [
+          "ARMATURE",
+          "WEIGHTED_NORMAL",
+          "NODES",
+          "TRIANGULATE"
+        ]
+      },
+      {
+        "name": "power_box_01_door",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.04224781692028046,
+          0.3309084177017212,
+          0.4870627820491791
+        ],
+        "hide_render": false,
+        "vertices": 714,
+        "materials": [
+          "power_box_01"
+        ],
+        "vertex_groups": [
+          "def_door"
+        ],
+        "modifiers": [
+          "ARMATURE",
+          "WEIGHTED_NORMAL",
+          "NODES",
+          "TRIANGULATE"
+        ]
+      },
+      {
+        "name": "rig_power_box_01",
+        "type": "ARMATURE",
+        "location": [
+          0.0,
+          0.04748108983039856,
+          0.0
+        ],
+        "dimensions": [
+          0.6653815507888794,
+          0.47397714853286743,
+          0.8221480250358582
+        ],
+        "hide_render": false,
+        "bones": [
+          "def_root",
+          "def_door",
+          "def_line1_a",
+          "def_line1_b",
+          "def_line1_c",
+          "def_line1_d",
+          "def_line1_e",
+          "def_line1_f",
+          "def_line1_g",
+          "def_line1_h",
+          "def_line2_a",
+          "def_line2_b",
+          "def_line2_c",
+          "def_line2_d",
+          "def_line2_e",
+          "def_line2_f",
+          "def_line2_g",
+          "def_line2_h",
+          "def_line3_a",
+          "def_line3_b",
+          "def_push_test",
+          "tgt_root",
+          "tgt_door",
+          "tgt_line1_a",
+          "tgt_line1_b",
+          "tgt_line1_c",
+          "tgt_line1_d",
+          "tgt_line1_e",
+          "tgt_line1_f",
+          "tgt_line1_g",
+          "tgt_line1_h",
+          "tgt_line2_a",
+          "tgt_line2_b",
+          "tgt_line2_c",
+          "tgt_line2_d",
+          "tgt_line2_e",
+          "tgt_line2_f",
+          "tgt_line2_g",
+          "tgt_line2_h",
+          "tgt_line3_a",
+          "tgt_line3_b",
+          "tgt_push_test",
+          "ctrl_root",
+          "ctrl_door",
+          "ctrl_line1_a",
+          "ctrl_line1_b",
+          "ctrl_line1_c",
+          "ctrl_line1_d",
+          "ctrl_line1_e",
+          "ctrl_line1_f",
+          "ctrl_line1_g",
+          "ctrl_line1_h",
+          "ctrl_line2_a",
+          "ctrl_line2_b",
+          "ctrl_line2_c",
+          "ctrl_line2_d",
+          "ctrl_line2_e",
+          "ctrl_line2_f",
+          "ctrl_line2_g",
+          "ctrl_line2_h",
+          "ctrl_line3_a",
+          "ctrl_line3_b",
+          "ctrl_push_test"
+        ]
+      },
+      {
+        "name": "wdg_arrow_double",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.011670864187180996,
+          0.03139191493391991,
+          1.5680838849618794e-09
+        ],
+        "hide_render": false,
+        "vertices": 112,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_arrow_double_bended",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.01142946071922779,
+          0.01066660601645708,
+          0.03509092330932617
+        ],
+        "hide_render": false,
+        "vertices": 112,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      },
+      {
+        "name": "wdg_root_square",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.6653815507888794,
+          5.5402637144652545e-08,
+          0.8221480250358582
+        ],
+        "hide_render": false,
+        "vertices": 312,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "power_box_01_diff.png",
+        "path": "//textures\\power_box_01_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "power_box_01_metal.png",
+        "path": "//textures\\power_box_01_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "power_box_01_nor_gl.png",
+        "path": "//textures\\power_box_01_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "power_box_01_rough.png",
+        "path": "//textures\\power_box_01_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "industrial_wall_lamp",
+    "objects": [
+      {
+        "name": "industrial_wall_lamp",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.2734608054161072,
+          0.1403784453868866,
+          0.42990660667419434
+        ],
+        "hide_render": false,
+        "vertices": 2241,
+        "materials": [
+          "industrial_wall_lamp",
+          "industrial_wall_lamp_glass"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "industrial_wall_lamp_diff.png",
+        "path": "//textures\\industrial_wall_lamp_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_emissive.png",
+        "path": "//textures\\industrial_wall_lamp_emissive_1k.png",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_glass_alpha.png",
+        "path": "//textures\\industrial_wall_lamp_glass_alpha_1k.png",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_glass_diff.png",
+        "path": "//textures\\industrial_wall_lamp_glass_diff_1k.png",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_glass_nor_gl.png",
+        "path": "//textures\\industrial_wall_lamp_glass_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_glass_rough.png",
+        "path": "//textures\\industrial_wall_lamp_glass_rough_1k.png",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_nor_gl.png",
+        "path": "//textures\\industrial_wall_lamp_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "industrial_wall_lamp_rough.png",
+        "path": "//textures\\industrial_wall_lamp_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "objects": [
+      {
+        "name": "hanging_industrial_lamp",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.5496065020561218,
+          0.549606442451477,
+          1.355350136756897
+        ],
+        "hide_render": false,
+        "vertices": 4799,
+        "materials": [
+          "hanging_industrial_lamp",
+          "hanging_industrial_lamp_glass"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "hanging_industrial_lamp_diff.png",
+        "path": "//textures\\hanging_industrial_lamp_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "hanging_industrial_lamp_emissive.png",
+        "path": "//textures\\hanging_industrial_lamp_emissive_1k.png",
+        "packed": false
+      },
+      {
+        "name": "hanging_industrial_lamp_glass_nor_gl.png",
+        "path": "//textures\\hanging_industrial_lamp_glass_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "hanging_industrial_lamp_metal.png",
+        "path": "//textures\\hanging_industrial_lamp_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "hanging_industrial_lamp_nor_gl.png",
+        "path": "//textures\\hanging_industrial_lamp_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "hanging_industrial_lamp_rough.png",
+        "path": "//textures\\hanging_industrial_lamp_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "portable_generator",
+    "objects": [
+      {
+        "name": "portable_generator",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.8183407783508301,
+          0.5640000104904175,
+          0.5769232511520386
+        ],
+        "hide_render": false,
+        "vertices": 14812,
+        "materials": [
+          "portable_generator",
+          "portable_generator_glass"
+        ],
+        "vertex_groups": [
+          "Group"
+        ],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "portable_generator_dial",
+        "type": "MESH",
+        "location": [
+          0.09225182980298996,
+          -0.2403021901845932,
+          0.41630613803863525
+        ],
+        "dimensions": [
+          0.01053476333618164,
+          0.005288803018629551,
+          0.03042544238269329
+        ],
+        "hide_render": false,
+        "vertices": 29,
+        "materials": [
+          "portable_generator"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "portable_generator_switch",
+        "type": "MESH",
+        "location": [
+          -0.260182648897171,
+          -0.23846513032913208,
+          0.4379270672798157
+        ],
+        "dimensions": [
+          0.026594623923301697,
+          0.03822929412126541,
+          0.01995997130870819
+        ],
+        "hide_render": false,
+        "vertices": 22,
+        "materials": [
+          "portable_generator"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "portable_generator_toggle",
+        "type": "MESH",
+        "location": [
+          0.01236033532768488,
+          -0.23424559831619263,
+          0.4290839433670044
+        ],
+        "dimensions": [
+          0.008135609328746796,
+          0.014230307191610336,
+          0.007980878464877605
+        ],
+        "hide_render": false,
+        "vertices": 28,
+        "materials": [
+          "portable_generator"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "portable_generator_alpha.png",
+        "path": "//textures\\portable_generator_alpha_1k.png",
+        "packed": false
+      },
+      {
+        "name": "portable_generator_diff.png",
+        "path": "//textures\\portable_generator_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "portable_generator_metal.png",
+        "path": "//textures\\portable_generator_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "portable_generator_nor_gl.png",
+        "path": "//textures\\portable_generator_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "portable_generator_rough.png",
+        "path": "//textures\\portable_generator_rough_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "portable_generator_spec.png",
+        "path": "//textures\\portable_generator_spec_1k.png",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "adjustable_wrench",
+    "objects": [
+      {
+        "name": "adjustable_wrench",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.06834418326616287,
+          0.030590344220399857,
+          0.23508939146995544
+        ],
+        "hide_render": false,
+        "vertices": 1792,
+        "materials": [
+          "adjustable_wrench"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE"
+        ]
+      },
+      {
+        "name": "adjustable_wrench_jaw",
+        "type": "MESH",
+        "location": [
+          0.0,
+          9.094947017729282e-13,
+          0.0
+        ],
+        "dimensions": [
+          0.05271930247545242,
+          0.016944950446486473,
+          0.11723768711090088
+        ],
+        "hide_render": false,
+        "vertices": 947,
+        "materials": [
+          "adjustable_wrench"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "adjustable_wrench_nut",
+        "type": "MESH",
+        "location": [
+          0.0,
+          9.094947017729282e-13,
+          0.0
+        ],
+        "dimensions": [
+          0.029359862208366394,
+          0.029359862208366394,
+          0.016316458582878113
+        ],
+        "hide_render": false,
+        "vertices": 130,
+        "materials": [
+          "adjustable_wrench"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "TRIANGULATE"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "adjustable_wrench_diff.png",
+        "path": "//textures\\adjustable_wrench_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "adjustable_wrench_metal.png",
+        "path": "//textures\\adjustable_wrench_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "adjustable_wrench_nor_gl.png",
+        "path": "//textures\\adjustable_wrench_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "adjustable_wrench_rough.png",
+        "path": "//textures\\adjustable_wrench_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "pipe_wrench",
+    "objects": [
+      {
+        "name": "pipe_wrench",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.08397936820983887,
+          0.03434488922357559,
+          0.40466517210006714
+        ],
+        "hide_render": false,
+        "vertices": 5392,
+        "materials": [
+          "pipe_wrench"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "pipe_wrench_diff.png",
+        "path": "//textures\\pipe_wrench_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "pipe_wrench_metal.png",
+        "path": "//textures\\pipe_wrench_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "pipe_wrench_nor_gl.png",
+        "path": "//textures\\pipe_wrench_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "pipe_wrench_rough.png",
+        "path": "//textures\\pipe_wrench_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "objects": [
+      {
+        "name": "book_encyclopedia_set_01_book01",
+        "type": "MESH",
+        "location": [
+          0.0,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.03868886083364487,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1744,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book02",
+        "type": "MESH",
+        "location": [
+          0.03461821377277374,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.028430722653865814,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book03",
+        "type": "MESH",
+        "location": [
+          0.06154705584049225,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.022797126322984695,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book04",
+        "type": "MESH",
+        "location": [
+          0.08769135177135468,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.024622008204460144,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book05",
+        "type": "MESH",
+        "location": [
+          0.11028188467025757,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.019152477383613586,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book06",
+        "type": "MESH",
+        "location": [
+          0.13115936517715454,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.018395526334643364,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book07",
+        "type": "MESH",
+        "location": [
+          0.15419802069664001,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.02403770014643669,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book08",
+        "type": "MESH",
+        "location": [
+          0.17794930934906006,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.021613076329231262,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book09",
+        "type": "MESH",
+        "location": [
+          0.2007046788930893,
+          -0.10099244862794876,
+          0.0
+        ],
+        "dimensions": [
+          0.021613076329231262,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book10",
+        "type": "MESH",
+        "location": [
+          0.2235286831855774,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.021605905145406723,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book11",
+        "type": "MESH",
+        "location": [
+          0.2447497546672821,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.017935071140527725,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book12",
+        "type": "MESH",
+        "location": [
+          0.2677144706249237,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.02275218442082405,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book13",
+        "type": "MESH",
+        "location": [
+          0.3001822829246521,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.03655131906270981,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book14",
+        "type": "MESH",
+        "location": [
+          0.3387332856655121,
+          -0.10099243372678757,
+          0.0
+        ],
+        "dimensions": [
+          0.03263416886329651,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book15",
+        "type": "MESH",
+        "location": [
+          0.3759635388851166,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.03530687466263771,
+          0.16306231915950775,
+          0.23741817474365234
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book16",
+        "type": "MESH",
+        "location": [
+          0.40813517570495605,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.024674545973539352,
+          0.16306231915950775,
+          0.23741815984249115
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book17",
+        "type": "MESH",
+        "location": [
+          0.44120898842811584,
+          -0.10099244117736816,
+          0.0
+        ],
+        "dimensions": [
+          0.035646118223667145,
+          0.16306231915950775,
+          0.23741815984249115
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book18",
+        "type": "MESH",
+        "location": [
+          0.4741947054862976,
+          -0.10099243372678757,
+          0.0
+        ],
+        "dimensions": [
+          0.02181541919708252,
+          0.16306231915950775,
+          0.23741815984249115
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book19",
+        "type": "MESH",
+        "location": [
+          0.49631625413894653,
+          -0.10099243372678757,
+          0.0
+        ],
+        "dimensions": [
+          0.019202396273612976,
+          0.16306231915950775,
+          0.23741815984249115
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "book_encyclopedia_set_01_book20",
+        "type": "MESH",
+        "location": [
+          0.5200827121734619,
+          -0.10099243372678757,
+          0.0
+        ],
+        "dimensions": [
+          0.023786334320902824,
+          0.16306231915950775,
+          0.23741815984249115
+        ],
+        "hide_render": false,
+        "vertices": 1730,
+        "materials": [
+          "book_encyclopedia_set_01_cover",
+          "book_encyclopedia_set_01_paper"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "Sphere_stash_0",
+        "type": "MESH",
+        "location": [
+          2.766587495803833,
+          -0.48951736092567444,
+          0.001458548940718174
+        ],
+        "dimensions": [
+          2.0,
+          2.000000476837158,
+          2.0
+        ],
+        "hide_render": false,
+        "vertices": 482,
+        "materials": [],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "book_encyclopedia_set_01_cover_diff.png",
+        "path": "//textures\\book_encyclopedia_set_01_cover_diff_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_cover_metallic.png",
+        "path": "//textures\\book_encyclopedia_set_01_cover_metallic_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_cover_nor_gl.png",
+        "path": "//textures\\book_encyclopedia_set_01_cover_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_cover_roughness.png",
+        "path": "//textures\\book_encyclopedia_set_01_cover_roughness_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_paper_diff.png",
+        "path": "//textures\\book_encyclopedia_set_01_paper_diff_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_paper_nor_gl.png",
+        "path": "//textures\\book_encyclopedia_set_01_paper_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "book_encyclopedia_set_01_paper_roughness.png",
+        "path": "//textures\\book_encyclopedia_set_01_paper_roughness_1k.png",
+        "packed": false
+      },
+      {
+        "name": "canada_montreal_pierre_kitchen_2.exr",
+        "path": "d:\\Pictures\\HRDI\\HDRI Haven\\canada_montreal_pierre_kitchen_2.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "bleach_bottle",
+    "objects": [
+      {
+        "name": "bleach_bottle",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.08839114010334015,
+          0.06121089309453964,
+          0.2937394976615906
+        ],
+        "hide_render": false,
+        "vertices": 2045,
+        "materials": [
+          "bleach_bottle"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "bleach_bottle_01_diff.png",
+        "path": "//textures\\bleach_bottle_01_diff_1k.png",
+        "packed": false
+      },
+      {
+        "name": "bleach_bottle_01_nor_gl.png",
+        "path": "//textures\\bleach_bottle_01_nor_gl_1k.png",
+        "packed": false
+      },
+      {
+        "name": "bleach_bottle_01_rough.png",
+        "path": "//textures\\bleach_bottle_01_rough_1k.png",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "multi_cleaner_bottle",
+    "objects": [
+      {
+        "name": "multi_cleaner_bottle",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.08847218751907349,
+          0.08847218751907349,
+          0.22856293618679047
+        ],
+        "hide_render": false,
+        "vertices": 2742,
+        "materials": [
+          "multi_cleaner_bottle"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "multi_cleaner_bottle_sticker",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.07928811013698578,
+          0.0897514820098877,
+          0.1491325944662094
+        ],
+        "hide_render": false,
+        "vertices": 794,
+        "materials": [
+          "multi_cleaner_bottle"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "aircraft_workshop_01_4k.hdr",
+        "path": "E:\\Resources\\Poly Haven\\HDRIs\\hdr\\4k\\aircraft_workshop_01_4k.hdr",
+        "packed": false
+      },
+      {
+        "name": "multi_cleaner_bottle_diff.png",
+        "path": "//textures\\multi_cleaner_bottle_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "multi_cleaner_bottle_nor_gl.png",
+        "path": "//textures\\multi_cleaner_bottle_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "multi_cleaner_bottle_rough.png",
+        "path": "//textures\\multi_cleaner_bottle_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "old_bed_frame",
+    "objects": [
+      {
+        "name": "old_bed_frame",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.9046578407287598,
+          2.0017261505126953,
+          1.2014838457107544
+        ],
+        "hide_render": false,
+        "vertices": 25615,
+        "materials": [
+          "old_bed_frame"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "old_bed_frame_diff.png",
+        "path": "//textures\\old_bed_frame_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "old_bed_frame_metal.png",
+        "path": "//textures\\old_bed_frame_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "old_bed_frame_nor_gl.png",
+        "path": "//textures\\old_bed_frame_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "old_bed_frame_rough.png",
+        "path": "//textures\\old_bed_frame_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "tool_cart",
+    "objects": [
+      {
+        "name": "tool_cart",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          1.2734253406524658,
+          0.7536306381225586,
+          0.964644730091095
+        ],
+        "hide_render": false,
+        "vertices": 15975,
+        "materials": [
+          "tool_cart"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "tool_cart_diff.png",
+        "path": "//textures\\tool_cart_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "tool_cart_metal.png",
+        "path": "//textures\\tool_cart_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "tool_cart_nor_gl.png",
+        "path": "//textures\\tool_cart_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "tool_cart_rough.png",
+        "path": "//textures\\tool_cart_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "plastic_crate_01",
+    "objects": [
+      {
+        "name": "plastic_crate_01",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dimensions": [
+          0.29800063371658325,
+          0.40800413489341736,
+          0.2641694247722626
+        ],
+        "hide_render": false,
+        "vertices": 8634,
+        "materials": [
+          "plastic_crate_01"
+        ],
+        "vertex_groups": [],
+        "modifiers": []
+      }
+    ],
+    "images": [
+      {
+        "name": "plastic_crate_01_diff.png",
+        "path": "//textures\\plastic_crate_01_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "plastic_crate_01_metal.png",
+        "path": "//textures\\plastic_crate_01_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "plastic_crate_01_nor_gl.png",
+        "path": "//textures\\plastic_crate_01_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "plastic_crate_01_rough.png",
+        "path": "//textures\\plastic_crate_01_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  },
+  {
+    "id": "wooden_crate_02",
+    "objects": [
+      {
+        "name": "wooden_crate_02_crate",
+        "type": "MESH",
+        "location": [
+          2.901993866544217e-06,
+          0.0001804642379283905,
+          0.0
+        ],
+        "dimensions": [
+          0.5291009545326233,
+          1.1663258075714111,
+          0.4452810287475586
+        ],
+        "hide_render": false,
+        "vertices": 2390,
+        "materials": [
+          "wooden_crate_02"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      },
+      {
+        "name": "wooden_crate_02_lid",
+        "type": "MESH",
+        "location": [
+          0.0001804642379283905,
+          -2.902001142501831e-06,
+          0.4205015301704407
+        ],
+        "dimensions": [
+          0.4786275029182434,
+          1.0399930477142334,
+          0.06725874543190002
+        ],
+        "hide_render": false,
+        "vertices": 344,
+        "materials": [
+          "wooden_crate_02"
+        ],
+        "vertex_groups": [],
+        "modifiers": [
+          "NODES",
+          "WEIGHTED_NORMAL"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "scan_07_c_heavy_wear.png",
+        "path": "//..\\..\\..\\..\\..\\..\\NextCloud\\Share\\Resources\\PH_sculpting_alphas\\PH_wood_scanned_alphas_8k_PNG\\scan_07_c_heavy_wear.png",
+        "packed": false
+      },
+      {
+        "name": "studio_small_06_4k.exr",
+        "path": "E:\\Projects\\Comission\\PolyHaven\\Cloud\\Poly Haven Assets\\HDRIs\\exr\\4k\\studio_small_06_4k.exr",
+        "packed": false
+      },
+      {
+        "name": "wooden_crate_02_diff.png",
+        "path": "//textures\\wooden_crate_02_diff_1k.jpg",
+        "packed": false
+      },
+      {
+        "name": "wooden_crate_02_metal.png",
+        "path": "//textures\\wooden_crate_02_metal_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "wooden_crate_02_nor_gl.png",
+        "path": "//textures\\wooden_crate_02_nor_gl_1k.exr",
+        "packed": false
+      },
+      {
+        "name": "wooden_crate_02_rough.png",
+        "path": "//textures\\wooden_crate_02_rough_1k.exr",
+        "packed": false
+      }
+    ]
+  }
+]

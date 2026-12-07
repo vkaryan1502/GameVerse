@@ -1,0 +1,210 @@
+[
+  {
+    "description": "Finds node types that can be created in a particular graph meeting the search criteria.\n\n        Note: there can be thousands of valid node types in a graph, so type_id_filter should be\n        reasonably specific even if that requires multiple searches.\n\n        To list all nodes within a category, use a trailing pipe: e.g. 'Utilities|FlowControl|'\n        returns every node under that category. Without the trailing pipe, 'Utilities|FlowControl'\n        also matches any node whose type_id contains that substring (such as a node with category\n        'Utilities' and title 'FlowControl').\n\n        Args:\n            graph: the graph to make the search for\n            type_id_filter: Substring to match against the node type_id (case-insensitive)\n            context_pins: If set, only returns nodes whose pin types match those specified in this list\n\n        Returns:\n            Returns nodes that match the input criteria",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.find_node_types",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "type_id_filter": {
+          "type": "string"
+        },
+        "context_pins": {
+          "type": "array",
+          "items": {
+            "title": "PinID",
+            "type": "object",
+            "properties": {
+              "direction": {
+                "type": "string",
+                "title": "EEdGraphPinDirection",
+                "enum": [
+                  "EGPD_Input",
+                  "EGPD_Output"
+                ]
+              },
+              "index_id": {
+                "type": "integer"
+              },
+              "node": {
+                "type": "object",
+                "title": "/Script/Engine.EdGraphNode",
+                "description": "Represents a reference to a UObject or UClass.",
+                "properties": {
+                  "refPath": {
+                    "type": "string",
+                    "description": "The reference stored as a soft path string."
+                  }
+                },
+                "required": [
+                  "refPath"
+                ]
+              }
+            },
+            "required": [
+              "direction",
+              "index_id",
+              "node"
+            ]
+          }
+        }
+      },
+      "required": [
+        "graph",
+        "type_id_filter",
+        "context_pins"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Adds an event node to the Blueprint's event graph.\n\n        If event_name matches an inherited overridable event, the new node is an\n        override of that event. Otherwise a new custom event with the given name is\n        created. Idempotent — if an event node with that name already exists,\n        that node is returned.\n\n        Args:\n            blueprint: The Blueprint asset to add the event to.\n            event_name: The name of an inherited event to override (e.g.\n                'ReceiveAnyDamage') or a name for a new custom event.\n            position: Position of the new node in the event graph.\n\n        Returns:\n            The event node.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_event",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "event_name": {
+          "type": "string"
+        },
+        "position": {
+          "title": "IntPoint",
+          "default": {
+            "x": 0,
+            "y": 0
+          },
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "event_name"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraphNode",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Adds a function graph to the Blueprint.\n\n        If graph_name matches an inherited overridable function, the new graph is a\n        function-graph override of that function. Idempotent — if a graph with that\n        name already exists, that graph is returned.\n\n        Args:\n            blueprint: The Blueprint asset to add the function to.\n            graph_name: The name of the new function graph.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_function_graph",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "blueprint",
+        "graph_name"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  }
+]

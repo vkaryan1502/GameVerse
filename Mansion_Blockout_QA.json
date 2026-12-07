@@ -1,0 +1,26 @@
+{
+  "actors": 877,
+  "floor_samples": {
+    "Foyer": true,
+    "Courtyard": true,
+    "Garage": true,
+    "Upper gallery": true,
+    "Master suite": true,
+    "Basement hall": true,
+    "Basement storage": true,
+    "Pool bottom": true,
+    "West garden": true,
+    "East garden": true
+  },
+  "stair_treads": {
+    "Foyer to first": 24,
+    "Basement to foyer": 22
+  },
+  "openings": {
+    "Main gate": true,
+    "Mansion entry": true,
+    "Service gate": true,
+    "Garage exit": true,
+    "Open above courtyard": true
+  }
+}

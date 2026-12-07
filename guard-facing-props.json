@@ -1,0 +1,1 @@
+{"AI|SetFocus": ["execute", "self", "NewFocus"], "AI|ClearFocus": ["execute", "self"], "orientation": "{\"bOrientRotationToMovement\":true,\"bUseControllerDesiredRotation\":false,\"rotationRate\":{\"pitch\":0,\"yaw\":360,\"roll\":0}}", "yaw": "{\"bUseControllerRotationYaw\":false}"}

@@ -1,0 +1,104 @@
+{
+  "tests": [
+    {
+      "name": "No medkit gives no free healing",
+      "passed": true,
+      "actual": [
+        false,
+        40
+      ],
+      "expected": [
+        false,
+        40.0
+      ]
+    },
+    {
+      "name": "No-medkit feedback",
+      "passed": true,
+      "actual": "No medkits available.",
+      "expected": "No medkits available."
+    },
+    {
+      "name": "Heal uses medkit after other item",
+      "passed": true,
+      "actual": [
+        true,
+        85,
+        1,
+        1
+      ],
+      "expected": [
+        true,
+        85.0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Health HUD updates",
+      "passed": true,
+      "actual": 0.85,
+      "expected": 0.85
+    },
+    {
+      "name": "Second heal clamps and consumes one",
+      "passed": true,
+      "actual": [
+        true,
+        100,
+        0
+      ],
+      "expected": [
+        true,
+        100.0,
+        0
+      ]
+    },
+    {
+      "name": "Empty repeat does not heal",
+      "passed": true,
+      "actual": [
+        false,
+        100
+      ],
+      "expected": [
+        false,
+        100.0
+      ]
+    },
+    {
+      "name": "Full health preserves medkit",
+      "passed": true,
+      "actual": [
+        false,
+        1
+      ],
+      "expected": [
+        false,
+        1
+      ]
+    },
+    {
+      "name": "Full-health feedback",
+      "passed": true,
+      "actual": "Health is already full.",
+      "expected": "Health is already full."
+    },
+    {
+      "name": "Dead player cannot heal or consume",
+      "passed": true,
+      "actual": [
+        false,
+        0,
+        1
+      ],
+      "expected": [
+        false,
+        0.0,
+        1
+      ]
+    }
+  ],
+  "passed": true,
+  "blueprint_status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+}

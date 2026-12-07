@@ -1,0 +1,27 @@
+{
+  "nav_settings": {
+    "runtimeGeneration": "Dynamic",
+    "navMeshResolutionParams": [
+      {
+        "cellSize": 10,
+        "cellHeight": 10,
+        "agentMaxStepHeight": 35
+      },
+      {
+        "cellSize": 2.5,
+        "cellHeight": 10,
+        "agentMaxStepHeight": 35
+      },
+      {
+        "cellSize": 2.5,
+        "cellHeight": 10,
+        "agentMaxStepHeight": 35
+      }
+    ],
+    "agentRadius": 35,
+    "agentHeight": 144,
+    "tileSizeUU": 1000
+  },
+  "map_saved": true,
+  "map": "/Game/Maps/LVL_Facility.LVL_Facility"
+}

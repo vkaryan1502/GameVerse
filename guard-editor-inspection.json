@@ -1,0 +1,39 @@
+{
+  "guards": [
+    {
+      "path": "/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.BP_Guard_C_7",
+      "location": "<Struct 'Vector' (0x000002ABDAE3B490) {x: -2345.689546, y: -295.514600, z: 116.349947}>",
+      "patrol": [
+        "<Object '/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_0' (0x000002AD494AB900) Class 'TargetPoint'>",
+        "<Object '/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_1' (0x000002AD494AC300) Class 'TargetPoint'>",
+        "<Object '/Game/Maps/LVL_Facility.LVL_Facility:PersistentLevel.TargetPoint_2' (0x000002AD494AF000) Class 'TargetPoint'>"
+      ]
+    }
+  ],
+  "animation_notify_api": [
+    "add_animation_notify_event",
+    "add_animation_notify_event_from_source",
+    "add_animation_notify_event_object",
+    "add_animation_notify_state_event",
+    "add_animation_notify_state_event_object",
+    "add_animation_notify_track",
+    "copy_anim_notifies_from_sequence",
+    "get_anim_notify_event_duration",
+    "get_anim_notify_event_trigger_time",
+    "get_animation_notify_event_names",
+    "get_animation_notify_events",
+    "get_animation_notify_events_for_track",
+    "get_animation_notify_track_names",
+    "is_valid_anim_notify_track_name",
+    "remove_all_animation_notify_tracks",
+    "remove_animation_notify_events_by_name",
+    "remove_animation_notify_events_by_track",
+    "remove_animation_notify_track",
+    "replace_anim_notifies",
+    "replace_anim_notify_states"
+  ],
+  "get_animation_notify_events": "[{trigger_weight_threshold: 0.000010, notify_name: \"EnableWeaponCollision\", notify: None, notify_state_class: None, montage_tick_type: Queued, notify_trigger_chance: 1.000000, notify_filter_type: NoFiltering, notify_filter_lod: 0, can_be_filtered_via_request: True, trigger_on_dedicated_server: True, trigger_on_follower: False}, {trigger_weight_threshold: 0.000010, notify_name: \"DisableWeaponCollision\", notify: None, notify_state_class: None, montage_tick_type: Queued, notify_trigger_chance: 1.000000, notify_filter_type: NoFiltering, notify_filter_lod: 0, can_be_filtered_via_request: True, trigger_on_dedicated_server: True, trigger_on_follower: False}]",
+  "get_animation_notify_event_names": "[\"EnableWeaponCollision\", \"DisableWeaponCollision\"]",
+  "notifies_error": "AnimMontage: Property 'Notifies' for attribute 'notifies' on 'AnimMontage' is protected and cannot be read",
+  "guard_cdo_functions": []
+}

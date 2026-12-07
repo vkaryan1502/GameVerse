@@ -1,0 +1,142 @@
+[
+  {
+    "name": "footstep_concrete_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_concrete_000",
+    "imported": true
+  },
+  {
+    "name": "footstep_concrete_001",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_concrete_001",
+    "imported": true
+  },
+  {
+    "name": "footstep_wood_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_wood_000",
+    "imported": true
+  },
+  {
+    "name": "footstep_grass_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/footstep_grass_000",
+    "imported": true
+  },
+  {
+    "name": "impactMetal_light_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactMetal_light_000",
+    "imported": true
+  },
+  {
+    "name": "impactMetal_medium_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactMetal_medium_000",
+    "imported": true
+  },
+  {
+    "name": "impactSoft_heavy_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactSoft_heavy_000",
+    "imported": true
+  },
+  {
+    "name": "impactPunch_medium_000",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/impactPunch_medium_000",
+    "imported": true
+  },
+  {
+    "name": "confirmation_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/confirmation_001",
+    "imported": true
+  },
+  {
+    "name": "open_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/open_001",
+    "imported": true
+  },
+  {
+    "name": "close_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/close_001",
+    "imported": true
+  },
+  {
+    "name": "click_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/click_001",
+    "imported": true
+  },
+  {
+    "name": "error_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/error_001",
+    "imported": true
+  },
+  {
+    "name": "drop_001",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "creator": "Kenney",
+    "license": "CC0 1.0",
+    "attribution": "Optional",
+    "download_date": "2026-10-30",
+    "asset": "/Game/Audio/Kenney/drop_001",
+    "imported": true
+  }
+]

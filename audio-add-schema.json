@@ -1,0 +1,245 @@
+[
+  {
+    "description": "Adds a member or local variable that holds an object reference to a Blueprint.\n\n        Args:\n            blueprint: The Blueprint to add the variable to.\n            name: The variable name.\n            object_class: The class of object this variable will reference.\n            graph: If provided, adds a local variable to this function graph instead of a\n                member variable.\n            container_type: Container type for the variable. MAP uses string as the key type.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_object_variable",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "object_class": {
+          "type": "object",
+          "title": "/Script/CoreUObject.Class",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "graph": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "container_type": {
+          "default": null,
+          "type": "string",
+          "title": "ContainerType",
+          "enum": [
+            "ARRAY",
+            "SET",
+            "MAP"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "name",
+        "object_class"
+      ]
+    }
+  },
+  {
+    "description": "Adds a member or local variable to a Blueprint.\n\n        Supported type names:\n          Primitives: 'bool', 'int', 'float', 'byte', 'string', 'name', 'text'\n          Structs:    'Vector', 'Rotator', 'Transform', 'Vector2D', 'LinearColor'\n\n        Args:\n            blueprint: The Blueprint to add the variable to.\n            name: The variable name.\n            type_name: The variable type as a string (see above).\n            graph: If provided, adds a local variable to this function graph instead of a\n                member variable.\n            container_type: Container type for the variable. MAP uses string as the key type.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.add_variable",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "type_name": {
+          "type": "string"
+        },
+        "graph": {
+          "default": null,
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "container_type": {
+          "default": null,
+          "type": "string",
+          "title": "ContainerType",
+          "enum": [
+            "ARRAY",
+            "SET",
+            "MAP"
+          ]
+        }
+      },
+      "required": [
+        "blueprint",
+        "name",
+        "type_name"
+      ]
+    }
+  },
+  {
+    "description": "Finds node types that can be created in a particular graph meeting the search criteria.\n\n        Note: there can be thousands of valid node types in a graph, so type_id_filter should be\n        reasonably specific even if that requires multiple searches.\n\n        To list all nodes within a category, use a trailing pipe: e.g. 'Utilities|FlowControl|'\n        returns every node under that category. Without the trailing pipe, 'Utilities|FlowControl'\n        also matches any node whose type_id contains that substring (such as a node with category\n        'Utilities' and title 'FlowControl').\n\n        Args:\n            graph: the graph to make the search for\n            type_id_filter: Substring to match against the node type_id (case-insensitive)\n            context_pins: If set, only returns nodes whose pin types match those specified in this list\n\n        Returns:\n            Returns nodes that match the input criteria",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.find_node_types",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "graph": {
+          "type": "object",
+          "title": "/Script/Engine.EdGraph",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "type_id_filter": {
+          "type": "string"
+        },
+        "context_pins": {
+          "type": "array",
+          "items": {
+            "title": "PinID",
+            "type": "object",
+            "properties": {
+              "direction": {
+                "type": "string",
+                "title": "EEdGraphPinDirection",
+                "enum": [
+                  "EGPD_Input",
+                  "EGPD_Output"
+                ]
+              },
+              "index_id": {
+                "type": "integer"
+              },
+              "node": {
+                "type": "object",
+                "title": "/Script/Engine.EdGraphNode",
+                "description": "Represents a reference to a UObject or UClass.",
+                "properties": {
+                  "refPath": {
+                    "type": "string",
+                    "description": "The reference stored as a soft path string."
+                  }
+                },
+                "required": [
+                  "refPath"
+                ]
+              }
+            },
+            "required": [
+              "direction",
+              "index_id",
+              "node"
+            ]
+          }
+        }
+      },
+      "required": [
+        "graph",
+        "type_id_filter",
+        "context_pins"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "returnValue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "returnValue"
+      ]
+    }
+  },
+  {
+    "description": "Compiles the given Blueprint.\n\n        Blueprints should be compiled after all graph modifications are complete.\n\n        Args:\n            blueprint: The Blueprint to compile.\n            warnings_as_errors: If True, raise on compile warnings as well as errors.\n                Defaults to False.",
+    "name": "editor_toolset.toolsets.blueprint.BlueprintTools.compile_blueprint",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "blueprint": {
+          "type": "object",
+          "title": "/Script/Engine.Blueprint",
+          "description": "Represents a reference to a UObject or UClass.",
+          "properties": {
+            "refPath": {
+              "type": "string",
+              "description": "The reference stored as a soft path string."
+            }
+          },
+          "required": [
+            "refPath"
+          ]
+        },
+        "warnings_as_errors": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "blueprint"
+      ]
+    }
+  }
+]

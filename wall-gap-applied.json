@@ -1,0 +1,44 @@
+{
+  "changed": [
+    {
+      "label": "Wall_Elevated_Left_Chambers_041",
+      "min": [
+        -1575.0,
+        2279.0,
+        360.0
+      ],
+      "max": [
+        -1367.0,
+        2310.0,
+        860.0
+      ]
+    },
+    {
+      "label": "Facility_Crown_Wall_Elevated_Left_Chambers_041",
+      "min": [
+        -1577.0,
+        2277.0,
+        830.0
+      ],
+      "max": [
+        -1365.0,
+        2312.0,
+        860.0
+      ]
+    },
+    {
+      "label": "Facility_Plinth_Wall_Elevated_Left_Chambers_041",
+      "min": [
+        -1577.0,
+        2277.0,
+        360.0
+      ],
+      "max": [
+        -1365.0,
+        2312.0,
+        384.0
+      ]
+    }
+  ],
+  "saved": true
+}

@@ -1,0 +1,26 @@
+{
+  "compiled": {
+    "/Game/Blueprints/AI/AI_Character/BP_Guard": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Blueprints/Weapons/BP_Pistol": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Blueprints/Weapons/BP_GuardPistol": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Blueprints/Items/BP_ItemBase": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Blueprints/Items/BP_Ammo": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Animations/ABP_Player": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+    "/Game/Animations/ABP_Guard": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+  },
+  "pickups": [
+    {
+      "label": "WeaponSystem_Pistol_Pickup",
+      "mesh": "/Game/SketchFab/9mm_pistol/StaticMeshes/9mm_pistol.9mm_pistol",
+      "scale": "<Struct 'Vector' (0x000001D582F2F1B0) {x: 0.090000, y: 0.090000, z: 0.090000}>",
+      "location": "<Struct 'Vector' (0x000001D5ED728290) {x: 1323.916775, y: 1924.013317, z: 26.638027}>"
+    },
+    {
+      "label": "WeaponSystem_Ammo_Pickup",
+      "mesh": "/Game/SketchFab/9mm_ammo_box/StaticMeshes/9mm_ammo_box.9mm_ammo_box",
+      "scale": "<Struct 'Vector' (0x000001D61FCCBFB0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+      "location": "<Struct 'Vector' (0x000001D5ED70FC60) {x: 1328.841675, y: 2009.013317, z: 19.800100}>"
+    }
+  ],
+  "saved": true
+}

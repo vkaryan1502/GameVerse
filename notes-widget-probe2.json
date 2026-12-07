@@ -1,0 +1,31 @@
+{
+  "is_variable": "TextBlock: Failed to find property 'is_variable' for attribute 'is_variable' on 'TextBlock'",
+  "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
+  "node_types": "[]",
+  "keygraph": "<Object '/Game/UI/WBP_NoteReader.WBP_NoteReader:OnPreviewKeyDown' (0x000001D7527AF180) Class 'EdGraph'>",
+  "keypins": [
+    {
+      "type": "|OnPreviewKeyDown",
+      "in": [],
+      "out": [
+        "then",
+        "MyGeometry",
+        "InKeyEvent"
+      ]
+    },
+    {
+      "type": "|ReturnNode",
+      "in": [
+        "execute",
+        "ReturnValue"
+      ],
+      "out": []
+    }
+  ],
+  "key_types": {
+    "GetKey": "[\"Widget|GetKeyEventfromAnalogInputEvent\", \"Class|InputKeySelector|GetKeySelectionText\", \"Utilities|Map|GetKeyValueByIndex\", \"Synth|Components|Audio|GetKeyFrameValuesforTable\", \"GameOptions|GetKeyValue\", \"Input|Key|GetKeyDisplayName\", \"Input|KeyEvent|GetKeyEventNavigationDirection\", \"Input|KeyEvent|GetKeyEventNavigationAction\", \"Input|KeyEvent|GetKey\", \"Utilities|StringTable|GetKeysfromStringTable\", \"EnhancedInput|UserSettings|GetKeyProfilewithId\", \"Input|PlayerMappable|GetKeysBoundtoAction\", \"URigHierarchy|GetKeys\", \"URigHierarchy|GetKey\", \"Sprite|GetKeyFrameIndexatTime\", \"Class|PCGSelectGrammarSettings|GetKeyasAttribute\", \"Class|PCGSelectGrammarSettings|GetKey\", \"Class|PCGSelectGrammarSettings|GetKeyAttribute\", \"Sequencer|Keys|GetKeysByIndex(ActorReference)\", \"Sequencer|Keys|GetKeys(ActorReference)\", \"Sequencer|Keys|GetKeysByIndex(Bool)\", \"Sequencer|Keys|GetKeys(Bool)\", \"Sequencer|Keys|GetKeysByIndex(Enum)\", \"Sequencer|Keys|GetKeys(Enum)\", \"Sequencer|Keys|GetKeysByIndex(Double)\", \"Sequencer|Keys|GetKeys(Double)\", \"Sequencer|Keys|GetKeysByIndex(Event)\", \"Sequencer|Keys|GetKeys(Event)\", \"Sequencer|Keys|GetKeysByIndex(Float)\", \"Sequencer|Keys|GetKeys(Float)\", \"Sequencer|Keys|GetKeysByIndex(Integer)\", \"Sequencer|Keys|GetKeys(Integer)\", \"Sequencer|Keys|GetKeysByIndex(ObjectPath)\", \"Sequencer|Keys|GetKeys(ObjectPath)\", \"Sequencer|Keys|GetKeysByIndex(Particle)\", \"Sequencer|Keys|GetKeys(Particle)\", \"Sequencer|Keys|GetKeysByIndex(String)\", \"Sequencer|Keys|GetKeys(String)\", \"Sequencer|Keys|GetKeysByIndex(Text)\", \"Sequencer|Keys|GetKeys(Text)\", \"Class|BPPlayer|GetKeycardType\", \"Class|BPKeycardBase|GetKeycardType\"]",
+    "Equal(Key)": "[]",
+    "Handled": "[\"Widget|EventReply|Unhandled\", \"Widget|EventReply|Handled\", \"Utilities|Platform|SetVolumeButtonsHandledbySystem\", \"Utilities|Platform|GetVolumeButtonsHandledbySystem\"]",
+    "Unhandled": "[\"Widget|EventReply|Unhandled\"]"
+  }
+}

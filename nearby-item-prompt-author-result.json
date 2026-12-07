@@ -1,0 +1,4 @@
+{
+  "/Game/Blueprints/Items/BP_ItemBase.BP_ItemBase:ConfigureNearbyPickup": "compiled",
+  "/Game/Blueprints/Characters/BP_Player.BP_Player:RefreshNearbyItemPrompt": "compiled"
+}

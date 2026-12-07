@@ -1,0 +1,3 @@
+{
+  "graph": "(fn DropOwnedPistol ()\n  (bind _equippedpistol (Variables|Default|GetEquippedPistol))\n  (bind _allowed (CallFunction|CanPerformGameplay))\n  (if (not _allowed)\n    _\n    (elif (or (Variables|Default|GetIsInventoryOpen) (Variables|Default|GetIsReadingNote))\n      _\n      (else\n        (Utilities|IsValid _equippedpistol\n          (:\"Is Valid\"\n            (Class|BPPistol|DropfromPlayer _equippedpistol)))))))\n"
+}

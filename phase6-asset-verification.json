@@ -1,0 +1,7 @@
+{
+  "conditional_fixture_assets": [],
+  "new_materials": {
+    "M_Staff_Bedding": true,
+    "M_Staff_Wet_Tile": true
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "location": [
+        0,
+        700
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        0,
+        -450
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        -650,
+        -60
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        650,
+        -60
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        -600,
+        350
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        600,
+        350
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        0,
+        950
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        -250,
+        -620
+      ],
+      "floor_support": true
+    },
+    {
+      "location": [
+        250,
+        -620
+      ],
+      "floor_support": true
+    }
+  ],
+  "saved": true,
+  "screenshot_api": "X.take_high_res_screenshot(res_x, res_y, filename, camera=None, mask_enabled=False, capture_hdr=False, comparison_tolerance=ComparisonTolerance.LOW, comparison_notes=\"\", delay=0.000000, force_game_view=True) -> AutomationEditorTask\r\ntake high res screenshot in editor.\r\n\r\nArgs:\r\n    res_x (int32): \r\n    res_y (int32): \r\n    filename (str): \r\n    camera (CameraActor): \r\n    mask_enabled (bool): \r\n    capture_hdr (bool): \r\n    comparison_tolerance (ComparisonTolerance): \r\n    comparison_notes (str): \r\n    delay (float): \r\n    force_game_view (bool): \r\n\r\nReturns:\r\n    AutomationEditorTask:"
+}
